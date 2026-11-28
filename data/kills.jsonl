@@ -1,6 +1,3 @@
-{"t": "2026-11-29 06:04:15 WIB", "mint": "1ykdR9Qcv6Mrq8wgrWDx8QDfQFTh2SRAgYqxXZ9qcd", "sym": "BARTER", "reason": "vol1h 36655<40k"}
-{"t": "2026-11-29 06:05:46 WIB", "mint": "7CWcxWcLASwZrVQD3r5w1UKkVyib7PyTpdG2iZSJpump", "sym": "SI", "reason": "liq 11989<20k"}
-{"t": "2026-11-29 06:05:48 WIB", "mint": "47P6Y81cVuCQFYguHHrjMyVpHufkmTTTyuKxaPB5EC1E", "sym": "RESPAWN", "reason": "vol1h 230<40k"}
 {"t": "2026-11-29 06:06:35 WIB", "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump", "sym": "JOB", "reason": "vol1h 36539<40k"}
 {"t": "2026-11-29 06:07:21 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1821<40k"}
 {"t": "2026-11-29 06:08:53 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 11<40k"}
@@ -28,3 +25,6 @@
 {"t": "2026-11-29 06:21:31 WIB", "mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ", "sym": "BITGOIN", "reason": "vol1h 16655<40k"}
 {"t": "2026-11-29 06:22:18 WIB", "mint": "8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u", "sym": "NYX", "reason": "vol1h 0<40k"}
 {"t": "2026-11-29 06:22:19 WIB", "mint": "BZw7gVLsgoDDdwiNyeHz4TBHTuFDJznbuVRTjmr4pump", "sym": "Chance", "reason": "liq 0<20k"}
+{"t": "2026-11-29 06:23:51 WIB", "mint": "4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump", "sym": "KarenBench", "reason": "liq 10862<20k"}
+{"t": "2026-11-29 06:23:52 WIB", "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump", "sym": "fsjal", "reason": "vol1h 1717<40k"}
+{"t": "2026-11-29 06:24:39 WIB", "mint": "6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j", "sym": "KarenBench", "reason": "liq 15813<20k"}
