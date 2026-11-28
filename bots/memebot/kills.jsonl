@@ -15743,3 +15743,7 @@
 {"t": "2026-11-29 05:39:49 WIB", "mint": "7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump", "sym": "KarenBench", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-29 05:40:35 WIB", "mint": "Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump", "sym": "MARS", "reason": "vol1h 1844<40k"}
 {"t": "2026-11-29 05:42:07 WIB", "mint": "7UAd49H2mWKA9KBdEkiwSKDhB3XjZEtK6CK62bupump", "sym": "DIAMOND", "reason": "vol1h 0<40k"}
+{"t": "2026-11-29 05:43:39 WIB", "mint": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump", "sym": "SANTA", "reason": "vol1h 1374<40k"}
+{"t": "2026-11-29 05:43:40 WIB", "mint": "436BcX8hF6ERozLniyL8d75bVJbRvxJJtdroKWC2pump", "sym": "NAUGHTY ", "reason": "vol1h 362<40k"}
+{"t": "2026-11-29 05:45:12 WIB", "mint": "7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump", "sym": "TIND", "reason": "vol1h 65<40k"}
+{"t": "2026-11-29 05:45:34 WIB", "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump", "sym": "KarenBench", "reason": "rugcheck data unavailable"}
