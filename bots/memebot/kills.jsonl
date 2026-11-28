@@ -15747,3 +15747,9 @@
 {"t": "2026-11-29 05:43:40 WIB", "mint": "436BcX8hF6ERozLniyL8d75bVJbRvxJJtdroKWC2pump", "sym": "NAUGHTY ", "reason": "vol1h 362<40k"}
 {"t": "2026-11-29 05:45:12 WIB", "mint": "7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump", "sym": "TIND", "reason": "vol1h 65<40k"}
 {"t": "2026-11-29 05:45:34 WIB", "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump", "sym": "KarenBench", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 05:46:21 WIB", "mint": "9KUZJLWYKmRHpt48auVswqHgscCKmQDhwXBJEFGwpump", "sym": "KarenBench", "reason": "vol1h 8240<40k"}
+{"t": "2026-11-29 05:47:07 WIB", "mint": "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6", "sym": "Vicewire", "reason": "vol1h 5927<40k"}
+{"t": "2026-11-29 05:47:54 WIB", "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump", "sym": "WINSTON", "reason": "vol1h 520<40k"}
+{"t": "2026-11-29 05:47:55 WIB", "mint": "455jsbbdT9U2Kk5S2XboaNVfDYAm8NroRBHNRNy8pump", "sym": "DOBBY", "reason": "vol1h 0<40k"}
+{"t": "2026-11-29 05:48:42 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 17460<40k"}
+{"t": "2026-11-29 05:48:44 WIB", "mint": "6R7BjWkLp9q8u3oftvLin8b99EjsmdaX798vUdpXEkAR", "sym": "KarenBench", "reason": "liq 12939<20k"}
