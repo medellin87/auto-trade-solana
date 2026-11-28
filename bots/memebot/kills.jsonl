@@ -15814,3 +15814,7 @@
 {"t": "2026-11-29 06:33:15 WIB", "mint": "28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump", "sym": "Deg", "reason": "liq 10912<20k"}
 {"t": "2026-11-29 06:34:02 WIB", "mint": "9ZGayXpPp6RwN9g9k7x54Upv7kA6sXpmfoXurw3ipump", "sym": "SLOPMAS", "reason": "vol1h 1877<40k"}
 {"t": "2026-11-29 06:34:48 WIB", "mint": "1ykdR9Qcv6Mrq8wgrWDx8QDfQFTh2SRAgYqxXZ9qcd", "sym": "BARTER", "reason": "liq 0<20k"}
+{"t": "2026-11-29 06:36:20 WIB", "mint": "7CWcxWcLASwZrVQD3r5w1UKkVyib7PyTpdG2iZSJpump", "sym": "SI", "reason": "liq 2654<20k"}
+{"t": "2026-11-29 06:36:22 WIB", "mint": "47P6Y81cVuCQFYguHHrjMyVpHufkmTTTyuKxaPB5EC1E", "sym": "RESPAWN", "reason": "vol1h 280<40k"}
+{"t": "2026-11-29 06:37:09 WIB", "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump", "sym": "JOB", "reason": "score 0.435<0.6"}
+{"t": "2026-11-29 06:37:55 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1238<40k"}
