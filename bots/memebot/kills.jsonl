@@ -15759,3 +15759,6 @@
 {"t": "2026-11-29 05:51:05 WIB", "mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ", "sym": "BITGOIN", "reason": "vol1h 22351<40k"}
 {"t": "2026-11-29 05:51:52 WIB", "mint": "8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u", "sym": "NYX", "reason": "vol1h 0<40k"}
 {"t": "2026-11-29 05:51:53 WIB", "mint": "BZw7gVLsgoDDdwiNyeHz4TBHTuFDJznbuVRTjmr4pump", "sym": "Chance", "reason": "liq 0<20k"}
+{"t": "2026-11-29 05:53:25 WIB", "mint": "4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump", "sym": "KarenBench", "reason": "liq 9423<20k"}
+{"t": "2026-11-29 05:53:27 WIB", "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump", "sym": "fsjal", "reason": "vol1h 2353<40k"}
+{"t": "2026-11-29 05:54:13 WIB", "mint": "6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j", "sym": "KarenBench", "reason": "liq 14281<20k"}
