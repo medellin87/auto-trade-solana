@@ -1,9 +1,3 @@
-{"t": "2026-11-29 13:42:35 WIB", "mint": "34j6vEuFRaPsmnHXKk7eDchQgtpadHjKvYfHppurpump", "sym": "INTERNET", "reason": "liq 1971<20k"}
-{"t": "2026-11-29 13:43:22 WIB", "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump", "sym": "JOB", "reason": "rugcheck data unavailable"}
-{"t": "2026-11-29 13:43:24 WIB", "mint": "ESQbAx7Jfw6xHfwEg4LWWPshzqt1Rds3cWM9vR8Mpump", "sym": "GIF6900", "reason": "vol1h 30779<40k"}
-{"t": "2026-11-29 13:43:25 WIB", "mint": "2nxP5USshKrC6fjjhcHgTfLtEatFPn93qtCfe18qpump", "sym": "P", "reason": "vol1h 322<40k"}
-{"t": "2026-11-29 13:44:14 WIB", "mint": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump", "sym": "BLOB", "reason": "rugcheck data unavailable"}
-{"t": "2026-11-29 13:44:15 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1387<40k"}
 {"t": "2026-11-29 13:45:47 WIB", "mint": "8sdZVK4cLbXPEstDTpyN3VAtdNfFJvWVKchEYS8epump", "sym": "PLOOB", "reason": "vol1h 791<40k"}
 {"t": "2026-11-29 13:46:33 WIB", "mint": "6i1z27nNKiycr5Y5oQnPgpe74ULdRhGxn7rDQFxBpump", "sym": "droid", "reason": "vol1h 5500<40k"}
 {"t": "2026-11-29 13:48:05 WIB", "mint": "9q9D8wjCkWYsuYiD5uRVWEyZ2PkNkM1ZXPrEiG5Ypump", "sym": "SOLAMI", "reason": "vol1h 10203<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-11-29 14:00:37 WIB", "mint": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump", "sym": "ROCKET", "reason": "vol1h 1113<40k"}
 {"t": "2026-11-29 14:01:24 WIB", "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump", "sym": "fsjal", "reason": "vol1h 231<40k"}
 {"t": "2026-11-29 14:02:11 WIB", "mint": "D9AMoBYcCzm3eLHBPosGSgLtzANN4tHq8aqYd8HZpump", "sym": "Christmas", "reason": "vol1h 29676<40k"}
+{"t": "2026-11-29 14:03:42 WIB", "mint": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump", "sym": "NWO", "reason": "vol1h 4260<40k"}
+{"t": "2026-11-29 14:04:29 WIB", "mint": "MVNUdHg9x675qhrea4aCLH4xxiw29BWW7cvgp3npump", "sym": "Derp", "reason": "liq 0<20k"}
+{"t": "2026-11-29 14:06:00 WIB", "mint": "9JqVPi35heAvbwwcEMHa5NWwqnAugiMVxr97wwLjpump", "sym": "DZ", "reason": "vol1h 1152<40k"}
+{"t": "2026-11-29 14:06:02 WIB", "mint": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump", "sym": "MOSTO", "reason": "vol1h 1037<40k"}
+{"t": "2026-11-29 14:06:03 WIB", "mint": "3zKhzZhbfU2wgpaTwNTL6tietudCQFZFC9c3MuNRpump", "sym": "LUNC", "reason": "vol1h 0<40k"}
+{"t": "2026-11-29 14:06:05 WIB", "mint": "HTZJwXBd13cHTeRYPzB9PVddfmRHSJhKkkLY2d95pump", "sym": "Fireball", "reason": "vol1h 829<40k"}
