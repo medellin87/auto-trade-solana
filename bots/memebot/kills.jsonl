@@ -16979,3 +16979,5 @@
 {"t": "2026-11-29 19:43:28 WIB", "mint": "3SwVWzvaXa7Pure7PdjRAncQrNrej4srVvySpwXHpump", "sym": "WOLF21", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-29 19:44:15 WIB", "mint": "7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump", "sym": "TIND", "reason": "vol1h 36<40k"}
 {"t": "2026-11-29 19:44:16 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "liq 2325<20k"}
+{"t": "2026-11-29 19:45:48 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2693<40k"}
+{"t": "2026-11-29 19:47:20 WIB", "mint": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump", "sym": "Joe", "reason": "vol1h 33295<40k"}
