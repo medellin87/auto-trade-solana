@@ -16644,3 +16644,6 @@
 {"t": "2026-11-29 15:53:31 WIB", "mint": "DLjVQ4naEGR5ykUvfWNVggQMcyyuwQqX7ZYHGoaDpump", "sym": "Anu", "reason": "vol1h 200<40k"}
 {"t": "2026-11-29 15:54:17 WIB", "mint": "GZesYXLZQUcv7yqNztGKugEH54xA8H7ikZdCpx2yiuhY", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-11-29 15:54:19 WIB", "mint": "5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump", "sym": "Epstein", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 15:56:36 WIB", "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump", "sym": "MoonDoge", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 15:57:23 WIB", "mint": "Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump", "sym": "AUMEME", "reason": "vol1h 2<40k"}
+{"t": "2026-11-29 15:57:24 WIB", "mint": "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6", "sym": "Vicewire", "reason": "vol1h 3078<40k"}
