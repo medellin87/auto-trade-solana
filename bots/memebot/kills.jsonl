@@ -16422,3 +16422,6 @@
 {"t": "2026-11-29 13:26:14 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 6024<40k"}
 {"t": "2026-11-29 13:26:15 WIB", "mint": "Awi1MFEbWGAAC7NjmgmxYrQrvuLYPjFeeih72CUCpump", "sym": "DIGGIT", "reason": "vol1h 3537<40k"}
 {"t": "2026-11-29 13:26:17 WIB", "mint": "54gjvsrMQxPBcqEis8xQHexzK7GspJ37H25neYhVVmTz", "sym": "SOLAMI", "reason": "vol1h 0<40k"}
+{"t": "2026-11-29 13:28:33 WIB", "mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ", "sym": "BITGOIN", "reason": "vol1h 7620<40k"}
+{"t": "2026-11-29 13:29:20 WIB", "mint": "CBBgaKyp1wiwnW4jCA1LVfGUxChHhUsQG5W7vFLFpump", "sym": "WISHFROG", "reason": "liq 0<20k"}
+{"t": "2026-11-29 13:29:22 WIB", "mint": "8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u", "sym": "NYX", "reason": "vol1h 0<40k"}
