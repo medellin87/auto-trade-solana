@@ -16150,3 +16150,6 @@
 {"t": "2026-11-29 10:26:52 WIB", "mint": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump", "sym": "ROCKET", "reason": "vol1h 4364<40k"}
 {"t": "2026-11-29 10:27:38 WIB", "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump", "sym": "fsjal", "reason": "vol1h 628<40k"}
 {"t": "2026-11-29 10:28:25 WIB", "mint": "7Sr8G8wcRasn4bRho6YqYk7YUJ2G7p2Pv71e636npump", "sym": "CHRISTMAS", "reason": "liq 0<20k"}
+{"t": "2026-11-29 10:29:56 WIB", "mint": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump", "sym": "NWO", "reason": "vol1h 13257<40k"}
+{"t": "2026-11-29 10:30:43 WIB", "mint": "7FKciwWnVaGDPYUmL6SZ5pUN4UyLk1RcQbfAGugkpump", "sym": "Anchor", "reason": "vol1h 14265<40k"}
+{"t": "2026-11-29 10:31:30 WIB", "mint": "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab", "sym": "FAUCET", "reason": "rugcheck data unavailable"}
