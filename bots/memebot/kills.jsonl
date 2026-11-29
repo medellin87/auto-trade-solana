@@ -17123,3 +17123,7 @@
 {"t": "2026-11-29 21:21:53 WIB", "mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump", "sym": "MoonGirl", "reason": "vol1h 624<40k"}
 {"t": "2026-11-29 21:22:39 WIB", "mint": "BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump", "sym": "BTC", "reason": "vol1h 1884<40k"}
 {"t": "2026-11-29 21:22:41 WIB", "mint": "451CosUjE6rmb5UKjH9LYnsNxFR2WH49qd3X5ToHpump", "sym": "Cygnus", "reason": "vol1h 18<40k"}
+{"t": "2026-11-29 21:23:27 WIB", "mint": "FdxCXTuAGsWYhGfR7qKCg23MFis79pmn9UfmzmtKpump", "sym": "SNAP", "reason": "liq 0<20k"}
+{"t": "2026-11-29 21:23:29 WIB", "mint": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump", "sym": "SHADOWFAX", "reason": "liq 6253<20k"}
+{"t": "2026-11-29 21:25:46 WIB", "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump", "sym": "MemeGuys", "reason": "score 0.47<0.6"}
+{"t": "2026-11-29 21:25:48 WIB", "mint": "5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n", "sym": "?", "reason": "no solana pair"}
