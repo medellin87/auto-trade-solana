@@ -16403,3 +16403,7 @@
 {"t": "2026-11-29 13:12:57 WIB", "mint": "2nxP5USshKrC6fjjhcHgTfLtEatFPn93qtCfe18qpump", "sym": "P", "reason": "vol1h 107<40k"}
 {"t": "2026-11-29 13:13:44 WIB", "mint": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump", "sym": "BLOB", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-29 13:13:46 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 2039<40k"}
+{"t": "2026-11-29 13:15:17 WIB", "mint": "8sdZVK4cLbXPEstDTpyN3VAtdNfFJvWVKchEYS8epump", "sym": "PLOOB", "reason": "vol1h 1250<40k"}
+{"t": "2026-11-29 13:16:04 WIB", "mint": "6i1z27nNKiycr5Y5oQnPgpe74ULdRhGxn7rDQFxBpump", "sym": "droid", "reason": "vol1h 17629<40k"}
+{"t": "2026-11-29 13:17:35 WIB", "mint": "9q9D8wjCkWYsuYiD5uRVWEyZ2PkNkM1ZXPrEiG5Ypump", "sym": "SOLAMI", "reason": "liq 0<20k"}
+{"t": "2026-11-29 13:17:37 WIB", "mint": "GB27rt2S3Fvz1R1XTEw3nt1BxDxBA4ccW1S933Jmpump", "sym": "BBC", "reason": "vol1h 0<40k"}
