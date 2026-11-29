@@ -1,11 +1,3 @@
-{"t": "2026-11-30 06:13:29 WIB", "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump", "sym": "WOJAK", "reason": "vol1h 12649<40k"}
-{"t": "2026-11-30 06:13:31 WIB", "mint": "34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump", "sym": "SANTA", "reason": "vol1h 3106<40k"}
-{"t": "2026-11-30 06:13:32 WIB", "mint": "5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump", "sym": "EMMA", "reason": "vol1h 9471<40k"}
-{"t": "2026-11-30 06:15:04 WIB", "mint": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump", "sym": "ROCKET", "reason": "vol1h 3452<40k"}
-{"t": "2026-11-30 06:15:51 WIB", "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT", "sym": "STEADY", "reason": "vol1h 21174<40k"}
-{"t": "2026-11-30 06:16:37 WIB", "mint": "Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump", "sym": "AUMEME", "reason": "vol1h 6<40k"}
-{"t": "2026-11-30 06:18:09 WIB", "mint": "4BoHVjBbBrPWCyiAEuqgMv3bHDcupk9NmgPJ1MSEvaRi", "sym": "ELEMENT", "reason": "liq 0<20k"}
-{"t": "2026-11-30 06:18:25 WIB", "mint": "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump", "sym": "Kimchi", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-30 06:18:26 WIB", "mint": "BmtFA8CuW6FPW6JYnfdmC2V3YSaWAe9j4iSsP6Cppump", "sym": "SENT", "reason": "liq 0<20k"}
 {"t": "2026-11-30 06:19:13 WIB", "mint": "2bomSeEUNmkDPWSRt4Rac72Jm6QH5cys3FQvp6acnwF5", "sym": "4", "reason": "vol1h 23396<40k"}
 {"t": "2026-11-30 06:20:00 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 11502<40k"}
@@ -28,3 +20,11 @@
 {"t": "2026-11-30 06:36:23 WIB", "mint": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE", "sym": "Sigma", "reason": "liq 18114<20k"}
 {"t": "2026-11-30 06:37:55 WIB", "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump", "sym": "MoonDoge", "reason": "vol1h 18770<40k"}
 {"t": "2026-11-30 06:39:26 WIB", "mint": "AFDaGYQ9ZBhrkdjusNjMbYTzKB4DNFGnbCygeQH6pump", "sym": "Smell", "reason": "vol1h 39393<40k"}
+{"t": "2026-11-30 06:40:13 WIB", "mint": "28KXiRnu15osVQCoLapCu92s5SNjAFCntLiuxccxpump", "sym": "CHEESEBALL", "reason": "vol1h 206<40k"}
+{"t": "2026-11-30 06:40:14 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 4<40k"}
+{"t": "2026-11-30 06:40:32 WIB", "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump", "sym": "GROKTIMUS", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-30 06:41:19 WIB", "mint": "44JtiR3bu8NVLeHJcdPCP75jJMAWDjzrihFGNeyGpump", "sym": "VI", "reason": "vol1h 22967<40k"}
+{"t": "2026-11-30 06:42:06 WIB", "mint": "EDt7kjbn3Z1kRxiq3NT5Vw6sYKkuFJygVzHkgbVYPLA", "sym": "PLAZA", "reason": "vol1h 2379<40k"}
+{"t": "2026-11-30 06:42:07 WIB", "mint": "DscMd4jdHrLbpgkVm4GoTF6hzoF6ENmFoeMZ6NkNWG9d", "sym": "Greg", "reason": "vol1h 0<40k"}
+{"t": "2026-11-30 06:42:09 WIB", "mint": "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe", "sym": "AURA", "reason": "vol1h 554<40k"}
+{"t": "2026-11-30 06:42:55 WIB", "mint": "5Em1TLkH2PNooHTM4VmW12fCY8W1MC8rrB9GcLM9pump", "sym": "FRENZY", "reason": "vol1h 42<40k"}
