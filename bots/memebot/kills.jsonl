@@ -16389,3 +16389,8 @@
 {"t": "2026-11-29 13:05:50 WIB", "mint": "2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump", "sym": "CHANCE", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-29 13:06:36 WIB", "mint": "BknxCsErsJqukXoCsZC2oJva8bjdikCbQVBw4dk8pump", "sym": "ZENTRO", "reason": "liq 0<20k"}
 {"t": "2026-11-29 13:08:08 WIB", "mint": "5mFfrRQBaCapgdwvVjFm3h1wnQhoaLtRehktXs3fEagb", "sym": "GAMBALL", "reason": "vol1h 16156<40k"}
+{"t": "2026-11-29 13:08:55 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 13:10:26 WIB", "mint": "9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump", "sym": "CAT", "reason": "vol1h 2814<40k"}
+{"t": "2026-11-29 13:11:13 WIB", "mint": "92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump", "sym": "AI", "reason": "vol1h 5589<40k"}
+{"t": "2026-11-29 13:11:14 WIB", "mint": "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump", "sym": "PUMPMAN", "reason": "vol1h 26025<40k"}
+{"t": "2026-11-29 13:11:16 WIB", "mint": "2F41kB2x33544Nr3F33bwrTtVfLDjEHquGVagjx6pump", "sym": "RIGBY", "reason": "vol1h 3724<40k"}
