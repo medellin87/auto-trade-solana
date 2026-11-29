@@ -17157,3 +17157,7 @@
 {"t": "2026-11-29 21:44:55 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 7281<40k"}
 {"t": "2026-11-29 21:46:27 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "vol1h 58<40k"}
 {"t": "2026-11-29 21:46:29 WIB", "mint": "7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump", "sym": "TIND", "reason": "vol1h 5<40k"}
+{"t": "2026-11-29 21:48:00 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 5333<40k"}
+{"t": "2026-11-29 21:49:32 WIB", "mint": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump", "sym": "Joe", "reason": "liq 2416<20k"}
+{"t": "2026-11-29 21:49:46 WIB", "mint": "DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump", "sym": "LINEAGTAVI", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 21:50:32 WIB", "mint": "B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk", "sym": "depcat", "reason": "vol1h 1030<40k"}
