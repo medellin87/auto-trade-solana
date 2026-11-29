@@ -1,10 +1,3 @@
-{"t": "2026-11-29 13:51:15 WIB", "mint": "DLjVQ4naEGR5ykUvfWNVggQMcyyuwQqX7ZYHGoaDpump", "sym": "Anu", "reason": "vol1h 8<40k"}
-{"t": "2026-11-29 13:52:01 WIB", "mint": "GZesYXLZQUcv7yqNztGKugEH54xA8H7ikZdCpx2yiuhY", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-11-29 13:52:03 WIB", "mint": "MWfEJEuEWAx6WJA95uEkD1K2EyHfjdy1FKURUGWpump", "sym": "BI", "reason": "vol1h 26288<40k"}
-{"t": "2026-11-29 13:54:22 WIB", "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump", "sym": "MoonDoge", "reason": "rugcheck data unavailable"}
-{"t": "2026-11-29 13:55:08 WIB", "mint": "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6", "sym": "Vicewire", "reason": "vol1h 6359<40k"}
-{"t": "2026-11-29 13:55:10 WIB", "mint": "Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump", "sym": "AUMEME", "reason": "vol1h 10<40k"}
-{"t": "2026-11-29 13:56:41 WIB", "mint": "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump", "sym": "peanooh", "reason": "vol1h 89<40k"}
 {"t": "2026-11-29 13:56:43 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 8071<40k"}
 {"t": "2026-11-29 13:56:45 WIB", "mint": "54gjvsrMQxPBcqEis8xQHexzK7GspJ37H25neYhVVmTz", "sym": "SOLAMI", "reason": "vol1h 0<40k"}
 {"t": "2026-11-29 13:59:01 WIB", "mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ", "sym": "BITGOIN", "reason": "vol1h 3137<40k"}
@@ -28,3 +21,10 @@
 {"t": "2026-11-29 14:11:42 WIB", "mint": "9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump", "sym": "CAT", "reason": "vol1h 3396<40k"}
 {"t": "2026-11-29 14:12:29 WIB", "mint": "2F41kB2x33544Nr3F33bwrTtVfLDjEHquGVagjx6pump", "sym": "RIGBY", "reason": "vol1h 2002<40k"}
 {"t": "2026-11-29 14:12:30 WIB", "mint": "7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump", "sym": "PUMPMAN", "reason": "vol1h 18370<40k"}
+{"t": "2026-11-29 14:13:17 WIB", "mint": "34j6vEuFRaPsmnHXKk7eDchQgtpadHjKvYfHppurpump", "sym": "INTERNET", "reason": "liq 2339<20k"}
+{"t": "2026-11-29 14:14:03 WIB", "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump", "sym": "JOB", "reason": "vol1h 28359<40k"}
+{"t": "2026-11-29 14:14:05 WIB", "mint": "ESQbAx7Jfw6xHfwEg4LWWPshzqt1Rds3cWM9vR8Mpump", "sym": "GIF6900", "reason": "liq 0<20k"}
+{"t": "2026-11-29 14:14:06 WIB", "mint": "2nxP5USshKrC6fjjhcHgTfLtEatFPn93qtCfe18qpump", "sym": "P", "reason": "vol1h 436<40k"}
+{"t": "2026-11-29 14:14:53 WIB", "mint": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump", "sym": "SANTA", "reason": "vol1h 256<40k"}
+{"t": "2026-11-29 14:14:55 WIB", "mint": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump", "sym": "BLOB", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 14:14:57 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1162<40k"}
