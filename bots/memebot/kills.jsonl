@@ -17167,3 +17167,5 @@
 {"t": "2026-11-29 21:52:54 WIB", "mint": "BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump", "sym": "BTC", "reason": "vol1h 1207<40k"}
 {"t": "2026-11-29 21:53:40 WIB", "mint": "FdxCXTuAGsWYhGfR7qKCg23MFis79pmn9UfmzmtKpump", "sym": "SNAP", "reason": "liq 0<20k"}
 {"t": "2026-11-29 21:53:42 WIB", "mint": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump", "sym": "SHADOWFAX", "reason": "liq 5377<20k"}
+{"t": "2026-11-29 21:56:01 WIB", "mint": "5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-11-29 21:56:47 WIB", "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump", "sym": "fsjal", "reason": "vol1h 1919<40k"}
