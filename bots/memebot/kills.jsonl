@@ -16306,3 +16306,7 @@
 {"t": "2026-11-29 12:11:45 WIB", "mint": "2nxP5USshKrC6fjjhcHgTfLtEatFPn93qtCfe18qpump", "sym": "P", "reason": "liq 0<20k"}
 {"t": "2026-11-29 12:12:32 WIB", "mint": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump", "sym": "BLOB", "reason": "vol1h 10823<40k"}
 {"t": "2026-11-29 12:12:33 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 2720<40k"}
+{"t": "2026-11-29 12:14:05 WIB", "mint": "8sdZVK4cLbXPEstDTpyN3VAtdNfFJvWVKchEYS8epump", "sym": "PLOOB", "reason": "vol1h 1054<40k"}
+{"t": "2026-11-29 12:14:07 WIB", "mint": "E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump", "sym": "LOKI", "reason": "vol1h 1044<40k"}
+{"t": "2026-11-29 12:15:38 WIB", "mint": "7oLhrngksKR6U1tdNYxAUEQvdVW2K7isBt5dsUBdpump", "sym": "nothing", "reason": "liq 0<20k"}
+{"t": "2026-11-29 12:16:25 WIB", "mint": "GB27rt2S3Fvz1R1XTEw3nt1BxDxBA4ccW1S933Jmpump", "sym": "BBC", "reason": "vol1h 0<40k"}
