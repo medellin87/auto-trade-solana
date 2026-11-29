@@ -16014,3 +16014,7 @@
 {"t": "2026-11-29 08:55:13 WIB", "mint": "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump", "sym": "USD1", "reason": "liq 17805<20k"}
 {"t": "2026-11-29 08:55:14 WIB", "mint": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump", "sym": "ROCKET", "reason": "vol1h 1609<40k"}
 {"t": "2026-11-29 08:56:01 WIB", "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump", "sym": "fsjal", "reason": "vol1h 1079<40k"}
+{"t": "2026-11-29 08:58:18 WIB", "mint": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump", "sym": "NWO", "reason": "vol1h 11230<40k"}
+{"t": "2026-11-29 08:59:04 WIB", "mint": "6ny6bph6epkSg2JrqgXY96y5sNFXmkE31NRwjXjtpump", "sym": "Gemma", "reason": "vol1h 357<40k"}
+{"t": "2026-11-29 08:59:06 WIB", "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw", "sym": "Fortnite2", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 08:59:53 WIB", "mint": "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab", "sym": "FAUCET", "reason": "rugcheck data unavailable"}
