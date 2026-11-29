@@ -17890,3 +17890,5 @@
 {"t": "2026-11-30 06:48:22 WIB", "mint": "4BoHVjBbBrPWCyiAEuqgMv3bHDcupk9NmgPJ1MSEvaRi", "sym": "ELEMENT", "reason": "liq 0<20k"}
 {"t": "2026-11-30 06:48:25 WIB", "mint": "BmtFA8CuW6FPW6JYnfdmC2V3YSaWAe9j4iSsP6Cppump", "sym": "SENT", "reason": "liq 0<20k"}
 {"t": "2026-11-30 06:49:12 WIB", "mint": "9pZAm3rRzeQQiGrBdcLaQqjYaM1yRNjFtWrw7FpKpump", "sym": "ECLYON", "reason": "vol1h 5280<40k"}
+{"t": "2026-11-30 06:49:59 WIB", "mint": "2bomSeEUNmkDPWSRt4Rac72Jm6QH5cys3FQvp6acnwF5", "sym": "4", "reason": "vol1h 6690<40k"}
+{"t": "2026-11-30 06:50:45 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 8323<40k"}
