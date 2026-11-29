@@ -15873,3 +15873,7 @@
 {"t": "2026-11-29 07:16:12 WIB", "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump", "sym": "KarenBench", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-29 07:16:14 WIB", "mint": "A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump", "sym": "FIX6900", "reason": "liq 3554<20k"}
 {"t": "2026-11-29 07:17:00 WIB", "mint": "GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump", "sym": "alidade", "reason": "vol1h 32022<40k"}
+{"t": "2026-11-29 07:18:32 WIB", "mint": "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6", "sym": "Vicewire", "reason": "vol1h 7041<40k"}
+{"t": "2026-11-29 07:19:19 WIB", "mint": "455jsbbdT9U2Kk5S2XboaNVfDYAm8NroRBHNRNy8pump", "sym": "DOBBY", "reason": "vol1h 0<40k"}
+{"t": "2026-11-29 07:20:06 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 18093<40k"}
+{"t": "2026-11-29 07:20:07 WIB", "mint": "6R7BjWkLp9q8u3oftvLin8b99EjsmdaX798vUdpXEkAR", "sym": "KarenBench", "reason": "vol1h 15280<40k"}
