@@ -17302,3 +17302,7 @@
 {"t": "2026-11-29 23:30:44 WIB", "mint": "3M26msBkokfckpvkbkRWP9m2ypo9jkx7hJz8mDc2pump", "sym": "SHREK", "reason": "liq 14681<20k"}
 {"t": "2026-11-29 23:31:30 WIB", "mint": "21XSKT9rWSgcHdvVxLdkatDfRJsjSu7RhNYDMuwLqC37", "sym": "HUSH", "reason": "vol1h 0<40k"}
 {"t": "2026-11-29 23:31:32 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 14693<40k"}
+{"t": "2026-11-29 23:32:39 WIB", "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump", "sym": "MoonDoge", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 23:33:25 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 3659<40k"}
+{"t": "2026-11-29 23:33:27 WIB", "mint": "28KXiRnu15osVQCoLapCu92s5SNjAFCntLiuxccxpump", "sym": "CHEESEBALL", "reason": "vol1h 14165<40k"}
+{"t": "2026-11-29 23:34:59 WIB", "mint": "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump", "sym": "Solve", "reason": "score 0.545<0.6"}
