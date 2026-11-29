@@ -1,9 +1,3 @@
-{"t": "2026-11-30 02:21:04 WIB", "mint": "DcVcrwrLtbamui6BXZtxfLGXCPjYR8gNEn1RkT1Gpump", "sym": "4fees", "reason": "liq 0<20k"}
-{"t": "2026-11-30 02:21:50 WIB", "mint": "EHCsuAYmyq96ffkceyQBDcwtPGRFn7MCqhrYXtjY5Gwj", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-11-30 02:22:37 WIB", "mint": "FfJJnJ22yzB3SkHqKCmfn6DnAktLB8RXwNmaei4Kpump", "sym": "Falcor", "reason": "vol1h 29904<40k"}
-{"t": "2026-11-30 02:23:26 WIB", "mint": "F5oW4SQECG2ETA1hvtAfRvr56XfigHbq4SiD6obgpump", "sym": "Hold", "reason": "liq 0<20k"}
-{"t": "2026-11-30 02:23:27 WIB", "mint": "B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk", "sym": "depcat", "reason": "vol1h 1643<40k"}
-{"t": "2026-11-30 02:24:14 WIB", "mint": "EHJMZdc43u4dcQ9uDcUv5VuB9podCoPhx8PDtByzpump", "sym": "HarryB\u014dlz", "reason": "vol1h 1768<40k"}
 {"t": "2026-11-30 02:25:01 WIB", "mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump", "sym": "MoonGirl", "reason": "vol1h 217<40k"}
 {"t": "2026-11-30 02:25:02 WIB", "mint": "NeroU5kwTkVbr59pJkKfGpvXXWZadeSdxS5EbSXNXcU", "sym": "SOLNERO", "reason": "vol1h 18217<40k"}
 {"t": "2026-11-30 02:25:49 WIB", "mint": "BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump", "sym": "BTC", "reason": "vol1h 2062<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-11-30 02:42:09 WIB", "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT", "sym": "STEADY", "reason": "score 0.563<0.6"}
 {"t": "2026-11-30 02:42:10 WIB", "mint": "t23eTuf4z3ib1w7PBZ59bF42FSVErNPnLWj3qrRpump", "sym": "CMDT", "reason": "vol1h 35069<40k"}
 {"t": "2026-11-30 02:42:57 WIB", "mint": "Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump", "sym": "AUMEME", "reason": "vol1h 1<40k"}
+{"t": "2026-11-30 02:43:44 WIB", "mint": "7ecSKqwuqn5FrY7e4XB2hcPfhdp4xJJMbPaFLNpypump", "sym": "P=NP", "reason": "liq 0<20k"}
+{"t": "2026-11-30 02:44:30 WIB", "mint": "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump", "sym": "USAID", "reason": "liq 11350<20k"}
+{"t": "2026-11-30 02:44:32 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "vol1h 1<40k"}
+{"t": "2026-11-30 02:44:33 WIB", "mint": "AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2", "sym": "RUGR", "reason": "vol1h 0<40k"}
+{"t": "2026-11-30 02:46:05 WIB", "mint": "E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump", "sym": "LOKI", "reason": "vol1h 1488<40k"}
+{"t": "2026-11-30 02:46:07 WIB", "mint": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump", "sym": "GIANT", "reason": "vol1h 0<40k"}
