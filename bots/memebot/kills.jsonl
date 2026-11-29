@@ -16032,3 +16032,7 @@
 {"t": "2026-11-29 09:08:29 WIB", "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump", "sym": "JOB", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-29 09:09:16 WIB", "mint": "DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK", "sym": "HALO", "reason": "vol1h 13996<40k"}
 {"t": "2026-11-29 09:09:17 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1080<40k"}
+{"t": "2026-11-29 09:10:49 WIB", "mint": "FzdAR4bBxAsH1LP5CxxS25JU6ecfZD9ZoVZQQL3Lpump", "sym": "Bigfoot", "reason": "vol1h 50<40k"}
+{"t": "2026-11-29 09:10:50 WIB", "mint": "8sdZVK4cLbXPEstDTpyN3VAtdNfFJvWVKchEYS8epump", "sym": "PLOOB", "reason": "vol1h 899<40k"}
+{"t": "2026-11-29 09:10:52 WIB", "mint": "4KXCDChFWqgKdBWzYTaZa76SJAcip8p1n5ky2Pdopump", "sym": "ERIK", "reason": "vol1h 0<40k"}
+{"t": "2026-11-29 09:10:53 WIB", "mint": "E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump", "sym": "LOKI", "reason": "vol1h 407<40k"}
