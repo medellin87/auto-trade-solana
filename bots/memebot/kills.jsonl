@@ -16386,3 +16386,6 @@
 {"t": "2026-11-29 13:05:00 WIB", "mint": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump", "sym": "MOSTO", "reason": "vol1h 116<40k"}
 {"t": "2026-11-29 13:05:01 WIB", "mint": "3zKhzZhbfU2wgpaTwNTL6tietudCQFZFC9c3MuNRpump", "sym": "LUNC", "reason": "vol1h 4<40k"}
 {"t": "2026-11-29 13:05:03 WIB", "mint": "HTZJwXBd13cHTeRYPzB9PVddfmRHSJhKkkLY2d95pump", "sym": "Fireball", "reason": "vol1h 1027<40k"}
+{"t": "2026-11-29 13:05:50 WIB", "mint": "2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump", "sym": "CHANCE", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 13:06:36 WIB", "mint": "BknxCsErsJqukXoCsZC2oJva8bjdikCbQVBw4dk8pump", "sym": "ZENTRO", "reason": "liq 0<20k"}
+{"t": "2026-11-29 13:08:08 WIB", "mint": "5mFfrRQBaCapgdwvVjFm3h1wnQhoaLtRehktXs3fEagb", "sym": "GAMBALL", "reason": "vol1h 16156<40k"}
