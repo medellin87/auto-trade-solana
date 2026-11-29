@@ -17621,3 +17621,7 @@
 {"t": "2026-11-30 03:17:15 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 15052<40k"}
 {"t": "2026-11-30 03:18:01 WIB", "mint": "DL1K4HEdJy9ACFMEchHC6RDRpNM9PRvULJi34mxyzhub", "sym": "XYZHub", "reason": "vol1h 14594<40k"}
 {"t": "2026-11-30 03:19:35 WIB", "mint": "28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump", "sym": "freg", "reason": "liq 12632<20k"}
+{"t": "2026-11-30 03:21:07 WIB", "mint": "8ZVLAgowD85ngSQaKx4F7HmZG4bTQhhRTQGVAwcPpump", "sym": "PAPERCLIP", "reason": "liq 4891<20k"}
+{"t": "2026-11-30 03:21:54 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 4082<40k"}
+{"t": "2026-11-30 03:21:55 WIB", "mint": "DcVcrwrLtbamui6BXZtxfLGXCPjYR8gNEn1RkT1Gpump", "sym": "4fees", "reason": "vol1h 28<40k"}
+{"t": "2026-11-30 03:22:42 WIB", "mint": "EHCsuAYmyq96ffkceyQBDcwtPGRFn7MCqhrYXtjY5Gwj", "sym": "?", "reason": "no solana pair"}
