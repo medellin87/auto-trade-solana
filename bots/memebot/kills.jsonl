@@ -17474,3 +17474,8 @@
 {"t": "2026-11-30 01:30:48 WIB", "mint": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump", "sym": "MOSTO", "reason": "vol1h 3060<40k"}
 {"t": "2026-11-30 01:30:50 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1972<40k"}
 {"t": "2026-11-30 01:30:51 WIB", "mint": "BUibSxGktetYyN6eZBEh9xYLcXvKj7vXGMK4MctsSTNK", "sym": "SAT", "reason": "vol1h 833<40k"}
+{"t": "2026-11-30 01:32:28 WIB", "mint": "21XSKT9rWSgcHdvVxLdkatDfRJsjSu7RhNYDMuwLqC37", "sym": "HUSH", "reason": "vol1h 0<40k"}
+{"t": "2026-11-30 01:33:15 WIB", "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump", "sym": "MoonDoge", "reason": "score 0.507<0.6"}
+{"t": "2026-11-30 01:34:08 WIB", "mint": "74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump", "sym": "GROKTIMUS", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-30 01:34:55 WIB", "mint": "28KXiRnu15osVQCoLapCu92s5SNjAFCntLiuxccxpump", "sym": "CHEESEBALL", "reason": "vol1h 6781<40k"}
+{"t": "2026-11-30 01:34:57 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 49<40k"}
