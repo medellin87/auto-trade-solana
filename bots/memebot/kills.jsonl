@@ -15934,3 +15934,7 @@
 {"t": "2026-11-29 08:00:00 WIB", "mint": "HH1bwPou8HwM8K8EMVCA7APKotS41xnUaWgj2sqypump", "sym": "$RADAR", "reason": "vol1h 0<40k"}
 {"t": "2026-11-29 08:00:02 WIB", "mint": "AnimeXV38KBcwkdf8sQ3XES9pW6BiyCQPLUHvCrpTXgi", "sym": "ANIME", "reason": "vol1h 8<40k"}
 {"t": "2026-11-29 08:00:48 WIB", "mint": "7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump", "sym": "QUANT", "reason": "vol1h 4764<40k"}
+{"t": "2026-11-29 08:03:59 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 08:04:00 WIB", "mint": "Dp1Hdt7i5jW8iKhhRuP8aZRbDUZ6BYg6ocBGviuRpump", "sym": "chudcat", "reason": "vol1h 2788<40k"}
+{"t": "2026-11-29 08:04:02 WIB", "mint": "38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump", "sym": "KarenBench", "reason": "liq 0<20k"}
+{"t": "2026-11-29 08:04:03 WIB", "mint": "28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump", "sym": "Deg", "reason": "vol1h 22373<40k"}
