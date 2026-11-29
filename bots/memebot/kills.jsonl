@@ -16712,3 +16712,7 @@
 {"t": "2026-11-29 16:41:07 WIB", "mint": "C9aE9PqfFN2pNkFubWds5nHJyFqtMvdiWKm4fyrqpump", "sym": "RURIT", "reason": "vol1h 0<40k"}
 {"t": "2026-11-29 16:42:39 WIB", "mint": "7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump", "sym": "TIND", "reason": "vol1h 10<40k"}
 {"t": "2026-11-29 16:42:40 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "vol1h 31395<40k"}
+{"t": "2026-11-29 16:45:42 WIB", "mint": "3A9mWtE5x55dQBaQQ7etmr8jnMHuK8Ur9Zgt64W4pump", "sym": "SPAD", "reason": "vol1h 121<40k"}
+{"t": "2026-11-29 16:45:43 WIB", "mint": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump", "sym": "HAKIMI", "reason": "liq 12210<20k"}
+{"t": "2026-11-29 16:46:30 WIB", "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump", "sym": "JOB", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 16:46:32 WIB", "mint": "ESQbAx7Jfw6xHfwEg4LWWPshzqt1Rds3cWM9vR8Mpump", "sym": "GIF6900", "reason": "vol1h 303<40k"}
