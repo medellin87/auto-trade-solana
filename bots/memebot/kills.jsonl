@@ -16024,3 +16024,11 @@
 {"t": "2026-11-29 09:00:44 WIB", "mint": "3zKhzZhbfU2wgpaTwNTL6tietudCQFZFC9c3MuNRpump", "sym": "LUNC", "reason": "vol1h 0<40k"}
 {"t": "2026-11-29 09:04:31 WIB", "mint": "38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump", "sym": "KarenBench", "reason": "vol1h 9238<40k"}
 {"t": "2026-11-29 09:04:34 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 09:06:51 WIB", "mint": "6uJDuniatz3mFsWAud4F2weXq9zcq9xRAy6T424bpump", "sym": "burnie", "reason": "vol1h 5643<40k"}
+{"t": "2026-11-29 09:06:52 WIB", "mint": "3wKLGZRX9p2YWaRUW4Dpr2Vz5qicn485J2JZ43xJpump", "sym": "FIX6900", "reason": "vol1h 285<40k"}
+{"t": "2026-11-29 09:06:54 WIB", "mint": "92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump", "sym": "AI", "reason": "vol1h 15559<40k"}
+{"t": "2026-11-29 09:07:41 WIB", "mint": "G9P6eJFK9FXgfEVkzJYUr5yERq13USyoqKPdp4HDpump", "sym": "MEMEDEX", "reason": "vol1h 11037<40k"}
+{"t": "2026-11-29 09:07:42 WIB", "mint": "47P6Y81cVuCQFYguHHrjMyVpHufkmTTTyuKxaPB5EC1E", "sym": "RESPAWN", "reason": "vol1h 139<40k"}
+{"t": "2026-11-29 09:08:29 WIB", "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump", "sym": "JOB", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 09:09:16 WIB", "mint": "DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK", "sym": "HALO", "reason": "vol1h 13996<40k"}
+{"t": "2026-11-29 09:09:17 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1080<40k"}
