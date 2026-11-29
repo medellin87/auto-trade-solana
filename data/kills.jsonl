@@ -1,5 +1,3 @@
-{"t": "2026-11-29 10:36:10 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "rugcheck data unavailable"}
-{"t": "2026-11-29 10:38:27 WIB", "mint": "6uJDuniatz3mFsWAud4F2weXq9zcq9xRAy6T424bpump", "sym": "burnie", "reason": "vol1h 80<40k"}
 {"t": "2026-11-29 10:38:28 WIB", "mint": "92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump", "sym": "AI", "reason": "liq 9316<20k"}
 {"t": "2026-11-29 10:39:15 WIB", "mint": "53zxSp2Vj4ngRXiuwaJGA4y9wVXe2KtJ7FnFw1Dkpump", "sym": "casino", "reason": "vol1h 3<40k"}
 {"t": "2026-11-29 10:39:16 WIB", "mint": "jMv5cfBMoxpjGqyaf3f826PeG1sopfHtxFQ4sf6pump", "sym": "GI", "reason": "vol1h 9163<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-11-29 10:53:26 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 3252<40k"}
 {"t": "2026-11-29 10:53:28 WIB", "mint": "Awi1MFEbWGAAC7NjmgmxYrQrvuLYPjFeeih72CUCpump", "sym": "DIGGIT", "reason": "vol1h 12414<40k"}
 {"t": "2026-11-29 10:53:29 WIB", "mint": "54gjvsrMQxPBcqEis8xQHexzK7GspJ37H25neYhVVmTz", "sym": "SOLAMI", "reason": "vol1h 3174<40k"}
+{"t": "2026-11-29 10:55:46 WIB", "mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ", "sym": "BITGOIN", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 10:56:33 WIB", "mint": "8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u", "sym": "NYX", "reason": "vol1h 0<40k"}
