@@ -1,8 +1,3 @@
-{"t": "2026-11-29 10:53:29 WIB", "mint": "54gjvsrMQxPBcqEis8xQHexzK7GspJ37H25neYhVVmTz", "sym": "SOLAMI", "reason": "vol1h 3174<40k"}
-{"t": "2026-11-29 10:55:46 WIB", "mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ", "sym": "BITGOIN", "reason": "rugcheck data unavailable"}
-{"t": "2026-11-29 10:56:33 WIB", "mint": "8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u", "sym": "NYX", "reason": "vol1h 0<40k"}
-{"t": "2026-11-29 10:57:22 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "rugcheck data unavailable"}
-{"t": "2026-11-29 10:57:23 WIB", "mint": "4ap6xNcyzZSUXNwiENFnACDqjZst5fCGKRtrexMcRckU", "sym": "crypto", "reason": "vol1h 16<40k"}
 {"t": "2026-11-29 10:57:25 WIB", "mint": "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump", "sym": "USD1", "reason": "vol1h 5730<40k"}
 {"t": "2026-11-29 10:57:26 WIB", "mint": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump", "sym": "ROCKET", "reason": "vol1h 5159<40k"}
 {"t": "2026-11-29 10:58:13 WIB", "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump", "sym": "fsjal", "reason": "vol1h 1018<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-11-29 11:13:00 WIB", "mint": "8sdZVK4cLbXPEstDTpyN3VAtdNfFJvWVKchEYS8epump", "sym": "PLOOB", "reason": "vol1h 977<40k"}
 {"t": "2026-11-29 11:13:01 WIB", "mint": "4KXCDChFWqgKdBWzYTaZa76SJAcip8p1n5ky2Pdopump", "sym": "ERIK", "reason": "vol1h 0<40k"}
 {"t": "2026-11-29 11:13:03 WIB", "mint": "E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump", "sym": "LOKI", "reason": "vol1h 214<40k"}
+{"t": "2026-11-29 11:16:06 WIB", "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump", "sym": "MemeGuys", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 11:16:52 WIB", "mint": "9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump", "sym": "ZEN", "reason": "liq 7319<20k"}
+{"t": "2026-11-29 11:17:39 WIB", "mint": "Xq8EA8SAtt8JWVdZWjkcny6QuSzjfgE86r6hYu4pump", "sym": "CONTROLLER", "reason": "vol1h 4546<40k"}
+{"t": "2026-11-29 11:17:40 WIB", "mint": "BurNCpNTqQWPtUpXBMjiaZo9YqubdZKfWj4MvZXNcTo7", "sym": "BURN", "reason": "liq 10128<20k"}
+{"t": "2026-11-29 11:17:42 WIB", "mint": "9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump", "sym": "fortnite2", "reason": "vol1h 11214<40k"}
