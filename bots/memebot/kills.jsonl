@@ -17043,3 +17043,7 @@
 {"t": "2026-11-29 20:27:15 WIB", "mint": "B58eHZQSYadX8gpaSQnNr6qQCrUruqyFdbRzjpMkFBCq", "sym": "FNB2", "reason": "vol1h 4640<40k"}
 {"t": "2026-11-29 20:30:17 WIB", "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump", "sym": "fsjal", "reason": "vol1h 320<40k"}
 {"t": "2026-11-29 20:30:29 WIB", "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump", "sym": "MoonDoge", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 20:32:45 WIB", "mint": "CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump", "sym": "Taurus", "reason": "liq 1453<20k"}
+{"t": "2026-11-29 20:32:47 WIB", "mint": "4X6g5kuf2XtMznxD8TxNqThSiLHV1LZYV7K77T6Hpump", "sym": "KAIDOR", "reason": "vol1h 2783<40k"}
+{"t": "2026-11-29 20:33:34 WIB", "mint": "6iPjKZCCp2zSTL1pJ2HJ2roDyXQ3Y41Rmk13Esu92AQs", "sym": "BUDDY", "reason": "vol1h 0<40k"}
+{"t": "2026-11-29 20:33:35 WIB", "mint": "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump", "sym": "peanooh", "reason": "vol1h 0<40k"}
