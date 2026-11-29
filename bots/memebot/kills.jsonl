@@ -16890,3 +16890,10 @@
 {"t": "2026-11-29 18:42:18 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 9761<40k"}
 {"t": "2026-11-29 18:43:50 WIB", "mint": "7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump", "sym": "TIND", "reason": "vol1h 14<40k"}
 {"t": "2026-11-29 18:44:10 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 18:47:12 WIB", "mint": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump", "sym": "HAKIMI", "reason": "vol1h 68<40k"}
+{"t": "2026-11-29 18:47:58 WIB", "mint": "5U4yGCZAefSuoXbS3zedUqWdNKsL22fKbZ5orA97pump", "sym": "\u5927\u9ec4", "reason": "vol1h 18415<40k"}
+{"t": "2026-11-29 18:48:00 WIB", "mint": "B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk", "sym": "depcat", "reason": "vol1h 1352<40k"}
+{"t": "2026-11-29 18:48:46 WIB", "mint": "9qXQCUDwgkyQM9yPWeXQVLpaU6ndoMN1JJpz4cqpump", "sym": "DUG", "reason": "vol1h 9135<40k"}
+{"t": "2026-11-29 18:48:48 WIB", "mint": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump", "sym": "SANTA", "reason": "vol1h 621<40k"}
+{"t": "2026-11-29 18:48:50 WIB", "mint": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump", "sym": "BLOB", "reason": "score 0.213<0.6"}
+{"t": "2026-11-29 18:48:51 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 445<40k"}
