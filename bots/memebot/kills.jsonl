@@ -16505,3 +16505,8 @@
 {"t": "2026-11-29 14:22:43 WIB", "mint": "MWfEJEuEWAx6WJA95uEkD1K2EyHfjdy1FKURUGWpump", "sym": "BI", "reason": "vol1h 37597<40k"}
 {"t": "2026-11-29 14:22:45 WIB", "mint": "GZesYXLZQUcv7yqNztGKugEH54xA8H7ikZdCpx2yiuhY", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-11-29 14:25:02 WIB", "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump", "sym": "MoonDoge", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 14:25:48 WIB", "mint": "Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump", "sym": "AUMEME", "reason": "vol1h 10<40k"}
+{"t": "2026-11-29 14:25:50 WIB", "mint": "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6", "sym": "Vicewire", "reason": "vol1h 6456<40k"}
+{"t": "2026-11-29 14:27:22 WIB", "mint": "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump", "sym": "peanooh", "reason": "vol1h 56<40k"}
+{"t": "2026-11-29 14:27:23 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 7535<40k"}
+{"t": "2026-11-29 14:27:25 WIB", "mint": "54gjvsrMQxPBcqEis8xQHexzK7GspJ37H25neYhVVmTz", "sym": "SOLAMI", "reason": "vol1h 0<40k"}
