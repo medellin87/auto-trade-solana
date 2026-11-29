@@ -1,8 +1,3 @@
-{"t": "2026-11-29 16:40:20 WIB", "mint": "BknxCsErsJqukXoCsZC2oJva8bjdikCbQVBw4dk8pump", "sym": "ZENTRO", "reason": "vol1h 2854<40k"}
-{"t": "2026-11-29 16:41:07 WIB", "mint": "C9aE9PqfFN2pNkFubWds5nHJyFqtMvdiWKm4fyrqpump", "sym": "RURIT", "reason": "vol1h 0<40k"}
-{"t": "2026-11-29 16:42:39 WIB", "mint": "7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump", "sym": "TIND", "reason": "vol1h 10<40k"}
-{"t": "2026-11-29 16:42:40 WIB", "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump", "sym": "SIS", "reason": "vol1h 31395<40k"}
-{"t": "2026-11-29 16:45:42 WIB", "mint": "3A9mWtE5x55dQBaQQ7etmr8jnMHuK8Ur9Zgt64W4pump", "sym": "SPAD", "reason": "vol1h 121<40k"}
 {"t": "2026-11-29 16:45:43 WIB", "mint": "8qZ9myz5injN8GcY6ymrtzTvLpoaTe5sWwZQkPsmpump", "sym": "HAKIMI", "reason": "liq 12210<20k"}
 {"t": "2026-11-29 16:46:30 WIB", "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump", "sym": "JOB", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-29 16:46:32 WIB", "mint": "ESQbAx7Jfw6xHfwEg4LWWPshzqt1Rds3cWM9vR8Mpump", "sym": "GIF6900", "reason": "vol1h 303<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-11-29 16:59:50 WIB", "mint": "6iPjKZCCp2zSTL1pJ2HJ2roDyXQ3Y41Rmk13Esu92AQs", "sym": "BUDDY", "reason": "liq 0<20k"}
 {"t": "2026-11-29 17:00:37 WIB", "mint": "GMKeoqENhsXPWzff4BBXphTXsBQux1SAELLRwuvxpump", "sym": "TRENCHMAS", "reason": "vol1h 19728<40k"}
 {"t": "2026-11-29 17:00:39 WIB", "mint": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF", "sym": "\u51cc\u9f99", "reason": "rugcheck data unavailable"}
+{"t": "2026-11-29 17:02:10 WIB", "mint": "7kuWgWnryPnR1FYb8uvCuwoj3e88UpMx5K521iPPpump", "sym": "cut", "reason": "vol1h 8924<40k"}
+{"t": "2026-11-29 17:02:57 WIB", "mint": "w9BWtNkANqKmbcQtzgXXsjRdEFaEt8meznPBfg5pump", "sym": "WUKONG", "reason": "vol1h 7883<40k"}
+{"t": "2026-11-29 17:03:43 WIB", "mint": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump", "sym": "ROCKET", "reason": "vol1h 3002<40k"}
+{"t": "2026-11-29 17:03:45 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "vol1h 27039<40k"}
+{"t": "2026-11-29 17:04:32 WIB", "mint": "HCcpeYFiYBUYYy3vSsSyCQf5mpAiGWspSsbEQCR3pump", "sym": "TVMARE", "reason": "liq 15853<20k"}
