@@ -17161,3 +17161,9 @@
 {"t": "2026-11-29 21:49:32 WIB", "mint": "EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump", "sym": "Joe", "reason": "liq 2416<20k"}
 {"t": "2026-11-29 21:49:46 WIB", "mint": "DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump", "sym": "LINEAGTAVI", "reason": "rugcheck data unavailable"}
 {"t": "2026-11-29 21:50:32 WIB", "mint": "B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk", "sym": "depcat", "reason": "vol1h 1030<40k"}
+{"t": "2026-11-29 21:51:19 WIB", "mint": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump", "sym": "SANTA", "reason": "vol1h 2355<40k"}
+{"t": "2026-11-29 21:51:21 WIB", "mint": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump", "sym": "BLOB", "reason": "vol1h 948<40k"}
+{"t": "2026-11-29 21:52:07 WIB", "mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump", "sym": "MoonGirl", "reason": "vol1h 774<40k"}
+{"t": "2026-11-29 21:52:54 WIB", "mint": "BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump", "sym": "BTC", "reason": "vol1h 1207<40k"}
+{"t": "2026-11-29 21:53:40 WIB", "mint": "FdxCXTuAGsWYhGfR7qKCg23MFis79pmn9UfmzmtKpump", "sym": "SNAP", "reason": "liq 0<20k"}
+{"t": "2026-11-29 21:53:42 WIB", "mint": "DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump", "sym": "SHADOWFAX", "reason": "liq 5377<20k"}
