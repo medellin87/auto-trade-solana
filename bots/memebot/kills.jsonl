@@ -19594,3 +19594,8 @@
 {"t": "2026-12-01 04:59:29 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "score 0.537<0.6"}
 {"t": "2026-12-01 05:01:00 WIB", "mint": "888gvkLRwFf7VdmUjowN3AUQGfebLNpUGip9zqY4pump", "sym": "ORBIT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-01 05:02:33 WIB", "mint": "AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2", "sym": "RUGR", "reason": "vol1h 92<40k"}
+{"t": "2026-12-01 05:03:19 WIB", "mint": "DcSWUJfSTZAQHGzZngn9C3DzWEFPYwgdG1JDsNdHpump", "sym": "FIONA", "reason": "liq 0<20k"}
+{"t": "2026-12-01 05:04:06 WIB", "mint": "28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump", "sym": "freg", "reason": "vol1h 415<40k"}
+{"t": "2026-12-01 05:04:08 WIB", "mint": "2g3NFpebwCV6Abz7AhmVC4xmsaczQXbqxHV4Khy4pump", "sym": "SHELF", "reason": "vol1h 17<40k"}
+{"t": "2026-12-01 05:05:39 WIB", "mint": "G4mKBateLiHuEt8ERrF2ddx3zpGF5QtvjrPo3h83JHoB", "sym": "OG", "reason": "vol1h 20042<40k"}
+{"t": "2026-12-01 05:05:41 WIB", "mint": "5YtkZNbeR3jtGhtFpFV6P2QiCUDjXdAqz3eDAepnpump", "sym": "HAKU", "reason": "vol1h 49<40k"}
