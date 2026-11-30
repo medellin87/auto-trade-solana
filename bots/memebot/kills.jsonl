@@ -19395,3 +19395,10 @@
 {"t": "2026-12-01 02:27:45 WIB", "mint": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump", "sym": "Alon", "reason": "liq 2020<20k"}
 {"t": "2026-12-01 02:30:46 WIB", "mint": "4chan just ran to 2M, but we forget it\u2019s the 4Chins that let that happen.", "sym": "?", "reason": "err URL can't contain control characters. '/latest/dex/tokens/4chan just ran to 2M, but we forget it\u2019s the 4Chins that let that happen.' (found at least ' ')"}
 {"t": "2026-12-01 02:30:48 WIB", "mint": "AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2", "sym": "RUGR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 02:32:20 WIB", "mint": "3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump", "sym": "Alon", "reason": "liq 6348<20k"}
+{"t": "2026-12-01 02:32:21 WIB", "mint": "28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump", "sym": "freg", "reason": "vol1h 284<40k"}
+{"t": "2026-12-01 02:32:23 WIB", "mint": "2g3NFpebwCV6Abz7AhmVC4xmsaczQXbqxHV4Khy4pump", "sym": "SHELF", "reason": "vol1h 143<40k"}
+{"t": "2026-12-01 02:33:09 WIB", "mint": "Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump", "sym": "ILLAMA", "reason": "liq 1343<20k"}
+{"t": "2026-12-01 02:33:56 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2644<40k"}
+{"t": "2026-12-01 02:33:57 WIB", "mint": "5YtkZNbeR3jtGhtFpFV6P2QiCUDjXdAqz3eDAepnpump", "sym": "HAKU", "reason": "vol1h 652<40k"}
+{"t": "2026-12-01 02:34:44 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 17683<40k"}
