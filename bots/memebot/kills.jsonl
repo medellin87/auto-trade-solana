@@ -19729,3 +19729,6 @@
 {"t": "2026-12-01 06:34:05 WIB", "mint": "7H7JvvgJunnQk1btm4RxJjJ5F4w5rp72DvMEyLGDpump", "sym": "PQC", "reason": "liq 4347<20k"}
 {"t": "2026-12-01 06:35:37 WIB", "mint": "28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump", "sym": "freg", "reason": "vol1h 450<40k"}
 {"t": "2026-12-01 06:35:38 WIB", "mint": "2g3NFpebwCV6Abz7AhmVC4xmsaczQXbqxHV4Khy4pump", "sym": "SHELF", "reason": "vol1h 420<40k"}
+{"t": "2026-12-01 06:36:25 WIB", "mint": "37WZ7tS2hihhxTJmwghwdN7QMtyPoDwAD2mgG98kpump", "sym": "OTC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 06:37:11 WIB", "mint": "5YtkZNbeR3jtGhtFpFV6P2QiCUDjXdAqz3eDAepnpump", "sym": "HAKU", "reason": "vol1h 1<40k"}
+{"t": "2026-12-01 06:37:58 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 7014<40k"}
