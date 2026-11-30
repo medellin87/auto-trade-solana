@@ -19486,3 +19486,8 @@
 {"t": "2026-12-01 03:47:27 WIB", "mint": "8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump", "sym": "WINSTON", "reason": "liq 16908<20k"}
 {"t": "2026-12-01 03:48:14 WIB", "mint": "6RF4unimi3o2J2b6i9JPwyeMoobQa1kToY1sv1Bkpump", "sym": "LUNA", "reason": "vol1h 27085<40k"}
 {"t": "2026-12-01 03:49:01 WIB", "mint": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump", "sym": "AIB", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 03:49:47 WIB", "mint": "A1CiGCaxToGSLjtTnpAz4meb5d4tPRaC8ugV28TApump", "sym": "guy", "reason": "vol1h 3881<40k"}
+{"t": "2026-12-01 03:50:34 WIB", "mint": "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump", "sym": "DOG", "reason": "liq 1523<20k"}
+{"t": "2026-12-01 03:51:20 WIB", "mint": "doMZeDDNTf3LUHLDvPow73zCwyazMnQTAZtrwgRpump", "sym": "SUKI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 03:51:22 WIB", "mint": "CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko", "sym": "SHARKI", "reason": "vol1h 38352<40k"}
+{"t": "2026-12-01 03:52:09 WIB", "mint": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump", "sym": "DIGS", "reason": "score 0.307<0.6"}
