@@ -19425,3 +19425,6 @@
 {"t": "2026-12-01 02:53:18 WIB", "mint": "GuWa9pAih6YNSVwx4vypR1ufjcPL3toTsDQEFvt7pump", "sym": "PUMPLIFE", "reason": "liq 0<20k"}
 {"t": "2026-12-01 02:53:19 WIB", "mint": "zW6b2F5XubyzVipxxCjawn2HAbqrAcsQwH2ofSbpump", "sym": "$anta", "reason": "vol1h 1<40k"}
 {"t": "2026-12-01 02:53:22 WIB", "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT", "sym": "STEADY", "reason": "score 0.471<0.6"}
+{"t": "2026-12-01 02:54:53 WIB", "mint": "NMnWyn41RryvL8jXLJK5ymo1sAPZ4ZSYLDjXr4KBAGS", "sym": "EURB", "reason": "vol1h 33<40k"}
+{"t": "2026-12-01 02:55:40 WIB", "mint": "D1UtZkqwNgo6nXzrxWqZAy3PSF64BsQE8hfbvH6gpump", "sym": "AUTOCAT", "reason": "vol1h 33<40k"}
+{"t": "2026-12-01 02:56:26 WIB", "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump", "sym": "SOLMAN", "reason": "vol1h 9144<40k"}
