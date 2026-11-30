@@ -19393,3 +19393,5 @@
 {"t": "2026-12-01 02:25:26 WIB", "mint": "D1UtZkqwNgo6nXzrxWqZAy3PSF64BsQE8hfbvH6gpump", "sym": "AUTOCAT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-01 02:26:13 WIB", "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump", "sym": "SOLMAN", "reason": "vol1h 9993<40k"}
 {"t": "2026-12-01 02:27:45 WIB", "mint": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump", "sym": "Alon", "reason": "liq 2020<20k"}
+{"t": "2026-12-01 02:30:46 WIB", "mint": "4chan just ran to 2M, but we forget it\u2019s the 4Chins that let that happen.", "sym": "?", "reason": "err URL can't contain control characters. '/latest/dex/tokens/4chan just ran to 2M, but we forget it\u2019s the 4Chins that let that happen.' (found at least ' ')"}
+{"t": "2026-12-01 02:30:48 WIB", "mint": "AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2", "sym": "RUGR", "reason": "vol1h 0<40k"}
