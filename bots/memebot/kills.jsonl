@@ -19391,3 +19391,5 @@
 {"t": "2026-12-01 02:23:08 WIB", "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT", "sym": "STEADY", "reason": "score 0.482<0.6"}
 {"t": "2026-12-01 02:24:40 WIB", "mint": "NMnWyn41RryvL8jXLJK5ymo1sAPZ4ZSYLDjXr4KBAGS", "sym": "EURB", "reason": "vol1h 702<40k"}
 {"t": "2026-12-01 02:25:26 WIB", "mint": "D1UtZkqwNgo6nXzrxWqZAy3PSF64BsQE8hfbvH6gpump", "sym": "AUTOCAT", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 02:26:13 WIB", "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump", "sym": "SOLMAN", "reason": "vol1h 9993<40k"}
+{"t": "2026-12-01 02:27:45 WIB", "mint": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump", "sym": "Alon", "reason": "liq 2020<20k"}
