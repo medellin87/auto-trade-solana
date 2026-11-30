@@ -19500,3 +19500,7 @@
 {"t": "2026-12-01 03:56:50 WIB", "mint": "CkGNQLiFkSX1zfhEawASbByKQ6UaRh1dFq8B4yD7pump", "sym": "Call", "reason": "vol1h 0<40k"}
 {"t": "2026-12-01 03:57:37 WIB", "mint": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump", "sym": "Echo", "reason": "liq 0<20k"}
 {"t": "2026-12-01 03:57:38 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 3874<40k"}
+{"t": "2026-12-01 03:58:25 WIB", "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump", "sym": "JIMMY", "reason": "vol1h 10782<40k"}
+{"t": "2026-12-01 03:58:26 WIB", "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump", "sym": "geeg", "reason": "vol1h 9289<40k"}
+{"t": "2026-12-01 03:58:28 WIB", "mint": "5uHyBJgaA2kjNuen7wx1qa1Q9wGdLC5bcwwro8ATpump", "sym": "Jab", "reason": "liq 5992<20k"}
+{"t": "2026-12-01 03:58:30 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "score 0.581<0.6"}
