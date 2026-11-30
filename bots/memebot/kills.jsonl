@@ -19244,3 +19244,7 @@
 {"t": "2026-12-01 00:21:05 WIB", "mint": "B35sJ2J4Zfsgjam3bfGJZHndgcWLKPZe3P7F9etxpump", "sym": "GIVE", "reason": "liq 0<20k"}
 {"t": "2026-12-01 00:21:06 WIB", "mint": "6RHbNnDjtkvzmpcpEVB5daMq37hNJkbJZndobuDLZZSw", "sym": "INFINITE", "reason": "vol1h 5269<40k"}
 {"t": "2026-12-01 00:21:53 WIB", "mint": "zW6b2F5XubyzVipxxCjawn2HAbqrAcsQwH2ofSbpump", "sym": "$anta", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 00:24:01 WIB", "mint": "HwXp2unPV5wN1n3g6y5uWX15XgG9SJZXNgph5SCfpump", "sym": "DODOS", "reason": "liq 4648<20k"}
+{"t": "2026-12-01 00:24:02 WIB", "mint": "C8JsvFw4XyJzNyRTgrZXKbLTZeABygRATTEQetWe6HqA", "sym": "QUANT", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 00:24:04 WIB", "mint": "D1UtZkqwNgo6nXzrxWqZAy3PSF64BsQE8hfbvH6gpump", "sym": "AUTOCAT", "reason": "vol1h 45<40k"}
+{"t": "2026-12-01 00:24:51 WIB", "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump", "sym": "SOLMAN", "reason": "vol1h 8693<40k"}
