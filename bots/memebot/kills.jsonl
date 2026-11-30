@@ -18351,3 +18351,7 @@
 {"t": "2026-11-30 12:27:59 WIB", "mint": "R9Gr9oUoJYPSoudnAgWDQX1HY3Cbv3LQujToNE6pump", "sym": "ABR", "reason": "vol1h 9372<40k"}
 {"t": "2026-11-30 12:28:00 WIB", "mint": "93kWMeM85ZhUF7tnwMcdhUbmCiuxwgbeZ5n3ZTwypump", "sym": "ALICE", "reason": "vol1h 28818<40k"}
 {"t": "2026-11-30 12:28:02 WIB", "mint": "CJwwWYcTx7SsjHQGG62AGQEnUCd2Yk25d3meAcdgpump", "sym": "mas", "reason": "vol1h 31742<40k"}
+{"t": "2026-11-30 12:28:49 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 639<40k"}
+{"t": "2026-11-30 12:29:35 WIB", "mint": "9khA5Jx87UYN4FBUTqEpwizUv83VQaXYa7JzFaFkpump", "sym": "Haku", "reason": "liq 0<20k"}
+{"t": "2026-11-30 12:29:37 WIB", "mint": "2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump", "sym": "MoonMan", "reason": "vol1h 22594<40k"}
+{"t": "2026-11-30 12:29:38 WIB", "mint": "6eJVydkBQEj7ixuVAckfMiBGCy4ZTot16uvLbu1Ppump", "sym": "Solana500", "reason": "vol1h 977<40k"}
