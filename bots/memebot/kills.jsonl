@@ -19707,3 +19707,6 @@
 {"t": "2026-12-01 06:19:54 WIB", "mint": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump", "sym": "NOTHING", "reason": "liq 4583<20k"}
 {"t": "2026-12-01 06:20:42 WIB", "mint": "J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump", "sym": "DANIEL", "reason": "vol1h 96<40k"}
 {"t": "2026-12-01 06:22:59 WIB", "mint": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump", "sym": "XORA", "reason": "liq 12740<20k"}
+{"t": "2026-12-01 06:25:16 WIB", "mint": "5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump", "sym": "EMMA", "reason": "vol1h 8235<40k"}
+{"t": "2026-12-01 06:26:04 WIB", "mint": "zW6b2F5XubyzVipxxCjawn2HAbqrAcsQwH2ofSbpump", "sym": "$anta", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 06:26:06 WIB", "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT", "sym": "STEADY", "reason": "vol1h 12293<40k"}
