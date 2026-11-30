@@ -1,9 +1,3 @@
-{"t": "2026-11-30 23:02:36 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 8934<40k"}
-{"t": "2026-11-30 23:07:08 WIB", "mint": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump", "sym": "MOSTO", "reason": "vol1h 956<40k"}
-{"t": "2026-11-30 23:07:10 WIB", "mint": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump", "sym": "Biscuit", "reason": "liq 16264<20k"}
-{"t": "2026-11-30 23:07:57 WIB", "mint": "Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj", "sym": "SLOP", "reason": "liq 7843<20k"}
-{"t": "2026-11-30 23:08:43 WIB", "mint": "ESL4ncMHc66ibMcdUa9RNNWfiJC2b3YXXwjkubfs9ZED", "sym": "JASOND", "reason": "vol1h 71<40k"}
-{"t": "2026-11-30 23:09:30 WIB", "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump", "sym": "SOLMAN", "reason": "vol1h 18512<40k"}
 {"t": "2026-11-30 23:10:17 WIB", "mint": "34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump", "sym": "SANTA", "reason": "vol1h 203<40k"}
 {"t": "2026-11-30 23:10:18 WIB", "mint": "3EcZ4qGp6wCKpZxnrCz2zHuafoPS1dGsTx9Q1ttMpump", "sym": "bort", "reason": "vol1h 0<40k"}
 {"t": "2026-11-30 23:11:50 WIB", "mint": "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump", "sym": "Dogetimus", "reason": "vol1h 0<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-11-30 23:25:52 WIB", "mint": "ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump", "sym": "ANTS", "reason": "vol1h 335<40k"}
 {"t": "2026-11-30 23:26:38 WIB", "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6", "sym": "DELIA", "reason": "liq 13740<20k"}
 {"t": "2026-11-30 23:28:55 WIB", "mint": "AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2", "sym": "RUGR", "reason": "vol1h 108<40k"}
+{"t": "2026-11-30 23:30:27 WIB", "mint": "2g3NFpebwCV6Abz7AhmVC4xmsaczQXbqxHV4Khy4pump", "sym": "SHELF", "reason": "vol1h 96<40k"}
+{"t": "2026-11-30 23:30:29 WIB", "mint": "476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump", "sym": "Nothing", "reason": "liq 0<20k"}
+{"t": "2026-11-30 23:30:30 WIB", "mint": "28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump", "sym": "freg", "reason": "vol1h 2661<40k"}
+{"t": "2026-11-30 23:31:17 WIB", "mint": "DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump", "sym": "CASHBULL", "reason": "score 0.525<0.6"}
+{"t": "2026-11-30 23:31:19 WIB", "mint": "Ado7uiRsDtmqvBDSyU67Hzr3U4fqEkXhuaYuAziYpump", "sym": "NAT", "reason": "vol1h 0<40k"}
+{"t": "2026-11-30 23:32:06 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 7976<40k"}
