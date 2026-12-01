@@ -15034,3 +15034,8 @@
 {"t": "2026-12-01 10:29:22 WIB", "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT", "sym": "STEADY", "reason": "vol1h 5462<40k"}
 {"t": "2026-12-01 10:29:24 WIB", "mint": "8RbtcTDA59a2oQ8Feja7yR6obrjHZkVh8goen55jpump", "sym": "Bubba", "reason": "vol1h 525<40k"}
 {"t": "2026-12-01 10:29:25 WIB", "mint": "DsKRa2yomweJn9bqahAr6WAZFAL8ZXySe8Km6Ta3FwZs", "sym": "LPPP", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 10:30:57 WIB", "mint": "NMnWyn41RryvL8jXLJK5ymo1sAPZ4ZSYLDjXr4KBAGS", "sym": "EURB", "reason": "vol1h 2<40k"}
+{"t": "2026-12-01 10:31:44 WIB", "mint": "9pZAm3rRzeQQiGrBdcLaQqjYaM1yRNjFtWrw7FpKpump", "sym": "ECLYON", "reason": "vol1h 506<40k"}
+{"t": "2026-12-01 10:32:30 WIB", "mint": "6Sfv6ZyaZfp5MnaGVUjbB32s1rC7uVX8KdbsGehApump", "sym": "Upcember", "reason": "liq 0<20k"}
+{"t": "2026-12-01 10:32:32 WIB", "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump", "sym": "SOLMAN", "reason": "vol1h 5640<40k"}
+{"t": "2026-12-01 10:32:34 WIB", "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump", "sym": "WINSTON", "reason": "score 0.319<0.6"}
