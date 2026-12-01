@@ -19804,3 +19804,6 @@
 {"t": "2026-12-01 07:31:01 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1374<40k"}
 {"t": "2026-12-01 07:31:02 WIB", "mint": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump", "sym": "Echo", "reason": "liq 14276<20k"}
 {"t": "2026-12-01 07:31:04 WIB", "mint": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump", "sym": "SNGGLE", "reason": "liq 1835<20k"}
+{"t": "2026-12-01 07:31:50 WIB", "mint": "7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump", "sym": "Archive ", "reason": "vol1h 19208<40k"}
+{"t": "2026-12-01 07:31:52 WIB", "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump", "sym": "JIMMY", "reason": "vol1h 10452<40k"}
+{"t": "2026-12-01 07:31:54 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "vol1h 19925<40k"}
