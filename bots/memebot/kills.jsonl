@@ -15160,3 +15160,6 @@
 {"t": "2026-12-01 11:58:34 WIB", "mint": "DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump", "sym": "SHT", "reason": "vol1h 15937<40k"}
 {"t": "2026-12-01 11:58:36 WIB", "mint": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump", "sym": "SANTA", "reason": "vol1h 152<40k"}
 {"t": "2026-12-01 11:58:37 WIB", "mint": "6J3ApVu8dSLg1TJjBLWSTgmnvJXcH2YyF2iDC48Fpump", "sym": "RIZZMAS", "reason": "vol1h 165<40k"}
+{"t": "2026-12-01 12:00:09 WIB", "mint": "G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump", "sym": "jack", "reason": "liq 10814<20k"}
+{"t": "2026-12-01 12:00:10 WIB", "mint": "5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump", "sym": "EMMA", "reason": "vol1h 1819<40k"}
+{"t": "2026-12-01 12:00:57 WIB", "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT", "sym": "STEADY", "reason": "vol1h 4917<40k"}
