@@ -19905,3 +19905,6 @@
 {"t": "2026-12-01 08:47:24 WIB", "mint": "GwK8afzs92R7d3T5bF6V54SFrNPi1y89Z9DsPZNativE", "sym": "native", "reason": "vol1h 33584<40k"}
 {"t": "2026-12-01 08:49:40 WIB", "mint": "GjKWAiecr2EYGTaBkERowwGBZyrW9JZS3ogHDBo3tXHr", "sym": "PORK", "reason": "vol1h 4808<40k"}
 {"t": "2026-12-01 08:49:42 WIB", "mint": "2ch2ysLBLi2C4omSHiJxJ8XHq36AavUQcoqwaGNmpump", "sym": "Foid", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 08:52:44 WIB", "mint": "GEwrL9tyt3fTyHHar41oKPcMpYnhzbhsE8N6fecTpump", "sym": "quanty", "reason": "liq 0<20k"}
+{"t": "2026-12-01 08:52:45 WIB", "mint": "J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump", "sym": "DANIEL", "reason": "vol1h 80<40k"}
+{"t": "2026-12-01 08:53:32 WIB", "mint": "BR3DMzUNh9nK1159pNTeNZofRmzEk6gv5z4V2Tkrpump", "sym": "Trench", "reason": "vol1h 15336<40k"}
