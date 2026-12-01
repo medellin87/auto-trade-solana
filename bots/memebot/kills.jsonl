@@ -15793,3 +15793,6 @@
 {"t": "2026-12-01 20:08:57 WIB", "mint": "FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA", "sym": "PUMPTRA", "reason": "liq 14518<20k"}
 {"t": "2026-12-01 20:08:59 WIB", "mint": "Cx3onEtJqfzfqbVG1mnveskpvA7uMWpq31hhZx2jpump", "sym": "Butny", "reason": "vol1h 2<40k"}
 {"t": "2026-12-01 20:09:46 WIB", "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump", "sym": "SOLMAN", "reason": "vol1h 5179<40k"}
+{"t": "2026-12-01 20:10:32 WIB", "mint": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump", "sym": "TLOAF", "reason": "liq 2638<20k"}
+{"t": "2026-12-01 20:10:34 WIB", "mint": "6r2Hf3UJnnPwmy2MELenxXGTRNdVPCxoUdLr7b47dc8M", "sym": "STUMP", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 20:12:05 WIB", "mint": "3KKnTefhgAf3E2L765AZX9oaHFqhXs5rxhfi11NJa7Dy", "sym": "Phoenix", "reason": "vol1h 10<40k"}
