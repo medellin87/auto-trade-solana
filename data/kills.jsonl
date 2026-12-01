@@ -1,8 +1,3 @@
-{"t": "2026-12-01 09:16:59 WIB", "mint": "DBBhxV2gV2T7D3py8BKKXbQCzJanDwg7Aipka88VzECo", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-01 09:17:01 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 2423<40k"}
-{"t": "2026-12-01 09:17:47 WIB", "mint": "CKFebT5hgHaQ3oevw9H1QUkkxSmGb59CA5aDC7pzpump", "sym": "NYAN", "reason": "vol1h 24397<40k"}
-{"t": "2026-12-01 09:17:49 WIB", "mint": "GwK8afzs92R7d3T5bF6V54SFrNPi1y89Z9DsPZNativE", "sym": "native", "reason": "vol1h 18085<40k"}
-{"t": "2026-12-01 09:20:06 WIB", "mint": "2ch2ysLBLi2C4omSHiJxJ8XHq36AavUQcoqwaGNmpump", "sym": "Foid", "reason": "liq 3052<20k"}
 {"t": "2026-12-01 09:23:07 WIB", "mint": "GEwrL9tyt3fTyHHar41oKPcMpYnhzbhsE8N6fecTpump", "sym": "quanty", "reason": "vol1h 12343<40k"}
 {"t": "2026-12-01 09:23:09 WIB", "mint": "J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump", "sym": "DANIEL", "reason": "vol1h 0<40k"}
 {"t": "2026-12-01 09:23:11 WIB", "mint": "7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump", "sym": "Nailong", "reason": "vol1h 27552<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-01 09:33:28 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "score 0.367<0.6"}
 {"t": "2026-12-01 09:36:30 WIB", "mint": "Gc81C3BuCVEGJnKQb1F85cLsEiSFGXS9bCWnfV2GNzf9", "sym": "OPTIMUS", "reason": "vol1h 23860<40k"}
 {"t": "2026-12-01 09:37:18 WIB", "mint": "91P1bLfpAhLVtZF4kuwGgKM3qiUZNMCNkZpVPKMcpump", "sym": "INFINITE", "reason": "liq 1924<20k"}
+{"t": "2026-12-01 09:38:51 WIB", "mint": "F5FtUS4SVy2o36RvowgEKe3FJnFN5HRPM4u6Egvspump", "sym": "Santaro", "reason": "vol1h 237<40k"}
+{"t": "2026-12-01 09:39:37 WIB", "mint": "3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws", "sym": "FROST", "reason": "vol1h 0<40k"}
+{"t": "2026-12-01 09:39:39 WIB", "mint": "5YtkZNbeR3jtGhtFpFV6P2QiCUDjXdAqz3eDAepnpump", "sym": "HAKU", "reason": "vol1h 54<40k"}
+{"t": "2026-12-01 09:40:25 WIB", "mint": "7vP5E7cemBPkYqs5A9d1dJSrJXiHM3wkyczWcXWsfire", "sym": "FIREBALL", "reason": "vol1h 6967<40k"}
+{"t": "2026-12-01 09:40:27 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 5537<40k"}
