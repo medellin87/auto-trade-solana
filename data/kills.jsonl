@@ -1,8 +1,3 @@
-{"t": "2026-12-02 00:40:29 WIB", "mint": "HMmoYuxoLnRFybxC4eQcADPiTCF5DTBS9YQ7cQTB4fun", "sym": "WHOOP", "reason": "vol1h 0<40k"}
-{"t": "2026-12-02 00:42:01 WIB", "mint": "Cx3onEtJqfzfqbVG1mnveskpvA7uMWpq31hhZx2jpump", "sym": "Butny", "reason": "vol1h 6<40k"}
-{"t": "2026-12-02 00:43:32 WIB", "mint": "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump", "sym": "TLOAF", "reason": "vol1h 2<40k"}
-{"t": "2026-12-02 00:45:04 WIB", "mint": "Fcpw3KDo2eSi4wZ8EkQCCuU1KCsoghghTHHvMuaPpump", "sym": "TOY", "reason": "vol1h 30000<40k"}
-{"t": "2026-12-02 00:45:06 WIB", "mint": "ALvEWe6pzxsSTGvCAXwAUS1WHqqAJBmxnd9q2frETU8r", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-02 00:45:52 WIB", "mint": "28NPnhzZ1tnp4XA8hQF6RMx2xSzyFct8DoVinAcLpump", "sym": "abcdefg", "reason": "vol1h 5203<40k"}
 {"t": "2026-12-02 00:46:39 WIB", "mint": "HpKjCnvJbgZ2ymjDvae5ZZ29t21FqECWN8ohWCFcpump", "sym": "SHIA", "reason": "vol1h 88<40k"}
 {"t": "2026-12-02 00:47:26 WIB", "mint": "GioBf4w8CKrgVZBo3x5eriZi2eAtbzF3ZYyfL1jxdyXE", "sym": "COORB", "reason": "vol1h 151<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-02 01:03:49 WIB", "mint": "A6tuVRQaWWkXoPzE7SQry3YK995tJVt4NdgduQuBpump", "sym": "SANTA", "reason": "vol1h 156<40k"}
 {"t": "2026-12-02 01:04:36 WIB", "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump", "sym": "WINSTON", "reason": "vol1h 26975<40k"}
 {"t": "2026-12-02 01:04:37 WIB", "mint": "Bm51ZAb6D98mE9Wq5WWqU7akK5RSYR7feWDbix5jpump", "sym": "HOHOHO", "reason": "vol1h 2659<40k"}
+{"t": "2026-12-02 01:06:09 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1475<40k"}
+{"t": "2026-12-02 01:06:56 WIB", "mint": "HuF6BtCQ9nBshzKmagrLcLqEzVW7DfRru1bvKHEQpump", "sym": "GIFTMAS", "reason": "liq 3211<20k"}
+{"t": "2026-12-02 01:06:57 WIB", "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump", "sym": "JIMMY", "reason": "vol1h 8934<40k"}
+{"t": "2026-12-02 01:06:59 WIB", "mint": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump", "sym": "SOLMAN", "reason": "vol1h 4285<40k"}
+{"t": "2026-12-02 01:07:00 WIB", "mint": "EbmgsTeVBQKJE3Sh7iYRAWRWTcSmmYvSwzf1SHJVvnsn", "sym": "highcat", "reason": "vol1h 24906<40k"}
