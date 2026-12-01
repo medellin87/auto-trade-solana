@@ -19825,3 +19825,7 @@
 {"t": "2026-12-01 07:46:36 WIB", "mint": "GwK8afzs92R7d3T5bF6V54SFrNPi1y89Z9DsPZNativE", "sym": "native", "reason": "vol1h 8308<40k"}
 {"t": "2026-12-01 07:48:08 WIB", "mint": "6icJeJwPdPdfRH9teSJDzsbMSzyRo9aHzP6TW3dihpos", "sym": "CA", "reason": "vol1h 0<40k"}
 {"t": "2026-12-01 07:48:55 WIB", "mint": "GjKWAiecr2EYGTaBkERowwGBZyrW9JZS3ogHDBo3tXHr", "sym": "PORK", "reason": "liq 0<20k"}
+{"t": "2026-12-01 07:51:11 WIB", "mint": "V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump", "sym": "MOG", "reason": "vol1h 26311<40k"}
+{"t": "2026-12-01 07:51:13 WIB", "mint": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump", "sym": "NOTHING", "reason": "vol1h 21079<40k"}
+{"t": "2026-12-01 07:51:15 WIB", "mint": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump", "sym": "Winston", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-01 07:52:01 WIB", "mint": "J1LiAg3zMvtT4vNQ5t7siHCSFnSESgEuwTvx6tp2pump", "sym": "DANIEL", "reason": "vol1h 0<40k"}
