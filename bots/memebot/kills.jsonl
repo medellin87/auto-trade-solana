@@ -15840,3 +15840,7 @@
 {"t": "2026-12-01 20:47:09 WIB", "mint": "EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP", "sym": "AIWRLD", "reason": "liq 13968<20k"}
 {"t": "2026-12-01 20:47:10 WIB", "mint": "CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump", "sym": "INUMAS", "reason": "vol1h 30776<40k"}
 {"t": "2026-12-01 20:47:12 WIB", "mint": "6qzRLH2QzgrawVoN3pxarr75vcAgYSejqE67y19KNue2", "sym": "BAG", "reason": "liq 1854<20k"}
+{"t": "2026-12-01 20:51:44 WIB", "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg", "sym": "Rizzmas", "reason": "vol1h 1651<40k"}
+{"t": "2026-12-01 20:51:45 WIB", "mint": "DbdibSgZttDgXzqwGGSdpk1VsRvkAzfydaWGJ6eUpump", "sym": "WoW ", "reason": "vol1h 37554<40k"}
+{"t": "2026-12-01 20:53:17 WIB", "mint": "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump", "sym": "TTerminal", "reason": "vol1h 10<40k"}
+{"t": "2026-12-01 20:53:19 WIB", "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump", "sym": "GROKTIMUS", "reason": "score 0.537<0.6"}
