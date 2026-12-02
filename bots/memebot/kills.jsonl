@@ -18072,3 +18072,7 @@
 {"t": "2026-12-03 01:52:51 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "liq 13149<20k"}
 {"t": "2026-12-03 01:53:38 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 249<40k"}
 {"t": "2026-12-03 01:53:40 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 1455<40k"}
+{"t": "2026-12-03 01:55:12 WIB", "mint": "51ornwFWNXxgXe8o2vUaVA2iGBnnJeh13xWjWayRpump", "sym": "TOY", "reason": "liq 0<20k"}
+{"t": "2026-12-03 01:55:13 WIB", "mint": "ErveptMmcN3UUoFu6Vh6kRmtgstkxD9frTF5hrK6pump", "sym": "TRENCH", "reason": "vol1h 25590<40k"}
+{"t": "2026-12-03 01:56:00 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 520<40k"}
+{"t": "2026-12-03 01:56:01 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 869<40k"}
