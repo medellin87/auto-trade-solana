@@ -17202,3 +17202,6 @@
 {"t": "2026-12-02 14:57:40 WIB", "mint": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp", "sym": "BUFFETT", "reason": "vol1h 32<40k"}
 {"t": "2026-12-02 14:57:42 WIB", "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump", "sym": "CINU", "reason": "vol1h 8<40k"}
 {"t": "2026-12-02 14:57:43 WIB", "mint": "DW31zS4cW8r355ydSU1azTQeAGRuRQNRczpkV6KTpump", "sym": "PONK", "reason": "vol1h 0<40k"}
+{"t": "2026-12-02 15:00:00 WIB", "mint": "J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump", "sym": "2027", "reason": "liq 9662<20k"}
+{"t": "2026-12-02 15:00:02 WIB", "mint": "5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump", "sym": "RAWR", "reason": "score 0.475<0.6"}
+{"t": "2026-12-02 15:00:48 WIB", "mint": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump", "sym": "xia", "reason": "vol1h 3897<40k"}
