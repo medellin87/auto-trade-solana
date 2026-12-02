@@ -18388,3 +18388,9 @@
 {"t": "2026-12-03 05:12:37 WIB", "mint": "BbqEgmYhqLMMFU4koZ2SG4wQoofQkbsawLTwoYvPpump", "sym": "COTY", "reason": "liq 0<20k"}
 {"t": "2026-12-03 05:14:09 WIB", "mint": "LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf", "sym": "LEAN", "reason": "vol1h 17243<40k"}
 {"t": "2026-12-03 05:14:10 WIB", "mint": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw", "sym": "Hamunigiri", "reason": "vol1h 729<40k"}
+{"t": "2026-12-03 05:15:42 WIB", "mint": "647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump", "sym": "PVE", "reason": "vol1h 11<40k"}
+{"t": "2026-12-03 05:17:14 WIB", "mint": "GkmTFsMwjiTiAcoCfxwr3dPhrKE1oBBAA4TATkQppump", "sym": "BTV", "reason": "liq 8525<20k"}
+{"t": "2026-12-03 05:17:15 WIB", "mint": "AQw3rE6CVTUAZAvgnzDqShPYkXxx8xi7coztvjVbtmas", "sym": "TRENCHMAS", "reason": "vol1h 2281<40k"}
+{"t": "2026-12-03 05:17:17 WIB", "mint": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD", "sym": "AICOIN", "reason": "score 0.422<0.6"}
+{"t": "2026-12-03 05:17:19 WIB", "mint": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump", "sym": "Goonberg", "reason": "vol1h 9417<40k"}
+{"t": "2026-12-03 05:18:05 WIB", "mint": "ANT6YfWos2HqtfYQe6nf3Fud8nHMKxu8icYQ3aLgjFKa", "sym": "ANT", "reason": "vol1h 29<40k"}
