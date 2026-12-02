@@ -16585,3 +16585,7 @@
 {"t": "2026-12-02 06:58:49 WIB", "mint": "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump", "sym": "HOE", "reason": "liq 1449<20k"}
 {"t": "2026-12-02 06:58:51 WIB", "mint": "547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump", "sym": "NAIWA", "reason": "vol1h 32134<40k"}
 {"t": "2026-12-02 06:59:37 WIB", "mint": "DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump", "sym": "RIPBUFFETT", "reason": "vol1h 38723<40k"}
+{"t": "2026-12-02 07:01:54 WIB", "mint": "AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump", "sym": "BUFFET", "reason": "liq 11671<20k"}
+{"t": "2026-12-02 07:01:56 WIB", "mint": "BVEaDToN2Ufn8m1Jnqy8rtwwCiiMC7JcFtvmKPxTpump", "sym": "GTA", "reason": "vol1h 711<40k"}
+{"t": "2026-12-02 07:02:42 WIB", "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump", "sym": "CINU", "reason": "vol1h 291<40k"}
+{"t": "2026-12-02 07:02:44 WIB", "mint": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump", "sym": "OFFCUT", "reason": "score 0.361<0.6"}
