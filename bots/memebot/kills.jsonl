@@ -17704,3 +17704,6 @@
 {"t": "2026-12-02 21:04:19 WIB", "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump", "sym": "SIE", "reason": "liq 13566<20k"}
 {"t": "2026-12-02 21:05:06 WIB", "mint": "BVhN33JHPfEzpyWj7oeBxs2iRSc1o6ArNJYNjhiCeSt6", "sym": "SKYDOGE", "reason": "vol1h 36578<40k"}
 {"t": "2026-12-02 21:05:07 WIB", "mint": "J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump", "sym": "2027", "reason": "vol1h 31<40k"}
+{"t": "2026-12-02 21:05:54 WIB", "mint": "9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump", "sym": "OpenFile", "reason": "liq 17272<20k"}
+{"t": "2026-12-02 21:07:26 WIB", "mint": "DPUZgGLiadstAdWNrKbEMEufP5kCoFmUmNUVdhuBpump", "sym": "XASS", "reason": "vol1h 54<40k"}
+{"t": "2026-12-02 21:07:27 WIB", "mint": "Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump", "sym": "CKIT", "reason": "vol1h 1070<40k"}

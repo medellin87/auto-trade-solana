@@ -1,6 +1,3 @@
-{"t": "2026-12-02 20:47:05 WIB", "mint": "9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump", "sym": "\u0e14\u0e38\u0e1a\u0e48", "reason": "liq 3009<20k"}
-{"t": "2026-12-02 20:47:51 WIB", "mint": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump", "sym": "ARS", "reason": "vol1h 6966<40k"}
-{"t": "2026-12-02 20:47:53 WIB", "mint": "DpMt916VfVZ9yoCTGdAGfWtBMepR6H87uo5KMBhipump", "sym": "REP", "reason": "vol1h 12749<40k"}
 {"t": "2026-12-02 20:48:39 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 2850<40k"}
 {"t": "2026-12-02 20:48:41 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "vol1h 13893<40k"}
 {"t": "2026-12-02 20:49:28 WIB", "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump", "sym": "HOGE", "reason": "vol1h 3974<40k"}
@@ -28,3 +25,6 @@
 {"t": "2026-12-02 21:04:19 WIB", "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump", "sym": "SIE", "reason": "liq 13566<20k"}
 {"t": "2026-12-02 21:05:06 WIB", "mint": "BVhN33JHPfEzpyWj7oeBxs2iRSc1o6ArNJYNjhiCeSt6", "sym": "SKYDOGE", "reason": "vol1h 36578<40k"}
 {"t": "2026-12-02 21:05:07 WIB", "mint": "J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump", "sym": "2027", "reason": "vol1h 31<40k"}
+{"t": "2026-12-02 21:05:54 WIB", "mint": "9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump", "sym": "OpenFile", "reason": "liq 17272<20k"}
+{"t": "2026-12-02 21:07:26 WIB", "mint": "DPUZgGLiadstAdWNrKbEMEufP5kCoFmUmNUVdhuBpump", "sym": "XASS", "reason": "vol1h 54<40k"}
+{"t": "2026-12-02 21:07:27 WIB", "mint": "Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump", "sym": "CKIT", "reason": "vol1h 1070<40k"}
