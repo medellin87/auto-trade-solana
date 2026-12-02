@@ -18108,3 +18108,7 @@
 {"t": "2026-12-03 02:15:38 WIB", "mint": "9RDrQtW5Sit8F5QwXL627cbQhVSydMmbmj1epg1oYBed", "sym": "charitypump", "reason": "liq 0<20k"}
 {"t": "2026-12-03 02:16:27 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 1171<40k"}
 {"t": "2026-12-03 02:17:59 WIB", "mint": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump", "sym": "Amika ", "reason": "vol1h 10157<40k"}
+{"t": "2026-12-03 02:20:16 WIB", "mint": "8Ad2L2Fg3mD1PwxaYjMMNqsKsVnTQHUwVFWgZsa2pump", "sym": "SOULI", "reason": "vol1h 26182<40k"}
+{"t": "2026-12-03 02:20:18 WIB", "mint": "FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp", "sym": "SPLPerp", "reason": "vol1h 29716<40k"}
+{"t": "2026-12-03 02:20:19 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 7148<40k"}
+{"t": "2026-12-03 02:21:06 WIB", "mint": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump", "sym": "MUSKDI", "reason": "liq 18014<20k"}
