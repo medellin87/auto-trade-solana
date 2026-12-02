@@ -16603,3 +16603,6 @@
 {"t": "2026-12-02 07:11:21 WIB", "mint": "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh", "sym": "2027", "reason": "liq 12379<20k"}
 {"t": "2026-12-02 07:12:28 WIB", "mint": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump", "sym": "BUFFETT", "reason": "rugcheck data unavailable"}
 {"t": "2026-12-02 07:12:29 WIB", "mint": "38S1n1H6F3uJr25t2aeL4BmyyCuXgcEYmNm3whb1nTmb", "sym": "Buffett", "reason": "vol1h 26784<40k"}
+{"t": "2026-12-02 07:13:16 WIB", "mint": "9kovkhbRcXrFNu7cM7gUMat4LKhEPFMat7TgDyZjpump", "sym": "RIPBUFFETT", "reason": "vol1h 278<40k"}
+{"t": "2026-12-02 07:13:17 WIB", "mint": "CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump", "sym": "INUMAS", "reason": "vol1h 3083<40k"}
+{"t": "2026-12-02 07:15:40 WIB", "mint": "492ry1i86AWAcwHHcvDtNU2o4KwmDe5wkvzn8cY6pump", "sym": "BUFFET", "reason": "vol1h 0<40k"}
