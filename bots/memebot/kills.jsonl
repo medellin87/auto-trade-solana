@@ -17797,3 +17797,6 @@
 {"t": "2026-12-02 22:15:16 WIB", "mint": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump", "sym": "Moon", "reason": "liq 1980<20k"}
 {"t": "2026-12-02 22:16:02 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 1259<40k"}
 {"t": "2026-12-02 22:16:49 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 177<40k"}
+{"t": "2026-12-02 22:19:51 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 2035<40k"}
+{"t": "2026-12-02 22:19:54 WIB", "mint": "GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump", "sym": "DD", "reason": "vol1h 13296<40k"}
+{"t": "2026-12-02 22:19:56 WIB", "mint": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump", "sym": "CHARITY", "reason": "liq 8232<20k"}
