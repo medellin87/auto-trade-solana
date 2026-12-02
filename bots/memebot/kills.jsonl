@@ -16742,3 +16742,6 @@
 {"t": "2026-12-02 08:55:45 WIB", "mint": "87sEXKPMBeoryaqFQQnq1Yq6mUvjeNzhiFGxJbRjpump", "sym": "WORTHLESS", "reason": "vol1h 51<40k"}
 {"t": "2026-12-02 08:56:32 WIB", "mint": "Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump", "sym": "CHRISTMAS", "reason": "vol1h 725<40k"}
 {"t": "2026-12-02 08:56:34 WIB", "mint": "6i2FyRX8yw9pT8tirtrUPdZTK9WENdrCqW6JGNTjpump", "sym": "GIFT", "reason": "liq 0<20k"}
+{"t": "2026-12-02 08:58:06 WIB", "mint": "Ua8wphVR69zivSDjyotJAeySPSLiUJN6e5E2zzbTWNc", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-02 08:58:53 WIB", "mint": "GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8", "sym": "SPANKMAS", "reason": "vol1h 1803<40k"}
+{"t": "2026-12-02 08:58:54 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 149<40k"}
