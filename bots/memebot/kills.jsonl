@@ -17639,3 +17639,5 @@
 {"t": "2026-12-02 20:18:17 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 2048<40k"}
 {"t": "2026-12-02 20:19:03 WIB", "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump", "sym": "HOGE", "reason": "vol1h 4037<40k"}
 {"t": "2026-12-02 20:19:05 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 118<40k"}
+{"t": "2026-12-02 20:20:37 WIB", "mint": "29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp", "sym": "VAMP", "reason": "LP locked 0%<90"}
+{"t": "2026-12-02 20:20:39 WIB", "mint": "ALgmmYNNoUmv1FZgNhneayi1X5H4m3in1bBTXSEdpump", "sym": "MEMEWAY", "reason": "vol1h 5652<40k"}
