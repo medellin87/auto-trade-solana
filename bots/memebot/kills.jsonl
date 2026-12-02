@@ -17907,3 +17907,6 @@
 {"t": "2026-12-02 23:46:14 WIB", "mint": "C5XXffeN1dn66Tw8prFPAoGKGvyG4zMw9uWpcHLEybxM", "sym": "BALUN", "reason": "liq 0<20k"}
 {"t": "2026-12-02 23:46:15 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 1762<40k"}
 {"t": "2026-12-02 23:47:02 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 705<40k"}
+{"t": "2026-12-02 23:47:49 WIB", "mint": "AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp", "sym": "KINDNESS", "reason": "liq 10150<20k"}
+{"t": "2026-12-02 23:48:35 WIB", "mint": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz", "sym": "BALUN", "reason": "liq 8625<20k"}
+{"t": "2026-12-02 23:49:24 WIB", "mint": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump", "sym": "GROKIA", "reason": "score 0.438<0.6"}
