@@ -1,8 +1,3 @@
-{"t": "2026-12-02 13:34:10 WIB", "mint": "ABvtczxEYGQz9QoErRJsv1b7xSBejWeVQG1hVKwYbonk", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-02 13:36:27 WIB", "mint": "BVEaDToN2Ufn8m1Jnqy8rtwwCiiMC7JcFtvmKPxTpump", "sym": "GTA", "reason": "vol1h 73<40k"}
-{"t": "2026-12-02 13:36:29 WIB", "mint": "EgzDGhNpoh5Nnv6421LY4mgXhddNqSsuYmh4es1ppump", "sym": "DREW", "reason": "liq 0<20k"}
-{"t": "2026-12-02 13:37:15 WIB", "mint": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump", "sym": "OFFCUT", "reason": "vol1h 10018<40k"}
-{"t": "2026-12-02 13:37:17 WIB", "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump", "sym": "BUFFET", "reason": "vol1h 36179<40k"}
 {"t": "2026-12-02 13:37:18 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 2112<40k"}
 {"t": "2026-12-02 13:38:05 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 1261<40k"}
 {"t": "2026-12-02 13:38:51 WIB", "mint": "6Vzq7q3Lka53L6fsNCAfJtXB1g6rbQdzj5GSnSXPpump", "sym": "LAMB", "reason": "vol1h 145<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-02 13:53:42 WIB", "mint": "DFohB4DoFpDvpsn1oQ7bWjvsMDrGpSii17MF4RiKbonk", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-02 13:53:44 WIB", "mint": "3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws", "sym": "FROST", "reason": "vol1h 1564<40k"}
 {"t": "2026-12-02 13:56:00 WIB", "mint": "5RVQFt18c7Sh3vHcP6UWQYUVNpjbGqz7CgR8QYkmpump", "sym": "Slownobi", "reason": "vol1h 19<40k"}
+{"t": "2026-12-02 13:56:47 WIB", "mint": "ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump", "sym": "DAYBREAK", "reason": "liq 14338<20k"}
+{"t": "2026-12-02 13:56:48 WIB", "mint": "5p4PVtMGwyEcvzrqAvDTAByTqvH5kNgTh6mVuQP3pump", "sym": "ponk", "reason": "vol1h 10071<40k"}
+{"t": "2026-12-02 13:56:50 WIB", "mint": "63qNWuASxbnZbs6wJJV4tcXnLfgVsauqcdZDBrTGpump", "sym": "Archer", "reason": "vol1h 38666<40k"}
+{"t": "2026-12-02 13:56:51 WIB", "mint": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp", "sym": "BUFFETT", "reason": "vol1h 5<40k"}
+{"t": "2026-12-02 13:56:53 WIB", "mint": "DW31zS4cW8r355ydSU1azTQeAGRuRQNRczpkV6KTpump", "sym": "PONK", "reason": "vol1h 0<40k"}
