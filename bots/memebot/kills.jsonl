@@ -17549,3 +17549,7 @@
 {"t": "2026-12-02 19:09:42 WIB", "mint": "7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump", "sym": "MI", "reason": "liq 2107<20k"}
 {"t": "2026-12-02 19:10:29 WIB", "mint": "FcjP3GCZYyWVUgGXtAXP686AG6C8wUpqTY1BZPEopump", "sym": "Hanukkah", "reason": "liq 0<20k"}
 {"t": "2026-12-02 19:10:31 WIB", "mint": "qDtutoGHzzwhmySyBsoZd84AwDd4sNjqu5hQ2tcpump", "sym": "MooKha", "reason": "vol1h 4<40k"}
+{"t": "2026-12-02 19:12:47 WIB", "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump", "sym": "BUFFET", "reason": "vol1h 130<40k"}
+{"t": "2026-12-02 19:12:49 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 5363<40k"}
+{"t": "2026-12-02 19:13:36 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 1742<40k"}
+{"t": "2026-12-02 19:14:22 WIB", "mint": "3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump", "sym": "Social", "reason": "liq 12042<20k"}
