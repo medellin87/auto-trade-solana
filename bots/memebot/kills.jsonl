@@ -17246,3 +17246,8 @@
 {"t": "2026-12-02 15:27:48 WIB", "mint": "DW31zS4cW8r355ydSU1azTQeAGRuRQNRczpkV6KTpump", "sym": "PONK", "reason": "vol1h 0<40k"}
 {"t": "2026-12-02 15:30:04 WIB", "mint": "J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump", "sym": "2027", "reason": "liq 2712<20k"}
 {"t": "2026-12-02 15:30:06 WIB", "mint": "5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump", "sym": "RAWR", "reason": "liq 17253<20k"}
+{"t": "2026-12-02 15:32:22 WIB", "mint": "DPUZgGLiadstAdWNrKbEMEufP5kCoFmUmNUVdhuBpump", "sym": "XASS", "reason": "vol1h 37<40k"}
+{"t": "2026-12-02 15:32:24 WIB", "mint": "yvkyd8hqhnrKaLCHdqxf1vEL5mC5mERLDS96oNDpump", "sym": "SHARE", "reason": "liq 0<20k"}
+{"t": "2026-12-02 15:33:11 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 382<40k"}
+{"t": "2026-12-02 15:33:12 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2505<40k"}
+{"t": "2026-12-02 15:33:59 WIB", "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump", "sym": "CatBoy", "reason": "score 0.478<0.6"}
