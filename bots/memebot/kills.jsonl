@@ -16623,3 +16623,6 @@
 {"t": "2026-12-02 07:27:22 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 55<40k"}
 {"t": "2026-12-02 07:27:23 WIB", "mint": "3qcuT9oW7hraDtFZfuWq4TgikD98mUcVaLtEJBkJfh68", "sym": "USEFUL", "reason": "vol1h 6<40k"}
 {"t": "2026-12-02 07:27:25 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1492<40k"}
+{"t": "2026-12-02 07:28:57 WIB", "mint": "547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump", "sym": "NAIWA", "reason": "vol1h 4785<40k"}
+{"t": "2026-12-02 07:29:43 WIB", "mint": "DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump", "sym": "RIPBUFFETT", "reason": "liq 19208<20k"}
+{"t": "2026-12-02 07:29:45 WIB", "mint": "3FEeoXNPSEGpqxqHR8ZndfnW4PefWqv9sX1mEJFhpump", "sym": "AMCF", "reason": "vol1h 20154<40k"}
