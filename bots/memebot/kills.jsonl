@@ -17748,3 +17748,6 @@
 {"t": "2026-12-02 21:36:22 WIB", "mint": "BqqMCxdiV8MPSnYSnTZieooZzrd7YnG4vA7mVw3wpump", "sym": "T\u00c8HI", "reason": "vol1h 22711<40k"}
 {"t": "2026-12-02 21:37:54 WIB", "mint": "DPUZgGLiadstAdWNrKbEMEufP5kCoFmUmNUVdhuBpump", "sym": "XASS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-02 21:39:26 WIB", "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump", "sym": "CatBoy", "reason": "score 0.413<0.6"}
+{"t": "2026-12-02 21:40:13 WIB", "mint": "G5VVnRyS1jh1QfSGZmxKBsAhEtrLaFV4bUPNynHypump", "sym": "AUTO", "reason": "vol1h 26055<40k"}
+{"t": "2026-12-02 21:40:14 WIB", "mint": "HYgRRvvHHjwmT1nfnEcZ6DV8yHwqcPR9oaQKR84tpump", "sym": "Elf", "reason": "liq 0<20k"}
+{"t": "2026-12-02 21:40:16 WIB", "mint": "6o5ZREaWwKpMPw9PQE4bNcdw5MHstcNGuLhgeLD3z7tx", "sym": "?", "reason": "no solana pair"}
