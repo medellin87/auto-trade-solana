@@ -17421,3 +17421,7 @@
 {"t": "2026-12-02 17:36:01 WIB", "mint": "BLBnoxDChN6qvXKpPihiUV5wQTA9e6M6deYehPAupump", "sym": "TKIT", "reason": "liq 3970<20k"}
 {"t": "2026-12-02 17:36:48 WIB", "mint": "HRPzFNK7FBQKNJqNRL8ERFbUcMR7BjX9f3dY9Ph3i9jo", "sym": "Warren", "reason": "liq 17786<20k"}
 {"t": "2026-12-02 17:38:21 WIB", "mint": "45AE1z2ff1fEPVfAzJXkj45mpxNqirHeG9wPJLPrpump", "sym": "ATLAS", "reason": "vol1h 21282<40k"}
+{"t": "2026-12-02 17:39:08 WIB", "mint": "qDtutoGHzzwhmySyBsoZd84AwDd4sNjqu5hQ2tcpump", "sym": "MooKha", "reason": "vol1h 1<40k"}
+{"t": "2026-12-02 17:41:25 WIB", "mint": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump", "sym": "OFFCUT", "reason": "vol1h 6418<40k"}
+{"t": "2026-12-02 17:41:27 WIB", "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump", "sym": "BUFFET", "reason": "vol1h 21940<40k"}
+{"t": "2026-12-02 17:41:28 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 11437<40k"}
