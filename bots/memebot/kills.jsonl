@@ -17037,3 +17037,7 @@
 {"t": "2026-12-02 12:59:03 WIB", "mint": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump", "sym": "xia", "reason": "liq 8899<20k"}
 {"t": "2026-12-02 13:00:35 WIB", "mint": "ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump", "sym": "RIP.BUFFETT", "reason": "vol1h 35643<40k"}
 {"t": "2026-12-02 13:00:36 WIB", "mint": "DPUZgGLiadstAdWNrKbEMEufP5kCoFmUmNUVdhuBpump", "sym": "XASS", "reason": "vol1h 32<40k"}
+{"t": "2026-12-02 13:01:23 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 303<40k"}
+{"t": "2026-12-02 13:01:24 WIB", "mint": "D5A3LiaiU6uUNpegXbZiG2Jzk9KA2J52WA6N18AKbonk", "sym": "SI", "reason": "vol1h 14201<40k"}
+{"t": "2026-12-02 13:02:11 WIB", "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump", "sym": "CatBoy", "reason": "score 0.368<0.6"}
+{"t": "2026-12-02 13:03:43 WIB", "mint": "ABvtczxEYGQz9QoErRJsv1b7xSBejWeVQG1hVKwYbonk", "sym": "?", "reason": "no solana pair"}
