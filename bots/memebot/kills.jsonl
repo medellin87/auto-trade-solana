@@ -17403,3 +17403,8 @@
 {"t": "2026-12-02 17:26:32 WIB", "mint": "8R1Zy5kuJYbwREg8Tn8vbCki8WBRWs6LJXoo3tgnpump", "sym": "Float", "reason": "vol1h 1<40k"}
 {"t": "2026-12-02 17:26:33 WIB", "mint": "3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws", "sym": "FROST", "reason": "vol1h 475<40k"}
 {"t": "2026-12-02 17:26:35 WIB", "mint": "76t3j57hjGon1eHNkQK56cnWuWrmMdD6527MutE7oshi", "sym": "OSHI", "reason": "vol1h 1685<40k"}
+{"t": "2026-12-02 17:28:07 WIB", "mint": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump", "sym": "EMBER", "reason": "vol1h 731<40k"}
+{"t": "2026-12-02 17:29:38 WIB", "mint": "ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump", "sym": "DAYBREAK", "reason": "vol1h 164<40k"}
+{"t": "2026-12-02 17:29:40 WIB", "mint": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp", "sym": "BUFFETT", "reason": "vol1h 109<40k"}
+{"t": "2026-12-02 17:29:41 WIB", "mint": "5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU", "sym": "GREMLIN", "reason": "liq 7163<20k"}
+{"t": "2026-12-02 17:29:43 WIB", "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump", "sym": "CINU", "reason": "vol1h 338<40k"}
