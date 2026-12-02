@@ -18291,3 +18291,5 @@
 {"t": "2026-12-03 04:06:09 WIB", "mint": "yTEszMLTkV8KqtXAuTK2Q2V8WstkvMbYKYDSxETogek", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-03 04:06:11 WIB", "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR", "sym": "TERMINUS", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-03 04:06:58 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 117<40k"}
+{"t": "2026-12-03 04:08:30 WIB", "mint": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump", "sym": "SNOWFALL", "reason": "liq 5754<20k"}
+{"t": "2026-12-03 04:09:16 WIB", "mint": "EWAB2fXju4JEujp4YRPo5aFTp75QBPUkTs2NPGpmpump", "sym": "Hero Pepe", "reason": "vol1h 0<40k"}
