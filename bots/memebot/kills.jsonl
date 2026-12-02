@@ -18304,3 +18304,7 @@
 {"t": "2026-12-03 04:17:46 WIB", "mint": "13fCcdgWNk41autpacB56YWA6KPwbNmZimDcQzdRpump", "sym": "WRAPPED", "reason": "vol1h 32891<40k"}
 {"t": "2026-12-03 04:18:33 WIB", "mint": "6SqEoR3MJJnQWwJCUeJ4WGYtZSB5JYbm8qyo7vQMpump", "sym": "ELIJAH", "reason": "vol1h 14038<40k"}
 {"t": "2026-12-03 04:18:34 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 1007<40k"}
+{"t": "2026-12-03 04:20:06 WIB", "mint": "2mQuBzpDterq6qWxsNVPQMFSzsPWAaQhdpaDzevK5eDi", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 04:20:08 WIB", "mint": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump", "sym": "Amika ", "reason": "vol1h 1878<40k"}
+{"t": "2026-12-03 04:22:24 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 9862<40k"}
+{"t": "2026-12-03 04:22:26 WIB", "mint": "5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w", "sym": "SI", "reason": "liq 12682<20k"}

@@ -1,7 +1,3 @@
-{"t": "2026-12-03 03:58:17 WIB", "mint": "BmBMyZaqD94Y9WC9H1AJjw1J8dKFbp86vxr3neHGpump", "sym": "BFT's Legacy", "reason": "risk:Low Liquidity"}
-{"t": "2026-12-03 03:59:03 WIB", "mint": "4hHSicBRAxNLcSVqaghfg7GVwqNK2294UMjNwD9Zpump", "sym": "PLATO", "reason": "vol1h 8242<40k"}
-{"t": "2026-12-03 03:59:05 WIB", "mint": "28Q17C9Wihha8s2HBs8A8ggyR8kGXMZGzaKR8KEfpump", "sym": "frub", "reason": "vol1h 27473<40k"}
-{"t": "2026-12-03 03:59:06 WIB", "mint": "chipkDbsmgXLWdQ8sjiLsFzkHV2ZTbbgJVbAmYTYs8R", "sym": "chiptrace", "reason": "vol1h 1<40k"}
 {"t": "2026-12-03 03:59:53 WIB", "mint": "nJBKxR8DvJph3sVkC8J8Q4cwXTXDZkEPo8ddeRFpump", "sym": "SON", "reason": "liq 0<20k"}
 {"t": "2026-12-03 04:00:40 WIB", "mint": "277rwUfqLYvwcyrrrZKNHygdzYWSfsFuJN8qVXaYpump", "sym": "$BUFFETT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 04:01:26 WIB", "mint": "4aXJfaSTASeMJ2Hj4KyJGsaNHRJKciZu3fY5xqUTpump", "sym": "Creavia", "reason": "vol1h 25155<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-03 04:17:46 WIB", "mint": "13fCcdgWNk41autpacB56YWA6KPwbNmZimDcQzdRpump", "sym": "WRAPPED", "reason": "vol1h 32891<40k"}
 {"t": "2026-12-03 04:18:33 WIB", "mint": "6SqEoR3MJJnQWwJCUeJ4WGYtZSB5JYbm8qyo7vQMpump", "sym": "ELIJAH", "reason": "vol1h 14038<40k"}
 {"t": "2026-12-03 04:18:34 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 1007<40k"}
+{"t": "2026-12-03 04:20:06 WIB", "mint": "2mQuBzpDterq6qWxsNVPQMFSzsPWAaQhdpaDzevK5eDi", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 04:20:08 WIB", "mint": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump", "sym": "Amika ", "reason": "vol1h 1878<40k"}
+{"t": "2026-12-03 04:22:24 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 9862<40k"}
+{"t": "2026-12-03 04:22:26 WIB", "mint": "5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w", "sym": "SI", "reason": "liq 12682<20k"}
