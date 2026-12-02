@@ -18288,3 +18288,6 @@
 {"t": "2026-12-03 04:03:49 WIB", "mint": "4mzR35yb8xiEHe1mnR5dSdJ2sExpmsEeJo1rftpzpump", "sym": "FRENZY", "reason": "vol1h 541<40k"}
 {"t": "2026-12-03 04:03:51 WIB", "mint": "5D3Vz1foz2akjdPHCA2MLGW13pUJXXf2srtmrit4pump", "sym": "ECHO", "reason": "vol1h 10763<40k"}
 {"t": "2026-12-03 04:03:52 WIB", "mint": "3yUSA5ErP5nUJokJNdBU66mqDWf6Je5gThJKMg6Kpump", "sym": "DOOM", "reason": "vol1h 803<40k"}
+{"t": "2026-12-03 04:06:09 WIB", "mint": "yTEszMLTkV8KqtXAuTK2Q2V8WstkvMbYKYDSxETogek", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 04:06:11 WIB", "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR", "sym": "TERMINUS", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-03 04:06:58 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 117<40k"}
