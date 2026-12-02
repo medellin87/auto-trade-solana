@@ -16833,3 +16833,7 @@
 {"t": "2026-12-02 10:06:39 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 2242<40k"}
 {"t": "2026-12-02 10:07:26 WIB", "mint": "6AvxCBayxjdK6o2ij9Mtmyo2MPne9u49jRFfBbbapump", "sym": "BUFFETTPAD", "reason": "vol1h 21985<40k"}
 {"t": "2026-12-02 10:07:27 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 2000<40k"}
+{"t": "2026-12-02 10:08:59 WIB", "mint": "DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump", "sym": "WEC ", "reason": "vol1h 8<40k"}
+{"t": "2026-12-02 10:09:46 WIB", "mint": "CNvhb6RbGgq9WQvp7dQrhhKWCyYciLLZ1soi7g2obonk", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-02 10:09:47 WIB", "mint": "FhxVzpGB5RM4Lk2nNZPu3HT33hWixZbF5yqFuanhpump", "sym": "TWRAPPED", "reason": "vol1h 15<40k"}
+{"t": "2026-12-02 10:10:34 WIB", "mint": "FWbLDtgFR2cQr6JnZLwnLs3PZfGZKVe6sXPdPPxCBuqQ", "sym": "PWC42", "reason": "liq 14073<20k"}
