@@ -1,9 +1,3 @@
-{"t": "2026-12-02 07:12:28 WIB", "mint": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump", "sym": "BUFFETT", "reason": "rugcheck data unavailable"}
-{"t": "2026-12-02 07:12:29 WIB", "mint": "38S1n1H6F3uJr25t2aeL4BmyyCuXgcEYmNm3whb1nTmb", "sym": "Buffett", "reason": "vol1h 26784<40k"}
-{"t": "2026-12-02 07:13:16 WIB", "mint": "9kovkhbRcXrFNu7cM7gUMat4LKhEPFMat7TgDyZjpump", "sym": "RIPBUFFETT", "reason": "vol1h 278<40k"}
-{"t": "2026-12-02 07:13:17 WIB", "mint": "CJgMKV9N5Uajtdb67tSKF4KemUUQAqYeF6kbk8EUpump", "sym": "INUMAS", "reason": "vol1h 3083<40k"}
-{"t": "2026-12-02 07:15:40 WIB", "mint": "492ry1i86AWAcwHHcvDtNU2o4KwmDe5wkvzn8cY6pump", "sym": "BUFFET", "reason": "vol1h 0<40k"}
-{"t": "2026-12-02 07:17:12 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 2675<40k"}
 {"t": "2026-12-02 07:17:13 WIB", "mint": "F2JgK7gXAXqPMVgzpWzvrhLSoohmqadp2my9tEbhpump", "sym": "hashes", "reason": "liq 0<20k"}
 {"t": "2026-12-02 07:18:00 WIB", "mint": "2kjW6anZZtW9nEjvw1DTUys7tg2hycC95Jrqg4JbTZwN", "sym": "CHOG", "reason": "vol1h 55<40k"}
 {"t": "2026-12-02 07:18:02 WIB", "mint": "6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump", "sym": "DELULU", "reason": "top10 58.3%>25"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-02 07:32:50 WIB", "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump", "sym": "CINU", "reason": "vol1h 422<40k"}
 {"t": "2026-12-02 07:32:52 WIB", "mint": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump", "sym": "OFFCUT", "reason": "score 0.418<0.6"}
 {"t": "2026-12-02 07:33:38 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 3130<40k"}
+{"t": "2026-12-02 07:34:25 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 9443<40k"}
+{"t": "2026-12-02 07:34:26 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1268<40k"}
+{"t": "2026-12-02 07:35:13 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 343<40k"}
+{"t": "2026-12-02 07:36:45 WIB", "mint": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump", "sym": "BUFFETTCOIN", "reason": "liq 19820<20k"}
+{"t": "2026-12-02 07:36:47 WIB", "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump", "sym": "CatBoy", "reason": "top10 26.5%>25"}
+{"t": "2026-12-02 07:36:48 WIB", "mint": "DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump", "sym": "WEC ", "reason": "vol1h 2<40k"}
