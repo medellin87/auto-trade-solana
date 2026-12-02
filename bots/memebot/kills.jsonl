@@ -17508,3 +17508,6 @@
 {"t": "2026-12-02 18:39:18 WIB", "mint": "7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump", "sym": "MI", "reason": "liq 2240<20k"}
 {"t": "2026-12-02 18:40:05 WIB", "mint": "FcjP3GCZYyWVUgGXtAXP686AG6C8wUpqTY1BZPEopump", "sym": "Hanukkah", "reason": "vol1h 34352<40k"}
 {"t": "2026-12-02 18:40:06 WIB", "mint": "qDtutoGHzzwhmySyBsoZd84AwDd4sNjqu5hQ2tcpump", "sym": "MooKha", "reason": "vol1h 4<40k"}
+{"t": "2026-12-02 18:42:23 WIB", "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump", "sym": "BUFFET", "reason": "vol1h 22<40k"}
+{"t": "2026-12-02 18:42:25 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 7246<40k"}
+{"t": "2026-12-02 18:43:11 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 3909<40k"}
