@@ -18250,3 +18250,7 @@
 {"t": "2026-12-03 03:43:17 WIB", "mint": "3MHQUSDAVtKb2EYSRgtkYr2Bw2DNcZfHonKNd3Tapump", "sym": "CALLOUT", "reason": "vol1h 24153<40k"}
 {"t": "2026-12-03 03:43:19 WIB", "mint": "72WEd2cppzgfUDVjYJpz2FYomENyAZqQTyLPwk6kpump", "sym": "Stocking", "reason": "liq 0<20k"}
 {"t": "2026-12-03 03:44:05 WIB", "mint": "647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump", "sym": "PVE", "reason": "vol1h 505<40k"}
+{"t": "2026-12-03 03:45:37 WIB", "mint": "5yH5nW9UQDw2EVKiEdHN6Scbun8B6Xzta2xAXpS5pump", "sym": "CHARITY", "reason": "liq 0<20k"}
+{"t": "2026-12-03 03:47:09 WIB", "mint": "13fCcdgWNk41autpacB56YWA6KPwbNmZimDcQzdRpump", "sym": "WRAPPED", "reason": "vol1h 12288<40k"}
+{"t": "2026-12-03 03:47:56 WIB", "mint": "6SqEoR3MJJnQWwJCUeJ4WGYtZSB5JYbm8qyo7vQMpump", "sym": "ELIJAH", "reason": "liq 0<20k"}
+{"t": "2026-12-03 03:47:57 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 632<40k"}
