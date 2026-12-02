@@ -17751,3 +17751,7 @@
 {"t": "2026-12-02 21:40:13 WIB", "mint": "G5VVnRyS1jh1QfSGZmxKBsAhEtrLaFV4bUPNynHypump", "sym": "AUTO", "reason": "vol1h 26055<40k"}
 {"t": "2026-12-02 21:40:14 WIB", "mint": "HYgRRvvHHjwmT1nfnEcZ6DV8yHwqcPR9oaQKR84tpump", "sym": "Elf", "reason": "liq 0<20k"}
 {"t": "2026-12-02 21:40:16 WIB", "mint": "6o5ZREaWwKpMPw9PQE4bNcdw5MHstcNGuLhgeLD3z7tx", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-02 21:44:48 WIB", "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump", "sym": "BUFFET", "reason": "vol1h 118<40k"}
+{"t": "2026-12-02 21:44:49 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 5155<40k"}
+{"t": "2026-12-02 21:44:51 WIB", "mint": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump", "sym": "Moon", "reason": "liq 1942<20k"}
+{"t": "2026-12-02 21:45:37 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 2295<40k"}
