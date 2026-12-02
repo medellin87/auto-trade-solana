@@ -17530,3 +17530,9 @@
 {"t": "2026-12-02 18:57:09 WIB", "mint": "2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw", "sym": "BEL-0", "reason": "liq 7143<20k"}
 {"t": "2026-12-02 18:57:56 WIB", "mint": "8R1Zy5kuJYbwREg8Tn8vbCki8WBRWs6LJXoo3tgnpump", "sym": "Float", "reason": "vol1h 0<40k"}
 {"t": "2026-12-02 18:57:57 WIB", "mint": "3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws", "sym": "FROST", "reason": "vol1h 157<40k"}
+{"t": "2026-12-02 19:00:14 WIB", "mint": "6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump", "sym": "JELLYKIT", "reason": "liq 9242<20k"}
+{"t": "2026-12-02 19:00:16 WIB", "mint": "6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump", "sym": "EDITOOR", "reason": "liq 1819<20k"}
+{"t": "2026-12-02 19:01:02 WIB", "mint": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp", "sym": "BUFFETT", "reason": "vol1h 16<40k"}
+{"t": "2026-12-02 19:01:04 WIB", "mint": "5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU", "sym": "GREMLIN", "reason": "vol1h 20474<40k"}
+{"t": "2026-12-02 19:01:05 WIB", "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump", "sym": "CINU", "reason": "vol1h 35<40k"}
+{"t": "2026-12-02 19:01:52 WIB", "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump", "sym": "XRP1000", "reason": "vol1h 376<40k"}
