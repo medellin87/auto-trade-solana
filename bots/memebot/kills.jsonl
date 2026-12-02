@@ -18060,3 +18060,5 @@
 {"t": "2026-12-03 01:45:46 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 1440<40k"}
 {"t": "2026-12-03 01:46:33 WIB", "mint": "9CUMLa9DmvHP6UfudcVMP4ZGejnooC9hNnEyB1DvxLKd", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-03 01:47:19 WIB", "mint": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump", "sym": "Amika ", "reason": "vol1h 2555<40k"}
+{"t": "2026-12-03 01:49:36 WIB", "mint": "8Ad2L2Fg3mD1PwxaYjMMNqsKsVnTQHUwVFWgZsa2pump", "sym": "SOULI", "reason": "vol1h 16938<40k"}
+{"t": "2026-12-03 01:50:23 WIB", "mint": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump", "sym": "MUSKDI", "reason": "liq 15952<20k"}
