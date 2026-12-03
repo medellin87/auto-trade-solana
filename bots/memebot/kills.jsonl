@@ -15476,3 +15476,7 @@
 {"t": "2026-12-04 06:10:41 WIB", "mint": "7C2iLj7q2KJHe1xaUreGovx41zE8ATWdDJHEuadspump", "sym": "Hoverboard", "reason": "liq 7918<20k"}
 {"t": "2026-12-04 06:10:43 WIB", "mint": "GyvoarKRAxRNAJyV5XHmCNYvaEUykCyd39YQFzVMpump", "sym": "monger", "reason": "vol1h 30835<40k"}
 {"t": "2026-12-04 06:11:29 WIB", "mint": "ys3h5KCtD7X453axkJM7iubwyBFTEbXAzg1Ms1Apump", "sym": "ELF", "reason": "liq 2196<20k"}
+{"t": "2026-12-04 06:13:01 WIB", "mint": "HmVVyCdVMBmFZfVnuLNjjsWA9cxjnCjxih79v5FSpump", "sym": "Sentinel", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 06:13:02 WIB", "mint": "5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump", "sym": "PQM", "reason": "liq 0<20k"}
+{"t": "2026-12-04 06:13:49 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 1017<40k"}
+{"t": "2026-12-04 06:13:51 WIB", "mint": "8PGPuHWMu9XJjTfM1YwidkYnLe1HmtSrxeXzc9uNPaiR", "sym": "UNPAIR", "reason": "vol1h 18294<40k"}
