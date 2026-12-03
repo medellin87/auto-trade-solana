@@ -1,8 +1,3 @@
-{"t": "2026-12-04 04:13:35 WIB", "mint": "28S5tprpLEg6WvAru5ZWez54wp1Lpwj5opLXEjG6pump", "sym": "QWOG", "reason": "vol1h 25321<40k"}
-{"t": "2026-12-04 04:13:37 WIB", "mint": "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump", "sym": "PQC", "reason": "liq 14926<20k"}
-{"t": "2026-12-04 04:13:38 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 1860<40k"}
-{"t": "2026-12-04 04:15:10 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 335<40k"}
-{"t": "2026-12-04 04:15:11 WIB", "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq", "sym": "BB84", "reason": "vol1h 1613<40k"}
 {"t": "2026-12-04 04:15:13 WIB", "mint": "Dwwtk9hSTTA6FQePmv66qkECVY1zkwtMbLkddwMhpump", "sym": "SON", "reason": "vol1h 10613<40k"}
 {"t": "2026-12-04 04:15:59 WIB", "mint": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump", "sym": "QC", "reason": "vol1h 5633<40k"}
 {"t": "2026-12-04 04:16:01 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "vol1h 828<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 04:31:40 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 9297<40k"}
 {"t": "2026-12-04 04:31:42 WIB", "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump", "sym": "SQI", "reason": "top10 36.1%>25"}
 {"t": "2026-12-04 04:32:31 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 5102<40k"}
+{"t": "2026-12-04 04:34:03 WIB", "mint": "63j9wqFHXsq7mJ4bd2b9N7Y5TnsHSoXpeVixH4Dbzpo", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-04 04:34:04 WIB", "mint": "US89L73nrFbfssorTF8Yon9ZxKh5dzBY1WSwgMopump", "sym": "ClownFlare", "reason": "liq 2981<20k"}
+{"t": "2026-12-04 04:34:51 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 756<40k"}
+{"t": "2026-12-04 04:34:52 WIB", "mint": "9kad6cUo1azsKfZU89rubWsLsziPXq5UT6hR7Tb1pump", "sym": "PQC", "reason": "vol1h 7<40k"}
+{"t": "2026-12-04 04:34:54 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 4248<40k"}
