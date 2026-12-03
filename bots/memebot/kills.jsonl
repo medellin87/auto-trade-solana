@@ -15326,3 +15326,7 @@
 {"t": "2026-12-04 04:41:03 WIB", "mint": "HmVVyCdVMBmFZfVnuLNjjsWA9cxjnCjxih79v5FSpump", "sym": "Sentinel", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 04:41:04 WIB", "mint": "GKKcgc6Vu2P5MR8ZsbWuvMeeBrJqfgSxaKD4WUi8XcX6", "sym": "REMUS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 04:41:51 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 2057<40k"}
+{"t": "2026-12-04 04:43:22 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 12<40k"}
+{"t": "2026-12-04 04:44:09 WIB", "mint": "28S5tprpLEg6WvAru5ZWez54wp1Lpwj5opLXEjG6pump", "sym": "QWOG", "reason": "vol1h 2799<40k"}
+{"t": "2026-12-04 04:44:11 WIB", "mint": "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump", "sym": "PQC", "reason": "liq 1392<20k"}
+{"t": "2026-12-04 04:44:12 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 2424<40k"}
