@@ -19793,3 +19793,6 @@
 {"t": "2026-12-03 22:14:40 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 50<40k"}
 {"t": "2026-12-03 22:16:12 WIB", "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump", "sym": "WINSTON", "reason": "vol1h 385<40k"}
 {"t": "2026-12-03 22:16:14 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "top10 53.4%>25"}
+{"t": "2026-12-03 22:18:30 WIB", "mint": "28PhZw4fSJKHUcfgUQcUZDG6xKuScWKKiMnUS3kjpump", "sym": "MARIKA", "reason": "vol1h 2<40k"}
+{"t": "2026-12-03 22:20:47 WIB", "mint": "3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump", "sym": "PQC", "reason": "liq 1278<20k"}
+{"t": "2026-12-03 22:20:49 WIB", "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump", "sym": "TIME", "reason": "liq 17106<20k"}
