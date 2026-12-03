@@ -1,9 +1,3 @@
-{"t": "2026-12-04 04:54:21 WIB", "mint": "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump", "sym": "2FA", "reason": "liq 8560<20k"}
-{"t": "2026-12-04 04:55:08 WIB", "mint": "DyVKJCK5wPNx7ikiCrPrnG9uechUVm7cKHMdtA2Fpump", "sym": "QUBIT", "reason": "vol1h 1<40k"}
-{"t": "2026-12-04 04:55:09 WIB", "mint": "2XgHMjRwzTh7ywiqVuVS7MY6Fp9xVdnfgcnQoSfGshot", "sym": "SHOT", "reason": "vol1h 24699<40k"}
-{"t": "2026-12-04 04:55:56 WIB", "mint": "8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6", "sym": "BTC", "reason": "liq 15559<20k"}
-{"t": "2026-12-04 04:55:57 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 1<40k"}
-{"t": "2026-12-04 04:55:59 WIB", "mint": "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump", "sym": "JH-Hearing", "reason": "score 0.401<0.6"}
 {"t": "2026-12-04 04:57:33 WIB", "mint": "4XNiK6ksyPFijG6DWHFunWFMHTMRaQURM7XrrEEapump", "sym": "IRIS", "reason": "vol1h 21716<40k"}
 {"t": "2026-12-04 04:58:20 WIB", "mint": "dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump", "sym": "OP_CAT", "reason": "liq 4799<20k"}
 {"t": "2026-12-04 04:59:06 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 0<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-04 05:11:40 WIB", "mint": "HmVVyCdVMBmFZfVnuLNjjsWA9cxjnCjxih79v5FSpump", "sym": "Sentinel", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 05:11:42 WIB", "mint": "GKKcgc6Vu2P5MR8ZsbWuvMeeBrJqfgSxaKD4WUi8XcX6", "sym": "REMUS", "reason": "vol1h 1<40k"}
 {"t": "2026-12-04 05:12:28 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 616<40k"}
+{"t": "2026-12-04 05:14:00 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 11<40k"}
+{"t": "2026-12-04 05:14:47 WIB", "mint": "28S5tprpLEg6WvAru5ZWez54wp1Lpwj5opLXEjG6pump", "sym": "QWOG", "reason": "vol1h 2399<40k"}
+{"t": "2026-12-04 05:14:48 WIB", "mint": "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump", "sym": "PQC", "reason": "vol1h 119<40k"}
+{"t": "2026-12-04 05:14:50 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 2260<40k"}
+{"t": "2026-12-04 05:16:21 WIB", "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq", "sym": "BB84", "reason": "vol1h 1558<40k"}
+{"t": "2026-12-04 05:16:23 WIB", "mint": "Dwwtk9hSTTA6FQePmv66qkECVY1zkwtMbLkddwMhpump", "sym": "SON", "reason": "vol1h 92<40k"}
