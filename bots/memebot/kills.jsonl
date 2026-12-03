@@ -15079,3 +15079,9 @@
 {"t": "2026-12-04 02:00:28 WIB", "mint": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg", "sym": "INO", "reason": "vol1h 22424<40k"}
 {"t": "2026-12-04 02:00:29 WIB", "mint": "8a7AQJ2cKcstVecBML6QNXgvkPH6igW1PMU9MdzWpump", "sym": "Quant", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 02:00:31 WIB", "mint": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump", "sym": "QMARKETS", "reason": "vol1h 19745<40k"}
+{"t": "2026-12-04 02:01:18 WIB", "mint": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK", "sym": "CAT", "reason": "vol1h 28867<40k"}
+{"t": "2026-12-04 02:02:04 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 862<40k"}
+{"t": "2026-12-04 02:02:06 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 943<40k"}
+{"t": "2026-12-04 02:03:37 WIB", "mint": "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump", "sym": "QEPE", "reason": "liq 1436<20k"}
+{"t": "2026-12-04 02:03:39 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 27228<40k"}
+{"t": "2026-12-04 02:03:41 WIB", "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump", "sym": "QFUD", "reason": "score 0.53<0.6"}
