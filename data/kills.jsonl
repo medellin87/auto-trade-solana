@@ -1,8 +1,3 @@
-{"t": "2026-12-03 14:25:10 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 29693<40k"}
-{"t": "2026-12-03 14:26:42 WIB", "mint": "5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump", "sym": "SAFE", "reason": "liq 3965<20k"}
-{"t": "2026-12-03 14:26:44 WIB", "mint": "BP83s6MzfcnkYuHABkKFi8pNPkcM1W6cbz8Mdftjpump", "sym": "SAFE", "reason": "liq 3945<20k"}
-{"t": "2026-12-03 14:27:30 WIB", "mint": "CUSR7fWKDHNBybcjA4DQhSAK6Kbp49qa6z8YhcFyhsbP", "sym": "PQC", "reason": "vol1h 14<40k"}
-{"t": "2026-12-03 14:27:32 WIB", "mint": "7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump", "sym": "S3ND", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 14:29:04 WIB", "mint": "HkwRiW4sADsKETv31HfL9SMqv5juGiBmrakR8c9Dpump", "sym": "QDAY", "reason": "vol1h 32276<40k"}
 {"t": "2026-12-03 14:29:50 WIB", "mint": "GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump", "sym": "Epstein Files", "reason": "vol1h 19897<40k"}
 {"t": "2026-12-03 14:31:22 WIB", "mint": "7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump", "sym": "BUFFVAULT", "reason": "vol1h 21842<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-03 14:47:45 WIB", "mint": "9KLHExcVvwCrkNcwULeDznuVhKybAiMfBfCgxB1Vpump", "sym": "POSTQ", "reason": "vol1h 15970<40k"}
 {"t": "2026-12-03 14:48:31 WIB", "mint": "5Tg69VASHq7HYet48q5wQYdj3dP6wTsWNey9Dak6JUEU", "sym": "STONKERAGE", "reason": "vol1h 2048<40k"}
 {"t": "2026-12-03 14:48:33 WIB", "mint": "3CBzkuzud7nGiS3H5x3XD1wagyMJosu4EzeuLnz2BURN", "sym": "BURN", "reason": "vol1h 13913<40k"}
+{"t": "2026-12-03 14:49:20 WIB", "mint": "2N77HykHS29mfj8v6f4pVk7H2My7TS64whu71jqbiNWH", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 14:49:21 WIB", "mint": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump", "sym": "FLOXEN", "reason": "liq 17265<20k"}
+{"t": "2026-12-03 14:49:23 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 494<40k"}
+{"t": "2026-12-03 14:50:09 WIB", "mint": "4TnSJ6B4t7UVk3r2nb3R7JoqriNs29TCNyYtEW6b6sqe", "sym": "MINECRAFT2", "reason": "vol1h 25875<40k"}
+{"t": "2026-12-03 14:50:11 WIB", "mint": "25SmkSHXCTupt353rU7hYrd4rAfUokKKUUe39iP1pump", "sym": "SPC", "reason": "vol1h 30517<40k"}
