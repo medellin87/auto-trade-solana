@@ -1,8 +1,3 @@
-{"t": "2026-12-03 23:41:41 WIB", "mint": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump", "sym": "QC", "reason": "vol1h 11695<40k"}
-{"t": "2026-12-03 23:41:43 WIB", "mint": "FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump", "sym": "qOMPUTE", "reason": "vol1h 119<40k"}
-{"t": "2026-12-03 23:41:44 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "vol1h 4096<40k"}
-{"t": "2026-12-03 23:41:46 WIB", "mint": "G5qELVwyutj8oskuFVLm9CEgFWdJiP73xPnsSBNQpump", "sym": "LEVERAGED", "reason": "vol1h 2341<40k"}
-{"t": "2026-12-03 23:42:32 WIB", "mint": "22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump", "sym": "qUSD", "reason": "vol1h 2860<40k"}
 {"t": "2026-12-03 23:43:19 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 329<40k"}
 {"t": "2026-12-03 23:43:21 WIB", "mint": "96yAGbGgS24Wp9Sd9Ff73AsYCRJc4TNE2CcaEw29pump", "sym": "Huang", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 23:44:07 WIB", "mint": "6p5J6736r4dteg7YqRXoxt4DnBQrdUvo69XvtBQepump", "sym": "BANANA", "reason": "vol1h 24623<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 00:02:43 WIB", "mint": "D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU", "sym": "BCAT", "reason": "vol1h 19268<40k"}
 {"t": "2026-12-04 00:02:45 WIB", "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump", "sym": "PQC Panic", "reason": "score 0.474<0.6"}
 {"t": "2026-12-04 00:04:18 WIB", "mint": "Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump", "sym": "SQL", "reason": "liq 16977<20k"}
+{"t": "2026-12-04 00:07:20 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "liq 13665<20k"}
+{"t": "2026-12-04 00:07:22 WIB", "mint": "8owukccD18vknuQnYCd1tBoBPgb5oWPFvULi1EYppump", "sym": "CR1000", "reason": "vol1h 2064<40k"}
+{"t": "2026-12-04 00:08:10 WIB", "mint": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav", "sym": "MIRACLE", "reason": "liq 4566<20k"}
+{"t": "2026-12-04 00:08:57 WIB", "mint": "Bo7MjcvsyUMALBJcpPxmye7q6HYTBr9MbUXNNkFypump", "sym": "SCHOOL", "reason": "vol1h 7980<40k"}
+{"t": "2026-12-04 00:09:44 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 3808<40k"}
