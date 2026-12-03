@@ -19773,3 +19773,16 @@
 {"t": "2026-12-03 22:08:08 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 1321<40k"}
 {"t": "2026-12-03 22:08:10 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 22:08:56 WIB", "mint": "4rG2iNDPDsivifX3EuAcXdWyQEwKgZvZyFXX8LXZpump", "sym": "COINCIDE", "reason": "vol1h 59<40k"}
+{"t": "2026-12-03 22:09:43 WIB", "mint": "EVestvHTVPkhZzXkqi3kp8ZyGV2b249MTmMkvWxdm4Yb", "sym": "GI", "reason": "vol1h 5548<40k"}
+{"t": "2026-12-03 22:09:44 WIB", "mint": "4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump", "sym": "goldcoin", "reason": "vol1h 36530<40k"}
+{"t": "2026-12-03 22:09:46 WIB", "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq", "sym": "BB84", "reason": "vol1h 2633<40k"}
+{"t": "2026-12-03 22:09:47 WIB", "mint": "Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump", "sym": "tardigrade", "reason": "vol1h 34<40k"}
+{"t": "2026-12-03 22:09:49 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 950<40k"}
+{"t": "2026-12-03 22:09:51 WIB", "mint": "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK", "sym": "BPAD", "reason": "liq 12060<20k"}
+{"t": "2026-12-03 22:09:52 WIB", "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump", "sym": "BLACKOUT", "reason": "vol1h 561<40k"}
+{"t": "2026-12-03 22:10:39 WIB", "mint": "DCH3Zye6AfeWgY2SVYVASxh12PuwGy2v1QdXXzxVpump", "sym": "PERPES", "reason": "vol1h 1150<40k"}
+{"t": "2026-12-03 22:10:40 WIB", "mint": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump", "sym": "QC", "reason": "liq 0<20k"}
+{"t": "2026-12-03 22:10:42 WIB", "mint": "FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump", "sym": "qOMPUTE", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-03 22:10:44 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "vol1h 9402<40k"}
+{"t": "2026-12-03 22:10:45 WIB", "mint": "G5qELVwyutj8oskuFVLm9CEgFWdJiP73xPnsSBNQpump", "sym": "LEVERAGED", "reason": "vol1h 3892<40k"}
+{"t": "2026-12-03 22:11:32 WIB", "mint": "22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump", "sym": "qUSD", "reason": "vol1h 28953<40k"}
