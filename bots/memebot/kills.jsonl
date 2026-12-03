@@ -15518,3 +15518,6 @@
 {"t": "2026-12-04 06:35:08 WIB", "mint": "3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq", "sym": "postq", "reason": "vol1h 21957<40k"}
 {"t": "2026-12-04 06:35:09 WIB", "mint": "HV7wJKcrkAWRR3bZEUqZsBX3iYyCNY8vuYRCng7Dpump", "sym": "Schr\u00f6dinger", "reason": "liq 0<20k"}
 {"t": "2026-12-04 06:35:11 WIB", "mint": "8VkSKcGVoUaFCfCrme6Rxf4ARw28qY9NZZkxG38Qpump", "sym": "PQBVault", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 06:37:27 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1137<40k"}
+{"t": "2026-12-04 06:39:00 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "score 0.495<0.6"}
+{"t": "2026-12-04 06:39:46 WIB", "mint": "5DBRRpR6AMc1ucyiTGu6draFooSLXR6HHRyvVbS2BkQm", "sym": "HEDGE", "reason": "vol1h 20563<40k"}
