@@ -15480,3 +15480,7 @@
 {"t": "2026-12-04 06:13:02 WIB", "mint": "5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump", "sym": "PQM", "reason": "liq 0<20k"}
 {"t": "2026-12-04 06:13:49 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 1017<40k"}
 {"t": "2026-12-04 06:13:51 WIB", "mint": "8PGPuHWMu9XJjTfM1YwidkYnLe1HmtSrxeXzc9uNPaiR", "sym": "UNPAIR", "reason": "vol1h 18294<40k"}
+{"t": "2026-12-04 06:15:22 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 59<40k"}
+{"t": "2026-12-04 06:16:11 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 2179<40k"}
+{"t": "2026-12-04 06:17:43 WIB", "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq", "sym": "BB84", "reason": "vol1h 1430<40k"}
+{"t": "2026-12-04 06:17:44 WIB", "mint": "Dwwtk9hSTTA6FQePmv66qkECVY1zkwtMbLkddwMhpump", "sym": "SON", "reason": "vol1h 49<40k"}
