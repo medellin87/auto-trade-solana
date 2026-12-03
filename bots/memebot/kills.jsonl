@@ -15136,3 +15136,9 @@
 {"t": "2026-12-04 02:33:53 WIB", "mint": "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump", "sym": "QEPE", "reason": "liq 1567<20k"}
 {"t": "2026-12-04 02:33:54 WIB", "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump", "sym": "QFUD", "reason": "liq 1423<20k"}
 {"t": "2026-12-04 02:34:41 WIB", "mint": "mineBXiw3q9pNLp1FDt1SDzSwScDstzqtSgyZjbvB97", "sym": "mememine", "reason": "vol1h 31552<40k"}
+{"t": "2026-12-04 02:35:27 WIB", "mint": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump", "sym": "Red", "reason": "vol1h 39027<40k"}
+{"t": "2026-12-04 02:36:14 WIB", "mint": "Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump", "sym": "SQL", "reason": "vol1h 4<40k"}
+{"t": "2026-12-04 02:36:16 WIB", "mint": "9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump", "sym": "QLM", "reason": "liq 1433<20k"}
+{"t": "2026-12-04 02:37:02 WIB", "mint": "NprdLr7ByE7ZjKFEwMc4s6rLzAS2m8NBG4bNojWpump", "sym": "RPOW", "reason": "vol1h 24<40k"}
+{"t": "2026-12-04 02:37:04 WIB", "mint": "Nr9RmbDk2KJVvr8AzhcR4iD3J4jgWjBMxBNiEubpump", "sym": "ELF", "reason": "vol1h 38787<40k"}
+{"t": "2026-12-04 02:37:50 WIB", "mint": "wXKGiUaXHjEEzThmgg3G9xLzKyxEyHn7uSTDoHrVtcz", "sym": "?", "reason": "no solana pair"}
