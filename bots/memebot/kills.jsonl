@@ -18973,3 +18973,13 @@
 {"t": "2026-12-03 11:30:48 WIB", "mint": "H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump", "sym": "AUDIOTWIN", "reason": "liq 9293<20k"}
 {"t": "2026-12-03 11:30:49 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 11:31:36 WIB", "mint": "DqbFmA2tjTQPKjDmjdjGjy4o53tgD11ehXqLqUXfpump", "sym": "GRETA", "reason": "liq 0<20k"}
+{"t": "2026-12-03 11:32:25 WIB", "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump", "sym": "BLACKOUT", "reason": "vol1h 14602<40k"}
+{"t": "2026-12-03 11:32:26 WIB", "mint": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump", "sym": "GROKIA", "reason": "vol1h 5732<40k"}
+{"t": "2026-12-03 11:33:13 WIB", "mint": "8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump", "sym": "PUMP", "reason": "vol1h 3435<40k"}
+{"t": "2026-12-03 11:33:14 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 8483<40k"}
+{"t": "2026-12-03 11:34:01 WIB", "mint": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump", "sym": "BIBBLOOP", "reason": "vol1h 0<40k"}
+{"t": "2026-12-03 11:34:03 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 8573<40k"}
+{"t": "2026-12-03 11:34:49 WIB", "mint": "DAmR5EyZA4rUeiiWu6DoULZGqFbMFZAH4AaUNQz2JHi6", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 11:34:51 WIB", "mint": "H89FpCTBk2Czdka6tMeGkXH4fR8bPCQyA2hbw8ySSTNK", "sym": "GROKLET", "reason": "vol1h 2561<40k"}
+{"t": "2026-12-03 11:34:53 WIB", "mint": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump", "sym": "VAULT", "reason": "score 0.493<0.6"}
+{"t": "2026-12-03 11:34:54 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 4<40k"}
