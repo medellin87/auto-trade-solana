@@ -19602,3 +19602,6 @@
 {"t": "2026-12-03 19:57:29 WIB", "mint": "32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz", "sym": "GI", "reason": "liq 0<20k"}
 {"t": "2026-12-03 19:57:30 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 7619<40k"}
 {"t": "2026-12-03 19:57:32 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 3681<40k"}
+{"t": "2026-12-03 19:59:04 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 26360<40k"}
+{"t": "2026-12-03 19:59:05 WIB", "mint": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump", "sym": "NECTAR", "reason": "vol1h 4134<40k"}
+{"t": "2026-12-03 19:59:52 WIB", "mint": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump", "sym": "QAL", "reason": "liq 7976<20k"}
