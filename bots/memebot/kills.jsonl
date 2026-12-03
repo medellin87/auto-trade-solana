@@ -19729,3 +19729,6 @@
 {"t": "2026-12-03 21:30:08 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 37761<40k"}
 {"t": "2026-12-03 21:30:55 WIB", "mint": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump", "sym": "QAL", "reason": "vol1h 14354<40k"}
 {"t": "2026-12-03 21:34:42 WIB", "mint": "2kDW44EYVoR8bq5qbyMGApcegXGJsw6ke1rH139kwfSQ", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 21:36:59 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "score 0.527<0.6"}
+{"t": "2026-12-03 21:37:01 WIB", "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump", "sym": "Vague", "reason": "liq 7628<20k"}
+{"t": "2026-12-03 21:37:47 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 0<40k"}
