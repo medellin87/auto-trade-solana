@@ -1,8 +1,3 @@
-{"t": "2026-12-04 03:02:57 WIB", "mint": "31wQMXiL41SkayHJoPgop5Es1RmqFpYNVNs8JhzcvLaK", "sym": "CAT", "reason": "liq 15547<20k"}
-{"t": "2026-12-04 03:04:28 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 34392<40k"}
-{"t": "2026-12-04 03:04:30 WIB", "mint": "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump", "sym": "QEPE", "reason": "vol1h 94<40k"}
-{"t": "2026-12-04 03:04:32 WIB", "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump", "sym": "QFUD", "reason": "vol1h 20313<40k"}
-{"t": "2026-12-04 03:05:18 WIB", "mint": "mineBXiw3q9pNLp1FDt1SDzSwScDstzqtSgyZjbvB97", "sym": "mememine", "reason": "liq 0<20k"}
 {"t": "2026-12-04 03:06:05 WIB", "mint": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump", "sym": "Red", "reason": "vol1h 15746<40k"}
 {"t": "2026-12-04 03:06:51 WIB", "mint": "B4vMztqxWLa43R9GiuSuMPRAUzGtVE36tXGCB7XmSTNK", "sym": "PQS", "reason": "liq 19944<20k"}
 {"t": "2026-12-04 03:07:38 WIB", "mint": "NprdLr7ByE7ZjKFEwMc4s6rLzAS2m8NBG4bNojWpump", "sym": "RPOW", "reason": "vol1h 250<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 03:20:13 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 12448<40k"}
 {"t": "2026-12-04 03:22:29 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 277<40k"}
 {"t": "2026-12-04 03:22:31 WIB", "mint": "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump", "sym": "2FA", "reason": "liq 0<20k"}
+{"t": "2026-12-04 03:25:35 WIB", "mint": "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump", "sym": "doomcat", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 03:26:21 WIB", "mint": "2MgBrmnVooswWRRZwGPBibK1NPKVZPnSkfd4oVPapump", "sym": "QEPE", "reason": "liq 1482<20k"}
+{"t": "2026-12-04 03:27:08 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 1<40k"}
+{"t": "2026-12-04 03:27:10 WIB", "mint": "8vJTdZJgcdUsXjNRFG1rWbaN1Rejc7gmfA7GaxYYwXBk", "sym": "QUANT", "reason": "liq 2998<20k"}
+{"t": "2026-12-04 03:27:11 WIB", "mint": "9dCzFJWJPH66qAahKNBKYyQPv58h8KwK2wbrX7qraft", "sym": "QRAFT", "reason": "vol1h 23375<40k"}
