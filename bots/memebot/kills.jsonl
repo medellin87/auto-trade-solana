@@ -18622,3 +18622,6 @@
 {"t": "2026-12-03 07:38:44 WIB", "mint": "AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp", "sym": "FWIP", "reason": "liq 0<20k"}
 {"t": "2026-12-03 07:38:45 WIB", "mint": "ESDuP3oQ1QCZSTqnBCqBiZ7mrAhkEBhuDqrCjjjx1Ed8", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-03 07:39:32 WIB", "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump", "sym": "LIANG", "reason": "vol1h 12640<40k"}
+{"t": "2026-12-03 07:41:03 WIB", "mint": "DvSm9ThyzWRXQr1QAXgtzsthsE9XhTtACDrXSsoMpump", "sym": "POS", "reason": "liq 0<20k"}
+{"t": "2026-12-03 07:41:05 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 615<40k"}
+{"t": "2026-12-03 07:41:52 WIB", "mint": "EfvV7zSZvBQRJroFUdDtQ2SbvZQXq29EVNvc5u2LvaZM", "sym": "MOSS", "reason": "vol1h 0<40k"}
