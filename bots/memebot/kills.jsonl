@@ -15251,3 +15251,9 @@
 {"t": "2026-12-04 03:50:01 WIB", "mint": "78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump", "sym": "QAI", "reason": "liq 1553<20k"}
 {"t": "2026-12-04 03:50:48 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 7179<40k"}
 {"t": "2026-12-04 03:51:35 WIB", "mint": "4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe", "sym": "bunker", "reason": "vol1h 28851<40k"}
+{"t": "2026-12-04 03:53:06 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 193<40k"}
+{"t": "2026-12-04 03:53:08 WIB", "mint": "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump", "sym": "2FA", "reason": "liq 15055<20k"}
+{"t": "2026-12-04 03:54:40 WIB", "mint": "8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6", "sym": "BTC", "reason": "liq 17362<20k"}
+{"t": "2026-12-04 03:54:41 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 03:54:43 WIB", "mint": "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump", "sym": "JH-Hearing", "reason": "vol1h 38312<40k"}
+{"t": "2026-12-04 03:55:30 WIB", "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump", "sym": "QEPE", "reason": "risk:Creator history of rugged tokens"}
