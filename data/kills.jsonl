@@ -1,8 +1,3 @@
-{"t": "2026-12-04 04:57:33 WIB", "mint": "4XNiK6ksyPFijG6DWHFunWFMHTMRaQURM7XrrEEapump", "sym": "IRIS", "reason": "vol1h 21716<40k"}
-{"t": "2026-12-04 04:58:20 WIB", "mint": "dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump", "sym": "OP_CAT", "reason": "liq 4799<20k"}
-{"t": "2026-12-04 04:59:06 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 0<40k"}
-{"t": "2026-12-04 04:59:08 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 4327<40k"}
-{"t": "2026-12-04 04:59:55 WIB", "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump", "sym": "486", "reason": "vol1h 3264<40k"}
 {"t": "2026-12-04 05:01:26 WIB", "mint": "6n9wscGtUoa82fC8U9r75RSdzUJ6mcNGVJrWZp5pbsVY", "sym": "yee", "reason": "vol1h 515<40k"}
 {"t": "2026-12-04 05:02:13 WIB", "mint": "3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump", "sym": "PQS", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-04 05:02:17 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 8325<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 05:14:50 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 2260<40k"}
 {"t": "2026-12-04 05:16:21 WIB", "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq", "sym": "BB84", "reason": "vol1h 1558<40k"}
 {"t": "2026-12-04 05:16:23 WIB", "mint": "Dwwtk9hSTTA6FQePmv66qkECVY1zkwtMbLkddwMhpump", "sym": "SON", "reason": "vol1h 92<40k"}
+{"t": "2026-12-04 05:17:09 WIB", "mint": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump", "sym": "QC", "reason": "vol1h 4912<40k"}
+{"t": "2026-12-04 05:17:11 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "vol1h 907<40k"}
+{"t": "2026-12-04 05:19:28 WIB", "mint": "4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump", "sym": "QCOIN", "reason": "vol1h 37221<40k"}
+{"t": "2026-12-04 05:19:29 WIB", "mint": "Dn59Z4BAgFaPNHowHzKcj8zpjBxh83tSP2qADbbupump", "sym": "HAPPENS", "reason": "vol1h 22267<40k"}
+{"t": "2026-12-04 05:19:31 WIB", "mint": "3RcRUsmo6AjBkJAzVs6EcFFeF62AZZDWnwWLPgK5pump", "sym": "CRYPTOGRAPHY", "reason": "liq 0<20k"}
