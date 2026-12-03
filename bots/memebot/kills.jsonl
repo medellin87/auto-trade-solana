@@ -14998,3 +14998,10 @@
 {"t": "2026-12-04 00:59:42 WIB", "mint": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump", "sym": "QMARKETS", "reason": "liq 7378<20k"}
 {"t": "2026-12-04 01:01:13 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1257<40k"}
 {"t": "2026-12-04 01:01:15 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 763<40k"}
+{"t": "2026-12-04 01:02:46 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 26898<40k"}
+{"t": "2026-12-04 01:02:48 WIB", "mint": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG", "sym": "LMEOW", "reason": "score 0.509<0.6"}
+{"t": "2026-12-04 01:02:50 WIB", "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump", "sym": "QFUD", "reason": "liq 18075<20k"}
+{"t": "2026-12-04 01:03:37 WIB", "mint": "D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU", "sym": "BCAT", "reason": "vol1h 4352<40k"}
+{"t": "2026-12-04 01:03:38 WIB", "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump", "sym": "PQC Panic", "reason": "vol1h 26019<40k"}
+{"t": "2026-12-04 01:05:10 WIB", "mint": "9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump", "sym": "QLM", "reason": "liq 16681<20k"}
+{"t": "2026-12-04 01:05:11 WIB", "mint": "Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump", "sym": "SQL", "reason": "liq 14390<20k"}
