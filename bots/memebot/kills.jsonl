@@ -15183,3 +15183,8 @@
 {"t": "2026-12-04 03:04:32 WIB", "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump", "sym": "QFUD", "reason": "vol1h 20313<40k"}
 {"t": "2026-12-04 03:05:18 WIB", "mint": "mineBXiw3q9pNLp1FDt1SDzSwScDstzqtSgyZjbvB97", "sym": "mememine", "reason": "liq 0<20k"}
 {"t": "2026-12-04 03:06:05 WIB", "mint": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump", "sym": "Red", "reason": "vol1h 15746<40k"}
+{"t": "2026-12-04 03:06:51 WIB", "mint": "B4vMztqxWLa43R9GiuSuMPRAUzGtVE36tXGCB7XmSTNK", "sym": "PQS", "reason": "liq 19944<20k"}
+{"t": "2026-12-04 03:07:38 WIB", "mint": "NprdLr7ByE7ZjKFEwMc4s6rLzAS2m8NBG4bNojWpump", "sym": "RPOW", "reason": "vol1h 250<40k"}
+{"t": "2026-12-04 03:07:40 WIB", "mint": "Nr9RmbDk2KJVvr8AzhcR4iD3J4jgWjBMxBNiEubpump", "sym": "ELF", "reason": "vol1h 9951<40k"}
+{"t": "2026-12-04 03:07:41 WIB", "mint": "F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump", "sym": "BUFFVAULT", "reason": "liq 17521<20k"}
+{"t": "2026-12-04 03:08:28 WIB", "mint": "wXKGiUaXHjEEzThmgg3G9xLzKyxEyHn7uSTDoHrVtcz", "sym": "?", "reason": "no solana pair"}
