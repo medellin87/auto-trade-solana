@@ -19662,3 +19662,9 @@
 {"t": "2026-12-03 20:41:11 WIB", "mint": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump", "sym": "goldcoin", "reason": "liq 17928<20k"}
 {"t": "2026-12-03 20:41:12 WIB", "mint": "A9wLTNwGAiJeGbJ2hPreRjCqQ4DAunUjap9yxBFjScJb", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-03 20:41:14 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 240<40k"}
+{"t": "2026-12-03 20:42:45 WIB", "mint": "FujCqe2JFQXPm2A1auAFTENkpzZyTYDwXqxBr76Mpump", "sym": "PippTop", "reason": "vol1h 137<40k"}
+{"t": "2026-12-03 20:43:32 WIB", "mint": "EyiALb7MQTMUo1Ugm5cmhNn7Q2jF8eda3Snia3kgpump", "sym": "LAMPORT", "reason": "vol1h 6<40k"}
+{"t": "2026-12-03 20:43:34 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 391<40k"}
+{"t": "2026-12-03 20:43:35 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 2015<40k"}
+{"t": "2026-12-03 20:45:07 WIB", "mint": "Gqnq57DZ1MDkPpHHJLwLUB1mqR8Y4yn9L5UCsP4ae7R", "sym": "QAL", "reason": "vol1h 8954<40k"}
+{"t": "2026-12-03 20:45:09 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "top10 54.5%>25"}
