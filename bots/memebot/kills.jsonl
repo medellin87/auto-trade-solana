@@ -19923,3 +19923,4 @@
 {"t": "2026-12-04 00:01:56 WIB", "mint": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG", "sym": "LMEOW", "reason": "score 0.592<0.6"}
 {"t": "2026-12-04 00:02:43 WIB", "mint": "D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU", "sym": "BCAT", "reason": "vol1h 19268<40k"}
 {"t": "2026-12-04 00:02:45 WIB", "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump", "sym": "PQC Panic", "reason": "score 0.474<0.6"}
+{"t": "2026-12-04 00:04:18 WIB", "mint": "Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump", "sym": "SQL", "reason": "liq 16977<20k"}
