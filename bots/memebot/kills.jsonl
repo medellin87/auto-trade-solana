@@ -15542,3 +15542,6 @@
 {"t": "2026-12-04 06:50:49 WIB", "mint": "Dn59Z4BAgFaPNHowHzKcj8zpjBxh83tSP2qADbbupump", "sym": "HAPPENS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 06:50:50 WIB", "mint": "3RcRUsmo6AjBkJAzVs6EcFFeF62AZZDWnwWLPgK5pump", "sym": "CRYPTOGRAPHY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 06:51:37 WIB", "mint": "FujCqe2JFQXPm2A1auAFTENkpzZyTYDwXqxBr76Mpump", "sym": "PippTop", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 06:53:09 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 3534<40k"}
+{"t": "2026-12-04 06:53:12 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 133<40k"}
+{"t": "2026-12-04 06:54:44 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 3210<40k"}
