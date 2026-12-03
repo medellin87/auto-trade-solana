@@ -19640,3 +19640,7 @@
 {"t": "2026-12-03 20:23:16 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 114<40k"}
 {"t": "2026-12-03 20:24:48 WIB", "mint": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump", "sym": "HOLD", "reason": "liq 4449<20k"}
 {"t": "2026-12-03 20:25:35 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 13835<40k"}
+{"t": "2026-12-03 20:27:51 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 2584<40k"}
+{"t": "2026-12-03 20:27:53 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 2631<40k"}
+{"t": "2026-12-03 20:29:25 WIB", "mint": "4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37", "sym": "qGlow", "reason": "vol1h 25531<40k"}
+{"t": "2026-12-03 20:29:26 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 31322<40k"}
