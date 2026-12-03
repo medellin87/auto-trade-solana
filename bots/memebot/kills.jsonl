@@ -15366,3 +15366,7 @@
 {"t": "2026-12-04 05:05:28 WIB", "mint": "9kad6cUo1azsKfZU89rubWsLsziPXq5UT6hR7Tb1pump", "sym": "PQC", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 05:05:30 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 3661<40k"}
 {"t": "2026-12-04 05:07:02 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "score 0.532<0.6"}
+{"t": "2026-12-04 05:08:34 WIB", "mint": "9rcKJrcr6e3snQRZ2kWiqyFsgEbsWbztGzg3N7CZpump", "sym": "WIFSANTA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 05:09:20 WIB", "mint": "B4vMztqxWLa43R9GiuSuMPRAUzGtVE36tXGCB7XmSTNK", "sym": "PQS", "reason": "vol1h 16318<40k"}
+{"t": "2026-12-04 05:10:07 WIB", "mint": "ys3h5KCtD7X453axkJM7iubwyBFTEbXAzg1Ms1Apump", "sym": "ELF", "reason": "vol1h 33697<40k"}
+{"t": "2026-12-04 05:10:08 WIB", "mint": "F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump", "sym": "BUFFVAULT", "reason": "vol1h 9<40k"}
