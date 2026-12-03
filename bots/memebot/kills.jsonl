@@ -15491,3 +15491,7 @@
 {"t": "2026-12-04 06:20:09 WIB", "mint": "Dn59Z4BAgFaPNHowHzKcj8zpjBxh83tSP2qADbbupump", "sym": "HAPPENS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 06:20:11 WIB", "mint": "3RcRUsmo6AjBkJAzVs6EcFFeF62AZZDWnwWLPgK5pump", "sym": "CRYPTOGRAPHY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 06:20:57 WIB", "mint": "FujCqe2JFQXPm2A1auAFTENkpzZyTYDwXqxBr76Mpump", "sym": "PippTop", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 06:22:29 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 2051<40k"}
+{"t": "2026-12-04 06:22:31 WIB", "mint": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump", "sym": "QLESS", "reason": "top10 26.8%>25"}
+{"t": "2026-12-04 06:22:33 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 137<40k"}
+{"t": "2026-12-04 06:24:04 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 1883<40k"}
