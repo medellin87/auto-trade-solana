@@ -19610,3 +19610,15 @@
 {"t": "2026-12-03 20:06:42 WIB", "mint": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN", "sym": "Quantcum", "reason": "vol1h 17927<40k"}
 {"t": "2026-12-03 20:06:44 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 20:07:31 WIB", "mint": "4rG2iNDPDsivifX3EuAcXdWyQEwKgZvZyFXX8LXZpump", "sym": "COINCIDE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-03 20:08:17 WIB", "mint": "EVestvHTVPkhZzXkqi3kp8ZyGV2b249MTmMkvWxdm4Yb", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 20:08:19 WIB", "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump", "sym": "BLACKOUT", "reason": "vol1h 816<40k"}
+{"t": "2026-12-03 20:08:20 WIB", "mint": "Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump", "sym": "tardigrade", "reason": "liq 18599<20k"}
+{"t": "2026-12-03 20:08:22 WIB", "mint": "4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump", "sym": "goldcoin", "reason": "liq 13849<20k"}
+{"t": "2026-12-03 20:08:23 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 2456<40k"}
+{"t": "2026-12-03 20:08:25 WIB", "mint": "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK", "sym": "BPAD", "reason": "vol1h 8230<40k"}
+{"t": "2026-12-03 20:09:12 WIB", "mint": "DCH3Zye6AfeWgY2SVYVASxh12PuwGy2v1QdXXzxVpump", "sym": "PERPES", "reason": "vol1h 19380<40k"}
+{"t": "2026-12-03 20:09:13 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "liq 19291<20k"}
+{"t": "2026-12-03 20:10:00 WIB", "mint": "GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump", "sym": "EPEP", "reason": "vol1h 66<40k"}
+{"t": "2026-12-03 20:10:46 WIB", "mint": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump", "sym": "goldcoin", "reason": "liq 16037<20k"}
+{"t": "2026-12-03 20:10:48 WIB", "mint": "A9wLTNwGAiJeGbJ2hPreRjCqQ4DAunUjap9yxBFjScJb", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 20:10:50 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 305<40k"}
