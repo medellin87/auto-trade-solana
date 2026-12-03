@@ -15303,3 +15303,7 @@
 {"t": "2026-12-04 04:22:14 WIB", "mint": "4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe", "sym": "bunker", "reason": "liq 3667<20k"}
 {"t": "2026-12-04 04:23:46 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 13<40k"}
 {"t": "2026-12-04 04:23:48 WIB", "mint": "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump", "sym": "2FA", "reason": "liq 13974<20k"}
+{"t": "2026-12-04 04:24:34 WIB", "mint": "DyVKJCK5wPNx7ikiCrPrnG9uechUVm7cKHMdtA2Fpump", "sym": "QUBIT", "reason": "vol1h 12871<40k"}
+{"t": "2026-12-04 04:25:21 WIB", "mint": "8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6", "sym": "BTC", "reason": "liq 16013<20k"}
+{"t": "2026-12-04 04:25:22 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 04:25:24 WIB", "mint": "148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump", "sym": "JH-Hearing", "reason": "score 0.422<0.6"}
