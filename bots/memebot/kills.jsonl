@@ -15169,3 +15169,7 @@
 {"t": "2026-12-04 02:56:33 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 1<40k"}
 {"t": "2026-12-04 02:56:34 WIB", "mint": "8vJTdZJgcdUsXjNRFG1rWbaN1Rejc7gmfA7GaxYYwXBk", "sym": "QUANT", "reason": "liq 3161<20k"}
 {"t": "2026-12-04 02:56:36 WIB", "mint": "9dCzFJWJPH66qAahKNBKYyQPv58h8KwK2wbrX7qraft", "sym": "QRAFT", "reason": "vol1h 14849<40k"}
+{"t": "2026-12-04 02:57:22 WIB", "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump", "sym": "486", "reason": "vol1h 2968<40k"}
+{"t": "2026-12-04 02:58:54 WIB", "mint": "4Vh5TfJfJvP8xRG6WLR4bbLupKbP1T7aQDzgbHofpump", "sym": "QOGE", "reason": "liq 2914<20k"}
+{"t": "2026-12-04 02:59:43 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 8681<40k"}
+{"t": "2026-12-04 02:59:45 WIB", "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump", "sym": "SQI", "reason": "top10 35.4%>25"}
