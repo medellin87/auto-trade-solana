@@ -15229,3 +15229,7 @@
 {"t": "2026-12-04 03:35:54 WIB", "mint": "mineBXiw3q9pNLp1FDt1SDzSwScDstzqtSgyZjbvB97", "sym": "mememine", "reason": "liq 0<20k"}
 {"t": "2026-12-04 03:36:41 WIB", "mint": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump", "sym": "Red", "reason": "vol1h 11118<40k"}
 {"t": "2026-12-04 03:36:42 WIB", "mint": "9rcKJrcr6e3snQRZ2kWiqyFsgEbsWbztGzg3N7CZpump", "sym": "WIFSANTA", "reason": "liq 0<20k"}
+{"t": "2026-12-04 03:37:29 WIB", "mint": "B4vMztqxWLa43R9GiuSuMPRAUzGtVE36tXGCB7XmSTNK", "sym": "PQS", "reason": "liq 14462<20k"}
+{"t": "2026-12-04 03:38:16 WIB", "mint": "Nr9RmbDk2KJVvr8AzhcR4iD3J4jgWjBMxBNiEubpump", "sym": "ELF", "reason": "vol1h 13<40k"}
+{"t": "2026-12-04 03:38:18 WIB", "mint": "F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump", "sym": "BUFFVAULT", "reason": "score 0.52<0.6"}
+{"t": "2026-12-04 03:39:04 WIB", "mint": "wXKGiUaXHjEEzThmgg3G9xLzKyxEyHn7uSTDoHrVtcz", "sym": "?", "reason": "no solana pair"}

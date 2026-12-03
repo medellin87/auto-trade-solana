@@ -1,7 +1,3 @@
-{"t": "2026-12-04 03:14:49 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "vol1h 3039<40k"}
-{"t": "2026-12-04 03:17:51 WIB", "mint": "FujCqe2JFQXPm2A1auAFTENkpzZyTYDwXqxBr76Mpump", "sym": "PippTop", "reason": "vol1h 0<40k"}
-{"t": "2026-12-04 03:18:37 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1756<40k"}
-{"t": "2026-12-04 03:18:39 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 50<40k"}
 {"t": "2026-12-04 03:19:26 WIB", "mint": "78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump", "sym": "QAI", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-04 03:20:13 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 12448<40k"}
 {"t": "2026-12-04 03:22:29 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 277<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-04 03:35:54 WIB", "mint": "mineBXiw3q9pNLp1FDt1SDzSwScDstzqtSgyZjbvB97", "sym": "mememine", "reason": "liq 0<20k"}
 {"t": "2026-12-04 03:36:41 WIB", "mint": "8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump", "sym": "Red", "reason": "vol1h 11118<40k"}
 {"t": "2026-12-04 03:36:42 WIB", "mint": "9rcKJrcr6e3snQRZ2kWiqyFsgEbsWbztGzg3N7CZpump", "sym": "WIFSANTA", "reason": "liq 0<20k"}
+{"t": "2026-12-04 03:37:29 WIB", "mint": "B4vMztqxWLa43R9GiuSuMPRAUzGtVE36tXGCB7XmSTNK", "sym": "PQS", "reason": "liq 14462<20k"}
+{"t": "2026-12-04 03:38:16 WIB", "mint": "Nr9RmbDk2KJVvr8AzhcR4iD3J4jgWjBMxBNiEubpump", "sym": "ELF", "reason": "vol1h 13<40k"}
+{"t": "2026-12-04 03:38:18 WIB", "mint": "F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump", "sym": "BUFFVAULT", "reason": "score 0.52<0.6"}
+{"t": "2026-12-04 03:39:04 WIB", "mint": "wXKGiUaXHjEEzThmgg3G9xLzKyxEyHn7uSTDoHrVtcz", "sym": "?", "reason": "no solana pair"}
