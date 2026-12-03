@@ -19146,3 +19146,4 @@
 {"t": "2026-12-03 13:48:45 WIB", "mint": "2N77HykHS29mfj8v6f4pVk7H2My7TS64whu71jqbiNWH", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-03 13:48:47 WIB", "mint": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump", "sym": "FLOXEN", "reason": "score 0.386<0.6"}
 {"t": "2026-12-03 13:48:49 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 115<40k"}
+{"t": "2026-12-03 13:53:21 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 886<40k"}
