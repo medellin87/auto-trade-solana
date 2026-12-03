@@ -19962,3 +19962,6 @@
 {"t": "2026-12-04 00:32:21 WIB", "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump", "sym": "QFUD", "reason": "liq 16176<20k"}
 {"t": "2026-12-04 00:33:08 WIB", "mint": "D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU", "sym": "BCAT", "reason": "vol1h 10780<40k"}
 {"t": "2026-12-04 00:33:09 WIB", "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump", "sym": "PQC Panic", "reason": "liq 1545<20k"}
+{"t": "2026-12-04 00:34:41 WIB", "mint": "9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump", "sym": "QLM", "reason": "liq 16850<20k"}
+{"t": "2026-12-04 00:34:43 WIB", "mint": "Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump", "sym": "SQL", "reason": "liq 15486<20k"}
+{"t": "2026-12-04 00:35:29 WIB", "mint": "NprdLr7ByE7ZjKFEwMc4s6rLzAS2m8NBG4bNojWpump", "sym": "RPOW", "reason": "vol1h 11223<40k"}
