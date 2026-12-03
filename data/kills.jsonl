@@ -1,8 +1,3 @@
-{"t": "2026-12-03 19:27:08 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 7490<40k"}
-{"t": "2026-12-03 19:27:10 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1801<40k"}
-{"t": "2026-12-03 19:28:41 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 28047<40k"}
-{"t": "2026-12-03 19:28:43 WIB", "mint": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump", "sym": "NECTAR", "reason": "vol1h 5172<40k"}
-{"t": "2026-12-03 19:29:29 WIB", "mint": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump", "sym": "QAL", "reason": "liq 8542<20k"}
 {"t": "2026-12-03 19:33:17 WIB", "mint": "2kDW44EYVoR8bq5qbyMGApcegXGJsw6ke1rH139kwfSQ", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-03 19:35:33 WIB", "mint": "DznT1rpYB6rxn75qAN6n3BCoMqU9zep76mSaBWdwpump", "sym": "IRON", "reason": "vol1h 1865<40k"}
 {"t": "2026-12-03 19:35:35 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "vol1h 31376<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-03 19:48:08 WIB", "mint": "Ajhbfwj3NPbkANJV5JxYV5pP1R4GQyyC3jFkuC26pump", "sym": "WOTS", "reason": "liq 0<20k"}
 {"t": "2026-12-03 19:49:39 WIB", "mint": "EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump", "sym": "MUSKCLAW", "reason": "vol1h 3767<40k"}
 {"t": "2026-12-03 19:49:41 WIB", "mint": "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump", "sym": "doomcat", "reason": "vol1h 1<40k"}
+{"t": "2026-12-03 19:49:42 WIB", "mint": "3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump", "sym": "PqSC", "reason": "vol1h 17617<40k"}
+{"t": "2026-12-03 19:50:29 WIB", "mint": "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump", "sym": "SLOP", "reason": "vol1h 26995<40k"}
+{"t": "2026-12-03 19:51:16 WIB", "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump", "sym": "jobcat", "reason": "liq 0<20k"}
+{"t": "2026-12-03 19:51:17 WIB", "mint": "81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump", "sym": "QuPad", "reason": "liq 0<20k"}
+{"t": "2026-12-03 19:52:04 WIB", "mint": "5Tg69VASHq7HYet48q5wQYdj3dP6wTsWNey9Dak6JUEU", "sym": "STONKERAGE", "reason": "vol1h 995<40k"}
