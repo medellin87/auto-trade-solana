@@ -19557,3 +19557,7 @@
 {"t": "2026-12-03 19:24:00 WIB", "mint": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx", "sym": "QI", "reason": "vol1h 27837<40k"}
 {"t": "2026-12-03 19:24:01 WIB", "mint": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump", "sym": "HOLD", "reason": "liq 0<20k"}
 {"t": "2026-12-03 19:24:48 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 9285<40k"}
+{"t": "2026-12-03 19:27:05 WIB", "mint": "32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz", "sym": "GI", "reason": "liq 0<20k"}
+{"t": "2026-12-03 19:27:07 WIB", "mint": "AKADJQJtqj8u1yrG9729dRMqnjoVqyNjTpMkZ89ipump", "sym": "QUANTA", "reason": "vol1h 64<40k"}
+{"t": "2026-12-03 19:27:08 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 7490<40k"}
+{"t": "2026-12-03 19:27:10 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1801<40k"}
