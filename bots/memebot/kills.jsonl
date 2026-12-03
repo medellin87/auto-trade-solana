@@ -19919,3 +19919,7 @@
 {"t": "2026-12-03 23:58:50 WIB", "mint": "C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump", "sym": "QMARKETS", "reason": "liq 0<20k"}
 {"t": "2026-12-04 00:00:21 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1807<40k"}
 {"t": "2026-12-04 00:00:23 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 797<40k"}
+{"t": "2026-12-04 00:01:55 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 34257<40k"}
+{"t": "2026-12-04 00:01:56 WIB", "mint": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG", "sym": "LMEOW", "reason": "score 0.592<0.6"}
+{"t": "2026-12-04 00:02:43 WIB", "mint": "D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU", "sym": "BCAT", "reason": "vol1h 19268<40k"}
+{"t": "2026-12-04 00:02:45 WIB", "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump", "sym": "PQC Panic", "reason": "score 0.474<0.6"}
