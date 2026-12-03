@@ -1,8 +1,3 @@
-{"t": "2026-12-03 19:09:14 WIB", "mint": "FkFvx72Dy46eycnBfKngMteLeLeueJt8AfoHLu62pump", "sym": "PQB", "reason": "vol1h 1646<40k"}
-{"t": "2026-12-03 19:09:15 WIB", "mint": "GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump", "sym": "EPEP", "reason": "vol1h 64<40k"}
-{"t": "2026-12-03 19:10:02 WIB", "mint": "A9wLTNwGAiJeGbJ2hPreRjCqQ4DAunUjap9yxBFjScJb", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-03 19:10:03 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 297<40k"}
-{"t": "2026-12-03 19:11:35 WIB", "mint": "HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump", "sym": "PQB", "reason": "vol1h 5668<40k"}
 {"t": "2026-12-03 19:12:22 WIB", "mint": "EyiALb7MQTMUo1Ugm5cmhNn7Q2jF8eda3Snia3kgpump", "sym": "LAMPORT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 19:12:23 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1172<40k"}
 {"t": "2026-12-03 19:13:55 WIB", "mint": "Gqnq57DZ1MDkPpHHJLwLUB1mqR8Y4yn9L5UCsP4ae7R", "sym": "QAL", "reason": "liq 1579<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-03 19:28:43 WIB", "mint": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump", "sym": "NECTAR", "reason": "vol1h 5172<40k"}
 {"t": "2026-12-03 19:29:29 WIB", "mint": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump", "sym": "QAL", "reason": "liq 8542<20k"}
 {"t": "2026-12-03 19:33:17 WIB", "mint": "2kDW44EYVoR8bq5qbyMGApcegXGJsw6ke1rH139kwfSQ", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 19:35:33 WIB", "mint": "DznT1rpYB6rxn75qAN6n3BCoMqU9zep76mSaBWdwpump", "sym": "IRON", "reason": "vol1h 1865<40k"}
+{"t": "2026-12-03 19:35:35 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "vol1h 31376<40k"}
+{"t": "2026-12-03 19:36:22 WIB", "mint": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN", "sym": "Quantcum", "reason": "vol1h 35581<40k"}
+{"t": "2026-12-03 19:36:23 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 0<40k"}
+{"t": "2026-12-03 19:37:10 WIB", "mint": "4rG2iNDPDsivifX3EuAcXdWyQEwKgZvZyFXX8LXZpump", "sym": "COINCIDE", "reason": "vol1h 4<40k"}
