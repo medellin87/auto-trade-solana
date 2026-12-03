@@ -15030,3 +15030,7 @@
 {"t": "2026-12-04 01:23:49 WIB", "mint": "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump", "sym": "doomcat", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 01:23:51 WIB", "mint": "B1yWr3qE5dz8SDnP3X6X77CjfPjtYvqvJN94jQkiRone", "sym": "ONE", "reason": "vol1h 33054<40k"}
 {"t": "2026-12-04 01:23:52 WIB", "mint": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump", "sym": "BITCOPE", "reason": "liq 10666<20k"}
+{"t": "2026-12-04 01:25:24 WIB", "mint": "5hmpb9F3dR29fNjrUaQtz5muGn3dqGvAqQaHUKUVpump", "sym": "QSOL", "reason": "vol1h 2376<40k"}
+{"t": "2026-12-04 01:25:26 WIB", "mint": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump", "sym": "QMEOW", "reason": "liq 1336<20k"}
+{"t": "2026-12-04 01:25:27 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 1<40k"}
+{"t": "2026-12-04 01:26:14 WIB", "mint": "DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump", "sym": "QBTC", "reason": "liq 1480<20k"}
