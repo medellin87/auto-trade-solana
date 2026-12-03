@@ -19656,3 +19656,9 @@
 {"t": "2026-12-03 20:38:46 WIB", "mint": "4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump", "sym": "goldcoin", "reason": "liq 17774<20k"}
 {"t": "2026-12-03 20:38:48 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 1599<40k"}
 {"t": "2026-12-03 20:38:49 WIB", "mint": "6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK", "sym": "BPAD", "reason": "liq 15163<20k"}
+{"t": "2026-12-03 20:39:36 WIB", "mint": "DCH3Zye6AfeWgY2SVYVASxh12PuwGy2v1QdXXzxVpump", "sym": "PERPES", "reason": "vol1h 29701<40k"}
+{"t": "2026-12-03 20:39:37 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "liq 14287<20k"}
+{"t": "2026-12-03 20:40:24 WIB", "mint": "GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump", "sym": "EPEP", "reason": "vol1h 76<40k"}
+{"t": "2026-12-03 20:41:11 WIB", "mint": "CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump", "sym": "goldcoin", "reason": "liq 17928<20k"}
+{"t": "2026-12-03 20:41:12 WIB", "mint": "A9wLTNwGAiJeGbJ2hPreRjCqQ4DAunUjap9yxBFjScJb", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 20:41:14 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 240<40k"}
