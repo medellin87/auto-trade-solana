@@ -1,5 +1,3 @@
-{"t": "2026-12-03 15:20:02 WIB", "mint": "2N77HykHS29mfj8v6f4pVk7H2My7TS64whu71jqbiNWH", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-03 15:20:03 WIB", "mint": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump", "sym": "FLOXEN", "reason": "liq 16139<20k"}
 {"t": "2026-12-03 15:20:05 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 27<40k"}
 {"t": "2026-12-03 15:20:51 WIB", "mint": "4TnSJ6B4t7UVk3r2nb3R7JoqriNs29TCNyYtEW6b6sqe", "sym": "MINECRAFT2", "reason": "vol1h 39698<40k"}
 {"t": "2026-12-03 15:20:53 WIB", "mint": "BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH", "sym": "QOOMER", "reason": "liq 9825<20k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-03 15:44:01 WIB", "mint": "PQCmeGt3sd4cLMJVDFdjG667V2Fja2Z7FLCzTjVmine", "sym": "PQCMINE", "reason": "vol1h 25305<40k"}
 {"t": "2026-12-03 15:44:48 WIB", "mint": "AmwfTUgQ7w4BDiJFPZqapCFZJJP6z87Ruuh6HHDjpump", "sym": "Pixel", "reason": "vol1h 137<40k"}
 {"t": "2026-12-03 15:44:49 WIB", "mint": "MWv6YKxzb9u7iAHghTxw9SPvJdiCBznd9EXC4f9pump", "sym": "NYNM", "reason": "vol1h 0<40k"}
+{"t": "2026-12-03 15:47:06 WIB", "mint": "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump", "sym": "doomcat", "reason": "vol1h 14310<40k"}
+{"t": "2026-12-03 15:47:55 WIB", "mint": "GkJ1Nc8uJ8h2pKFxXEfsUcVszhv9FAwohWRrzXxcpump", "sym": "pqchain", "reason": "vol1h 31508<40k"}
