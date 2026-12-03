@@ -19461,3 +19461,8 @@
 {"t": "2026-12-03 18:08:38 WIB", "mint": "GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump", "sym": "EPEP", "reason": "liq 2011<20k"}
 {"t": "2026-12-03 18:09:24 WIB", "mint": "A9wLTNwGAiJeGbJ2hPreRjCqQ4DAunUjap9yxBFjScJb", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-03 18:09:26 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 0<40k"}
+{"t": "2026-12-03 18:10:58 WIB", "mint": "HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump", "sym": "PQB", "reason": "vol1h 7020<40k"}
+{"t": "2026-12-03 18:11:44 WIB", "mint": "EyiALb7MQTMUo1Ugm5cmhNn7Q2jF8eda3Snia3kgpump", "sym": "LAMPORT", "reason": "vol1h 3192<40k"}
+{"t": "2026-12-03 18:11:46 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1714<40k"}
+{"t": "2026-12-03 18:13:17 WIB", "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump", "sym": "WINSTON", "reason": "vol1h 2261<40k"}
+{"t": "2026-12-03 18:13:19 WIB", "mint": "7vHxB3vSuULTEcKvqHBQhxXYUwZUgh3NAuRhuEyfpump", "sym": "ANTUM", "reason": "vol1h 0<40k"}
