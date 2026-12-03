@@ -19836,3 +19836,5 @@
 {"t": "2026-12-03 22:51:10 WIB", "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump", "sym": "TIME", "reason": "liq 16026<20k"}
 {"t": "2026-12-03 22:51:57 WIB", "mint": "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump", "sym": "doomcat", "reason": "vol1h 32<40k"}
 {"t": "2026-12-03 22:54:13 WIB", "mint": "9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump", "sym": "INO", "reason": "liq 0<20k"}
+{"t": "2026-12-03 22:55:45 WIB", "mint": "GZidskfeLemYLvKePphfcpARcJ8SCaDhS4oANgU8pump", "sym": "TOTE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-03 22:57:17 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 12049<40k"}
