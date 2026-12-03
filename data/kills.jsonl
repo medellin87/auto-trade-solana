@@ -1,9 +1,3 @@
-{"t": "2026-12-04 00:32:18 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "vol1h 31718<40k"}
-{"t": "2026-12-04 00:32:20 WIB", "mint": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG", "sym": "LMEOW", "reason": "score 0.532<0.6"}
-{"t": "2026-12-04 00:32:21 WIB", "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump", "sym": "QFUD", "reason": "liq 16176<20k"}
-{"t": "2026-12-04 00:33:08 WIB", "mint": "D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU", "sym": "BCAT", "reason": "vol1h 10780<40k"}
-{"t": "2026-12-04 00:33:09 WIB", "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump", "sym": "PQC Panic", "reason": "liq 1545<20k"}
-{"t": "2026-12-04 00:34:41 WIB", "mint": "9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump", "sym": "QLM", "reason": "liq 16850<20k"}
 {"t": "2026-12-04 00:34:43 WIB", "mint": "Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump", "sym": "SQL", "reason": "liq 15486<20k"}
 {"t": "2026-12-04 00:35:29 WIB", "mint": "NprdLr7ByE7ZjKFEwMc4s6rLzAS2m8NBG4bNojWpump", "sym": "RPOW", "reason": "vol1h 11223<40k"}
 {"t": "2026-12-04 00:37:46 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "liq 6014<20k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-04 00:48:02 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 17110<40k"}
 {"t": "2026-12-04 00:48:03 WIB", "mint": "DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump", "sym": "SHOEBILL", "reason": "vol1h 37286<40k"}
 {"t": "2026-12-04 00:49:35 WIB", "mint": "Ch7FE1SisXE5JXWPaBqwY8H7EqmVamnymHVY2E9WVyKA", "sym": "XBT", "reason": "vol1h 29845<40k"}
+{"t": "2026-12-04 00:53:22 WIB", "mint": "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump", "sym": "doomcat", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 00:53:24 WIB", "mint": "B1yWr3qE5dz8SDnP3X6X77CjfPjtYvqvJN94jQkiRone", "sym": "ONE", "reason": "liq 0<20k"}
+{"t": "2026-12-04 00:53:25 WIB", "mint": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump", "sym": "BITCOPE", "reason": "liq 12671<20k"}
+{"t": "2026-12-04 00:54:57 WIB", "mint": "5hmpb9F3dR29fNjrUaQtz5muGn3dqGvAqQaHUKUVpump", "sym": "QSOL", "reason": "vol1h 16305<40k"}
+{"t": "2026-12-04 00:55:00 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 1<40k"}
+{"t": "2026-12-04 00:55:47 WIB", "mint": "DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump", "sym": "QBTC", "reason": "liq 1464<20k"}
