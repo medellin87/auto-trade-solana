@@ -15271,3 +15271,8 @@
 {"t": "2026-12-04 04:01:06 WIB", "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump", "sym": "SQI", "reason": "vol1h 33051<40k"}
 {"t": "2026-12-04 04:01:08 WIB", "mint": "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump", "sym": "Qlaudia", "reason": "score 0.534<0.6"}
 {"t": "2026-12-04 04:01:54 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 5577<40k"}
+{"t": "2026-12-04 04:03:26 WIB", "mint": "63j9wqFHXsq7mJ4bd2b9N7Y5TnsHSoXpeVixH4Dbzpo", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-04 04:03:27 WIB", "mint": "US89L73nrFbfssorTF8Yon9ZxKh5dzBY1WSwgMopump", "sym": "ClownFlare", "reason": "liq 2937<20k"}
+{"t": "2026-12-04 04:04:14 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 740<40k"}
+{"t": "2026-12-04 04:04:15 WIB", "mint": "9kad6cUo1azsKfZU89rubWsLsziPXq5UT6hR7Tb1pump", "sym": "PQC", "reason": "liq 1305<20k"}
+{"t": "2026-12-04 04:04:17 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 3602<40k"}
