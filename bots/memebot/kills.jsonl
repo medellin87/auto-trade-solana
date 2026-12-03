@@ -18799,3 +18799,13 @@
 {"t": "2026-12-03 09:30:59 WIB", "mint": "6PywrwPDQQNSNBrBuo3t1m46fQV8s28MuqGx4Gkqpump", "sym": "Gosha", "reason": "vol1h 10434<40k"}
 {"t": "2026-12-03 09:31:00 WIB", "mint": "8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump", "sym": "PUMP", "reason": "vol1h 32399<40k"}
 {"t": "2026-12-03 09:31:02 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 38698<40k"}
+{"t": "2026-12-03 09:31:49 WIB", "mint": "GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump", "sym": "DD", "reason": "vol1h 241<40k"}
+{"t": "2026-12-03 09:31:50 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 8805<40k"}
+{"t": "2026-12-03 09:31:52 WIB", "mint": "3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump", "sym": "mop", "reason": "liq 0<20k"}
+{"t": "2026-12-03 09:32:38 WIB", "mint": "H89FpCTBk2Czdka6tMeGkXH4fR8bPCQyA2hbw8ySSTNK", "sym": "GROKLET", "reason": "liq 9630<20k"}
+{"t": "2026-12-03 09:32:40 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 1717<40k"}
+{"t": "2026-12-03 09:32:42 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 0<40k"}
+{"t": "2026-12-03 09:33:28 WIB", "mint": "3K1xtLGGbnLGuLBMsqreqYByHMzRTfn1ZvU1ekJ4Nbaa", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 09:34:15 WIB", "mint": "Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump", "sym": "GROKIA", "reason": "liq 1948<20k"}
+{"t": "2026-12-03 09:34:17 WIB", "mint": "9w223Meofk8mGTuXmw9TYvZhxxgjmtNRiQxDpirVMZS8", "sym": "Leash", "reason": "vol1h 10894<40k"}
+{"t": "2026-12-03 09:34:18 WIB", "mint": "EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah", "sym": "hCAT", "reason": "liq 15677<20k"}
