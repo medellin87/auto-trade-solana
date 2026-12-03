@@ -19091,3 +19091,8 @@
 {"t": "2026-12-03 13:03:38 WIB", "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump", "sym": "BLACKOUT", "reason": "vol1h 23620<40k"}
 {"t": "2026-12-03 13:04:25 WIB", "mint": "8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump", "sym": "PUMP", "reason": "vol1h 2849<40k"}
 {"t": "2026-12-03 13:04:26 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 11186<40k"}
+{"t": "2026-12-03 13:05:13 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 3090<40k"}
+{"t": "2026-12-03 13:06:00 WIB", "mint": "9hmMNLtDeY8Y7Xj5a32vAwWH8xEz6HwxQkE5agq1Jcip", "sym": "QEPE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-03 13:06:01 WIB", "mint": "DAmR5EyZA4rUeiiWu6DoULZGqFbMFZAH4AaUNQz2JHi6", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 13:06:03 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 1759<40k"}
+{"t": "2026-12-03 13:06:04 WIB", "mint": "Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa", "sym": "QUANT", "reason": "liq 14618<20k"}
