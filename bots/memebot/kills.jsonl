@@ -15162,3 +15162,10 @@
 {"t": "2026-12-04 02:49:36 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 15406<40k"}
 {"t": "2026-12-04 02:51:53 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 97<40k"}
 {"t": "2026-12-04 02:51:55 WIB", "mint": "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump", "sym": "2FA", "reason": "vol1h 36063<40k"}
+{"t": "2026-12-04 02:54:56 WIB", "mint": "B1yWr3qE5dz8SDnP3X6X77CjfPjtYvqvJN94jQkiRone", "sym": "ONE", "reason": "vol1h 2595<40k"}
+{"t": "2026-12-04 02:54:58 WIB", "mint": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump", "sym": "BITCOPE", "reason": "vol1h 4514<40k"}
+{"t": "2026-12-04 02:55:00 WIB", "mint": "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump", "sym": "doomcat", "reason": "vol1h 9<40k"}
+{"t": "2026-12-04 02:55:46 WIB", "mint": "2MgBrmnVooswWRRZwGPBibK1NPKVZPnSkfd4oVPapump", "sym": "QEPE", "reason": "liq 15613<20k"}
+{"t": "2026-12-04 02:56:33 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 1<40k"}
+{"t": "2026-12-04 02:56:34 WIB", "mint": "8vJTdZJgcdUsXjNRFG1rWbaN1Rejc7gmfA7GaxYYwXBk", "sym": "QUANT", "reason": "liq 3161<20k"}
+{"t": "2026-12-04 02:56:36 WIB", "mint": "9dCzFJWJPH66qAahKNBKYyQPv58h8KwK2wbrX7qraft", "sym": "QRAFT", "reason": "vol1h 14849<40k"}
