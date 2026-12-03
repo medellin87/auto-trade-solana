@@ -1,8 +1,3 @@
-{"t": "2026-12-03 19:33:17 WIB", "mint": "2kDW44EYVoR8bq5qbyMGApcegXGJsw6ke1rH139kwfSQ", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-03 19:35:33 WIB", "mint": "DznT1rpYB6rxn75qAN6n3BCoMqU9zep76mSaBWdwpump", "sym": "IRON", "reason": "vol1h 1865<40k"}
-{"t": "2026-12-03 19:35:35 WIB", "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "sym": "BRUH", "reason": "vol1h 31376<40k"}
-{"t": "2026-12-03 19:36:22 WIB", "mint": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN", "sym": "Quantcum", "reason": "vol1h 35581<40k"}
-{"t": "2026-12-03 19:36:23 WIB", "mint": "28PmfWm7LCYb7vR4CWwMGYiBiYhogGvJsqVFNTj5pump", "sym": "\u4e2d\u56fd\u732b", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 19:37:10 WIB", "mint": "4rG2iNDPDsivifX3EuAcXdWyQEwKgZvZyFXX8LXZpump", "sym": "COINCIDE", "reason": "vol1h 4<40k"}
 {"t": "2026-12-03 19:37:56 WIB", "mint": "kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ", "sym": "SOLQ", "reason": "vol1h 3501<40k"}
 {"t": "2026-12-03 19:37:58 WIB", "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump", "sym": "BLACKOUT", "reason": "vol1h 78<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-03 19:51:16 WIB", "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump", "sym": "jobcat", "reason": "liq 0<20k"}
 {"t": "2026-12-03 19:51:17 WIB", "mint": "81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump", "sym": "QuPad", "reason": "liq 0<20k"}
 {"t": "2026-12-03 19:52:04 WIB", "mint": "5Tg69VASHq7HYet48q5wQYdj3dP6wTsWNey9Dak6JUEU", "sym": "STONKERAGE", "reason": "vol1h 995<40k"}
+{"t": "2026-12-03 19:52:50 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 95<40k"}
+{"t": "2026-12-03 19:53:37 WIB", "mint": "GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f", "sym": "QOOMER", "reason": "vol1h 23894<40k"}
+{"t": "2026-12-03 19:54:24 WIB", "mint": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx", "sym": "QI", "reason": "vol1h 22606<40k"}
+{"t": "2026-12-03 19:54:25 WIB", "mint": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump", "sym": "HOLD", "reason": "liq 8676<20k"}
+{"t": "2026-12-03 19:55:12 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 12145<40k"}
