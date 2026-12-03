@@ -18655,3 +18655,6 @@
 {"t": "2026-12-03 08:00:39 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-03 08:00:41 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 2876<40k"}
 {"t": "2026-12-03 08:01:27 WIB", "mint": "3K1xtLGGbnLGuLBMsqreqYByHMzRTfn1ZvU1ekJ4Nbaa", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-03 08:02:14 WIB", "mint": "Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump", "sym": "GROKIA", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-03 08:03:01 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1041<40k"}
+{"t": "2026-12-03 08:03:03 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1039<40k"}
