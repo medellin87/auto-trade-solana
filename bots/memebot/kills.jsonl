@@ -15500,3 +15500,7 @@
 {"t": "2026-12-04 06:27:09 WIB", "mint": "DyVKJCK5wPNx7ikiCrPrnG9uechUVm7cKHMdtA2Fpump", "sym": "QUBIT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 06:27:11 WIB", "mint": "DVbEPjo7Y4NGpyULTipT3uDm9XK1zJqhxQgH8RiUpump", "sym": "SI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 06:27:13 WIB", "mint": "2XgHMjRwzTh7ywiqVuVS7MY6Fp9xVdnfgcnQoSfGshot", "sym": "SHOT", "reason": "vol1h 11178<40k"}
+{"t": "2026-12-04 06:28:44 WIB", "mint": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H", "sym": "SI", "reason": "liq 6753<20k"}
+{"t": "2026-12-04 06:29:31 WIB", "mint": "4XNiK6ksyPFijG6DWHFunWFMHTMRaQURM7XrrEEapump", "sym": "IRIS", "reason": "vol1h 927<40k"}
+{"t": "2026-12-04 06:30:17 WIB", "mint": "5kzMYps1QqG8mxEZNG5AM7sn1HYAedcdvLjPvwH5pump", "sym": "PQL", "reason": "vol1h 25310<40k"}
+{"t": "2026-12-04 06:30:19 WIB", "mint": "dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump", "sym": "OP_CAT", "reason": "vol1h 7898<40k"}
