@@ -1,8 +1,3 @@
-{"t": "2026-12-04 02:49:35 WIB", "mint": "DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump", "sym": "SHOEBILL", "reason": "vol1h 962<40k"}
-{"t": "2026-12-04 02:49:36 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 15406<40k"}
-{"t": "2026-12-04 02:51:53 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 97<40k"}
-{"t": "2026-12-04 02:51:55 WIB", "mint": "Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump", "sym": "2FA", "reason": "vol1h 36063<40k"}
-{"t": "2026-12-04 02:54:56 WIB", "mint": "B1yWr3qE5dz8SDnP3X6X77CjfPjtYvqvJN94jQkiRone", "sym": "ONE", "reason": "vol1h 2595<40k"}
 {"t": "2026-12-04 02:54:58 WIB", "mint": "8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump", "sym": "BITCOPE", "reason": "vol1h 4514<40k"}
 {"t": "2026-12-04 02:55:00 WIB", "mint": "6e8ytBjL9aDYLthGzcjb3hegdXnSdb8SrKmpfwkVpump", "sym": "doomcat", "reason": "vol1h 9<40k"}
 {"t": "2026-12-04 02:55:46 WIB", "mint": "2MgBrmnVooswWRRZwGPBibK1NPKVZPnSkfd4oVPapump", "sym": "QEPE", "reason": "liq 15613<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 03:07:40 WIB", "mint": "Nr9RmbDk2KJVvr8AzhcR4iD3J4jgWjBMxBNiEubpump", "sym": "ELF", "reason": "vol1h 9951<40k"}
 {"t": "2026-12-04 03:07:41 WIB", "mint": "F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump", "sym": "BUFFVAULT", "reason": "liq 17521<20k"}
 {"t": "2026-12-04 03:08:28 WIB", "mint": "wXKGiUaXHjEEzThmgg3G9xLzKyxEyHn7uSTDoHrVtcz", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-04 03:10:00 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 1543<40k"}
+{"t": "2026-12-04 03:10:46 WIB", "mint": "9Hsnqe7reiTrU6ro7mX4x1hBZvdVEFpQ7HvrCfGJfAt1", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-04 03:11:33 WIB", "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz", "sym": "Roth", "reason": "vol1h 7415<40k"}
+{"t": "2026-12-04 03:12:19 WIB", "mint": "28S5tprpLEg6WvAru5ZWez54wp1Lpwj5opLXEjG6pump", "sym": "QWOG", "reason": "vol1h 24754<40k"}
+{"t": "2026-12-04 03:12:23 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 1900<40k"}
