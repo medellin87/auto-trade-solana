@@ -19885,3 +19885,6 @@
 {"t": "2026-12-03 23:31:33 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "score 0.517<0.6"}
 {"t": "2026-12-03 23:32:21 WIB", "mint": "D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU", "sym": "BCAT", "reason": "liq 9856<20k"}
 {"t": "2026-12-03 23:32:23 WIB", "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump", "sym": "PQC Panic", "reason": "liq 15741<20k"}
+{"t": "2026-12-03 23:36:55 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "liq 13325<20k"}
+{"t": "2026-12-03 23:36:57 WIB", "mint": "8owukccD18vknuQnYCd1tBoBPgb5oWPFvULi1EYppump", "sym": "CR1000", "reason": "vol1h 21<40k"}
+{"t": "2026-12-03 23:37:45 WIB", "mint": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav", "sym": "MIRACLE", "reason": "vol1h 29999<40k"}
