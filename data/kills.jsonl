@@ -1,8 +1,3 @@
-{"t": "2026-12-04 05:29:00 WIB", "mint": "5kzMYps1QqG8mxEZNG5AM7sn1HYAedcdvLjPvwH5pump", "sym": "PQL", "reason": "vol1h 13057<40k"}
-{"t": "2026-12-04 05:29:02 WIB", "mint": "dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump", "sym": "OP_CAT", "reason": "liq 3122<20k"}
-{"t": "2026-12-04 05:29:48 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 0<40k"}
-{"t": "2026-12-04 05:29:50 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 694<40k"}
-{"t": "2026-12-04 05:30:36 WIB", "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump", "sym": "486", "reason": "vol1h 3574<40k"}
 {"t": "2026-12-04 05:32:08 WIB", "mint": "6n9wscGtUoa82fC8U9r75RSdzUJ6mcNGVJrWZp5pbsVY", "sym": "yee", "reason": "vol1h 406<40k"}
 {"t": "2026-12-04 05:32:55 WIB", "mint": "3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump", "sym": "PQS", "reason": "liq 1528<20k"}
 {"t": "2026-12-04 05:32:56 WIB", "mint": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump", "sym": "TIMMY", "reason": "liq 1501<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 05:45:28 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 2256<40k"}
 {"t": "2026-12-04 05:47:00 WIB", "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq", "sym": "BB84", "reason": "vol1h 2333<40k"}
 {"t": "2026-12-04 05:47:01 WIB", "mint": "Dwwtk9hSTTA6FQePmv66qkECVY1zkwtMbLkddwMhpump", "sym": "SON", "reason": "vol1h 80<40k"}
+{"t": "2026-12-04 05:47:48 WIB", "mint": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump", "sym": "QC", "reason": "vol1h 2700<40k"}
+{"t": "2026-12-04 05:47:49 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "vol1h 619<40k"}
+{"t": "2026-12-04 05:50:06 WIB", "mint": "4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump", "sym": "QCOIN", "reason": "liq 7767<20k"}
+{"t": "2026-12-04 05:50:08 WIB", "mint": "Dn59Z4BAgFaPNHowHzKcj8zpjBxh83tSP2qADbbupump", "sym": "HAPPENS", "reason": "vol1h 38743<40k"}
+{"t": "2026-12-04 05:50:09 WIB", "mint": "3RcRUsmo6AjBkJAzVs6EcFFeF62AZZDWnwWLPgK5pump", "sym": "CRYPTOGRAPHY", "reason": "vol1h 0<40k"}

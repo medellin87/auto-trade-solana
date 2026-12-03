@@ -15430,3 +15430,8 @@
 {"t": "2026-12-04 05:45:28 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 2256<40k"}
 {"t": "2026-12-04 05:47:00 WIB", "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq", "sym": "BB84", "reason": "vol1h 2333<40k"}
 {"t": "2026-12-04 05:47:01 WIB", "mint": "Dwwtk9hSTTA6FQePmv66qkECVY1zkwtMbLkddwMhpump", "sym": "SON", "reason": "vol1h 80<40k"}
+{"t": "2026-12-04 05:47:48 WIB", "mint": "3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump", "sym": "QC", "reason": "vol1h 2700<40k"}
+{"t": "2026-12-04 05:47:49 WIB", "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m", "sym": "QI", "reason": "vol1h 619<40k"}
+{"t": "2026-12-04 05:50:06 WIB", "mint": "4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump", "sym": "QCOIN", "reason": "liq 7767<20k"}
+{"t": "2026-12-04 05:50:08 WIB", "mint": "Dn59Z4BAgFaPNHowHzKcj8zpjBxh83tSP2qADbbupump", "sym": "HAPPENS", "reason": "vol1h 38743<40k"}
+{"t": "2026-12-04 05:50:09 WIB", "mint": "3RcRUsmo6AjBkJAzVs6EcFFeF62AZZDWnwWLPgK5pump", "sym": "CRYPTOGRAPHY", "reason": "vol1h 0<40k"}
