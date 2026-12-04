@@ -15882,3 +15882,6 @@
 {"t": "2026-12-04 10:38:41 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 1137<40k"}
 {"t": "2026-12-04 10:38:43 WIB", "mint": "2ypwcR8ys1GdcbcADA1G8P4L6pyiVVk7z2R3z1xL33pD", "sym": "MTC", "reason": "liq 0<20k"}
 {"t": "2026-12-04 10:38:44 WIB", "mint": "D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump", "sym": "Tuktakpotato", "reason": "vol1h 31417<40k"}
+{"t": "2026-12-04 10:39:31 WIB", "mint": "8t1N7h6MTjNpBxdiUXCRXAHTcgyZgce37QJMeuzspump", "sym": "monke", "reason": "vol1h 39901<40k"}
+{"t": "2026-12-04 10:40:17 WIB", "mint": "2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump", "sym": "QUBITS", "reason": "liq 2785<20k"}
+{"t": "2026-12-04 10:41:49 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1790<40k"}
