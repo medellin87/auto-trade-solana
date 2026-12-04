@@ -16000,3 +16000,6 @@
 {"t": "2026-12-04 11:57:41 WIB", "mint": "9rCwx3igkmPk1WaZenitthbKKy6YisvUeYsFktxBpump", "sym": "MERIDIAN", "reason": "vol1h 34062<40k"}
 {"t": "2026-12-04 11:58:27 WIB", "mint": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump", "sym": "LAC", "reason": "vol1h 67<40k"}
 {"t": "2026-12-04 11:58:29 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 3082<40k"}
+{"t": "2026-12-04 12:00:46 WIB", "mint": "H5LupRorZdNd2BfArtSb3K2SwQjXG1sfFeuQ8nwNpump", "sym": "Darla", "reason": "vol1h 36383<40k"}
+{"t": "2026-12-04 12:01:32 WIB", "mint": "93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump", "sym": "Bob", "reason": "liq 2188<20k"}
+{"t": "2026-12-04 12:02:19 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 26<40k"}
