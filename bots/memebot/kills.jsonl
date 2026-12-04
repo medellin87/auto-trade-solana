@@ -17704,3 +17704,7 @@
 {"t": "2026-12-05 06:38:36 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 06:39:22 WIB", "mint": "A1q4tubHAPS2wYrwd5crVg44PDZgE2zVoj98ypeDpump", "sym": "CLAIM", "reason": "vol1h 207<40k"}
 {"t": "2026-12-05 06:40:09 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 06:40:56 WIB", "mint": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump", "sym": "Qvault", "reason": "vol1h 292<40k"}
+{"t": "2026-12-05 06:40:57 WIB", "mint": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump", "sym": "STC", "reason": "score 0.558<0.6"}
+{"t": "2026-12-05 06:42:29 WIB", "mint": "BozeRdb155B9LgFmXiDuaDNaYfTiUZoddRxRNT1spump", "sym": "WBALLS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 06:42:31 WIB", "mint": "ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ", "sym": "APE", "reason": "liq 0<20k"}
