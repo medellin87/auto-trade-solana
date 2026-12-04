@@ -1,9 +1,3 @@
-{"t": "2026-12-04 09:25:43 WIB", "mint": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump", "sym": "LAC", "reason": "liq 18673<20k"}
-{"t": "2026-12-04 09:25:45 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 3463<40k"}
-{"t": "2026-12-04 09:27:16 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 1627<40k"}
-{"t": "2026-12-04 09:27:18 WIB", "mint": "2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump", "sym": "XD", "reason": "vol1h 6181<40k"}
-{"t": "2026-12-04 09:27:19 WIB", "mint": "6qXpLfYMcNk7pzvABTxe7pFRE4f9P4cbTDobZiP7nCwu", "sym": "IBEX", "reason": "vol1h 5877<40k"}
-{"t": "2026-12-04 09:28:06 WIB", "mint": "FEJH1X7AbCS7uoZuSZFmDWk5ZFP6bnucyhnJHruQPUP", "sym": "qPUPS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 09:29:38 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 26<40k"}
 {"t": "2026-12-04 09:29:39 WIB", "mint": "xJigz831dQ32DHWWwB1hcXMgYrHDbzSRUN2D6nBpump", "sym": "Tesla Throne", "reason": "score 0.398<0.6"}
 {"t": "2026-12-04 09:29:41 WIB", "mint": "D8XhnNrGDWm5JkgTdmAA99uj156WFBuSFiFuGXidpump", "sym": "SLOPCOIN", "reason": "vol1h 0<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-04 09:42:12 WIB", "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump", "sym": "QI", "reason": "top10 25.1%>25"}
 {"t": "2026-12-04 09:42:13 WIB", "mint": "Hs6nAuGFjzZKRuaN922LotgEkBv9aPEuGpbM6a6Jpump", "sym": "MAXXAURAPEPE", "reason": "vol1h 23838<40k"}
 {"t": "2026-12-04 09:43:45 WIB", "mint": "BZqYhdtEP4jPq9RuPKiLf4CVzFLeRqnZpYKYMDpAfbGD", "sym": "QPad", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 09:44:32 WIB", "mint": "FAyVbACRwhpwYim4SdhEppN4TGrtum26z2cyRaw1pump", "sym": "s/acc", "reason": "liq 1371<20k"}
+{"t": "2026-12-04 09:46:04 WIB", "mint": "FT7wJDH92J3mtwHmpX3RViUDRKdKvLAcmVXCz9Uupump", "sym": "SUZY", "reason": "score 0.45<0.6"}
+{"t": "2026-12-04 09:46:05 WIB", "mint": "5xgaeMerzXEeDUEm5x77hvSTJhSvVxxDjQ3QkLKppump", "sym": "RAIL", "reason": "vol1h 8328<40k"}
+{"t": "2026-12-04 09:46:07 WIB", "mint": "CJ67QC8GSoWYq9yNG7tw3F9ERGmBPV2cqFubKiVtVRUS", "sym": "VIRUS", "reason": "vol1h 28585<40k"}
+{"t": "2026-12-04 09:46:53 WIB", "mint": "AwZrnJqMwNr2xpsLYyiHnS4BXcJtRmN2oMoKYxtdnAjE", "sym": "Invoice", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 09:46:55 WIB", "mint": "DYxYsFH17cSfyNyxmQjo8hgZiLrYmrkeEzC1mX6Mpump", "sym": "Ibex", "reason": "vol1h 26326<40k"}
