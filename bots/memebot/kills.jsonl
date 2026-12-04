@@ -17729,3 +17729,7 @@
 {"t": "2026-12-05 06:50:30 WIB", "mint": "7AsjQUmSfYxJ9frSsRFcRq7M8M8ebzbbZWpJSvYLtDph", "sym": "zQCAT", "reason": "vol1h 2708<40k"}
 {"t": "2026-12-05 06:50:32 WIB", "mint": "CmesU36CBVKtbwyEz3geQJ86wwsqgcFXs6YdrE4upump", "sym": "FTN2", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 06:52:04 WIB", "mint": "B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump", "sym": "MQIM", "reason": "vol1h 1701<40k"}
+{"t": "2026-12-05 06:52:50 WIB", "mint": "8De2cacMmY5PEbY6CZJWvLdW59YKE4QeXv6RVEQYCBrp", "sym": "ANANTA", "reason": "vol1h 5588<40k"}
+{"t": "2026-12-05 06:55:07 WIB", "mint": "JDcTgkyPgrdDbJkAhoM2Hw1Z5mwSAuDPh4NgJnUjpump", "sym": "MU", "reason": "vol1h 19<40k"}
+{"t": "2026-12-05 06:55:08 WIB", "mint": "9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump", "sym": "Jeff", "reason": "liq 5806<20k"}
+{"t": "2026-12-05 06:55:10 WIB", "mint": "DEDocKzrkw6NKebe1P2PR4dzu5Fynz3RRx9tb4dVpump", "sym": "peg", "reason": "liq 15698<20k"}
