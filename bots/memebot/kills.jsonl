@@ -16665,3 +16665,6 @@
 {"t": "2026-12-04 19:53:01 WIB", "mint": "2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump", "sym": "JAM", "reason": "liq 1678<20k"}
 {"t": "2026-12-04 19:53:03 WIB", "mint": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu", "sym": "PQC", "reason": "liq 0<20k"}
 {"t": "2026-12-04 19:53:04 WIB", "mint": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x", "sym": "SQL", "reason": "vol1h 1242<40k"}
+{"t": "2026-12-04 19:56:06 WIB", "mint": "Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump", "sym": "JEW", "reason": "vol1h 5022<40k"}
+{"t": "2026-12-04 19:56:08 WIB", "mint": "Hj2bQ4BVbfthuFwLJay1bYeCq26CMnDs19KhoFKJUUte", "sym": "LOIS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 19:56:54 WIB", "mint": "A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump", "sym": "Suzy", "reason": "vol1h 18986<40k"}
