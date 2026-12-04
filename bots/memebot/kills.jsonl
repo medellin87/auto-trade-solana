@@ -15982,3 +15982,7 @@
 {"t": "2026-12-04 11:44:27 WIB", "mint": "3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump", "sym": "BOB", "reason": "liq 14790<20k"}
 {"t": "2026-12-04 11:46:44 WIB", "mint": "EhWZBsCceTUyAv7S7d4XWBhGkQEeiuiToeLwaoXRpump", "sym": "SATOSHI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 11:46:46 WIB", "mint": "FAyVbACRwhpwYim4SdhEppN4TGrtum26z2cyRaw1pump", "sym": "s/acc", "reason": "vol1h 67<40k"}
+{"t": "2026-12-04 11:47:32 WIB", "mint": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump", "sym": "FSD", "reason": "vol1h 27568<40k"}
+{"t": "2026-12-04 11:48:19 WIB", "mint": "CJ67QC8GSoWYq9yNG7tw3F9ERGmBPV2cqFubKiVtVRUS", "sym": "VIRUS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 11:49:05 WIB", "mint": "AwZrnJqMwNr2xpsLYyiHnS4BXcJtRmN2oMoKYxtdnAjE", "sym": "Invoice", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 11:49:52 WIB", "mint": "4ZbK5fyGwNKB6J62EYgXubPW3DvA7Kgobg1gKYd1Ur2k", "sym": "MINECRAFT2", "reason": "vol1h 14<40k"}
