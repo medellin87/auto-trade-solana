@@ -15616,3 +15616,8 @@
 {"t": "2026-12-04 07:40:09 WIB", "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "sym": "MARS", "reason": "score 0.485<0.6"}
 {"t": "2026-12-04 07:40:56 WIB", "mint": "5DBRRpR6AMc1ucyiTGu6draFooSLXR6HHRyvVbS2BkQm", "sym": "HEDGE", "reason": "vol1h 10690<40k"}
 {"t": "2026-12-04 07:41:43 WIB", "mint": "BZqYhdtEP4jPq9RuPKiLf4CVzFLeRqnZpYKYMDpAfbGD", "sym": "QPad", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 07:42:29 WIB", "mint": "FBV1PFkaTQCqTMA3F7GtgYNYicnuAuGCN8ZMVoGproof", "sym": "PROOF", "reason": "vol1h 17344<40k"}
+{"t": "2026-12-04 07:42:31 WIB", "mint": "28SUD7Qkj8bpGrWXEJsky6u3XJ7vDNUehcwv3XJMpump", "sym": "genny", "reason": "liq 2126<20k"}
+{"t": "2026-12-04 07:43:17 WIB", "mint": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump", "sym": "KROG", "reason": "vol1h 20088<40k"}
+{"t": "2026-12-04 07:44:49 WIB", "mint": "DYxYsFH17cSfyNyxmQjo8hgZiLrYmrkeEzC1mX6Mpump", "sym": "Ibex", "reason": "top10 25.3%>25"}
+{"t": "2026-12-04 07:44:51 WIB", "mint": "5LTxaiujrMGhLvn47yWXUa4DFAJ8MBqxkosdaQuMpump", "sym": "PQM", "reason": "vol1h 0<40k"}
