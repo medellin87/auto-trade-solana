@@ -1,8 +1,3 @@
-{"t": "2026-12-04 19:03:23 WIB", "mint": "8PjmXn5dVhTMczc7YWicWd6ZBsQHbrzdRtsLL5VUpump", "sym": "PerpsCard", "reason": "vol1h 4298<40k"}
-{"t": "2026-12-04 19:04:09 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 2452<40k"}
-{"t": "2026-12-04 19:04:11 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 2631<40k"}
-{"t": "2026-12-04 19:04:57 WIB", "mint": "GaBJy2vfk2HNMmvmEX7bBcoyQudDXfkLYghNtNRepump", "sym": "QUANT", "reason": "vol1h 12602<40k"}
-{"t": "2026-12-04 19:07:14 WIB", "mint": "93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump", "sym": "Bob", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 19:07:16 WIB", "mint": "5HMGx4qqCsobXHmmUKkTgLkAYKXuzmY7GCpUXGGoyAso", "sym": "BOOGIE", "reason": "liq 0<20k"}
 {"t": "2026-12-04 19:08:47 WIB", "mint": "DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump", "sym": "WEC ", "reason": "vol1h 5<40k"}
 {"t": "2026-12-04 19:09:34 WIB", "mint": "Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump", "sym": "COTUS", "reason": "liq 11956<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 19:22:51 WIB", "mint": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x", "sym": "SQL", "reason": "vol1h 1213<40k"}
 {"t": "2026-12-04 19:25:53 WIB", "mint": "Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump", "sym": "JEW", "reason": "vol1h 5842<40k"}
 {"t": "2026-12-04 19:25:54 WIB", "mint": "Hj2bQ4BVbfthuFwLJay1bYeCq26CMnDs19KhoFKJUUte", "sym": "LOIS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 19:26:41 WIB", "mint": "A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump", "sym": "Suzy", "reason": "vol1h 22657<40k"}
+{"t": "2026-12-04 19:27:28 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-04 19:28:15 WIB", "mint": "CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB", "sym": "COSMOBOT", "reason": "vol1h 104<40k"}
+{"t": "2026-12-04 19:29:01 WIB", "mint": "Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump", "sym": "\u05d7\u05ea\u05d5\u05dc", "reason": "vol1h 718<40k"}
+{"t": "2026-12-04 19:29:03 WIB", "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq", "sym": "BB84", "reason": "vol1h 2199<40k"}
