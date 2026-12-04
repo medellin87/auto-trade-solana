@@ -17648,3 +17648,6 @@
 {"t": "2026-12-05 06:07:52 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 06:08:38 WIB", "mint": "A1q4tubHAPS2wYrwd5crVg44PDZgE2zVoj98ypeDpump", "sym": "CLAIM", "reason": "vol1h 180<40k"}
 {"t": "2026-12-05 06:09:25 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 06:10:11 WIB", "mint": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump", "sym": "Qvault", "reason": "vol1h 5222<40k"}
+{"t": "2026-12-05 06:10:13 WIB", "mint": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump", "sym": "STC", "reason": "score 0.573<0.6"}
+{"t": "2026-12-05 06:11:45 WIB", "mint": "BozeRdb155B9LgFmXiDuaDNaYfTiUZoddRxRNT1spump", "sym": "WBALLS", "reason": "vol1h 3<40k"}
