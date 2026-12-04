@@ -16909,3 +16909,8 @@
 {"t": "2026-12-04 22:42:44 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 659<40k"}
 {"t": "2026-12-04 22:44:17 WIB", "mint": "13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump", "sym": "VIDA", "reason": "score 0.579<0.6"}
 {"t": "2026-12-04 22:44:18 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 3494<40k"}
+{"t": "2026-12-04 22:46:35 WIB", "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump", "sym": "Emmy", "reason": "vol1h 6<40k"}
+{"t": "2026-12-04 22:47:22 WIB", "mint": "7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU", "sym": "wANON", "reason": "mint not revoked"}
+{"t": "2026-12-04 22:47:24 WIB", "mint": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz", "sym": "SATOSHI", "reason": "liq 6923<20k"}
+{"t": "2026-12-04 22:47:25 WIB", "mint": "8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump", "sym": "SON", "reason": "vol1h 439<40k"}
+{"t": "2026-12-04 22:47:27 WIB", "mint": "E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax", "sym": "OPTIMUS", "reason": "vol1h 3375<40k"}
