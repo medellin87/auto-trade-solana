@@ -16114,3 +16114,7 @@
 {"t": "2026-12-04 13:15:47 WIB", "mint": "AJd45AWijXBYkcjpp62g8UuLEaQcU1UfmhgrRYmCqpad", "sym": "q-pad", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 13:15:49 WIB", "mint": "CC5k8jEsW3PmLUPiF8yfahpQQS8ycA4qNZy7smJSpump", "sym": "BEASTMODE", "reason": "vol1h 1766<40k"}
 {"t": "2026-12-04 13:15:50 WIB", "mint": "3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump", "sym": "BOB", "reason": "vol1h 36124<40k"}
+{"t": "2026-12-04 13:17:22 WIB", "mint": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump", "sym": "GIFTMAS", "reason": "vol1h 3462<40k"}
+{"t": "2026-12-04 13:17:24 WIB", "mint": "6Np9r3Bvc78KvTwqALLFJpWdotGxyp56yMSuf3REFUND", "sym": "REFUND", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 13:18:10 WIB", "mint": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x", "sym": "SQL", "reason": "vol1h 5170<40k"}
+{"t": "2026-12-04 13:18:57 WIB", "mint": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump", "sym": "FSD", "reason": "liq 19999<20k"}
