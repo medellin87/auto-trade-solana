@@ -15640,3 +15640,6 @@
 {"t": "2026-12-04 07:55:51 WIB", "mint": "2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump", "sym": "XD", "reason": "vol1h 22580<40k"}
 {"t": "2026-12-04 07:55:52 WIB", "mint": "6qXpLfYMcNk7pzvABTxe7pFRE4f9P4cbTDobZiP7nCwu", "sym": "IBEX", "reason": "vol1h 21291<40k"}
 {"t": "2026-12-04 07:56:39 WIB", "mint": "FEJH1X7AbCS7uoZuSZFmDWk5ZFP6bnucyhnJHruQPUP", "sym": "qPUPS", "reason": "vol1h 21525<40k"}
+{"t": "2026-12-04 07:58:11 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 1<40k"}
+{"t": "2026-12-04 07:58:12 WIB", "mint": "D8XhnNrGDWm5JkgTdmAA99uj156WFBuSFiFuGXidpump", "sym": "SLOPCOIN", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 07:59:44 WIB", "mint": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump", "sym": "WOLF", "reason": "liq 8991<20k"}
