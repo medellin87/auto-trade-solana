@@ -16411,3 +16411,7 @@
 {"t": "2026-12-04 16:48:31 WIB", "mint": "AJd45AWijXBYkcjpp62g8UuLEaQcU1UfmhgrRYmCqpad", "sym": "q-pad", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 16:49:18 WIB", "mint": "2AXahbpJSbvRRKWedHEcBYVhwu97n9sTtjkemEjvpump", "sym": "GELT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 16:49:19 WIB", "mint": "6upYm27ntuqCpe9P6XvAaGR9PUCVCCHJb45ZPaeLpump", "sym": "SI", "reason": "liq 19531<20k"}
+{"t": "2026-12-04 16:50:06 WIB", "mint": "6Np9r3Bvc78KvTwqALLFJpWdotGxyp56yMSuf3REFUND", "sym": "REFUND", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 16:50:07 WIB", "mint": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump", "sym": "GIFTMAS", "reason": "vol1h 1228<40k"}
+{"t": "2026-12-04 16:50:54 WIB", "mint": "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump", "sym": "ACR", "reason": "vol1h 8071<40k"}
+{"t": "2026-12-04 16:50:55 WIB", "mint": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x", "sym": "SQL", "reason": "vol1h 1171<40k"}
