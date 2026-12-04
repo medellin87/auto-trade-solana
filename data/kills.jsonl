@@ -1,7 +1,3 @@
-{"t": "2026-12-05 00:38:46 WIB", "mint": "EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump", "sym": "SUZY", "reason": "liq 11799<20k"}
-{"t": "2026-12-05 00:39:32 WIB", "mint": "D1UtZkqwNgo6nXzrxWqZAy3PSF64BsQE8hfbvH6gpump", "sym": "AUTOCAT", "reason": "vol1h 0<40k"}
-{"t": "2026-12-05 00:39:34 WIB", "mint": "9BS9gdFNT6XL3sfivTzCXm1s8JhubRLHmK3AyQCcpump", "sym": "ZAT", "reason": "liq 1345<20k"}
-{"t": "2026-12-05 00:39:35 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 33<40k"}
 {"t": "2026-12-05 00:39:37 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1973<40k"}
 {"t": "2026-12-05 00:41:08 WIB", "mint": "DrEYUU74vCUVTp5pGAH35nti7JYwyGgYgzyZgQGjpump", "sym": "GTABALL", "reason": "vol1h 3460<40k"}
 {"t": "2026-12-05 00:41:10 WIB", "mint": "9QB69cNUe2QeBFVABrJadW36JQy7KQvX2LfHr7yupump", "sym": "CI", "reason": "vol1h 19595<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-05 00:56:00 WIB", "mint": "BgNdSA7ZcCqqy1NPFzv3J6ReKWcfECnZAkiVt44fpump", "sym": "VERD", "reason": "vol1h 6896<40k"}
 {"t": "2026-12-05 00:56:46 WIB", "mint": "ETbrpFUqjykqjwCBbHV5uu1dKzfzABJDj3zv4cJ1iEJf", "sym": "LIWO", "reason": "vol1h 3282<40k"}
 {"t": "2026-12-05 00:57:33 WIB", "mint": "Bp8sbDoCHbxy2aDn1gCNJD5uf1QHzDBwtnrADkD5pump", "sym": "SANTAHAT", "reason": "vol1h 97<40k"}
+{"t": "2026-12-05 00:59:05 WIB", "mint": "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump", "sym": "SOLBRO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 00:59:52 WIB", "mint": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump", "sym": "Pean", "reason": "risk:Creator history of rugged tokens;Low Liquidity"}
+{"t": "2026-12-05 00:59:54 WIB", "mint": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump", "sym": "LFranc", "reason": "vol1h 197<40k"}
+{"t": "2026-12-05 01:00:40 WIB", "mint": "t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump", "sym": "FLOKIMAS", "reason": "vol1h 1628<40k"}
