@@ -17218,3 +17218,8 @@
 {"t": "2026-12-05 02:03:01 WIB", "mint": "3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump", "sym": "Merchant", "reason": "liq 16729<20k"}
 {"t": "2026-12-05 02:03:03 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 02:05:21 WIB", "mint": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn", "sym": "Terrainia", "reason": "liq 0<20k"}
+{"t": "2026-12-05 02:06:08 WIB", "mint": "6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC", "sym": "gBTC", "reason": "vol1h 28039<40k"}
+{"t": "2026-12-05 02:06:54 WIB", "mint": "EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU", "sym": "Zpepe", "reason": "vol1h 18368<40k"}
+{"t": "2026-12-05 02:07:41 WIB", "mint": "3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u", "sym": "Satoshi", "reason": "vol1h 21611<40k"}
+{"t": "2026-12-05 02:07:42 WIB", "mint": "HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump", "sym": "Decembear", "reason": "vol1h 1315<40k"}
+{"t": "2026-12-05 02:07:44 WIB", "mint": "B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump", "sym": "RIZZMAS3", "reason": "vol1h 252<40k"}
