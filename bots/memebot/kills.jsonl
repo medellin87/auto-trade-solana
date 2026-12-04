@@ -16953,3 +16953,6 @@
 {"t": "2026-12-04 23:14:01 WIB", "mint": "JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump", "sym": "SHORTME", "reason": "score 0.548<0.6"}
 {"t": "2026-12-04 23:14:49 WIB", "mint": "13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump", "sym": "VIDA", "reason": "score 0.585<0.6"}
 {"t": "2026-12-04 23:14:50 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 5375<40k"}
+{"t": "2026-12-04 23:17:07 WIB", "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump", "sym": "Emmy", "reason": "vol1h 4<40k"}
+{"t": "2026-12-04 23:17:53 WIB", "mint": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz", "sym": "SATOSHI", "reason": "vol1h 13251<40k"}
+{"t": "2026-12-04 23:17:55 WIB", "mint": "E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax", "sym": "OPTIMUS", "reason": "vol1h 1335<40k"}
