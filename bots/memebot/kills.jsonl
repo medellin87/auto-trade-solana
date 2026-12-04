@@ -17113,3 +17113,7 @@
 {"t": "2026-12-05 01:01:27 WIB", "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump", "sym": "FEPE", "reason": "vol1h 12078<40k"}
 {"t": "2026-12-05 01:02:13 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 01:03:47 WIB", "mint": "GjVWTy3qTRRisLDn12xJ4C7difAEE594bAshBYpBdtoK", "sym": "MSAI", "reason": "vol1h 1665<40k"}
+{"t": "2026-12-05 01:05:21 WIB", "mint": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn", "sym": "ARC", "reason": "liq 7371<20k"}
+{"t": "2026-12-05 01:05:22 WIB", "mint": "6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC", "sym": "gBTC", "reason": "liq 0<20k"}
+{"t": "2026-12-05 01:05:24 WIB", "mint": "37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump", "sym": "ANSEM", "reason": "liq 18055<20k"}
+{"t": "2026-12-05 01:06:56 WIB", "mint": "B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump", "sym": "RIZZMAS3", "reason": "vol1h 225<40k"}
