@@ -17191,3 +17191,7 @@
 {"t": "2026-12-05 01:46:33 WIB", "mint": "BYNoYEjprdxwSfFrpZB4Ei3pbFSk3AY9W9Exbwvpump", "sym": "CALLOOOR", "reason": "liq 0<20k"}
 {"t": "2026-12-05 01:46:35 WIB", "mint": "BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC", "sym": "WAGIES", "reason": "vol1h 39580<40k"}
 {"t": "2026-12-05 01:47:21 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 3525<40k"}
+{"t": "2026-12-05 01:48:08 WIB", "mint": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump", "sym": "FALCON", "reason": "liq 1343<20k"}
+{"t": "2026-12-05 01:48:54 WIB", "mint": "Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry", "sym": "Hanukkah", "reason": "liq 7413<20k"}
+{"t": "2026-12-05 01:50:26 WIB", "mint": "6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump", "sym": "SANTA", "reason": "vol1h 2335<40k"}
+{"t": "2026-12-05 01:50:28 WIB", "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump", "sym": "Emmy", "reason": "vol1h 0<40k"}
