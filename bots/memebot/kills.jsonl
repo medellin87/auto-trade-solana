@@ -16791,3 +16791,7 @@
 {"t": "2026-12-04 21:15:55 WIB", "mint": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz", "sym": "SATOSHI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 21:15:57 WIB", "mint": "8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump", "sym": "SON", "reason": "liq 4133<20k"}
 {"t": "2026-12-04 21:17:29 WIB", "mint": "28StQDpDpVbxjefXborBDbwXhWRiwtd4UhH1hzkwpump", "sym": "caveman", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 21:19:47 WIB", "mint": "5CEu8oeB9v41c3rQfm1sPkBb8AeRWt8biDWwfPj8pump", "sym": "FULCRUM", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 21:20:34 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1372<40k"}
+{"t": "2026-12-04 21:20:36 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 2340<40k"}
+{"t": "2026-12-04 21:20:37 WIB", "mint": "5RR2DCKczNmmm9gCQuZsPdK2kmaZZ3oB1FkV7tQapump", "sym": "BANANA", "reason": "vol1h 22967<40k"}
