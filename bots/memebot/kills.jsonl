@@ -17484,3 +17484,7 @@
 {"t": "2026-12-05 04:35:00 WIB", "mint": "t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump", "sym": "FLOKIMAS", "reason": "vol1h 2259<40k"}
 {"t": "2026-12-05 04:35:47 WIB", "mint": "7ZJfSSop6M4BZ7v4dFBy9CGQHAoN8Fb53bsLk2xV5izf", "sym": "Rabbi", "reason": "vol1h 212<40k"}
 {"t": "2026-12-05 04:36:33 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 04:37:20 WIB", "mint": "A1q4tubHAPS2wYrwd5crVg44PDZgE2zVoj98ypeDpump", "sym": "CLAIM", "reason": "vol1h 6578<40k"}
+{"t": "2026-12-05 04:38:07 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 04:38:53 WIB", "mint": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump", "sym": "Qvault", "reason": "liq 14157<20k"}
+{"t": "2026-12-05 04:38:55 WIB", "mint": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump", "sym": "STC", "reason": "top10 27.3%>25"}
