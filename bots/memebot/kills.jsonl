@@ -16475,3 +16475,6 @@
 {"t": "2026-12-04 17:32:15 WIB", "mint": "4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump", "sym": "Blindbench", "reason": "liq 0<20k"}
 {"t": "2026-12-04 17:32:17 WIB", "mint": "8PjmXn5dVhTMczc7YWicWd6ZBsQHbrzdRtsLL5VUpump", "sym": "PerpsCard", "reason": "vol1h 27982<40k"}
 {"t": "2026-12-04 17:32:18 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 3812<40k"}
+{"t": "2026-12-04 17:33:05 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1327<40k"}
+{"t": "2026-12-04 17:33:06 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 118<40k"}
+{"t": "2026-12-04 17:33:53 WIB", "mint": "gantvf5v19wTrn6E6trASDnb2EtW5F7mJMELZMBw4h2", "sym": "gantry", "reason": "vol1h 76<40k"}
