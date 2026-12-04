@@ -1,9 +1,3 @@
-{"t": "2026-12-05 02:33:47 WIB", "mint": "3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump", "sym": "Merchant", "reason": "liq 15781<20k"}
-{"t": "2026-12-05 02:33:49 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
-{"t": "2026-12-05 02:35:20 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 486<40k"}
-{"t": "2026-12-05 02:35:22 WIB", "mint": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn", "sym": "Terrainia", "reason": "liq 0<20k"}
-{"t": "2026-12-05 02:37:39 WIB", "mint": "EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU", "sym": "Zpepe", "reason": "vol1h 20005<40k"}
-{"t": "2026-12-05 02:38:25 WIB", "mint": "HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump", "sym": "Decembear", "reason": "vol1h 759<40k"}
 {"t": "2026-12-05 02:38:27 WIB", "mint": "B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump", "sym": "RIZZMAS3", "reason": "vol1h 213<40k"}
 {"t": "2026-12-05 02:38:28 WIB", "mint": "F9MBATK6WoBFnycAnvx9i9wVKgeFpNShWVaB271ASray", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-05 02:40:00 WIB", "mint": "MAXXib7SQAQn4ymrwhhR9qMRUcYv8BNhbQxizJn5CCk", "sym": "Maxxmas", "reason": "vol1h 76<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-05 02:51:00 WIB", "mint": "489STgzKh9St959K4idZH9xkv9Wu5S3d4RbpqkiR1o9C", "sym": "QCAT", "reason": "liq 0<20k"}
 {"t": "2026-12-05 02:51:47 WIB", "mint": "6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump", "sym": "SANTA", "reason": "vol1h 1628<40k"}
 {"t": "2026-12-05 02:51:49 WIB", "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump", "sym": "Emmy", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 02:52:35 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 412<40k"}
+{"t": "2026-12-05 02:53:22 WIB", "mint": "TpbKnhMp58Hn6MXi1LEYjtPkkWaivPFTyhheK23pump", "sym": "JEWISH", "reason": "liq 0<20k"}
+{"t": "2026-12-05 02:53:23 WIB", "mint": "28StQDpDpVbxjefXborBDbwXhWRiwtd4UhH1hzkwpump", "sym": "caveman", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 02:54:10 WIB", "mint": "BzsP87HNg1wpU2kZkagqDKnxNwMaoBV2HGkLePX3rnZy", "sym": "Falcon", "reason": "vol1h 20300<40k"}
+{"t": "2026-12-05 02:54:58 WIB", "mint": "4TTXPBywGpmvsRUY7gxAwYg8WdX36VyvAAxmy66apump", "sym": "MOGNUKKAH", "reason": "vol1h 3623<40k"}
+{"t": "2026-12-05 02:55:00 WIB", "mint": "ArybA7h3SoeEEvjpdEiJRPCYNN36tsS9sfrurHVDKviR", "sym": "CIES", "reason": "vol1h 1509<40k"}
