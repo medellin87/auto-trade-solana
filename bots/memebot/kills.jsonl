@@ -15596,3 +15596,7 @@
 {"t": "2026-12-04 07:26:50 WIB", "mint": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK", "sym": "SC", "reason": "liq 17651<20k"}
 {"t": "2026-12-04 07:27:37 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 1<40k"}
 {"t": "2026-12-04 07:29:09 WIB", "mint": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump", "sym": "WOLF", "reason": "score 0.578<0.6"}
+{"t": "2026-12-04 07:29:56 WIB", "mint": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H", "sym": "SI", "reason": "vol1h 8572<40k"}
+{"t": "2026-12-04 07:30:43 WIB", "mint": "AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump", "sym": "BUFFVAULT", "reason": "score 0.567<0.6"}
+{"t": "2026-12-04 07:32:14 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 07:32:16 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1185<40k"}
