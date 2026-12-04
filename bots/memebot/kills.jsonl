@@ -17320,3 +17320,7 @@
 {"t": "2026-12-05 03:02:52 WIB", "mint": "t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump", "sym": "FLOKIMAS", "reason": "vol1h 1620<40k"}
 {"t": "2026-12-05 03:03:38 WIB", "mint": "7ZJfSSop6M4BZ7v4dFBy9CGQHAoN8Fb53bsLk2xV5izf", "sym": "Rabbi", "reason": "liq 0<20k"}
 {"t": "2026-12-05 03:03:40 WIB", "mint": "iceBD8jMn3n4i5tmYS1Rrvho37yFuaxWio48TJmXsSs", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-05 03:04:26 WIB", "mint": "3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump", "sym": "Merchant", "reason": "liq 13118<20k"}
+{"t": "2026-12-05 03:04:28 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 03:06:00 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 677<40k"}
+{"t": "2026-12-05 03:06:01 WIB", "mint": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn", "sym": "Terrainia", "reason": "liq 11949<20k"}
