@@ -16471,3 +16471,7 @@
 {"t": "2026-12-04 17:28:23 WIB", "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q", "sym": "DUMBSDAY", "reason": "vol1h 37<40k"}
 {"t": "2026-12-04 17:28:25 WIB", "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh", "sym": "OPCAT", "reason": "vol1h 22302<40k"}
 {"t": "2026-12-04 17:28:26 WIB", "mint": "8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump", "sym": "CI", "reason": "liq 0<20k"}
+{"t": "2026-12-04 17:31:29 WIB", "mint": "A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump", "sym": "Banger", "reason": "score 0.397<0.6"}
+{"t": "2026-12-04 17:32:15 WIB", "mint": "4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump", "sym": "Blindbench", "reason": "liq 0<20k"}
+{"t": "2026-12-04 17:32:17 WIB", "mint": "8PjmXn5dVhTMczc7YWicWd6ZBsQHbrzdRtsLL5VUpump", "sym": "PerpsCard", "reason": "vol1h 27982<40k"}
+{"t": "2026-12-04 17:32:18 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 3812<40k"}
