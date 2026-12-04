@@ -17215,3 +17215,6 @@
 {"t": "2026-12-05 02:00:41 WIB", "mint": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump", "sym": "LFranc", "reason": "vol1h 616<40k"}
 {"t": "2026-12-05 02:01:28 WIB", "mint": "t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump", "sym": "FLOKIMAS", "reason": "vol1h 1899<40k"}
 {"t": "2026-12-05 02:02:14 WIB", "mint": "iceBD8jMn3n4i5tmYS1Rrvho37yFuaxWio48TJmXsSs", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-05 02:03:01 WIB", "mint": "3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump", "sym": "Merchant", "reason": "liq 16729<20k"}
+{"t": "2026-12-05 02:03:03 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 02:05:21 WIB", "mint": "G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn", "sym": "Terrainia", "reason": "liq 0<20k"}
