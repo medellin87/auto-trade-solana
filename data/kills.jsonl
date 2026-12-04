@@ -1,8 +1,3 @@
-{"t": "2026-12-04 16:39:16 WIB", "mint": "C67qekSC234QmV5EYCPo4GDUqdmKHMFKPYrVRpyBpump", "sym": "cuh", "reason": "vol1h 0<40k"}
-{"t": "2026-12-04 16:40:03 WIB", "mint": "ARUDb8azeT8aCuS1WENcP9KCvVQDzVRFnvTfdXagpump", "sym": "VANTA", "reason": "vol1h 39<40k"}
-{"t": "2026-12-04 16:41:34 WIB", "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump", "sym": "Emmy", "reason": "vol1h 0<40k"}
-{"t": "2026-12-04 16:43:06 WIB", "mint": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump", "sym": "ELON", "reason": "vol1h 1<40k"}
-{"t": "2026-12-04 16:43:53 WIB", "mint": "4QV31UeJJyUVWP2f1qgEz8gUPkf6WyPZyAmGdT8UD8Ld", "sym": "OP_CAT", "reason": "vol1h 1247<40k"}
 {"t": "2026-12-04 16:46:10 WIB", "mint": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump", "sym": "PQBTC", "reason": "vol1h 2834<40k"}
 {"t": "2026-12-04 16:46:56 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1205<40k"}
 {"t": "2026-12-04 16:47:43 WIB", "mint": "64tbhe6oprWwoaSMzNAHtZanzWGyaZhV8JLvuVQ6pump", "sym": "PACS", "reason": "vol1h 5<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 16:58:00 WIB", "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh", "sym": "OPCAT", "reason": "vol1h 25341<40k"}
 {"t": "2026-12-04 16:58:02 WIB", "mint": "8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump", "sym": "CI", "reason": "liq 0<20k"}
 {"t": "2026-12-04 17:01:04 WIB", "mint": "A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump", "sym": "Banger", "reason": "score 0.414<0.6"}
+{"t": "2026-12-04 17:01:50 WIB", "mint": "4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump", "sym": "Blindbench", "reason": "liq 0<20k"}
+{"t": "2026-12-04 17:01:52 WIB", "mint": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3", "sym": "QI", "reason": "vol1h 4933<40k"}
+{"t": "2026-12-04 17:02:39 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1336<40k"}
+{"t": "2026-12-04 17:02:40 WIB", "mint": "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump", "sym": "KURO", "reason": "vol1h 118<40k"}
+{"t": "2026-12-04 17:03:27 WIB", "mint": "gantvf5v19wTrn6E6trASDnb2EtW5F7mJMELZMBw4h2", "sym": "gantry", "reason": "vol1h 5317<40k"}
