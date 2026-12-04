@@ -15818,3 +15818,6 @@
 {"t": "2026-12-04 09:57:54 WIB", "mint": "2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump", "sym": "XD", "reason": "vol1h 110<40k"}
 {"t": "2026-12-04 09:57:55 WIB", "mint": "6qXpLfYMcNk7pzvABTxe7pFRE4f9P4cbTDobZiP7nCwu", "sym": "IBEX", "reason": "vol1h 83<40k"}
 {"t": "2026-12-04 09:58:42 WIB", "mint": "H5LupRorZdNd2BfArtSb3K2SwQjXG1sfFeuQ8nwNpump", "sym": "Darla", "reason": "liq 0<20k"}
+{"t": "2026-12-04 10:00:13 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 17<40k"}
+{"t": "2026-12-04 10:00:15 WIB", "mint": "xJigz831dQ32DHWWwB1hcXMgYrHDbzSRUN2D6nBpump", "sym": "Tesla Throne", "reason": "score 0.406<0.6"}
+{"t": "2026-12-04 10:00:17 WIB", "mint": "D8XhnNrGDWm5JkgTdmAA99uj156WFBuSFiFuGXidpump", "sym": "SLOPCOIN", "reason": "liq 10104<20k"}
