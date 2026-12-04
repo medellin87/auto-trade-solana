@@ -1,8 +1,3 @@
-{"t": "2026-12-04 21:20:37 WIB", "mint": "5RR2DCKczNmmm9gCQuZsPdK2kmaZZ3oB1FkV7tQapump", "sym": "BANANA", "reason": "vol1h 22967<40k"}
-{"t": "2026-12-04 21:22:54 WIB", "mint": "CJ5VfXD21J1zzVbr4i9idcj9e8xVNnCbALjg4Hssoray", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-04 21:22:55 WIB", "mint": "2WSu5HuVwVKi9DTNTabCdHXdx3PzoXiUja57YCzxpump", "sym": "qSTARK", "reason": "vol1h 0<40k"}
-{"t": "2026-12-04 21:23:42 WIB", "mint": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump", "sym": "GIFTMAS", "reason": "vol1h 950<40k"}
-{"t": "2026-12-04 21:24:29 WIB", "mint": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x", "sym": "SQL", "reason": "vol1h 1021<40k"}
 {"t": "2026-12-04 21:25:15 WIB", "mint": "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump", "sym": "SOLBRO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-04 21:26:47 WIB", "mint": "t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump", "sym": "FLOKIMAS", "reason": "vol1h 1501<40k"}
 {"t": "2026-12-04 21:26:57 WIB", "mint": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump", "sym": "dickdog", "reason": "vol1h 15528<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-04 21:41:46 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 299<40k"}
 {"t": "2026-12-04 21:43:20 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 30972<40k"}
 {"t": "2026-12-04 21:45:37 WIB", "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump", "sym": "Emmy", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 21:46:23 WIB", "mint": "7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU", "sym": "wANON", "reason": "vol1h 22511<40k"}
+{"t": "2026-12-04 21:46:25 WIB", "mint": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz", "sym": "SATOSHI", "reason": "liq 11475<20k"}
+{"t": "2026-12-04 21:46:26 WIB", "mint": "8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump", "sym": "SON", "reason": "liq 2324<20k"}
+{"t": "2026-12-04 21:47:58 WIB", "mint": "28StQDpDpVbxjefXborBDbwXhWRiwtd4UhH1hzkwpump", "sym": "caveman", "reason": "vol1h 0<40k"}
+{"t": "2026-12-04 21:48:45 WIB", "mint": "7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump", "sym": "Suzy", "reason": "liq 18284<20k"}
