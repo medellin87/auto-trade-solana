@@ -19119,3 +19119,7 @@
 {"t": "2026-12-05 22:16:14 WIB", "mint": "74LkR2cUNHkdarkA8WFUFZYH5w3jckYhxWfEFQQPbiHY", "sym": "SUNK", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 22:17:01 WIB", "mint": "4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump", "sym": "Satoshi", "reason": "vol1h 28947<40k"}
 {"t": "2026-12-05 22:17:48 WIB", "mint": "AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx", "sym": "HOPE", "reason": "vol1h 22413<40k"}
+{"t": "2026-12-05 22:18:34 WIB", "mint": "7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM", "sym": "HEDGE", "reason": "liq 0<20k"}
+{"t": "2026-12-05 22:19:21 WIB", "mint": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump", "sym": "GHOSTLHQ", "reason": "vol1h 1980<40k"}
+{"t": "2026-12-05 22:20:07 WIB", "mint": "HtAJygwwbzgND8MQLAmYo9Z1pJEqvV9fLXotnSW2RPEK", "sym": "SURVIVE", "reason": "vol1h 3119<40k"}
+{"t": "2026-12-05 22:20:09 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 0<40k"}
