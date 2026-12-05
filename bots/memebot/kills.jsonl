@@ -19750,3 +19750,6 @@
 {"t": "2026-12-06 05:45:58 WIB", "mint": "skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS", "sym": "Skew", "reason": "vol1h 9102<40k"}
 {"t": "2026-12-06 05:46:45 WIB", "mint": "5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump", "sym": "JEET", "reason": "liq 0<20k"}
 {"t": "2026-12-06 05:46:46 WIB", "mint": "9MQwUoRgW1UqVQQn8woeovx5VVtxU6GuYPaM4eW8YP5c", "sym": "HEDGEPAD", "reason": "vol1h 11282<40k"}
+{"t": "2026-12-06 05:47:33 WIB", "mint": "5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR", "sym": "worth", "reason": "liq 11805<20k"}
+{"t": "2026-12-06 05:48:20 WIB", "mint": "5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump", "sym": "OMNI", "reason": "vol1h 400<40k"}
+{"t": "2026-12-06 05:49:06 WIB", "mint": "NyQXMdCG6JMPHMZWsLX1eeeKtUDUhMeBqYynpnopump", "sym": "Migrated", "reason": "vol1h 388<40k"}
