@@ -18118,3 +18118,7 @@
 {"t": "2026-12-05 10:40:23 WIB", "mint": "AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump", "sym": "LFranc", "reason": "vol1h 540<40k"}
 {"t": "2026-12-05 10:42:40 WIB", "mint": "A7fv9AVHEKug2jqeut2zS4Wn9HhbTVBs8oDM1c2Lpump", "sym": "ERGO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 10:44:14 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 10:45:46 WIB", "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump", "sym": "QBTC", "reason": "top10 26.9%>25"}
+{"t": "2026-12-05 10:45:48 WIB", "mint": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump", "sym": "PQSB", "reason": "liq 14561<20k"}
+{"t": "2026-12-05 10:46:34 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1359<40k"}
+{"t": "2026-12-05 10:47:21 WIB", "mint": "Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump", "sym": "i=nu", "reason": "liq 7356<20k"}
