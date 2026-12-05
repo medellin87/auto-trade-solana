@@ -19496,3 +19496,9 @@
 {"t": "2026-12-06 03:09:03 WIB", "mint": "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump", "sym": "QLEP", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-06 03:09:05 WIB", "mint": "F1yzFkh1CGorphN6vMdSt9p95gnViNxTyi1hXuYjpump", "sym": "STABLES", "reason": "vol1h 22670<40k"}
 {"t": "2026-12-06 03:09:51 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 648<40k"}
+{"t": "2026-12-06 03:10:38 WIB", "mint": "55kQE7ZNTxrGA6AW6rUGhYw2am2GTrb7UgLoi3mrmars", "sym": "MARS", "reason": "vol1h 22<40k"}
+{"t": "2026-12-06 03:11:24 WIB", "mint": "rooKvEfPxbWSEdVrMdBsfS55P7q1ajvWSuBxLnS6Yki", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-06 03:11:26 WIB", "mint": "G4NRBMfHXKtvNUfYoutnhi9JAmQx2zVVvZnsdTpQpump", "sym": "QINU", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 03:11:27 WIB", "mint": "5ZkUPWzdx23vFsca8BwztWNR3t9VKXW2LardrqxMWV7m", "sym": "UNCLE", "reason": "vol1h 2176<40k"}
+{"t": "2026-12-06 03:12:59 WIB", "mint": "skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS", "sym": "Skew", "reason": "vol1h 26196<40k"}
+{"t": "2026-12-06 03:13:00 WIB", "mint": "YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump", "sym": "BOC", "reason": "vol1h 1140<40k"}
