@@ -19152,3 +19152,7 @@
 {"t": "2026-12-05 22:44:06 WIB", "mint": "EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN", "sym": "BADGER", "reason": "liq 0<20k"}
 {"t": "2026-12-05 22:44:08 WIB", "mint": "GCbnBVyja1o2xxerPtJMsQbRYTSfXXuH4oti6NyPpump", "sym": "ROUNDTRIP", "reason": "vol1h 898<40k"}
 {"t": "2026-12-05 22:44:54 WIB", "mint": "AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump", "sym": "2BROKE", "reason": "vol1h 558<40k"}
+{"t": "2026-12-05 22:46:26 WIB", "mint": "74LkR2cUNHkdarkA8WFUFZYH5w3jckYhxWfEFQQPbiHY", "sym": "SUNK", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 22:47:13 WIB", "mint": "4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump", "sym": "Satoshi", "reason": "vol1h 36459<40k"}
+{"t": "2026-12-05 22:47:59 WIB", "mint": "AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx", "sym": "HOPE", "reason": "vol1h 1778<40k"}
+{"t": "2026-12-05 22:48:46 WIB", "mint": "7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM", "sym": "HEDGE", "reason": "liq 0<20k"}
