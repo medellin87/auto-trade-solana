@@ -1,8 +1,3 @@
-{"t": "2026-12-05 10:52:01 WIB", "mint": "3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump", "sym": "NONCE", "reason": "liq 11076<20k"}
-{"t": "2026-12-05 10:52:03 WIB", "mint": "CEM4TQrXgA1pYE3CQVvGedsz1Mj5LjTNonSqqiEGpump", "sym": "CRYPTOGRAPHY", "reason": "vol1h 23682<40k"}
-{"t": "2026-12-05 10:52:49 WIB", "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump", "sym": "WINSTON", "reason": "vol1h 60<40k"}
-{"t": "2026-12-05 10:52:51 WIB", "mint": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump", "sym": "Swan", "reason": "vol1h 50<40k"}
-{"t": "2026-12-05 10:53:37 WIB", "mint": "DrEYUU74vCUVTp5pGAH35nti7JYwyGgYgzyZgQGjpump", "sym": "GTABALL", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 10:53:39 WIB", "mint": "9QB69cNUe2QeBFVABrJadW36JQy7KQvX2LfHr7yupump", "sym": "CI", "reason": "vol1h 1<40k"}
 {"t": "2026-12-05 10:54:26 WIB", "mint": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump", "sym": "Seg", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 10:54:27 WIB", "mint": "35QVdJHV7t7VMa3wUSsbfrKmxPA6EpkKTJUPcdnQpump", "sym": "Daniel", "reason": "vol1h 239<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-05 11:04:03 WIB", "mint": "8Auskoch2HBKTqtqpSqLxRMPkHhUDtwgjqzGRsStpump", "sym": "SOLmas", "reason": "vol1h 27359<40k"}
 {"t": "2026-12-05 11:04:50 WIB", "mint": "eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump", "sym": "SQ276", "reason": "vol1h 32992<40k"}
 {"t": "2026-12-05 11:05:36 WIB", "mint": "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump", "sym": "MOSTO", "reason": "vol1h 311<40k"}
+{"t": "2026-12-05 11:06:23 WIB", "mint": "6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC", "sym": "gBTC", "reason": "vol1h 1493<40k"}
+{"t": "2026-12-05 11:06:24 WIB", "mint": "F6Eu1QZwg81GAu2cAbd54QVydk4RzGqcoKRbFArxpump", "sym": "crying", "reason": "vol1h 8<40k"}
+{"t": "2026-12-05 11:06:26 WIB", "mint": "7KWzvLEcPACr2kRsCGXVBVaFx2o7r7v4ap5PZAtTpump", "sym": "sis", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 11:07:12 WIB", "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump", "sym": "Emmy", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 11:07:14 WIB", "mint": "DLF6q3cELwFWWciCFjzBiRLM7ydMmPmAHy2gAEXDpump", "sym": "BULLSHIT", "reason": "vol1h 0<40k"}
