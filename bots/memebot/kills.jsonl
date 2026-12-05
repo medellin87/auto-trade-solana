@@ -19549,3 +19549,8 @@
 {"t": "2026-12-06 03:41:59 WIB", "mint": "5ZkUPWzdx23vFsca8BwztWNR3t9VKXW2LardrqxMWV7m", "sym": "UNCLE", "reason": "vol1h 301<40k"}
 {"t": "2026-12-06 03:43:31 WIB", "mint": "skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS", "sym": "Skew", "reason": "vol1h 21841<40k"}
 {"t": "2026-12-06 03:43:32 WIB", "mint": "YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump", "sym": "BOC", "reason": "vol1h 336<40k"}
+{"t": "2026-12-06 03:45:49 WIB", "mint": "5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump", "sym": "OMNI", "reason": "vol1h 2837<40k"}
+{"t": "2026-12-06 03:45:50 WIB", "mint": "Dsbamie6Ln8NwtcvH2GsBEwe1AicJX2RKSDeNRR5pump", "sym": "PERP", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 03:45:52 WIB", "mint": "2JPX8drHqnGf5W6BntjVV5CA8TFkdu4q7GMQShVypump", "sym": "POORMAS", "reason": "vol1h 32<40k"}
+{"t": "2026-12-06 03:46:39 WIB", "mint": "ArybA7h3SoeEEvjpdEiJRPCYNN36tsS9sfrurHVDKviR", "sym": "CIES", "reason": "vol1h 115<40k"}
+{"t": "2026-12-06 03:46:40 WIB", "mint": "NyQXMdCG6JMPHMZWsLX1eeeKtUDUhMeBqYynpnopump", "sym": "Migrated", "reason": "vol1h 37259<40k"}

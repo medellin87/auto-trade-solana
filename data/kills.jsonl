@@ -1,8 +1,3 @@
-{"t": "2026-12-06 03:27:01 WIB", "mint": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump", "sym": "GIANT", "reason": "vol1h 32<40k"}
-{"t": "2026-12-06 03:27:48 WIB", "mint": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump", "sym": "A=NUS", "reason": "liq 1176<20k"}
-{"t": "2026-12-06 03:27:49 WIB", "mint": "DWKjYYTNLYpyw3JkZ9MvbXQ7MgYs8WwQm6Y2qVySpump", "sym": "Cluv", "reason": "vol1h 17950<40k"}
-{"t": "2026-12-06 03:27:51 WIB", "mint": "DSrA8TEGMdBiX47VU3gewHUddb5ifyDAxFkrVsTJsikr", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-06 03:27:53 WIB", "mint": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS", "sym": "BLIP", "reason": "vol1h 216<40k"}
 {"t": "2026-12-06 03:27:54 WIB", "mint": "DmdW2ATmvFBbbvcC22SBCxL6L6BEvAwARUGy7r4ypump", "sym": "HERMANO", "reason": "vol1h 14945<40k"}
 {"t": "2026-12-06 03:28:41 WIB", "mint": "botu11VMzXRhYYmN72Huh8YDffMN1s1MEZMfFYhgk5m", "sym": "BOTTOM", "reason": "vol1h 11780<40k"}
 {"t": "2026-12-06 03:30:12 WIB", "mint": "3RA2PRP9D8QRPyTfmLaTLKsCK5s1gdJkieScV4fbpump", "sym": "maxi", "reason": "vol1h 22<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-06 03:41:59 WIB", "mint": "5ZkUPWzdx23vFsca8BwztWNR3t9VKXW2LardrqxMWV7m", "sym": "UNCLE", "reason": "vol1h 301<40k"}
 {"t": "2026-12-06 03:43:31 WIB", "mint": "skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS", "sym": "Skew", "reason": "vol1h 21841<40k"}
 {"t": "2026-12-06 03:43:32 WIB", "mint": "YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump", "sym": "BOC", "reason": "vol1h 336<40k"}
+{"t": "2026-12-06 03:45:49 WIB", "mint": "5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump", "sym": "OMNI", "reason": "vol1h 2837<40k"}
+{"t": "2026-12-06 03:45:50 WIB", "mint": "Dsbamie6Ln8NwtcvH2GsBEwe1AicJX2RKSDeNRR5pump", "sym": "PERP", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 03:45:52 WIB", "mint": "2JPX8drHqnGf5W6BntjVV5CA8TFkdu4q7GMQShVypump", "sym": "POORMAS", "reason": "vol1h 32<40k"}
+{"t": "2026-12-06 03:46:39 WIB", "mint": "ArybA7h3SoeEEvjpdEiJRPCYNN36tsS9sfrurHVDKviR", "sym": "CIES", "reason": "vol1h 115<40k"}
+{"t": "2026-12-06 03:46:40 WIB", "mint": "NyQXMdCG6JMPHMZWsLX1eeeKtUDUhMeBqYynpnopump", "sym": "Migrated", "reason": "vol1h 37259<40k"}
