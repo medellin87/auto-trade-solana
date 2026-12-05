@@ -1,11 +1,3 @@
-{"t": "2026-12-05 15:07:53 WIB", "mint": "CkzyBUQ59Zw6kZFZCcqdkvooTgqkw3V9sdZ3EGDQpump", "sym": "QCOIN", "reason": "vol1h 39<40k"}
-{"t": "2026-12-05 15:07:55 WIB", "mint": "8Auskoch2HBKTqtqpSqLxRMPkHhUDtwgjqzGRsStpump", "sym": "SOLmas", "reason": "vol1h 5<40k"}
-{"t": "2026-12-05 15:07:56 WIB", "mint": "7tniSTzDWn1dYsWJVvv1NDV5s18MQkW82QBPkYQSpump", "sym": "callout", "reason": "vol1h 0<40k"}
-{"t": "2026-12-05 15:08:43 WIB", "mint": "eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump", "sym": "SQ276", "reason": "vol1h 10<40k"}
-{"t": "2026-12-05 15:10:14 WIB", "mint": "6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC", "sym": "gBTC", "reason": "vol1h 10328<40k"}
-{"t": "2026-12-05 15:10:16 WIB", "mint": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump", "sym": "P=3N15", "reason": "liq 10819<20k"}
-{"t": "2026-12-05 15:11:03 WIB", "mint": "DLF6q3cELwFWWciCFjzBiRLM7ydMmPmAHy2gAEXDpump", "sym": "BULLSHIT", "reason": "vol1h 0<40k"}
-{"t": "2026-12-05 15:11:49 WIB", "mint": "8GZD5K35eqRduQR1sHK2nf852X2VdQVvyDS4oYbkLocK", "sym": "lockcoin", "reason": "vol1h 5<40k"}
 {"t": "2026-12-05 15:12:36 WIB", "mint": "Bz7yaHKxWVGMu8dehNK8iNBWkRBtQsUdD5HEVgW9pump", "sym": "CSTONK", "reason": "vol1h 24<40k"}
 {"t": "2026-12-05 15:12:37 WIB", "mint": "H3pHjETg4Hs522hyj1Bivxdo43dbJRCyXYsTJNazshit", "sym": "SHITCOIN", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 15:13:24 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 1130<40k"}
@@ -28,3 +20,11 @@
 {"t": "2026-12-05 15:25:51 WIB", "mint": "Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump", "sym": "CHRISTMAS", "reason": "vol1h 129<40k"}
 {"t": "2026-12-05 15:27:23 WIB", "mint": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump", "sym": "Swan", "reason": "vol1h 6<40k"}
 {"t": "2026-12-05 15:28:10 WIB", "mint": "Hmqgt9EgJay7mcU8rsgnhrLvketWipBAZsaLfjGhcux7", "sym": "BURN", "reason": "vol1h 34944<40k"}
+{"t": "2026-12-05 15:28:11 WIB", "mint": "FRb27kgFNH2L48L4yb5qTSr2E6VVNGcREYWoL5aspump", "sym": "XBC", "reason": "vol1h 22<40k"}
+{"t": "2026-12-05 15:28:58 WIB", "mint": "35QVdJHV7t7VMa3wUSsbfrKmxPA6EpkKTJUPcdnQpump", "sym": "Daniel", "reason": "vol1h 3<40k"}
+{"t": "2026-12-05 15:28:59 WIB", "mint": "CDPhfAdahcgpupjwRTbGk7kGUoW1HYJ6ujeVkF5BL5qu", "sym": "STKR", "reason": "vol1h 8<40k"}
+{"t": "2026-12-05 15:29:01 WIB", "mint": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump", "sym": "Seg", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 15:29:02 WIB", "mint": "DMJv8awhYFE8HtofGBCvDHycMBHsa9EboQod8uPgpump", "sym": "XBT", "reason": "vol1h 8<40k"}
+{"t": "2026-12-05 15:29:04 WIB", "mint": "63f2b9FdWAxL2SPqHQuThWi3q8vZkhbqqNvUN6Hc8dbP", "sym": "PQB", "reason": "vol1h 3744<40k"}
+{"t": "2026-12-05 15:29:50 WIB", "mint": "7AsjQUmSfYxJ9frSsRFcRq7M8M8ebzbbZWpJSvYLtDph", "sym": "zQCAT", "reason": "vol1h 131<40k"}
+{"t": "2026-12-05 15:31:22 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 6858<40k"}
