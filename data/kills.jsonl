@@ -1,8 +1,3 @@
-{"t": "2026-12-05 15:31:22 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 6858<40k"}
-{"t": "2026-12-05 15:32:09 WIB", "mint": "4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2", "sym": "KINDELIA", "reason": "vol1h 17781<40k"}
-{"t": "2026-12-05 15:32:10 WIB", "mint": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump", "sym": "Potatude", "reason": "vol1h 0<40k"}
-{"t": "2026-12-05 15:33:42 WIB", "mint": "DJFeyiU3h5tXHgvSqhM5uWzBVrUPaMD17GaRHYhdAray", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-05 15:34:28 WIB", "mint": "Gt4ua3r1NZVGGbKSsjFfh3PavVMjfNsVGKT7okjgpump", "sym": "SENDMAS", "reason": "vol1h 12756<40k"}
 {"t": "2026-12-05 15:34:30 WIB", "mint": "CjFpkUUtxoufYRYqzAsmumqWwqmTNV8mgatXuy9dpump", "sym": "QSCRIBE", "reason": "vol1h 20233<40k"}
 {"t": "2026-12-05 15:34:31 WIB", "mint": "CwUAR2K7B1acPc8p67rMvfV6DY8S24k3x5vdXcczpump", "sym": "STS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 15:36:03 WIB", "mint": "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump", "sym": "SAFEMOON", "reason": "vol1h 32233<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-05 15:50:50 WIB", "mint": "HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump", "sym": "PlanB", "reason": "liq 0<20k"}
 {"t": "2026-12-05 15:51:36 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 3045<40k"}
 {"t": "2026-12-05 15:52:23 WIB", "mint": "BozeRdb155B9LgFmXiDuaDNaYfTiUZoddRxRNT1spump", "sym": "WBALLS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 15:53:10 WIB", "mint": "BZWgLuTVz43fprMV1my4DbQR8qfNLt6tuPoPHMVY5R5R", "sym": "Cosmo", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 15:53:11 WIB", "mint": "CM4cFGCYbhHv8vYHD6A9toPHnk875cr74MN8FVoipump", "sym": "ANANTA", "reason": "vol1h 4786<40k"}
+{"t": "2026-12-05 15:53:58 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1002<40k"}
+{"t": "2026-12-05 15:53:59 WIB", "mint": "HT25xKDVVEah6sXocFeXXZyPBaM81mZ15ZTXKNW7pump", "sym": "FRTA", "reason": "vol1h 72<40k"}
+{"t": "2026-12-05 15:55:31 WIB", "mint": "A5DEpom7LffpzBFK4XKrdpRBNSoJs8TUwd8ciSWWDGwp", "sym": "CTC", "reason": "vol1h 5<40k"}
