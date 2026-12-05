@@ -1,4 +1,3 @@
-{"t": "2026-12-05 23:14:18 WIB", "mint": "EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN", "sym": "BADGER", "reason": "liq 0<20k"}
 {"t": "2026-12-05 23:14:20 WIB", "mint": "GCbnBVyja1o2xxerPtJMsQbRYTSfXXuH4oti6NyPpump", "sym": "ROUNDTRIP", "reason": "vol1h 2149<40k"}
 {"t": "2026-12-05 23:15:06 WIB", "mint": "AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump", "sym": "2BROKE", "reason": "vol1h 99<40k"}
 {"t": "2026-12-05 23:16:38 WIB", "mint": "74LkR2cUNHkdarkA8WFUFZYH5w3jckYhxWfEFQQPbiHY", "sym": "SUNK", "reason": "vol1h 0<40k"}
@@ -28,3 +27,4 @@
 {"t": "2026-12-05 23:36:45 WIB", "mint": "Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump", "sym": "BTCTO", "reason": "vol1h 28045<40k"}
 {"t": "2026-12-05 23:36:47 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 1745<40k"}
 {"t": "2026-12-05 23:37:34 WIB", "mint": "55kQE7ZNTxrGA6AW6rUGhYw2am2GTrb7UgLoi3mrmars", "sym": "MARS", "reason": "vol1h 331<40k"}
+{"t": "2026-12-05 23:40:35 WIB", "mint": "6qgeNhXDCwkA8bHCbmu4mFGkmQBrcXjLRn2o83cPpump", "sym": "$AISH", "reason": "vol1h 5<40k"}
