@@ -19365,3 +19365,8 @@
 {"t": "2026-12-06 01:36:50 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2124<40k"}
 {"t": "2026-12-06 01:37:37 WIB", "mint": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH", "sym": "BADGER", "reason": "vol1h 5336<40k"}
 {"t": "2026-12-06 01:37:39 WIB", "mint": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump", "sym": "Blep", "reason": "score 0.575<0.6"}
+{"t": "2026-12-06 01:38:26 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 5072<40k"}
+{"t": "2026-12-06 01:39:12 WIB", "mint": "55kQE7ZNTxrGA6AW6rUGhYw2am2GTrb7UgLoi3mrmars", "sym": "MARS", "reason": "vol1h 142<40k"}
+{"t": "2026-12-06 01:39:59 WIB", "mint": "rooKvEfPxbWSEdVrMdBsfS55P7q1ajvWSuBxLnS6Yki", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-06 01:40:00 WIB", "mint": "G4NRBMfHXKtvNUfYoutnhi9JAmQx2zVVvZnsdTpQpump", "sym": "QINU", "reason": "liq 0<20k"}
+{"t": "2026-12-06 01:40:02 WIB", "mint": "5ZkUPWzdx23vFsca8BwztWNR3t9VKXW2LardrqxMWV7m", "sym": "UNCLE", "reason": "vol1h 25224<40k"}
