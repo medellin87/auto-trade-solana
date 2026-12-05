@@ -18570,3 +18570,6 @@
 {"t": "2026-12-05 15:42:16 WIB", "mint": "8GZD5K35eqRduQR1sHK2nf852X2VdQVvyDS4oYbkLocK", "sym": "lockcoin", "reason": "vol1h 4<40k"}
 {"t": "2026-12-05 15:43:02 WIB", "mint": "Bz7yaHKxWVGMu8dehNK8iNBWkRBtQsUdD5HEVgW9pump", "sym": "CSTONK", "reason": "vol1h 25<40k"}
 {"t": "2026-12-05 15:43:04 WIB", "mint": "H3pHjETg4Hs522hyj1Bivxdo43dbJRCyXYsTJNazshit", "sym": "SHITCOIN", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 15:43:51 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 541<40k"}
+{"t": "2026-12-05 15:44:37 WIB", "mint": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump", "sym": "GHOSTLHQ", "reason": "vol1h 386<40k"}
+{"t": "2026-12-05 15:45:24 WIB", "mint": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump", "sym": "VOLTAGEMS", "reason": "liq 14060<20k"}
