@@ -18931,3 +18931,6 @@
 {"t": "2026-12-05 19:54:50 WIB", "mint": "FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump", "sym": "Satoshi", "reason": "liq 0<20k"}
 {"t": "2026-12-05 19:54:51 WIB", "mint": "GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump", "sym": "hedge", "reason": "vol1h 143<40k"}
 {"t": "2026-12-05 19:56:23 WIB", "mint": "BZWgLuTVz43fprMV1my4DbQR8qfNLt6tuPoPHMVY5R5R", "sym": "Cosmo", "reason": "vol1h 7<40k"}
+{"t": "2026-12-05 19:57:10 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1044<40k"}
+{"t": "2026-12-05 19:58:41 WIB", "mint": "A5DEpom7LffpzBFK4XKrdpRBNSoJs8TUwd8ciSWWDGwp", "sym": "CTC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 19:59:28 WIB", "mint": "Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump", "sym": "CHRISTMAS", "reason": "vol1h 180<40k"}
