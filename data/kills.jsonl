@@ -1,9 +1,3 @@
-{"t": "2026-12-05 14:51:27 WIB", "mint": "Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump", "sym": "i=nu", "reason": "vol1h 636<40k"}
-{"t": "2026-12-05 14:51:29 WIB", "mint": "BozeRdb155B9LgFmXiDuaDNaYfTiUZoddRxRNT1spump", "sym": "WBALLS", "reason": "vol1h 0<40k"}
-{"t": "2026-12-05 14:52:15 WIB", "mint": "BZWgLuTVz43fprMV1my4DbQR8qfNLt6tuPoPHMVY5R5R", "sym": "Cosmo", "reason": "vol1h 85<40k"}
-{"t": "2026-12-05 14:52:17 WIB", "mint": "CM4cFGCYbhHv8vYHD6A9toPHnk875cr74MN8FVoipump", "sym": "ANANTA", "reason": "vol1h 2174<40k"}
-{"t": "2026-12-05 14:53:03 WIB", "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump", "sym": "NAUGHTY", "reason": "vol1h 1060<40k"}
-{"t": "2026-12-05 14:53:05 WIB", "mint": "HT25xKDVVEah6sXocFeXXZyPBaM81mZ15ZTXKNW7pump", "sym": "FRTA", "reason": "vol1h 188<40k"}
 {"t": "2026-12-05 14:54:37 WIB", "mint": "A5DEpom7LffpzBFK4XKrdpRBNSoJs8TUwd8ciSWWDGwp", "sym": "CTC", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 14:55:23 WIB", "mint": "Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump", "sym": "CHRISTMAS", "reason": "vol1h 55<40k"}
 {"t": "2026-12-05 14:56:10 WIB", "mint": "3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump", "sym": "NONCE", "reason": "vol1h 0<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-05 15:07:55 WIB", "mint": "8Auskoch2HBKTqtqpSqLxRMPkHhUDtwgjqzGRsStpump", "sym": "SOLmas", "reason": "vol1h 5<40k"}
 {"t": "2026-12-05 15:07:56 WIB", "mint": "7tniSTzDWn1dYsWJVvv1NDV5s18MQkW82QBPkYQSpump", "sym": "callout", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 15:08:43 WIB", "mint": "eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump", "sym": "SQ276", "reason": "vol1h 10<40k"}
+{"t": "2026-12-05 15:10:14 WIB", "mint": "6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC", "sym": "gBTC", "reason": "vol1h 10328<40k"}
+{"t": "2026-12-05 15:10:16 WIB", "mint": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump", "sym": "P=3N15", "reason": "liq 10819<20k"}
+{"t": "2026-12-05 15:11:03 WIB", "mint": "DLF6q3cELwFWWciCFjzBiRLM7ydMmPmAHy2gAEXDpump", "sym": "BULLSHIT", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 15:11:49 WIB", "mint": "8GZD5K35eqRduQR1sHK2nf852X2VdQVvyDS4oYbkLocK", "sym": "lockcoin", "reason": "vol1h 5<40k"}
+{"t": "2026-12-05 15:12:36 WIB", "mint": "Bz7yaHKxWVGMu8dehNK8iNBWkRBtQsUdD5HEVgW9pump", "sym": "CSTONK", "reason": "vol1h 24<40k"}
+{"t": "2026-12-05 15:12:37 WIB", "mint": "H3pHjETg4Hs522hyj1Bivxdo43dbJRCyXYsTJNazshit", "sym": "SHITCOIN", "reason": "vol1h 0<40k"}
