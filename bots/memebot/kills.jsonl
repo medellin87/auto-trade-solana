@@ -19594,3 +19594,9 @@
 {"t": "2026-12-06 04:10:14 WIB", "mint": "F1yzFkh1CGorphN6vMdSt9p95gnViNxTyi1hXuYjpump", "sym": "STABLES", "reason": "vol1h 56<40k"}
 {"t": "2026-12-06 04:11:00 WIB", "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "sym": "XMAS", "reason": "vol1h 634<40k"}
 {"t": "2026-12-06 04:11:47 WIB", "mint": "55kQE7ZNTxrGA6AW6rUGhYw2am2GTrb7UgLoi3mrmars", "sym": "MARS", "reason": "vol1h 26<40k"}
+{"t": "2026-12-06 04:12:33 WIB", "mint": "rooKvEfPxbWSEdVrMdBsfS55P7q1ajvWSuBxLnS6Yki", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-06 04:12:35 WIB", "mint": "G4NRBMfHXKtvNUfYoutnhi9JAmQx2zVVvZnsdTpQpump", "sym": "QINU", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 04:12:36 WIB", "mint": "5ZkUPWzdx23vFsca8BwztWNR3t9VKXW2LardrqxMWV7m", "sym": "UNCLE", "reason": "vol1h 255<40k"}
+{"t": "2026-12-06 04:12:39 WIB", "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump", "sym": "MEMESTONK", "reason": "top10 28.9%>25"}
+{"t": "2026-12-06 04:14:10 WIB", "mint": "skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS", "sym": "Skew", "reason": "liq 6460<20k"}
+{"t": "2026-12-06 04:14:12 WIB", "mint": "YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump", "sym": "BOC", "reason": "vol1h 91<40k"}
