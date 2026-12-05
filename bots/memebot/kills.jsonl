@@ -18914,3 +18914,7 @@
 {"t": "2026-12-05 19:41:38 WIB", "mint": "7tniSTzDWn1dYsWJVvv1NDV5s18MQkW82QBPkYQSpump", "sym": "callout", "reason": "vol1h 0<40k"}
 {"t": "2026-12-05 19:42:25 WIB", "mint": "eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump", "sym": "SQ276", "reason": "vol1h 5<40k"}
 {"t": "2026-12-05 19:43:56 WIB", "mint": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump", "sym": "P=3N15", "reason": "vol1h 4190<40k"}
+{"t": "2026-12-05 19:45:28 WIB", "mint": "4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump", "sym": "Satoshi", "reason": "score 0.495<0.6"}
+{"t": "2026-12-05 19:45:30 WIB", "mint": "8GZD5K35eqRduQR1sHK2nf852X2VdQVvyDS4oYbkLocK", "sym": "lockcoin", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 19:46:16 WIB", "mint": "Bz7yaHKxWVGMu8dehNK8iNBWkRBtQsUdD5HEVgW9pump", "sym": "CSTONK", "reason": "vol1h 0<40k"}
+{"t": "2026-12-05 19:47:03 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 590<40k"}
