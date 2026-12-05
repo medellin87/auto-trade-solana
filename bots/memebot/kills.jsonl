@@ -19566,3 +19566,10 @@
 {"t": "2026-12-06 03:52:13 WIB", "mint": "GMkABfKz8hBoGL8Xp7eGXqChXBBpwDK4uecVdNAAXW9f", "sym": "Realcoin", "reason": "liq 3864<20k"}
 {"t": "2026-12-06 03:54:30 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-06 03:56:47 WIB", "mint": "BucsMKRa8SNoWd9myiLuDR2i2JzJ6UBh3uEjawf2pump", "sym": "P=PE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 03:57:33 WIB", "mint": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump", "sym": "GIANT", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 03:58:20 WIB", "mint": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump", "sym": "A=NUS", "reason": "vol1h 39949<40k"}
+{"t": "2026-12-06 03:58:22 WIB", "mint": "DWKjYYTNLYpyw3JkZ9MvbXQ7MgYs8WwQm6Y2qVySpump", "sym": "Cluv", "reason": "vol1h 31877<40k"}
+{"t": "2026-12-06 03:58:23 WIB", "mint": "DSrA8TEGMdBiX47VU3gewHUddb5ifyDAxFkrVsTJsikr", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-06 03:58:25 WIB", "mint": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS", "sym": "BLIP", "reason": "vol1h 108<40k"}
+{"t": "2026-12-06 03:58:26 WIB", "mint": "DmdW2ATmvFBbbvcC22SBCxL6L6BEvAwARUGy7r4ypump", "sym": "HERMANO", "reason": "vol1h 66<40k"}
+{"t": "2026-12-06 03:59:13 WIB", "mint": "botu11VMzXRhYYmN72Huh8YDffMN1s1MEZMfFYhgk5m", "sym": "BOTTOM", "reason": "liq 0<20k"}
