@@ -1,5 +1,3 @@
-{"t": "2026-12-07 06:37:46 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "vol1h 44<40k"}
-{"t": "2026-12-07 06:37:48 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "score 0.452<0.6"}
 {"t": "2026-12-07 06:39:19 WIB", "mint": "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump", "sym": "Singularity", "reason": "liq 14807<20k"}
 {"t": "2026-12-07 06:41:36 WIB", "mint": "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump", "sym": "\ud83d\udc4d", "reason": "vol1h 35736<40k"}
 {"t": "2026-12-07 06:42:22 WIB", "mint": "8qBEA937J61wepsfsFihPbTj4fQUYDJ7r4yCn8SWpump", "sym": "Qubyx", "reason": "vol1h 0<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-07 06:54:17 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 845<40k"}
 {"t": "2026-12-07 06:54:19 WIB", "mint": "GeybtBms7zYb2NnGDu477rCh9sp127SRYzppJ85DgaQb", "sym": "GNBTOKEN", "reason": "vol1h 209<40k"}
 {"t": "2026-12-07 06:54:20 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 2334<40k"}
+{"t": "2026-12-07 06:55:52 WIB", "mint": "CqTSXwgHPksQ6RxDMX2kr5TYcejJYAVBQ5h4Nu5ppump", "sym": "microsoft", "reason": "vol1h 30017<40k"}
+{"t": "2026-12-07 06:57:23 WIB", "mint": "28X3vuWJppgirZ3J8nyS9oA9Ds8oRAdfPPuBJQpUpump", "sym": "CHEESEBALL", "reason": "vol1h 0<40k"}
