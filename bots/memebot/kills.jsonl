@@ -15995,3 +15995,7 @@
 {"t": "2026-12-06 19:48:30 WIB", "mint": "87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump", "sym": "Thanos", "reason": "liq 17733<20k"}
 {"t": "2026-12-06 19:50:01 WIB", "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy", "sym": "MINT", "reason": "vol1h 39123<40k"}
 {"t": "2026-12-06 19:50:03 WIB", "mint": "GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump", "sym": "ELFONT", "reason": "vol1h 2151<40k"}
+{"t": "2026-12-06 19:52:19 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 269<40k"}
+{"t": "2026-12-06 19:52:21 WIB", "mint": "AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-06 19:53:53 WIB", "mint": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump", "sym": "Higher", "reason": "vol1h 2268<40k"}
+{"t": "2026-12-06 19:53:54 WIB", "mint": "EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump", "sym": "SI", "reason": "vol1h 1<40k"}
