@@ -16577,3 +16577,7 @@
 {"t": "2026-12-07 02:38:03 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 6131<40k"}
 {"t": "2026-12-07 02:38:50 WIB", "mint": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump", "sym": "ELEPHANT", "reason": "vol1h 2651<40k"}
 {"t": "2026-12-07 02:39:36 WIB", "mint": "EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump", "sym": "abcdef", "reason": "liq 11846<20k"}
+{"t": "2026-12-07 02:40:23 WIB", "mint": "Af5DtM4SAeTkvjJRgh21hN7YKMzSdxYkwpQAAw39pump", "sym": "PEPP", "reason": "vol1h 4020<40k"}
+{"t": "2026-12-07 02:41:10 WIB", "mint": "2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump", "sym": "Hare", "reason": "liq 1512<20k"}
+{"t": "2026-12-07 02:41:11 WIB", "mint": "Axp9JUkADcJmRpkaANaDHQtarSWoRF72e1Nyuqz7bond", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-07 02:42:43 WIB", "mint": "EVnshNgc1k2sbjhn31vJjJVAPh4wikudcAqMibggpump", "sym": "DTC", "reason": "vol1h 91<40k"}
