@@ -1,6 +1,3 @@
-{"t": "2026-12-07 02:32:32 WIB", "mint": "28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump", "sym": "mao", "reason": "vol1h 19<40k"}
-{"t": "2026-12-07 02:32:33 WIB", "mint": "EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump", "sym": "Optus", "reason": "liq 3879<20k"}
-{"t": "2026-12-07 02:33:20 WIB", "mint": "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump", "sym": "ELEVENPAY", "reason": "vol1h 13299<40k"}
 {"t": "2026-12-07 02:34:07 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "score 0.469<0.6"}
 {"t": "2026-12-07 02:34:08 WIB", "mint": "6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump", "sym": "marble", "reason": "liq 0<20k"}
 {"t": "2026-12-07 02:34:10 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "liq 5886<20k"}
@@ -28,3 +25,6 @@
 {"t": "2026-12-07 02:49:01 WIB", "mint": "DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump", "sym": "PQC", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-07 02:50:33 WIB", "mint": "GeybtBms7zYb2NnGDu477rCh9sp127SRYzppJ85DgaQb", "sym": "GNBTOKEN", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 02:50:35 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 816<40k"}
+{"t": "2026-12-07 02:53:37 WIB", "mint": "28X3vuWJppgirZ3J8nyS9oA9Ds8oRAdfPPuBJQpUpump", "sym": "CHEESEBALL", "reason": "vol1h 1<40k"}
+{"t": "2026-12-07 02:54:23 WIB", "mint": "7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump", "sym": "PushCoin", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 02:54:25 WIB", "mint": "5zyuCCadLBvzgSiqwELQR3RkPtbWL28DX1SVwnjjpump", "sym": "MrBaby", "reason": "vol1h 7815<40k"}
