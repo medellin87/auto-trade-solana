@@ -1,8 +1,3 @@
-{"t": "2026-12-07 06:17:26 WIB", "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump", "sym": "SIE", "reason": "vol1h 45<40k"}
-{"t": "2026-12-07 06:18:12 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 22829<40k"}
-{"t": "2026-12-07 06:18:59 WIB", "mint": "Apxktaj82697daRqnEY9viem66dk4bPoB71N6y53i1jd", "sym": "ALGOPAD", "reason": "vol1h 2<40k"}
-{"t": "2026-12-07 06:19:01 WIB", "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump", "sym": "jobcat", "reason": "vol1h 241<40k"}
-{"t": "2026-12-07 06:19:02 WIB", "mint": "BCxcMGm48WrXJeRV9PpsWn8xne3cS5FXpYLdp6bXNsMU", "sym": "VEE2", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 06:19:04 WIB", "mint": "6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump", "sym": "SLOP", "reason": "vol1h 94<40k"}
 {"t": "2026-12-07 06:19:50 WIB", "mint": "4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump", "sym": "SI", "reason": "vol1h 7656<40k"}
 {"t": "2026-12-07 06:20:37 WIB", "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump", "sym": "FEPE", "reason": "vol1h 1626<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-07 06:33:53 WIB", "mint": "BjYi9x2TXvcwrzMxNVqDdQszZGURNq3qxn2i3dxpump", "sym": "DOGE2", "reason": "vol1h 7302<40k"}
 {"t": "2026-12-07 06:34:39 WIB", "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump", "sym": "QROLL", "reason": "vol1h 29403<40k"}
 {"t": "2026-12-07 06:34:41 WIB", "mint": "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump", "sym": "LATTICE", "reason": "vol1h 859<40k"}
+{"t": "2026-12-07 06:36:58 WIB", "mint": "28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump", "sym": "mao", "reason": "vol1h 30<40k"}
+{"t": "2026-12-07 06:36:59 WIB", "mint": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump", "sym": "LAURA", "reason": "liq 18402<20k"}
+{"t": "2026-12-07 06:37:46 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "vol1h 44<40k"}
+{"t": "2026-12-07 06:37:48 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "score 0.452<0.6"}
+{"t": "2026-12-07 06:39:19 WIB", "mint": "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump", "sym": "Singularity", "reason": "liq 14807<20k"}
