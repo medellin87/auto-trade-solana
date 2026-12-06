@@ -19993,3 +19993,7 @@
 {"t": "2026-12-06 08:23:17 WIB", "mint": "eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump", "sym": "SQ276", "reason": "vol1h 0<40k"}
 {"t": "2026-12-06 08:23:18 WIB", "mint": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX", "sym": "NUG", "reason": "vol1h 1<40k"}
 {"t": "2026-12-06 08:23:20 WIB", "mint": "7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump", "sym": "XWRAPPED", "reason": "liq 0<20k"}
+{"t": "2026-12-06 08:24:06 WIB", "mint": "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump", "sym": "P=U55Y", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 08:24:08 WIB", "mint": "AgHw4vBvKL2S2X5PPYBwXcfXZtisMYkf64gwGpnVMcD1", "sym": "P=syop", "reason": "vol1h 98<40k"}
+{"t": "2026-12-06 08:24:54 WIB", "mint": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump", "sym": "EET", "reason": "liq 13157<20k"}
+{"t": "2026-12-06 08:26:26 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 4437<40k"}
