@@ -16477,3 +16477,10 @@
 {"t": "2026-12-07 01:39:43 WIB", "mint": "Axp9JUkADcJmRpkaANaDHQtarSWoRF72e1Nyuqz7bond", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-07 01:40:30 WIB", "mint": "5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump", "sym": "Nasdanq", "reason": "vol1h 295<40k"}
 {"t": "2026-12-07 01:41:17 WIB", "mint": "EVnshNgc1k2sbjhn31vJjJVAPh4wikudcAqMibggpump", "sym": "DTC", "reason": "vol1h 93<40k"}
+{"t": "2026-12-07 01:42:03 WIB", "mint": "7pYXZoSNhNauk7dj3xfeimnkf7bponBh9eB3NNupump", "sym": "BOBO", "reason": "vol1h 1364<40k"}
+{"t": "2026-12-07 01:42:05 WIB", "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump", "sym": "SIE", "reason": "vol1h 801<40k"}
+{"t": "2026-12-07 01:42:52 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "top10 28.9%>25"}
+{"t": "2026-12-07 01:42:54 WIB", "mint": "DzNPZVQjwVY3AEQPkKve6Wb14jcvVLPmzVpYJT6Ppump", "sym": "WIDGER", "reason": "vol1h 744<40k"}
+{"t": "2026-12-07 01:43:40 WIB", "mint": "jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr", "sym": "Quanticular", "reason": "vol1h 6600<40k"}
+{"t": "2026-12-07 01:43:42 WIB", "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump", "sym": "jobcat", "reason": "vol1h 857<40k"}
+{"t": "2026-12-07 01:43:43 WIB", "mint": "EDoPaNgRf3y9ZkR1XSdvPp17FJS3qTgiC2ihLP9Zpump", "sym": "ASTRO", "reason": "liq 0<20k"}
