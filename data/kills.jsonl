@@ -1,8 +1,3 @@
-{"t": "2026-12-06 23:54:44 WIB", "mint": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump", "sym": "FOLD", "reason": "vol1h 6050<40k"}
-{"t": "2026-12-06 23:54:45 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 9<40k"}
-{"t": "2026-12-06 23:56:17 WIB", "mint": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump", "sym": "Higher", "reason": "vol1h 11<40k"}
-{"t": "2026-12-06 23:57:04 WIB", "mint": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6", "sym": "Banana", "reason": "vol1h 189<40k"}
-{"t": "2026-12-06 23:57:51 WIB", "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump", "sym": "QROLL", "reason": "score 0.569<0.6"}
 {"t": "2026-12-06 23:57:52 WIB", "mint": "2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump", "sym": "DOOMER", "reason": "vol1h 1412<40k"}
 {"t": "2026-12-06 23:58:39 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 24940<40k"}
 {"t": "2026-12-06 23:59:25 WIB", "mint": "CqFXY3ZCfQLZxV1or1vpbTTPbRaVYNtCtT8TSLXQvC8F", "sym": "NEXX", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-07 00:14:13 WIB", "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump", "sym": "FEPE", "reason": "vol1h 14258<40k"}
 {"t": "2026-12-07 00:14:15 WIB", "mint": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump", "sym": "SIMBA", "reason": "vol1h 22206<40k"}
 {"t": "2026-12-07 00:15:02 WIB", "mint": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS", "sym": "BLIP", "reason": "vol1h 3348<40k"}
+{"t": "2026-12-07 00:17:18 WIB", "mint": "GeybtBms7zYb2NnGDu477rCh9sp127SRYzppJ85DgaQb", "sym": "GNBTOKEN", "reason": "vol1h 28<40k"}
+{"t": "2026-12-07 00:17:20 WIB", "mint": "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump", "sym": "TEST", "reason": "vol1h 18348<40k"}
+{"t": "2026-12-07 00:17:22 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 3161<40k"}
+{"t": "2026-12-07 00:17:23 WIB", "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump", "sym": "GNOCCHI", "reason": "liq 5364<20k"}
+{"t": "2026-12-07 00:18:10 WIB", "mint": "3zXZNQBzLsMBLAhGQ7Ubm12UqWmR3fReXAhUSHhtjPSp", "sym": "?", "reason": "no solana pair"}
