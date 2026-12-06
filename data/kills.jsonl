@@ -1,8 +1,3 @@
-{"t": "2026-12-07 01:00:33 WIB", "mint": "CqFXY3ZCfQLZxV1or1vpbTTPbRaVYNtCtT8TSLXQvC8F", "sym": "NEXX", "reason": "vol1h 0<40k"}
-{"t": "2026-12-07 01:00:34 WIB", "mint": "BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu", "sym": "PQC", "reason": "vol1h 120<40k"}
-{"t": "2026-12-07 01:00:36 WIB", "mint": "28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump", "sym": "mao", "reason": "vol1h 104<40k"}
-{"t": "2026-12-07 01:00:37 WIB", "mint": "EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump", "sym": "Optus", "reason": "liq 11342<20k"}
-{"t": "2026-12-07 01:02:09 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "liq 19638<20k"}
 {"t": "2026-12-07 01:03:41 WIB", "mint": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump", "sym": "Dopameme", "reason": "vol1h 1213<40k"}
 {"t": "2026-12-07 01:04:27 WIB", "mint": "6J2ge8rPWKsPkyLG4TaMZzBJq9U2rUfymi9AZi2spump", "sym": "Casascius", "reason": "vol1h 85<40k"}
 {"t": "2026-12-07 01:06:44 WIB", "mint": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump", "sym": "ELEPHANT", "reason": "liq 10390<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-07 01:18:32 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 2768<40k"}
 {"t": "2026-12-07 01:18:34 WIB", "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump", "sym": "GNOCCHI", "reason": "vol1h 6018<40k"}
 {"t": "2026-12-07 01:19:20 WIB", "mint": "3zXZNQBzLsMBLAhGQ7Ubm12UqWmR3fReXAhUSHhtjPSp", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-07 01:20:07 WIB", "mint": "3jbz2QrC86HUJ9N17wpfUqNLqS3uLobpgbtN2fiipump", "sym": "SAFUSHI", "reason": "vol1h 1087<40k"}
+{"t": "2026-12-07 01:21:39 WIB", "mint": "FS1yQ5m1D2oxhQfCuwT9Z33hXp7tAFgdsWkSQqvBpump", "sym": "Bizl", "reason": "vol1h 1278<40k"}
+{"t": "2026-12-07 01:21:40 WIB", "mint": "GEvH6EK2hwcBYvPCtf2A3TL4g7nUw777EyanDPJ2pump", "sym": "QCard", "reason": "vol1h 30891<40k"}
+{"t": "2026-12-07 01:21:42 WIB", "mint": "28X3vuWJppgirZ3J8nyS9oA9Ds8oRAdfPPuBJQpUpump", "sym": "CHEESEBALL", "reason": "vol1h 993<40k"}
+{"t": "2026-12-07 01:22:29 WIB", "mint": "7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump", "sym": "PushCoin", "reason": "risk:Low Liquidity"}
