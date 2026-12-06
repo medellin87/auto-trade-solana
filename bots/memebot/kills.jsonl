@@ -16581,3 +16581,10 @@
 {"t": "2026-12-07 02:41:10 WIB", "mint": "2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump", "sym": "Hare", "reason": "liq 1512<20k"}
 {"t": "2026-12-07 02:41:11 WIB", "mint": "Axp9JUkADcJmRpkaANaDHQtarSWoRF72e1Nyuqz7bond", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-07 02:42:43 WIB", "mint": "EVnshNgc1k2sbjhn31vJjJVAPh4wikudcAqMibggpump", "sym": "DTC", "reason": "vol1h 91<40k"}
+{"t": "2026-12-07 02:43:30 WIB", "mint": "7pYXZoSNhNauk7dj3xfeimnkf7bponBh9eB3NNupump", "sym": "BOBO", "reason": "vol1h 1132<40k"}
+{"t": "2026-12-07 02:43:31 WIB", "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump", "sym": "SIE", "reason": "vol1h 574<40k"}
+{"t": "2026-12-07 02:44:18 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 33254<40k"}
+{"t": "2026-12-07 02:45:04 WIB", "mint": "2aNL2q7oCGfjXm9fyZFoiGAcvatUYTEG4xiH2fZjFR8V", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-07 02:45:06 WIB", "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump", "sym": "jobcat", "reason": "vol1h 418<40k"}
+{"t": "2026-12-07 02:45:08 WIB", "mint": "EDoPaNgRf3y9ZkR1XSdvPp17FJS3qTgiC2ihLP9Zpump", "sym": "ASTRO", "reason": "vol1h 30837<40k"}
+{"t": "2026-12-07 02:45:54 WIB", "mint": "9SSKspvoLhNuBYAUcjCsXPQfWDXtPWTe8XH86rSGpump", "sym": "PORTLESS", "reason": "vol1h 16<40k"}
