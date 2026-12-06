@@ -15944,3 +15944,6 @@
 {"t": "2026-12-06 19:08:55 WIB", "mint": "8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump", "sym": "SENDMAS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-06 19:08:56 WIB", "mint": "32hJN98faNNz4SaS4LhuQ2CkKHVyBug7RE5a3Wiepump", "sym": "NOTRUG ", "reason": "vol1h 0<40k"}
 {"t": "2026-12-06 19:09:43 WIB", "mint": "9SSKspvoLhNuBYAUcjCsXPQfWDXtPWTe8XH86rSGpump", "sym": "PORTLESS", "reason": "vol1h 55<40k"}
+{"t": "2026-12-06 19:12:00 WIB", "mint": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS", "sym": "BLIP", "reason": "vol1h 36<40k"}
+{"t": "2026-12-06 19:13:31 WIB", "mint": "3tbkeBbEverNEkZJLsW7bbA7KjA3X6os3zHHPf3bpump", "sym": "Fridge", "reason": "vol1h 39377<40k"}
+{"t": "2026-12-06 19:13:33 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 137<40k"}
