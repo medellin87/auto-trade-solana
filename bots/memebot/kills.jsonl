@@ -15099,3 +15099,10 @@
 {"t": "2026-12-06 09:31:25 WIB", "mint": "HXApoK3VQgXgBmWiY4nF3drCpH9zBKoPnzuXLhCPvjfz", "sym": "HOHOHO", "reason": "liq 0<20k"}
 {"t": "2026-12-06 09:31:27 WIB", "mint": "Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump", "sym": "GBTC", "reason": "top10 38.6%>25"}
 {"t": "2026-12-06 09:32:14 WIB", "mint": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw", "sym": "Hamunigiri", "reason": "vol1h 1144<40k"}
+{"t": "2026-12-06 09:34:31 WIB", "mint": "3B5YMFkvHnMpK1Mo6Q6o4JatNRMtdKrKVGipNuywYGCi", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-06 09:34:32 WIB", "mint": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS", "sym": "BLIP", "reason": "vol1h 5<40k"}
+{"t": "2026-12-06 09:34:34 WIB", "mint": "oofWBP34oL67doLhbDMEEy8TdFWnBt2hXL2M4DjNiwh", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-06 09:34:35 WIB", "mint": "HJoTr5woa5nymd8TLmNTv9wBsJsrWMwh5qrinmUrpump", "sym": "Bunda", "reason": "vol1h 8083<40k"}
+{"t": "2026-12-06 09:34:37 WIB", "mint": "2o53h6wWfhfdoy4V83KjUJ4oDYUNW7KwF4j21nKTpump", "sym": "DOGEMAS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 09:36:08 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 3430<40k"}
+{"t": "2026-12-06 09:36:55 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 721<40k"}
