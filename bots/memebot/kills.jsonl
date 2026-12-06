@@ -16299,3 +16299,8 @@
 {"t": "2026-12-06 23:43:44 WIB", "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump", "sym": "FEPE", "reason": "vol1h 8049<40k"}
 {"t": "2026-12-06 23:43:46 WIB", "mint": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump", "sym": "SIMBA", "reason": "liq 2673<20k"}
 {"t": "2026-12-06 23:44:32 WIB", "mint": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS", "sym": "BLIP", "reason": "vol1h 160<40k"}
+{"t": "2026-12-06 23:46:49 WIB", "mint": "GeybtBms7zYb2NnGDu477rCh9sp127SRYzppJ85DgaQb", "sym": "GNBTOKEN", "reason": "vol1h 117<40k"}
+{"t": "2026-12-06 23:46:51 WIB", "mint": "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump", "sym": "TEST", "reason": "liq 1291<20k"}
+{"t": "2026-12-06 23:46:52 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 787<40k"}
+{"t": "2026-12-06 23:46:54 WIB", "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump", "sym": "GNOCCHI", "reason": "liq 6936<20k"}
+{"t": "2026-12-06 23:47:41 WIB", "mint": "3zXZNQBzLsMBLAhGQ7Ubm12UqWmR3fReXAhUSHhtjPSp", "sym": "?", "reason": "no solana pair"}
