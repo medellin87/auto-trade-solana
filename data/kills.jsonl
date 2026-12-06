@@ -1,7 +1,3 @@
-{"t": "2026-12-07 05:18:05 WIB", "mint": "6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump", "sym": "SLOP", "reason": "vol1h 24847<40k"}
-{"t": "2026-12-07 05:18:52 WIB", "mint": "4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump", "sym": "SI", "reason": "vol1h 30877<40k"}
-{"t": "2026-12-07 05:19:39 WIB", "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump", "sym": "FEPE", "reason": "vol1h 3707<40k"}
-{"t": "2026-12-07 05:20:25 WIB", "mint": "Fqg2GkGyEiasiJ8sW8hX4pd4T5noqaJpEd8LVwB7pump", "sym": "Hornsby", "reason": "vol1h 493<40k"}
 {"t": "2026-12-07 05:20:27 WIB", "mint": "ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump", "sym": "DOOM", "reason": "vol1h 22001<40k"}
 {"t": "2026-12-07 05:21:13 WIB", "mint": "8KgfQT3m8Ggv8aC4eY7jPjTb3ujoDCBKPuRuALE7pump", "sym": "DOOM", "reason": "vol1h 251<40k"}
 {"t": "2026-12-07 05:22:00 WIB", "mint": "8nSR5NNQdXffXEQw8Bh8tS21HyM1D194myP8Jmpdpump", "sym": "NON", "reason": "vol1h 6<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-07 05:36:48 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "vol1h 2<40k"}
 {"t": "2026-12-07 05:36:49 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "liq 19940<20k"}
 {"t": "2026-12-07 05:38:21 WIB", "mint": "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump", "sym": "Singularity", "reason": "liq 16726<20k"}
+{"t": "2026-12-07 05:39:53 WIB", "mint": "B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump", "sym": "USAID", "reason": "vol1h 245<40k"}
+{"t": "2026-12-07 05:40:39 WIB", "mint": "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump", "sym": "\ud83d\udc4d", "reason": "vol1h 38186<40k"}
+{"t": "2026-12-07 05:41:26 WIB", "mint": "8qBEA937J61wepsfsFihPbTj4fQUYDJ7r4yCn8SWpump", "sym": "Qubyx", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 05:41:27 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 442<40k"}
