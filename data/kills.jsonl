@@ -1,8 +1,3 @@
-{"t": "2026-12-07 05:47:42 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 18250<40k"}
-{"t": "2026-12-07 05:48:28 WIB", "mint": "D1JpHtxTj94iq1Qjhqdb7Fv44qQnSGyLJoruvjTapump", "sym": "GIFT", "reason": "vol1h 583<40k"}
-{"t": "2026-12-07 05:48:30 WIB", "mint": "Apxktaj82697daRqnEY9viem66dk4bPoB71N6y53i1jd", "sym": "ALGOPAD", "reason": "vol1h 2<40k"}
-{"t": "2026-12-07 05:48:31 WIB", "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump", "sym": "jobcat", "reason": "vol1h 306<40k"}
-{"t": "2026-12-07 05:48:33 WIB", "mint": "BCxcMGm48WrXJeRV9PpsWn8xne3cS5FXpYLdp6bXNsMU", "sym": "VEE2", "reason": "vol1h 1<40k"}
 {"t": "2026-12-07 05:48:34 WIB", "mint": "6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump", "sym": "SLOP", "reason": "vol1h 127<40k"}
 {"t": "2026-12-07 05:49:21 WIB", "mint": "4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump", "sym": "SI", "reason": "vol1h 18033<40k"}
 {"t": "2026-12-07 05:50:08 WIB", "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump", "sym": "FEPE", "reason": "vol1h 2768<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-07 06:03:24 WIB", "mint": "BjYi9x2TXvcwrzMxNVqDdQszZGURNq3qxn2i3dxpump", "sym": "DOGE2", "reason": "vol1h 26695<40k"}
 {"t": "2026-12-07 06:04:10 WIB", "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump", "sym": "QROLL", "reason": "vol1h 28267<40k"}
 {"t": "2026-12-07 06:04:12 WIB", "mint": "DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump", "sym": "LATTICE", "reason": "vol1h 3790<40k"}
+{"t": "2026-12-07 06:06:28 WIB", "mint": "28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump", "sym": "mao", "reason": "vol1h 30<40k"}
+{"t": "2026-12-07 06:06:30 WIB", "mint": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump", "sym": "LAURA", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-07 06:07:17 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "vol1h 1<40k"}
+{"t": "2026-12-07 06:07:19 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "score 0.36<0.6"}
+{"t": "2026-12-07 06:08:50 WIB", "mint": "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump", "sym": "Singularity", "reason": "liq 19597<20k"}
