@@ -1,9 +1,3 @@
-{"t": "2026-12-07 04:41:10 WIB", "mint": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump", "sym": "ai/dec", "reason": "liq 12080<20k"}
-{"t": "2026-12-07 04:41:12 WIB", "mint": "6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4", "sym": "UNKNOWN", "reason": "liq 15513<20k"}
-{"t": "2026-12-07 04:41:13 WIB", "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump", "sym": "NYAN", "reason": "vol1h 82<40k"}
-{"t": "2026-12-07 04:42:45 WIB", "mint": "Af5DtM4SAeTkvjJRgh21hN7YKMzSdxYkwpQAAw39pump", "sym": "PEPP", "reason": "vol1h 3833<40k"}
-{"t": "2026-12-07 04:42:46 WIB", "mint": "DxTdzVQuedcXZYZEDsfnaZq28xNb5oHRd8b3veyDpump", "sym": "GARY", "reason": "vol1h 19954<40k"}
-{"t": "2026-12-07 04:45:03 WIB", "mint": "EVnshNgc1k2sbjhn31vJjJVAPh4wikudcAqMibggpump", "sym": "DTC", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 04:45:49 WIB", "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump", "sym": "SIE", "reason": "vol1h 378<40k"}
 {"t": "2026-12-07 04:45:51 WIB", "mint": "7pYXZoSNhNauk7dj3xfeimnkf7bponBh9eB3NNupump", "sym": "BOBO", "reason": "vol1h 748<40k"}
 {"t": "2026-12-07 04:46:38 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 32626<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-07 04:57:37 WIB", "mint": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump", "sym": "s/acc", "reason": "liq 16054<20k"}
 {"t": "2026-12-07 04:57:39 WIB", "mint": "EUKFw1AnVGRozDWmDrbjvvmvJbrfNgyNXmviYigepump", "sym": "QCAT", "reason": "vol1h 159<40k"}
 {"t": "2026-12-07 04:58:25 WIB", "mint": "HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p", "sym": "PBTC", "reason": "vol1h 223<40k"}
+{"t": "2026-12-07 04:59:12 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 04:59:58 WIB", "mint": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump", "sym": "FOLD", "reason": "vol1h 10279<40k"}
+{"t": "2026-12-07 05:00:00 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 1<40k"}
+{"t": "2026-12-07 05:00:46 WIB", "mint": "7QUQmPxBi4FkoRJELZUbn58bZ1MEbRuJakb3HCyqpump", "sym": "Houseshare", "reason": "vol1h 12138<40k"}
+{"t": "2026-12-07 05:00:48 WIB", "mint": "9zB7kx8DP3cK5puSYEQkzqovFi7JUpm2FzxkD6tbpump", "sym": "microsoft", "reason": "liq 0<20k"}
+{"t": "2026-12-07 05:01:34 WIB", "mint": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump", "sym": "Higher", "reason": "vol1h 23<40k"}
