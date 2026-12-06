@@ -1,8 +1,3 @@
-{"t": "2026-12-06 19:17:29 WIB", "mint": "E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump", "sym": "RUDOLPH", "reason": "vol1h 1695<40k"}
-{"t": "2026-12-06 19:18:15 WIB", "mint": "87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump", "sym": "Thanos", "reason": "liq 16837<20k"}
-{"t": "2026-12-06 19:19:47 WIB", "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy", "sym": "MINT", "reason": "vol1h 20810<40k"}
-{"t": "2026-12-06 19:19:48 WIB", "mint": "GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump", "sym": "ELFONT", "reason": "vol1h 2625<40k"}
-{"t": "2026-12-06 19:22:05 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 127<40k"}
 {"t": "2026-12-06 19:22:06 WIB", "mint": "AirJbT7UvcZxbKSxENPAy9Vt3MX4WnvVAdsy5QcSFNiT", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-06 19:23:38 WIB", "mint": "9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump", "sym": "Higher", "reason": "liq 1611<20k"}
 {"t": "2026-12-06 19:23:40 WIB", "mint": "EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump", "sym": "SI", "reason": "vol1h 1<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-06 19:39:11 WIB", "mint": "8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump", "sym": "SENDMAS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-06 19:39:12 WIB", "mint": "32hJN98faNNz4SaS4LhuQ2CkKHVyBug7RE5a3Wiepump", "sym": "NOTRUG ", "reason": "vol1h 0<40k"}
 {"t": "2026-12-06 19:39:59 WIB", "mint": "9SSKspvoLhNuBYAUcjCsXPQfWDXtPWTe8XH86rSGpump", "sym": "PORTLESS", "reason": "vol1h 13<40k"}
+{"t": "2026-12-06 19:42:16 WIB", "mint": "3myXXRG81P5qbUjmL3QqH9JqB5PxBXKWcQ9LRNz96TqS", "sym": "BLIP", "reason": "vol1h 54<40k"}
+{"t": "2026-12-06 19:43:47 WIB", "mint": "3tbkeBbEverNEkZJLsW7bbA7KjA3X6os3zHHPf3bpump", "sym": "Fridge", "reason": "vol1h 0<40k"}
+{"t": "2026-12-06 19:44:34 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 672<40k"}
+{"t": "2026-12-06 19:44:35 WIB", "mint": "6E5fvvGPJUEhFgjz58tEwppXFYTsqaMFoyHXj2FEahhd", "sym": "insane", "reason": "vol1h 1636<40k"}
+{"t": "2026-12-06 19:44:37 WIB", "mint": "3M6Xw1e86Cs5fZjMEmVRchXxD9w9BJVus2xwidkmpump", "sym": "Rizzmas2", "reason": "vol1h 0<40k"}
