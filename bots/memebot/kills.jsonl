@@ -17605,3 +17605,7 @@
 {"t": "2026-12-07 13:45:20 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "vol1h 13118<40k"}
 {"t": "2026-12-07 13:46:07 WIB", "mint": "8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump", "sym": "SAT", "reason": "vol1h 13989<40k"}
 {"t": "2026-12-07 13:46:09 WIB", "mint": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump", "sym": "GIFTMAS", "reason": "vol1h 729<40k"}
+{"t": "2026-12-07 13:47:40 WIB", "mint": "8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump", "sym": "Bog", "reason": "vol1h 18600<40k"}
+{"t": "2026-12-07 13:49:12 WIB", "mint": "2vWpQTsZfvDjT5k5YAEHzpNmEq3UmomGLW9FqMPxpump", "sym": "X", "reason": "vol1h 40<40k"}
+{"t": "2026-12-07 13:49:59 WIB", "mint": "8E5y9e8yu2VKE83eBYctupvDTUKE9FPEyrNxoPespump", "sym": "GINGERBREAD", "reason": "liq 0<20k"}
+{"t": "2026-12-07 13:50:00 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 70<40k"}
