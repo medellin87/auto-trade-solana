@@ -1,8 +1,3 @@
-{"t": "2026-12-08 02:53:36 WIB", "mint": "5zwnNZFPyVJCskVNN91qSmX56ghSbZejgUFRnpBGpump", "sym": "CORNIQ", "reason": "vol1h 37495<40k"}
-{"t": "2026-12-08 02:55:07 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 3272<40k"}
-{"t": "2026-12-08 02:57:24 WIB", "mint": "EKYPpJ5z7m92dyGwyVZcmvn1D1LTDGGiSFaVnYSDpump", "sym": "myCoin", "reason": "vol1h 47<40k"}
-{"t": "2026-12-08 02:57:26 WIB", "mint": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump", "sym": "MIAOMIAO", "reason": "liq 16602<20k"}
-{"t": "2026-12-08 02:57:27 WIB", "mint": "tos9xJsSpqcAnVudZY9vdec4CKdikLi8FetgRLcxPLS", "sym": "PLS", "reason": "vol1h 3<40k"}
 {"t": "2026-12-08 02:57:29 WIB", "mint": "6WbzvVZT1s67NLS8JqCcG97KEpV7gFZoGMzg1TCdpump", "sym": "Nick", "reason": "vol1h 26309<40k"}
 {"t": "2026-12-08 02:58:16 WIB", "mint": "CLvXWViW9VJyQfkm8TjRognGBFdjDK9MqFNY5jNJykAE", "sym": "MIM", "reason": "liq 0<20k"}
 {"t": "2026-12-08 02:58:17 WIB", "mint": "2LYsp89RqCsX6KBFBSWBcR98BfeSovYP7cyWBKUjpump", "sym": "STABLR", "reason": "vol1h 19<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-08 03:10:11 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 469<40k"}
 {"t": "2026-12-08 03:10:59 WIB", "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump", "sym": "LOR", "reason": "vol1h 802<40k"}
 {"t": "2026-12-08 03:13:18 WIB", "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump", "sym": "LAURA", "reason": "score 0.475<0.6"}
+{"t": "2026-12-08 03:14:50 WIB", "mint": "8N7tywcjWmgt6wvPBinEdnQbNo2t9psgqNprkMNQpump", "sym": "PJ.2.1", "reason": "vol1h 9840<40k"}
+{"t": "2026-12-08 03:14:52 WIB", "mint": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump", "sym": "POPDOG", "reason": "vol1h 5710<40k"}
+{"t": "2026-12-08 03:14:53 WIB", "mint": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump", "sym": "CORGI", "reason": "vol1h 1974<40k"}
+{"t": "2026-12-08 03:14:55 WIB", "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump", "sym": "TERELAC", "reason": "vol1h 2<40k"}
+{"t": "2026-12-08 03:16:27 WIB", "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump", "sym": "FIONA", "reason": "vol1h 8146<40k"}
