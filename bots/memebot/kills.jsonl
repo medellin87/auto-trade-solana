@@ -18173,3 +18173,8 @@
 {"t": "2026-12-07 20:27:29 WIB", "mint": "2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump", "sym": "HASH", "reason": "vol1h 38277<40k"}
 {"t": "2026-12-07 20:28:16 WIB", "mint": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL", "sym": "CALL", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 20:28:17 WIB", "mint": "5moAEe9WVezdNXGVAq5cQg4V8sdoSyBvC6MXpeY4EAZk", "sym": "THUS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 20:30:34 WIB", "mint": "3uzDqNCFWuxvYWkFGvQ1AGXX5vCDaUAfFedMz8oYWNhX", "sym": "SANITARY", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 20:30:36 WIB", "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump", "sym": "STC", "reason": "liq 18914<20k"}
+{"t": "2026-12-07 20:32:07 WIB", "mint": "3JQ7Em2jd7pb4i9wB2Hdftc3B9SqMAekcqRRL5Qupump", "sym": "PAYDAY", "reason": "liq 6971<20k"}
+{"t": "2026-12-07 20:32:09 WIB", "mint": "ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump", "sym": "Marcello", "reason": "liq 1232<20k"}
+{"t": "2026-12-07 20:32:56 WIB", "mint": "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump", "sym": "SI-01", "reason": "liq 16920<20k"}
