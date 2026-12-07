@@ -18960,3 +18960,6 @@
 {"t": "2026-12-08 06:53:45 WIB", "mint": "5TBMvmkTM9wFMrRiEu6f26jAaf2AZtLrGTxL9NNzpump", "sym": "ALT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-08 06:53:46 WIB", "mint": "BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62", "sym": "BUDDY", "reason": "vol1h 15125<40k"}
 {"t": "2026-12-08 06:53:48 WIB", "mint": "CUEMXmdmd238hEfQbJ2MYqpXzs5qQNCpHR1Lddvypump", "sym": "2027", "reason": "vol1h 29<40k"}
+{"t": "2026-12-08 06:54:34 WIB", "mint": "HwSzbjgPLyjRjj7WpVnGygVjGcfRYYBTHgwydbZxCALL", "sym": "CALL", "reason": "vol1h 15580<40k"}
+{"t": "2026-12-08 06:54:36 WIB", "mint": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump", "sym": "BAGMAS", "reason": "liq 0<20k"}
+{"t": "2026-12-08 06:56:08 WIB", "mint": "GeyagmAZzTFE8DATn7QYWquRHLLrZ1aTtoZM2APmDxGk", "sym": "IBG", "reason": "vol1h 13060<40k"}
