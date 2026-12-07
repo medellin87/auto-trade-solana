@@ -17386,3 +17386,5 @@
 {"t": "2026-12-07 11:19:10 WIB", "mint": "C7VcXdVyyqMfXfiK6TpCkHLriKQ5jGRX2cXWCxpPpump", "sym": "PAWS", "reason": "liq 0<20k"}
 {"t": "2026-12-07 11:19:12 WIB", "mint": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump", "sym": "BI", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-07 11:19:14 WIB", "mint": "8XhWDbnCNTJ95trNNzhNVKpP1onvZrdGD1Thr6Atpump", "sym": "Prophecy", "reason": "vol1h 7200<40k"}
+{"t": "2026-12-07 11:20:01 WIB", "mint": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL", "sym": "CALL", "reason": "vol1h 73<40k"}
+{"t": "2026-12-07 11:22:17 WIB", "mint": "BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump", "sym": "BITCOINER", "reason": "vol1h 0<40k"}
