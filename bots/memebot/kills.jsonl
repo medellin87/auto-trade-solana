@@ -17274,3 +17274,12 @@
 {"t": "2026-12-07 10:04:38 WIB", "mint": "GqsHrRpm5hWXSZcZFVb1VirjJAyRq26NubQx2Ky5pump", "sym": "LOCK", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 10:04:39 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 1<40k"}
 {"t": "2026-12-07 10:04:41 WIB", "mint": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump", "sym": "TTP", "reason": "vol1h 10568<40k"}
+{"t": "2026-12-07 10:05:28 WIB", "mint": "BJQ4iP67YKKcDRxrKUyqMW7GkUwcQMHVDTNPKbfiE8ui", "sym": "OPTOUT", "reason": "vol1h 7939<40k"}
+{"t": "2026-12-07 10:05:29 WIB", "mint": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw", "sym": "Hamunigiri", "reason": "vol1h 4191<40k"}
+{"t": "2026-12-07 10:05:31 WIB", "mint": "ZRwAfoMvG82gwEAeB9fEPkYJuRHX4m4TcYpA9agpump", "sym": "ADAMTOSHI", "reason": "vol1h 988<40k"}
+{"t": "2026-12-07 10:06:17 WIB", "mint": "6YXaBFMXX3d5Yf69dSiR2n1FVRpZSJjgwX6Eq8mQpump", "sym": "Believe", "reason": "liq 0<20k"}
+{"t": "2026-12-07 10:06:19 WIB", "mint": "28Ye1y4yVwZf61NvxdM4oURNpK3AfimkKvfFtjF5pump", "sym": "abc", "reason": "vol1h 37873<40k"}
+{"t": "2026-12-07 10:06:20 WIB", "mint": "H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump", "sym": "B00B5", "reason": "liq 3918<20k"}
+{"t": "2026-12-07 10:07:07 WIB", "mint": "7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH", "sym": "BRO", "reason": "vol1h 3072<40k"}
+{"t": "2026-12-07 10:07:53 WIB", "mint": "AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump", "sym": "0xB00B5", "reason": "vol1h 16964<40k"}
+{"t": "2026-12-07 10:07:55 WIB", "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump", "sym": "BTC", "reason": "vol1h 146<40k"}
