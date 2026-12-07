@@ -17467,3 +17467,5 @@
 {"t": "2026-12-07 12:13:44 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "score 0.4<0.6"}
 {"t": "2026-12-07 12:14:31 WIB", "mint": "8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump", "sym": "SAT", "reason": "vol1h 7301<40k"}
 {"t": "2026-12-07 12:14:32 WIB", "mint": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump", "sym": "GIFTMAS", "reason": "vol1h 1385<40k"}
+{"t": "2026-12-07 12:15:19 WIB", "mint": "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump", "sym": "BITCOINER", "reason": "vol1h 29<40k"}
+{"t": "2026-12-07 12:17:36 WIB", "mint": "2vWpQTsZfvDjT5k5YAEHzpNmEq3UmomGLW9FqMPxpump", "sym": "X", "reason": "vol1h 454<40k"}
