@@ -1,8 +1,3 @@
-{"t": "2026-12-08 03:53:14 WIB", "mint": "9BRY3Pzxcbow5WKDfBXoowV4fX1KGPxx4YD6YAB4pump", "sym": "SI", "reason": "liq 1196<20k"}
-{"t": "2026-12-08 03:54:46 WIB", "mint": "CR7qZaHhkUgNF5hi6is2mbNFRg5AiunGeF4NVcxdpump", "sym": "$BROKE", "reason": "vol1h 2467<40k"}
-{"t": "2026-12-08 03:55:32 WIB", "mint": "9doWp52vypiVBfq76ntyL2gJoddRB1zSK3c463p7pump", "sym": "SSR2", "reason": "vol1h 1582<40k"}
-{"t": "2026-12-08 03:56:19 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 1956<40k"}
-{"t": "2026-12-08 03:57:06 WIB", "mint": "BgerVbrKMELEkMRr27tEhANoKHTkqkt6TpHkzpWepump", "sym": "POW", "reason": "vol1h 25392<40k"}
 {"t": "2026-12-08 03:57:52 WIB", "mint": "6WbzvVZT1s67NLS8JqCcG97KEpV7gFZoGMzg1TCdpump", "sym": "Nick", "reason": "vol1h 17396<40k"}
 {"t": "2026-12-08 03:57:54 WIB", "mint": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump", "sym": "MIAOMIAO", "reason": "liq 3402<20k"}
 {"t": "2026-12-08 03:59:26 WIB", "mint": "2EqB8vZ3Vwadurg7DsS2QNuW8LeJdQfXkfomsEGqdcke", "sym": "SAT", "reason": "liq 0<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-08 04:11:18 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 2202<40k"}
 {"t": "2026-12-08 04:12:04 WIB", "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump", "sym": "LOR", "reason": "vol1h 755<40k"}
 {"t": "2026-12-08 04:12:51 WIB", "mint": "8MLPKrzMWioowMy24b4LqUmDx1tSWiBv125fvCVMpump", "sym": "Capi", "reason": "liq 3793<20k"}
+{"t": "2026-12-08 04:14:23 WIB", "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump", "sym": "LAURA", "reason": "score 0.419<0.6"}
+{"t": "2026-12-08 04:15:10 WIB", "mint": "7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump", "sym": "bob", "reason": "liq 8276<20k"}
+{"t": "2026-12-08 04:15:57 WIB", "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump", "sym": "TERELAC", "reason": "vol1h 7<40k"}
+{"t": "2026-12-08 04:15:58 WIB", "mint": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump", "sym": "CORGI", "reason": "vol1h 1700<40k"}
+{"t": "2026-12-08 04:16:00 WIB", "mint": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump", "sym": "POPDOG", "reason": "vol1h 1645<40k"}
