@@ -18431,3 +18431,7 @@
 {"t": "2026-12-08 00:08:14 WIB", "mint": "6ssUhLGb94pZf8AYbsnkBUFobL7gREkB7572JHXhm2oW", "sym": "BOBO", "reason": "vol1h 30338<40k"}
 {"t": "2026-12-08 00:08:16 WIB", "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump", "sym": "LOR", "reason": "vol1h 1628<40k"}
 {"t": "2026-12-08 00:09:02 WIB", "mint": "GDcdtEnBEBqrMpMwpYXUtWfvEn28wCUF6BFUrrXgbonk", "sym": "FSG", "reason": "liq 3129<20k"}
+{"t": "2026-12-08 00:09:49 WIB", "mint": "BpTDjUSXp8mhjcwbJsswF76F5iPm4aD298nYoPfhpump", "sym": "BCAT", "reason": "vol1h 1<40k"}
+{"t": "2026-12-08 00:09:51 WIB", "mint": "BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump", "sym": "CelebrityGPT", "reason": "liq 1322<20k"}
+{"t": "2026-12-08 00:09:52 WIB", "mint": "5xWTStEAyKNBqFo3nHvWV5h8SXF9qADyow5CbKtzpump", "sym": "Poppy", "reason": "vol1h 3<40k"}
+{"t": "2026-12-08 00:11:26 WIB", "mint": "5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump", "sym": "GFT", "reason": "liq 6728<20k"}
