@@ -1,8 +1,3 @@
-{"t": "2026-12-07 08:09:29 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "vol1h 271<40k"}
-{"t": "2026-12-07 08:09:30 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "score 0.341<0.6"}
-{"t": "2026-12-07 08:11:02 WIB", "mint": "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump", "sym": "Singularity", "reason": "vol1h 32109<40k"}
-{"t": "2026-12-07 08:13:19 WIB", "mint": "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump", "sym": "\ud83d\udc4d", "reason": "vol1h 29686<40k"}
-{"t": "2026-12-07 08:14:05 WIB", "mint": "8qBEA937J61wepsfsFihPbTj4fQUYDJ7r4yCn8SWpump", "sym": "Qubyx", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 08:14:07 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 24<40k"}
 {"t": "2026-12-07 08:14:53 WIB", "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump", "sym": "NYAN", "reason": "vol1h 12<40k"}
 {"t": "2026-12-07 08:15:40 WIB", "mint": "QUANTbYNgqoRwpsmv9HrnQCUUMegSSqBPtyWMBL1RRf", "sym": "QOVERT", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-07 08:25:58 WIB", "mint": "GeybtBms7zYb2NnGDu477rCh9sp127SRYzppJ85DgaQb", "sym": "GNBTOKEN", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 08:25:59 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 1147<40k"}
 {"t": "2026-12-07 08:26:48 WIB", "mint": "atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T", "sym": "USDC", "reason": "liq 12068<20k"}
+{"t": "2026-12-07 08:27:36 WIB", "mint": "CqTSXwgHPksQ6RxDMX2kr5TYcejJYAVBQ5h4Nu5ppump", "sym": "microsoft", "reason": "vol1h 129<40k"}
+{"t": "2026-12-07 08:28:23 WIB", "mint": "HBm4YvfW5TLuBTHZjQ7r774BUPKuGdm9YjrbBBBhpump", "sym": "STOCKING", "reason": "vol1h 17256<40k"}
+{"t": "2026-12-07 08:29:09 WIB", "mint": "CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump", "sym": "LITBARB", "reason": "vol1h 2851<40k"}
+{"t": "2026-12-07 08:29:11 WIB", "mint": "5k15d9g14ZJ2cNR8Kd9ChUjHsqzUMCkBhm94GiR2pump", "sym": "Xm$ss", "reason": "vol1h 1560<40k"}
+{"t": "2026-12-07 08:29:12 WIB", "mint": "28X3vuWJppgirZ3J8nyS9oA9Ds8oRAdfPPuBJQpUpump", "sym": "CHEESEBALL", "reason": "vol1h 0<40k"}
