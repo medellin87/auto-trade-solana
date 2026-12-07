@@ -18311,3 +18311,5 @@
 {"t": "2026-12-07 22:27:05 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 794<40k"}
 {"t": "2026-12-07 22:28:37 WIB", "mint": "2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump", "sym": "HASH", "reason": "vol1h 2966<40k"}
 {"t": "2026-12-07 22:28:39 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "liq 10148<20k"}
+{"t": "2026-12-07 22:33:11 WIB", "mint": "ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump", "sym": "Marcello", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 22:33:13 WIB", "mint": "6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump", "sym": "HASH", "reason": "liq 14232<20k"}
