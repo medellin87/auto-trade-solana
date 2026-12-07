@@ -1,8 +1,3 @@
-{"t": "2026-12-08 05:38:29 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 482<40k"}
-{"t": "2026-12-08 05:39:15 WIB", "mint": "5k1Lj7A7LgEpzbp5hjEhDXDoTHLcAddXz5rPXBmipump", "sym": "KYM", "reason": "liq 0<20k"}
-{"t": "2026-12-08 05:40:02 WIB", "mint": "AtL521ixP8hdvpmFWY3z1mAuff9dELwrYARiquV6pump", "sym": "XENA", "reason": "vol1h 0<40k"}
-{"t": "2026-12-08 05:40:49 WIB", "mint": "BCWdF42fE7f5vTEuTBgtVJMv3u49FEs9UQJjEUqRpump", "sym": "COGE", "reason": "vol1h 2<40k"}
-{"t": "2026-12-08 05:41:35 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 24439<40k"}
 {"t": "2026-12-08 05:41:37 WIB", "mint": "L2PSfj2MiJUMad4RYRsvTZCo7KE7nW2vP3Ew8pRwzp9", "sym": "L2P", "reason": "vol1h 48<40k"}
 {"t": "2026-12-08 05:41:38 WIB", "mint": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump", "sym": "STEVE", "reason": "vol1h 4140<40k"}
 {"t": "2026-12-08 05:42:25 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 743<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-08 05:58:19 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 5980<40k"}
 {"t": "2026-12-08 05:59:06 WIB", "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump", "sym": "ZAP", "reason": "liq 14214<20k"}
 {"t": "2026-12-08 06:01:23 WIB", "mint": "H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump", "sym": "PJ.2.1", "reason": "liq 14113<20k"}
+{"t": "2026-12-08 06:02:10 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1943<40k"}
+{"t": "2026-12-08 06:02:56 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 4886<40k"}
+{"t": "2026-12-08 06:02:58 WIB", "mint": "3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump", "sym": "AMC", "reason": "liq 1292<20k"}
+{"t": "2026-12-08 06:02:59 WIB", "mint": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump", "sym": "CALLIT", "reason": "vol1h 744<40k"}
+{"t": "2026-12-08 06:04:31 WIB", "mint": "C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump", "sym": "CATOSHI", "reason": "vol1h 3775<40k"}
