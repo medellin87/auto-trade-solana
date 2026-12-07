@@ -1,7 +1,3 @@
-{"t": "2026-12-07 12:08:09 WIB", "mint": "14LDSTYaRtuwZdq6DAAPqzGqBb2e6JNiyACcggX3CB9r", "sym": "SGNIR", "reason": "vol1h 0<40k"}
-{"t": "2026-12-07 12:08:10 WIB", "mint": "28Ye1y4yVwZf61NvxdM4oURNpK3AfimkKvfFtjF5pump", "sym": "abc", "reason": "vol1h 8<40k"}
-{"t": "2026-12-07 12:08:12 WIB", "mint": "6YXaBFMXX3d5Yf69dSiR2n1FVRpZSJjgwX6Eq8mQpump", "sym": "Believe", "reason": "vol1h 0<40k"}
-{"t": "2026-12-07 12:08:13 WIB", "mint": "H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump", "sym": "B00B5", "reason": "vol1h 1447<40k"}
 {"t": "2026-12-07 12:09:00 WIB", "mint": "7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH", "sym": "BRO", "reason": "vol1h 5248<40k"}
 {"t": "2026-12-07 12:09:47 WIB", "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump", "sym": "BTC", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 12:09:48 WIB", "mint": "AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump", "sym": "0xB00B5", "reason": "vol1h 1102<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-07 12:25:26 WIB", "mint": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz", "sym": "BOB", "reason": "liq 12620<20k"}
 {"t": "2026-12-07 12:26:14 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "score 0.521<0.6"}
 {"t": "2026-12-07 12:26:16 WIB", "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH", "sym": "BITCOINER", "reason": "score 0.499<0.6"}
+{"t": "2026-12-07 12:27:48 WIB", "mint": "Fqg2GkGyEiasiJ8sW8hX4pd4T5noqaJpEd8LVwB7pump", "sym": "Hornsby", "reason": "vol1h 3<40k"}
+{"t": "2026-12-07 12:27:49 WIB", "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump", "sym": "DUCK", "reason": "vol1h 319<40k"}
+{"t": "2026-12-07 12:28:36 WIB", "mint": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet", "sym": "feetchain", "reason": "vol1h 42<40k"}
+{"t": "2026-12-07 12:29:22 WIB", "mint": "FS1yQ5m1D2oxhQfCuwT9Z33hXp7tAFgdsWkSQqvBpump", "sym": "Bizl", "reason": "vol1h 0<40k"}
