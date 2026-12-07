@@ -18178,3 +18178,5 @@
 {"t": "2026-12-07 20:32:07 WIB", "mint": "3JQ7Em2jd7pb4i9wB2Hdftc3B9SqMAekcqRRL5Qupump", "sym": "PAYDAY", "reason": "liq 6971<20k"}
 {"t": "2026-12-07 20:32:09 WIB", "mint": "ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump", "sym": "Marcello", "reason": "liq 1232<20k"}
 {"t": "2026-12-07 20:32:56 WIB", "mint": "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump", "sym": "SI-01", "reason": "liq 16920<20k"}
+{"t": "2026-12-07 20:33:42 WIB", "mint": "BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump", "sym": "Schr\u00f6ders", "reason": "vol1h 12256<40k"}
+{"t": "2026-12-07 20:33:44 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "score 0.504<0.6"}
