@@ -1,9 +1,3 @@
-{"t": "2026-12-07 23:39:30 WIB", "mint": "BpTDjUSXp8mhjcwbJsswF76F5iPm4aD298nYoPfhpump", "sym": "BCAT", "reason": "liq 1194<20k"}
-{"t": "2026-12-07 23:39:32 WIB", "mint": "BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump", "sym": "CelebrityGPT", "reason": "liq 1344<20k"}
-{"t": "2026-12-07 23:39:34 WIB", "mint": "5xWTStEAyKNBqFo3nHvWV5h8SXF9qADyow5CbKtzpump", "sym": "Poppy", "reason": "vol1h 2772<40k"}
-{"t": "2026-12-07 23:40:20 WIB", "mint": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump", "sym": "LOU", "reason": "vol1h 47<40k"}
-{"t": "2026-12-07 23:40:22 WIB", "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump", "sym": "LAURA", "reason": "score 0.585<0.6"}
-{"t": "2026-12-07 23:41:09 WIB", "mint": "5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump", "sym": "GFT", "reason": "liq 0<20k"}
 {"t": "2026-12-07 23:41:56 WIB", "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump", "sym": "TERELAC", "reason": "vol1h 9<40k"}
 {"t": "2026-12-07 23:44:58 WIB", "mint": "RSf1iEX3av3Qnuo3cBu3oDkZs631nTbMSCT2edoM1NE", "sym": "MINER", "reason": "vol1h 6143<40k"}
 {"t": "2026-12-07 23:45:44 WIB", "mint": "2GqU5XmeXxkkAUWNFYGJSsj9vWup3bybVmRCNz13pump", "sym": "KTYPRN", "reason": "vol1h 0<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-08 00:02:04 WIB", "mint": "EQXtvzvFmdgQBwNFSzgXptwEJxLMASMd6eTxbdHbpump", "sym": "QUANTOSHI", "reason": "vol1h 11865<40k"}
 {"t": "2026-12-08 00:04:21 WIB", "mint": "6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump", "sym": "HASH", "reason": "liq 1354<20k"}
 {"t": "2026-12-08 00:05:52 WIB", "mint": "BCWdF42fE7f5vTEuTBgtVJMv3u49FEs9UQJjEUqRpump", "sym": "COGE", "reason": "vol1h 7949<40k"}
+{"t": "2026-12-08 00:06:39 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 6528<40k"}
+{"t": "2026-12-08 00:06:41 WIB", "mint": "7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump", "sym": "INCARNA", "reason": "vol1h 28829<40k"}
+{"t": "2026-12-08 00:07:27 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 161<40k"}
+{"t": "2026-12-08 00:08:14 WIB", "mint": "6ssUhLGb94pZf8AYbsnkBUFobL7gREkB7572JHXhm2oW", "sym": "BOBO", "reason": "vol1h 30338<40k"}
+{"t": "2026-12-08 00:08:16 WIB", "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump", "sym": "LOR", "reason": "vol1h 1628<40k"}
+{"t": "2026-12-08 00:09:02 WIB", "mint": "GDcdtEnBEBqrMpMwpYXUtWfvEn28wCUF6BFUrrXgbonk", "sym": "FSG", "reason": "liq 3129<20k"}
