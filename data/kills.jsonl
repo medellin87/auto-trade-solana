@@ -1,5 +1,3 @@
-{"t": "2026-12-07 08:19:37 WIB", "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump", "sym": "SIE", "reason": "vol1h 22<40k"}
-{"t": "2026-12-07 08:19:39 WIB", "mint": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT", "sym": "Cockroach", "reason": "liq 19596<20k"}
 {"t": "2026-12-07 08:20:25 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 9948<40k"}
 {"t": "2026-12-07 08:21:12 WIB", "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump", "sym": "jobcat", "reason": "vol1h 358<40k"}
 {"t": "2026-12-07 08:22:44 WIB", "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump", "sym": "FEPE", "reason": "vol1h 1486<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-07 08:35:25 WIB", "mint": "EP6fR314fTFNiGL7cUWN1zrqtGNBmuyN7R1EUGkcrRQA", "sym": "SANTA", "reason": "liq 0<20k"}
 {"t": "2026-12-07 08:36:12 WIB", "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump", "sym": "BTC", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-07 08:36:58 WIB", "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump", "sym": "QROLL", "reason": "vol1h 17678<40k"}
+{"t": "2026-12-07 08:40:00 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "vol1h 384<40k"}
+{"t": "2026-12-07 08:40:02 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "score 0.473<0.6"}
