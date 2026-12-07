@@ -1,5 +1,3 @@
-{"t": "2026-12-07 22:03:46 WIB", "mint": "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump", "sym": "SI-01", "reason": "liq 1448<20k"}
-{"t": "2026-12-07 22:03:48 WIB", "mint": "9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump", "sym": "Pseudonymous", "reason": "liq 2412<20k"}
 {"t": "2026-12-07 22:04:35 WIB", "mint": "AqBex8aZBTpXjkvxVfPGMgB82f5dzkDPpzFh1meVpump", "sym": "STAKE", "reason": "vol1h 18684<40k"}
 {"t": "2026-12-07 22:04:36 WIB", "mint": "BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump", "sym": "Schr\u00f6ders", "reason": "vol1h 28670<40k"}
 {"t": "2026-12-07 22:04:38 WIB", "mint": "BCWdF42fE7f5vTEuTBgtVJMv3u49FEs9UQJjEUqRpump", "sym": "COGE", "reason": "vol1h 11226<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-07 22:25:32 WIB", "mint": "ACvac28J5LUyBuLDFZgga9bo6Apy1fJw7mb8xLhgpump", "sym": "IGNITE", "reason": "vol1h 260<40k"}
 {"t": "2026-12-07 22:26:19 WIB", "mint": "STRKF2cjTLMBqDMMcf7yP4m2SN1mdmZz7zypQVyMbvN", "sym": "STRKTERM", "reason": "vol1h 5946<40k"}
 {"t": "2026-12-07 22:27:05 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 794<40k"}
+{"t": "2026-12-07 22:28:37 WIB", "mint": "2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump", "sym": "HASH", "reason": "vol1h 2966<40k"}
+{"t": "2026-12-07 22:28:39 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "liq 10148<20k"}
