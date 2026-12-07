@@ -18722,3 +18722,7 @@
 {"t": "2026-12-08 03:55:32 WIB", "mint": "9doWp52vypiVBfq76ntyL2gJoddRB1zSK3c463p7pump", "sym": "SSR2", "reason": "vol1h 1582<40k"}
 {"t": "2026-12-08 03:56:19 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 1956<40k"}
 {"t": "2026-12-08 03:57:06 WIB", "mint": "BgerVbrKMELEkMRr27tEhANoKHTkqkt6TpHkzpWepump", "sym": "POW", "reason": "vol1h 25392<40k"}
+{"t": "2026-12-08 03:57:52 WIB", "mint": "6WbzvVZT1s67NLS8JqCcG97KEpV7gFZoGMzg1TCdpump", "sym": "Nick", "reason": "vol1h 17396<40k"}
+{"t": "2026-12-08 03:57:54 WIB", "mint": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump", "sym": "MIAOMIAO", "reason": "liq 3402<20k"}
+{"t": "2026-12-08 03:59:26 WIB", "mint": "2EqB8vZ3Vwadurg7DsS2QNuW8LeJdQfXkfomsEGqdcke", "sym": "SAT", "reason": "liq 0<20k"}
+{"t": "2026-12-08 04:00:12 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 6747<40k"}
