@@ -18213,3 +18213,8 @@
 {"t": "2026-12-07 20:58:37 WIB", "mint": "5moAEe9WVezdNXGVAq5cQg4V8sdoSyBvC6MXpeY4EAZk", "sym": "THUS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 21:00:54 WIB", "mint": "3uzDqNCFWuxvYWkFGvQ1AGXX5vCDaUAfFedMz8oYWNhX", "sym": "SANITARY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 21:00:55 WIB", "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump", "sym": "STC", "reason": "vol1h 33875<40k"}
+{"t": "2026-12-07 21:02:27 WIB", "mint": "3JQ7Em2jd7pb4i9wB2Hdftc3B9SqMAekcqRRL5Qupump", "sym": "PAYDAY", "reason": "liq 5365<20k"}
+{"t": "2026-12-07 21:02:29 WIB", "mint": "ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump", "sym": "Marcello", "reason": "vol1h 9796<40k"}
+{"t": "2026-12-07 21:03:16 WIB", "mint": "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump", "sym": "SI-01", "reason": "liq 19475<20k"}
+{"t": "2026-12-07 21:04:04 WIB", "mint": "BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump", "sym": "Schr\u00f6ders", "reason": "liq 11268<20k"}
+{"t": "2026-12-07 21:04:06 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "score 0.482<0.6"}
