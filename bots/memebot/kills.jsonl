@@ -17183,3 +17183,7 @@
 {"t": "2026-12-07 09:03:33 WIB", "mint": "GqsHrRpm5hWXSZcZFVb1VirjJAyRq26NubQx2Ky5pump", "sym": "LOCK", "reason": "vol1h 1<40k"}
 {"t": "2026-12-07 09:03:35 WIB", "mint": "C513thmurABUVwFrV4p8Z329NmdYUx8QRuZZbQyWpump", "sym": "13FI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 09:03:36 WIB", "mint": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump", "sym": "TTP", "reason": "vol1h 39526<40k"}
+{"t": "2026-12-07 09:05:08 WIB", "mint": "H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump", "sym": "B00B5", "reason": "vol1h 2323<40k"}
+{"t": "2026-12-07 09:05:54 WIB", "mint": "EP6fR314fTFNiGL7cUWN1zrqtGNBmuyN7R1EUGkcrRQA", "sym": "SANTA", "reason": "vol1h 3685<40k"}
+{"t": "2026-12-07 09:06:41 WIB", "mint": "28YYuR7MW23u9LGe5uBznNo1NAjr2w5HMcDzCkMCpump", "sym": "RUNES", "reason": "liq 0<20k"}
+{"t": "2026-12-07 09:06:43 WIB", "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump", "sym": "BTC", "reason": "liq 1426<20k"}
