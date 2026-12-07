@@ -18756,3 +18756,6 @@
 {"t": "2026-12-08 04:17:33 WIB", "mint": "BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump", "sym": "BABYGRINCH", "reason": "liq 1696<20k"}
 {"t": "2026-12-08 04:18:20 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 28314<40k"}
 {"t": "2026-12-08 04:19:07 WIB", "mint": "5NgwiV6yFCtc4AJSfrbRcatuFPfEv5GKt5VZma1XMray", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-08 04:19:53 WIB", "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump", "sym": "Suzy", "reason": "vol1h 4874<40k"}
+{"t": "2026-12-08 04:20:40 WIB", "mint": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump", "sym": "solANON", "reason": "vol1h 36552<40k"}
+{"t": "2026-12-08 04:20:42 WIB", "mint": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T", "sym": "SHRINCS", "reason": "top10 27.7%>25"}
