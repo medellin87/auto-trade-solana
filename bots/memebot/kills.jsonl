@@ -18451,3 +18451,6 @@
 {"t": "2026-12-08 00:23:05 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 2119<40k"}
 {"t": "2026-12-08 00:23:52 WIB", "mint": "AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v", "sym": "POPPY", "reason": "vol1h 23530<40k"}
 {"t": "2026-12-08 00:23:54 WIB", "mint": "E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump", "sym": "QAURA", "reason": "liq 1231<20k"}
+{"t": "2026-12-08 00:24:40 WIB", "mint": "C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump", "sym": "CATOSHI", "reason": "vol1h 14467<40k"}
+{"t": "2026-12-08 00:25:27 WIB", "mint": "HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump", "sym": "AMC", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-08 00:26:59 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 6907<40k"}
