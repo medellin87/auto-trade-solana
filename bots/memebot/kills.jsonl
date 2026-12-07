@@ -17237,3 +17237,6 @@
 {"t": "2026-12-07 09:36:33 WIB", "mint": "7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH", "sym": "BRO", "reason": "vol1h 4337<40k"}
 {"t": "2026-12-07 09:37:19 WIB", "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump", "sym": "BTC", "reason": "liq 1355<20k"}
 {"t": "2026-12-07 09:38:06 WIB", "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump", "sym": "QROLL", "reason": "vol1h 19022<40k"}
+{"t": "2026-12-07 09:41:07 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "vol1h 2<40k"}
+{"t": "2026-12-07 09:41:09 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "liq 13622<20k"}
+{"t": "2026-12-07 09:42:41 WIB", "mint": "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump", "sym": "BITCOINER", "reason": "liq 18657<20k"}
