@@ -1,9 +1,3 @@
-{"t": "2026-12-07 15:21:23 WIB", "mint": "8E5y9e8yu2VKE83eBYctupvDTUKE9FPEyrNxoPespump", "sym": "GINGERBREAD", "reason": "vol1h 4<40k"}
-{"t": "2026-12-07 15:22:10 WIB", "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump", "sym": "NYAN", "reason": "vol1h 1<40k"}
-{"t": "2026-12-07 15:22:57 WIB", "mint": "C7VcXdVyyqMfXfiK6TpCkHLriKQ5jGRX2cXWCxpPpump", "sym": "PAWS", "reason": "vol1h 173<40k"}
-{"t": "2026-12-07 15:22:58 WIB", "mint": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump", "sym": "BI", "reason": "liq 1639<20k"}
-{"t": "2026-12-07 15:23:00 WIB", "mint": "8XhWDbnCNTJ95trNNzhNVKpP1onvZrdGD1Thr6Atpump", "sym": "Prophecy", "reason": "vol1h 0<40k"}
-{"t": "2026-12-07 15:23:46 WIB", "mint": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL", "sym": "CALL", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 15:25:18 WIB", "mint": "7Py3J8MmTZ1KqFAWDrdpwigw9wnn8JDzoSurXv7dpump", "sym": "SOLmas", "reason": "vol1h 149<40k"}
 {"t": "2026-12-07 15:25:20 WIB", "mint": "7Y37onpyeZVAHwGd8onpKRfpkpfEX5H3fVPUd5BDZ18f", "sym": "Chudcat", "reason": "vol1h 1221<40k"}
 {"t": "2026-12-07 15:27:37 WIB", "mint": "uozPcWrmizeSxfid9MFy2c397uP7x2QzPz8p29apump", "sym": "survivor", "reason": "vol1h 0<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-07 15:39:26 WIB", "mint": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump", "sym": "s/acc", "reason": "vol1h 379<40k"}
 {"t": "2026-12-07 15:39:28 WIB", "mint": "2GqU5XmeXxkkAUWNFYGJSsj9vWup3bybVmRCNz13pump", "sym": "KTYPRN", "reason": "vol1h 62<40k"}
 {"t": "2026-12-07 15:40:15 WIB", "mint": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump", "sym": "TTP", "reason": "vol1h 446<40k"}
+{"t": "2026-12-07 15:41:01 WIB", "mint": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw", "sym": "Hamunigiri", "reason": "vol1h 101<40k"}
+{"t": "2026-12-07 15:41:48 WIB", "mint": "14LDSTYaRtuwZdq6DAAPqzGqBb2e6JNiyACcggX3CB9r", "sym": "SGNIR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 15:41:49 WIB", "mint": "28Ye1y4yVwZf61NvxdM4oURNpK3AfimkKvfFtjF5pump", "sym": "abc", "reason": "vol1h 17<40k"}
+{"t": "2026-12-07 15:42:36 WIB", "mint": "5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump", "sym": "wifmas", "reason": "vol1h 8<40k"}
+{"t": "2026-12-07 15:43:23 WIB", "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump", "sym": "BTC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 15:43:25 WIB", "mint": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump", "sym": "MEME", "reason": "score 0.578<0.6"}
