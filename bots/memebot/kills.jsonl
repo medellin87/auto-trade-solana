@@ -18614,3 +18614,7 @@
 {"t": "2026-12-08 02:31:04 WIB", "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump", "sym": "QKey", "reason": "liq 18099<20k"}
 {"t": "2026-12-08 02:31:05 WIB", "mint": "C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump", "sym": "CATOSHI", "reason": "vol1h 5743<40k"}
 {"t": "2026-12-08 02:33:24 WIB", "mint": "b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump", "sym": "STARKD", "reason": "liq 0<20k"}
+{"t": "2026-12-08 02:34:11 WIB", "mint": "YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump", "sym": "BOC", "reason": "vol1h 2214<40k"}
+{"t": "2026-12-08 02:35:43 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 659<40k"}
+{"t": "2026-12-08 02:35:44 WIB", "mint": "CwXpnPCJVN8ivrf3bKiKwrPctzeGXeFYYHYAwJLbpump", "sym": "ENGRAM", "reason": "vol1h 10234<40k"}
+{"t": "2026-12-08 02:35:46 WIB", "mint": "iYeR7bYWjvd5nq2ymhGrDq7Wpaauw6CX2QRVRF2BURN", "sym": "BURN", "reason": "liq 4081<20k"}
