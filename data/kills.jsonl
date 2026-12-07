@@ -1,8 +1,3 @@
-{"t": "2026-12-08 01:18:21 WIB", "mint": "CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump", "sym": "SHIP", "reason": "liq 0<20k"}
-{"t": "2026-12-08 01:18:22 WIB", "mint": "E83zenhbw4xxsjTUEKNYf1tTjGmsV8YRgVWibcBEpump", "sym": "QSecure", "reason": "vol1h 10258<40k"}
-{"t": "2026-12-08 01:19:54 WIB", "mint": "5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump", "sym": "wifmas", "reason": "vol1h 301<40k"}
-{"t": "2026-12-08 01:20:41 WIB", "mint": "GkXj4HuqDJSTBZ323oxm4eP68Q2J9qncXnq6hRiS2ray", "sym": "ARCANUM", "reason": "vol1h 0<40k"}
-{"t": "2026-12-08 01:20:43 WIB", "mint": "A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump", "sym": "POCAT", "reason": "top10 25.2%>25"}
 {"t": "2026-12-08 01:21:30 WIB", "mint": "Bcy8NLu22i2HKtfSqD3f8Bez2zLCEKVBMkzB4t9qpump", "sym": "Prian", "reason": "vol1h 636<40k"}
 {"t": "2026-12-08 01:22:16 WIB", "mint": "DwQC3dG1fbDXq8CApDCxowbb2hVLaPn4evEWv22mbonk", "sym": "XBT", "reason": "vol1h 4542<40k"}
 {"t": "2026-12-08 01:23:48 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 4616<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-08 01:39:22 WIB", "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump", "sym": "LOR", "reason": "vol1h 384<40k"}
 {"t": "2026-12-08 01:40:09 WIB", "mint": "DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump", "sym": "SIRIUS", "reason": "liq 19729<20k"}
 {"t": "2026-12-08 01:40:10 WIB", "mint": "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG", "sym": "TITCOIN", "reason": "vol1h 15580<40k"}
+{"t": "2026-12-08 01:41:42 WIB", "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump", "sym": "LAURA", "reason": "score 0.562<0.6"}
+{"t": "2026-12-08 01:43:14 WIB", "mint": "3MCnqee2SxZht8BbAZx1wdymwU2biBiey44Ea6RJpump", "sym": "Claus", "reason": "vol1h 35356<40k"}
+{"t": "2026-12-08 01:43:16 WIB", "mint": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump", "sym": "POPDOG", "reason": "vol1h 7849<40k"}
+{"t": "2026-12-08 01:43:17 WIB", "mint": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump", "sym": "CORGI", "reason": "vol1h 11443<40k"}
+{"t": "2026-12-08 01:43:19 WIB", "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump", "sym": "TERELAC", "reason": "vol1h 0<40k"}
