@@ -1,8 +1,3 @@
-{"t": "2026-12-07 06:39:19 WIB", "mint": "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump", "sym": "Singularity", "reason": "liq 14807<20k"}
-{"t": "2026-12-07 06:41:36 WIB", "mint": "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump", "sym": "\ud83d\udc4d", "reason": "vol1h 35736<40k"}
-{"t": "2026-12-07 06:42:22 WIB", "mint": "8qBEA937J61wepsfsFihPbTj4fQUYDJ7r4yCn8SWpump", "sym": "Qubyx", "reason": "vol1h 0<40k"}
-{"t": "2026-12-07 06:42:24 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 490<40k"}
-{"t": "2026-12-07 06:43:10 WIB", "mint": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump", "sym": "ai/dec", "reason": "vol1h 13068<40k"}
 {"t": "2026-12-07 06:43:12 WIB", "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump", "sym": "NYAN", "reason": "vol1h 13<40k"}
 {"t": "2026-12-07 06:43:59 WIB", "mint": "QUANTbYNgqoRwpsmv9HrnQCUUMegSSqBPtyWMBL1RRf", "sym": "QOVERT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 06:44:47 WIB", "mint": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL", "sym": "CALL", "reason": "vol1h 7899<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-07 06:54:20 WIB", "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump", "sym": "FUNNY", "reason": "vol1h 2334<40k"}
 {"t": "2026-12-07 06:55:52 WIB", "mint": "CqTSXwgHPksQ6RxDMX2kr5TYcejJYAVBQ5h4Nu5ppump", "sym": "microsoft", "reason": "vol1h 30017<40k"}
 {"t": "2026-12-07 06:57:23 WIB", "mint": "28X3vuWJppgirZ3J8nyS9oA9Ds8oRAdfPPuBJQpUpump", "sym": "CHEESEBALL", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 07:00:25 WIB", "mint": "HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p", "sym": "PBTC", "reason": "vol1h 587<40k"}
+{"t": "2026-12-07 07:00:27 WIB", "mint": "6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H", "sym": "SAT", "reason": "top10 26.8%>25"}
+{"t": "2026-12-07 07:00:28 WIB", "mint": "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump", "sym": "bottom", "reason": "vol1h 64<40k"}
+{"t": "2026-12-07 07:00:30 WIB", "mint": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump", "sym": "s/acc", "reason": "vol1h 1156<40k"}
+{"t": "2026-12-07 07:00:31 WIB", "mint": "EUKFw1AnVGRozDWmDrbjvvmvJbrfNgyNXmviYigepump", "sym": "QCAT", "reason": "vol1h 930<40k"}
