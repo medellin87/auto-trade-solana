@@ -17522,3 +17522,9 @@
 {"t": "2026-12-07 12:51:26 WIB", "mint": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL", "sym": "CALL", "reason": "vol1h 264<40k"}
 {"t": "2026-12-07 12:52:58 WIB", "mint": "7Py3J8MmTZ1KqFAWDrdpwigw9wnn8JDzoSurXv7dpump", "sym": "SOLmas", "reason": "liq 0<20k"}
 {"t": "2026-12-07 12:52:59 WIB", "mint": "7Y37onpyeZVAHwGd8onpKRfpkpfEX5H3fVPUd5BDZ18f", "sym": "Chudcat", "reason": "vol1h 3258<40k"}
+{"t": "2026-12-07 12:55:16 WIB", "mint": "uozPcWrmizeSxfid9MFy2c397uP7x2QzPz8p29apump", "sym": "survivor", "reason": "liq 0<20k"}
+{"t": "2026-12-07 12:55:17 WIB", "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH", "sym": "LAURA", "reason": "vol1h 10043<40k"}
+{"t": "2026-12-07 12:55:19 WIB", "mint": "DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump", "sym": "Zhdun", "reason": "liq 0<20k"}
+{"t": "2026-12-07 12:55:21 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 12775<40k"}
+{"t": "2026-12-07 12:56:07 WIB", "mint": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz", "sym": "BOB", "reason": "liq 6703<20k"}
+{"t": "2026-12-07 12:56:54 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "score 0.589<0.6"}
