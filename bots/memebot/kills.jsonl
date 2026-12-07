@@ -17617,3 +17617,8 @@
 {"t": "2026-12-07 13:52:26 WIB", "mint": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL", "sym": "CALL", "reason": "vol1h 1<40k"}
 {"t": "2026-12-07 13:53:58 WIB", "mint": "7Py3J8MmTZ1KqFAWDrdpwigw9wnn8JDzoSurXv7dpump", "sym": "SOLmas", "reason": "vol1h 13662<40k"}
 {"t": "2026-12-07 13:53:59 WIB", "mint": "7Y37onpyeZVAHwGd8onpKRfpkpfEX5H3fVPUd5BDZ18f", "sym": "Chudcat", "reason": "vol1h 7095<40k"}
+{"t": "2026-12-07 13:56:16 WIB", "mint": "uozPcWrmizeSxfid9MFy2c397uP7x2QzPz8p29apump", "sym": "survivor", "reason": "vol1h 6<40k"}
+{"t": "2026-12-07 13:56:17 WIB", "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH", "sym": "LAURA", "reason": "vol1h 11496<40k"}
+{"t": "2026-12-07 13:56:19 WIB", "mint": "DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump", "sym": "Zhdun", "reason": "liq 11174<20k"}
+{"t": "2026-12-07 13:57:06 WIB", "mint": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz", "sym": "BOB", "reason": "vol1h 2097<40k"}
+{"t": "2026-12-07 13:57:53 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "score 0.515<0.6"}
