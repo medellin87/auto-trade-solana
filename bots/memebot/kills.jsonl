@@ -18875,3 +18875,7 @@
 {"t": "2026-12-08 05:50:36 WIB", "mint": "FZPkheKpzj7BLhtZnpj58skvhfEDJ7uDvekM7J4Mpump", "sym": "SNORP", "reason": "liq 0<20k"}
 {"t": "2026-12-08 05:52:07 WIB", "mint": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump", "sym": "solANON", "reason": "vol1h 11028<40k"}
 {"t": "2026-12-08 05:52:09 WIB", "mint": "BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T", "sym": "SHRINCS", "reason": "vol1h 17262<40k"}
+{"t": "2026-12-08 05:52:55 WIB", "mint": "5TBMvmkTM9wFMrRiEu6f26jAaf2AZtLrGTxL9NNzpump", "sym": "ALT", "reason": "vol1h 4931<40k"}
+{"t": "2026-12-08 05:52:57 WIB", "mint": "BbvpossNpcHGTimTNSkjaXscCqdRM3FS4tM8MyKebA62", "sym": "BUDDY", "reason": "vol1h 21190<40k"}
+{"t": "2026-12-08 05:52:59 WIB", "mint": "CUEMXmdmd238hEfQbJ2MYqpXzs5qQNCpHR1Lddvypump", "sym": "2027", "reason": "vol1h 28628<40k"}
+{"t": "2026-12-08 05:55:16 WIB", "mint": "GeyagmAZzTFE8DATn7QYWquRHLLrZ1aTtoZM2APmDxGk", "sym": "IBG", "reason": "liq 11573<20k"}
