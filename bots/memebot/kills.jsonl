@@ -17379,3 +17379,10 @@
 {"t": "2026-12-07 11:12:58 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "vol1h 9724<40k"}
 {"t": "2026-12-07 11:13:45 WIB", "mint": "8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump", "sym": "SAT", "reason": "liq 0<20k"}
 {"t": "2026-12-07 11:14:32 WIB", "mint": "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump", "sym": "BITCOINER", "reason": "liq 1530<20k"}
+{"t": "2026-12-07 11:16:49 WIB", "mint": "2vWpQTsZfvDjT5k5YAEHzpNmEq3UmomGLW9FqMPxpump", "sym": "X", "reason": "vol1h 1264<40k"}
+{"t": "2026-12-07 11:17:35 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 31<40k"}
+{"t": "2026-12-07 11:17:37 WIB", "mint": "8qBEA937J61wepsfsFihPbTj4fQUYDJ7r4yCn8SWpump", "sym": "Qubyx", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 11:18:24 WIB", "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump", "sym": "NYAN", "reason": "vol1h 266<40k"}
+{"t": "2026-12-07 11:19:10 WIB", "mint": "C7VcXdVyyqMfXfiK6TpCkHLriKQ5jGRX2cXWCxpPpump", "sym": "PAWS", "reason": "liq 0<20k"}
+{"t": "2026-12-07 11:19:12 WIB", "mint": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump", "sym": "BI", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-07 11:19:14 WIB", "mint": "8XhWDbnCNTJ95trNNzhNVKpP1onvZrdGD1Thr6Atpump", "sym": "Prophecy", "reason": "vol1h 7200<40k"}
