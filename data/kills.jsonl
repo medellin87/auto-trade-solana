@@ -1,9 +1,3 @@
-{"t": "2026-12-08 04:45:35 WIB", "mint": "7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump", "sym": "bob", "reason": "liq 7600<20k"}
-{"t": "2026-12-08 04:46:21 WIB", "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump", "sym": "TERELAC", "reason": "vol1h 2<40k"}
-{"t": "2026-12-08 04:46:23 WIB", "mint": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump", "sym": "CORGI", "reason": "vol1h 1846<40k"}
-{"t": "2026-12-08 04:46:24 WIB", "mint": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump", "sym": "POPDOG", "reason": "vol1h 1125<40k"}
-{"t": "2026-12-08 04:47:56 WIB", "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump", "sym": "FIONA", "reason": "vol1h 4287<40k"}
-{"t": "2026-12-08 04:47:58 WIB", "mint": "BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump", "sym": "BABYGRINCH", "reason": "liq 1641<20k"}
 {"t": "2026-12-08 04:48:44 WIB", "mint": "BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump", "sym": "AXOLOTL", "reason": "vol1h 29326<40k"}
 {"t": "2026-12-08 04:49:31 WIB", "mint": "5NgwiV6yFCtc4AJSfrbRcatuFPfEv5GKt5VZma1XMray", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-08 04:50:18 WIB", "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump", "sym": "Suzy", "reason": "vol1h 3897<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-08 05:08:07 WIB", "mint": "A9uG8tXPs8waB1zX9YWf2xA1LoX3wRQSy5THvPGKpump", "sym": "SVQ", "reason": "vol1h 46<40k"}
 {"t": "2026-12-08 05:08:09 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 674<40k"}
 {"t": "2026-12-08 05:08:56 WIB", "mint": "5k1Lj7A7LgEpzbp5hjEhDXDoTHLcAddXz5rPXBmipump", "sym": "KYM", "reason": "vol1h 12101<40k"}
+{"t": "2026-12-08 05:09:42 WIB", "mint": "AtL521ixP8hdvpmFWY3z1mAuff9dELwrYARiquV6pump", "sym": "XENA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-08 05:10:29 WIB", "mint": "BCWdF42fE7f5vTEuTBgtVJMv3u49FEs9UQJjEUqRpump", "sym": "COGE", "reason": "vol1h 44<40k"}
+{"t": "2026-12-08 05:11:16 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 50<40k"}
+{"t": "2026-12-08 05:11:17 WIB", "mint": "L2PSfj2MiJUMad4RYRsvTZCo7KE7nW2vP3Ew8pRwzp9", "sym": "L2P", "reason": "vol1h 152<40k"}
+{"t": "2026-12-08 05:11:19 WIB", "mint": "6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump", "sym": "STEVE", "reason": "liq 2326<20k"}
+{"t": "2026-12-08 05:12:05 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 661<40k"}
