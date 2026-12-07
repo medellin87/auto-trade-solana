@@ -1,9 +1,3 @@
-{"t": "2026-12-07 10:09:28 WIB", "mint": "EHngp44ZbNPLJCPLSypboZz7SLXCjfsVkx4gEnp7pump", "sym": "LUNC", "reason": "vol1h 9<40k"}
-{"t": "2026-12-07 10:11:45 WIB", "mint": "7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz", "sym": "Tolean", "reason": "vol1h 17<40k"}
-{"t": "2026-12-07 10:11:46 WIB", "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump", "sym": "NYSE", "reason": "vol1h 17475<40k"}
-{"t": "2026-12-07 10:13:18 WIB", "mint": "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump", "sym": "BITCOINER", "reason": "liq 17859<20k"}
-{"t": "2026-12-07 10:15:35 WIB", "mint": "2vWpQTsZfvDjT5k5YAEHzpNmEq3UmomGLW9FqMPxpump", "sym": "X", "reason": "liq 0<20k"}
-{"t": "2026-12-07 10:16:21 WIB", "mint": "8qBEA937J61wepsfsFihPbTj4fQUYDJ7r4yCn8SWpump", "sym": "Qubyx", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 10:16:23 WIB", "mint": "EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump", "sym": "$Fusion", "reason": "vol1h 32<40k"}
 {"t": "2026-12-07 10:17:09 WIB", "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump", "sym": "NYAN", "reason": "vol1h 17<40k"}
 {"t": "2026-12-07 10:17:54 WIB", "mint": "8XhWDbnCNTJ95trNNzhNVKpP1onvZrdGD1Thr6Atpump", "sym": "Prophecy", "reason": "vol1h 19040<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-07 10:30:34 WIB", "mint": "Bf1GjDfoG5yh8xXh9sAXhkk4AFJy93HwV5tCtb7Bpump", "sym": "SEED", "reason": "liq 0<20k"}
 {"t": "2026-12-07 10:30:35 WIB", "mint": "HBm4YvfW5TLuBTHZjQ7r774BUPKuGdm9YjrbBBBhpump", "sym": "STOCKING", "reason": "vol1h 2005<40k"}
 {"t": "2026-12-07 10:31:22 WIB", "mint": "5k15d9g14ZJ2cNR8Kd9ChUjHsqzUMCkBhm94GiR2pump", "sym": "Xm$ss", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 10:33:39 WIB", "mint": "H26kosc2gDH9ojKaoWgCBZRhinEz9EQGAtX6r5pZpump", "sym": "KOL", "reason": "vol1h 30087<40k"}
+{"t": "2026-12-07 10:34:26 WIB", "mint": "EUKFw1AnVGRozDWmDrbjvvmvJbrfNgyNXmviYigepump", "sym": "QCAT", "reason": "vol1h 32<40k"}
+{"t": "2026-12-07 10:34:27 WIB", "mint": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump", "sym": "s/acc", "reason": "vol1h 24<40k"}
+{"t": "2026-12-07 10:35:14 WIB", "mint": "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump", "sym": "TTP", "reason": "vol1h 3689<40k"}
+{"t": "2026-12-07 10:36:00 WIB", "mint": "ZRwAfoMvG82gwEAeB9fEPkYJuRHX4m4TcYpA9agpump", "sym": "ADAMTOSHI", "reason": "vol1h 4589<40k"}
+{"t": "2026-12-07 10:36:02 WIB", "mint": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw", "sym": "Hamunigiri", "reason": "vol1h 4736<40k"}
