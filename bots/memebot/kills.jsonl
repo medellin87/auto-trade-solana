@@ -18180,3 +18180,7 @@
 {"t": "2026-12-07 20:32:56 WIB", "mint": "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump", "sym": "SI-01", "reason": "liq 16920<20k"}
 {"t": "2026-12-07 20:33:42 WIB", "mint": "BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump", "sym": "Schr\u00f6ders", "reason": "vol1h 12256<40k"}
 {"t": "2026-12-07 20:33:44 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "score 0.504<0.6"}
+{"t": "2026-12-07 20:37:31 WIB", "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump", "sym": "TEST", "reason": "vol1h 5180<40k"}
+{"t": "2026-12-07 20:37:33 WIB", "mint": "BXHDvz5jeBwH3nyvk4HHQRh6iyzKXHawjEtjtZAx5EqD", "sym": "bun", "reason": "vol1h 28913<40k"}
+{"t": "2026-12-07 20:38:19 WIB", "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump", "sym": "SCHROD", "reason": "score 0.242<0.6"}
+{"t": "2026-12-07 20:39:08 WIB", "mint": "HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q", "sym": "Bobo", "reason": "vol1h 36993<40k"}
