@@ -18726,3 +18726,7 @@
 {"t": "2026-12-08 03:57:54 WIB", "mint": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump", "sym": "MIAOMIAO", "reason": "liq 3402<20k"}
 {"t": "2026-12-08 03:59:26 WIB", "mint": "2EqB8vZ3Vwadurg7DsS2QNuW8LeJdQfXkfomsEGqdcke", "sym": "SAT", "reason": "liq 0<20k"}
 {"t": "2026-12-08 04:00:12 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 6747<40k"}
+{"t": "2026-12-08 04:00:59 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 3088<40k"}
+{"t": "2026-12-08 04:01:46 WIB", "mint": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump", "sym": "Pikku", "reason": "liq 15325<20k"}
+{"t": "2026-12-08 04:02:36 WIB", "mint": "C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump", "sym": "CATOSHI", "reason": "vol1h 5451<40k"}
+{"t": "2026-12-08 04:04:08 WIB", "mint": "C2A448QC7tWqjn2XPSkaWVfaLPFnVEfJa4PYMkSjnoir", "sym": "NOIRSTARK", "reason": "vol1h 9251<40k"}
