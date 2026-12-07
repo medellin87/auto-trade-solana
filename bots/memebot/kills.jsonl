@@ -18653,3 +18653,7 @@
 {"t": "2026-12-08 03:00:46 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 1<40k"}
 {"t": "2026-12-08 03:00:48 WIB", "mint": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump", "sym": "Pikku", "reason": "liq 15027<20k"}
 {"t": "2026-12-08 03:00:49 WIB", "mint": "BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw", "sym": "MIAOMIAO", "reason": "vol1h 21326<40k"}
+{"t": "2026-12-08 03:01:36 WIB", "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump", "sym": "QKey", "reason": "liq 8179<20k"}
+{"t": "2026-12-08 03:01:37 WIB", "mint": "C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump", "sym": "CATOSHI", "reason": "vol1h 6013<40k"}
+{"t": "2026-12-08 03:03:56 WIB", "mint": "5M9Pe5p6G2De8NcjZX5EXyZQL6Qzk72T2yHA7VKUpump", "sym": "HINGE", "reason": "vol1h 9997<40k"}
+{"t": "2026-12-08 03:03:58 WIB", "mint": "b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump", "sym": "STARKD", "reason": "liq 6355<20k"}
