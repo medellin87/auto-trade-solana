@@ -17476,3 +17476,9 @@
 {"t": "2026-12-07 12:20:01 WIB", "mint": "8XhWDbnCNTJ95trNNzhNVKpP1onvZrdGD1Thr6Atpump", "sym": "Prophecy", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 12:20:48 WIB", "mint": "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL", "sym": "CALL", "reason": "vol1h 310<40k"}
 {"t": "2026-12-07 12:23:05 WIB", "mint": "BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump", "sym": "BITCOINER", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 12:24:37 WIB", "mint": "uozPcWrmizeSxfid9MFy2c397uP7x2QzPz8p29apump", "sym": "survivor", "reason": "vol1h 30117<40k"}
+{"t": "2026-12-07 12:24:38 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 8783<40k"}
+{"t": "2026-12-07 12:25:25 WIB", "mint": "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump", "sym": "jobcat", "reason": "vol1h 248<40k"}
+{"t": "2026-12-07 12:25:26 WIB", "mint": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz", "sym": "BOB", "reason": "liq 12620<20k"}
+{"t": "2026-12-07 12:26:14 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "score 0.521<0.6"}
+{"t": "2026-12-07 12:26:16 WIB", "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH", "sym": "BITCOINER", "reason": "score 0.499<0.6"}
