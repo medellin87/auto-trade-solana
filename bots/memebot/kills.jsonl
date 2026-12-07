@@ -18247,3 +18247,7 @@
 {"t": "2026-12-07 21:28:09 WIB", "mint": "2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump", "sym": "HASH", "reason": "liq 0<20k"}
 {"t": "2026-12-07 21:28:56 WIB", "mint": "5moAEe9WVezdNXGVAq5cQg4V8sdoSyBvC6MXpeY4EAZk", "sym": "THUS", "reason": "vol1h 1<40k"}
 {"t": "2026-12-07 21:31:13 WIB", "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump", "sym": "STC", "reason": "vol1h 19418<40k"}
+{"t": "2026-12-07 21:32:44 WIB", "mint": "3JQ7Em2jd7pb4i9wB2Hdftc3B9SqMAekcqRRL5Qupump", "sym": "PAYDAY", "reason": "vol1h 24090<40k"}
+{"t": "2026-12-07 21:32:46 WIB", "mint": "ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump", "sym": "Marcello", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 21:33:32 WIB", "mint": "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump", "sym": "SI-01", "reason": "liq 13818<20k"}
+{"t": "2026-12-07 21:34:21 WIB", "mint": "BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump", "sym": "Schr\u00f6ders", "reason": "liq 5096<20k"}
