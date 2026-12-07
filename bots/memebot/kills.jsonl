@@ -17574,3 +17574,8 @@
 {"t": "2026-12-07 13:26:02 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 18807<40k"}
 {"t": "2026-12-07 13:26:48 WIB", "mint": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz", "sym": "BOB", "reason": "vol1h 15025<40k"}
 {"t": "2026-12-07 13:27:55 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "rugcheck data unavailable"}
+{"t": "2026-12-07 13:28:42 WIB", "mint": "Fqg2GkGyEiasiJ8sW8hX4pd4T5noqaJpEd8LVwB7pump", "sym": "Hornsby", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 13:28:43 WIB", "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump", "sym": "DUCK", "reason": "vol1h 517<40k"}
+{"t": "2026-12-07 13:29:30 WIB", "mint": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet", "sym": "feetchain", "reason": "vol1h 2<40k"}
+{"t": "2026-12-07 13:30:17 WIB", "mint": "FS1yQ5m1D2oxhQfCuwT9Z33hXp7tAFgdsWkSQqvBpump", "sym": "Bizl", "reason": "vol1h 30<40k"}
+{"t": "2026-12-07 13:30:19 WIB", "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump", "sym": "SATINU", "reason": "score 0.568<0.6"}

@@ -1,8 +1,3 @@
-{"t": "2026-12-07 13:08:43 WIB", "mint": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw", "sym": "Hamunigiri", "reason": "vol1h 810<40k"}
-{"t": "2026-12-07 13:09:29 WIB", "mint": "14LDSTYaRtuwZdq6DAAPqzGqBb2e6JNiyACcggX3CB9r", "sym": "SGNIR", "reason": "vol1h 0<40k"}
-{"t": "2026-12-07 13:09:31 WIB", "mint": "28Ye1y4yVwZf61NvxdM4oURNpK3AfimkKvfFtjF5pump", "sym": "abc", "reason": "vol1h 53<40k"}
-{"t": "2026-12-07 13:09:33 WIB", "mint": "6YXaBFMXX3d5Yf69dSiR2n1FVRpZSJjgwX6Eq8mQpump", "sym": "Believe", "reason": "vol1h 6<40k"}
-{"t": "2026-12-07 13:10:19 WIB", "mint": "7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH", "sym": "BRO", "reason": "vol1h 1444<40k"}
 {"t": "2026-12-07 13:11:06 WIB", "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump", "sym": "BTC", "reason": "vol1h 0<40k"}
 {"t": "2026-12-07 13:11:07 WIB", "mint": "AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump", "sym": "0xB00B5", "reason": "vol1h 93<40k"}
 {"t": "2026-12-07 13:11:56 WIB", "mint": "Bcy8NLu22i2HKtfSqD3f8Bez2zLCEKVBMkzB4t9qpump", "sym": "Prian", "reason": "vol1h 3253<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-07 13:26:02 WIB", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "sym": "QBTC", "reason": "vol1h 18807<40k"}
 {"t": "2026-12-07 13:26:48 WIB", "mint": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz", "sym": "BOB", "reason": "vol1h 15025<40k"}
 {"t": "2026-12-07 13:27:55 WIB", "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump", "sym": "PumpFrog", "reason": "rugcheck data unavailable"}
+{"t": "2026-12-07 13:28:42 WIB", "mint": "Fqg2GkGyEiasiJ8sW8hX4pd4T5noqaJpEd8LVwB7pump", "sym": "Hornsby", "reason": "vol1h 0<40k"}
+{"t": "2026-12-07 13:28:43 WIB", "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump", "sym": "DUCK", "reason": "vol1h 517<40k"}
+{"t": "2026-12-07 13:29:30 WIB", "mint": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet", "sym": "feetchain", "reason": "vol1h 2<40k"}
+{"t": "2026-12-07 13:30:17 WIB", "mint": "FS1yQ5m1D2oxhQfCuwT9Z33hXp7tAFgdsWkSQqvBpump", "sym": "Bizl", "reason": "vol1h 30<40k"}
+{"t": "2026-12-07 13:30:19 WIB", "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump", "sym": "SATINU", "reason": "score 0.568<0.6"}
