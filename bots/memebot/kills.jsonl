@@ -15711,3 +15711,5 @@
 {"t": "2026-12-09 06:07:00 WIB", "mint": "2gB5n39powjEfqoPQw6U6bhavJ5Lk8jANvghCuwtpump", "sym": "EAI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-09 06:07:01 WIB", "mint": "D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump", "sym": "TWO", "reason": "liq 0<20k"}
 {"t": "2026-12-09 06:07:48 WIB", "mint": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump", "sym": "SHIPORDIE", "reason": "vol1h 2239<40k"}
+{"t": "2026-12-09 06:10:50 WIB", "mint": "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump", "sym": "bullieve", "reason": "top10 53.3%>25"}
+{"t": "2026-12-09 06:10:52 WIB", "mint": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump", "sym": "ALM", "reason": "LP locked 25%<90"}
