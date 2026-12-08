@@ -15348,3 +15348,6 @@
 {"t": "2026-12-09 01:51:37 WIB", "mint": "911oEHxioRaTLXpF262kJMJHc8XZcGJARLEbYt8Xe67f", "sym": "eCash", "reason": "vol1h 1737<40k"}
 {"t": "2026-12-09 01:51:39 WIB", "mint": "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4", "sym": "ECCHI", "reason": "liq 13736<20k"}
 {"t": "2026-12-09 01:52:25 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 15439<40k"}
+{"t": "2026-12-09 01:53:57 WIB", "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump", "sym": "1000XMAS", "reason": "vol1h 167<40k"}
+{"t": "2026-12-09 01:54:44 WIB", "mint": "HBj61UeW5Ff6UBPp7pjvmiR4drceDMu7rxe1VVZ83aMx", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-09 01:54:45 WIB", "mint": "F9gFxa6xHDSS8wzuhKpzXprqMLysDsgS5JjRdgfrune", "sym": "BTCFUN", "reason": "vol1h 10686<40k"}
