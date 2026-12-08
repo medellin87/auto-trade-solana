@@ -15597,3 +15597,6 @@
 {"t": "2026-12-09 04:51:34 WIB", "mint": "CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump", "sym": "SEEKIA", "reason": "vol1h 43<40k"}
 {"t": "2026-12-09 04:51:36 WIB", "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH", "sym": "SATS", "reason": "score 0.288<0.6"}
 {"t": "2026-12-09 04:51:38 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 3376<40k"}
+{"t": "2026-12-09 04:53:10 WIB", "mint": "J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump", "sym": "SI", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-09 04:53:56 WIB", "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump", "sym": "RUMORS", "reason": "liq 15315<20k"}
+{"t": "2026-12-09 04:54:43 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 675<40k"}
