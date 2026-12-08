@@ -19715,3 +19715,7 @@
 {"t": "2026-12-08 16:52:16 WIB", "mint": "9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump", "sym": "ASSETS", "reason": "liq 0<20k"}
 {"t": "2026-12-08 16:53:02 WIB", "mint": "3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump", "sym": "WAJ", "reason": "vol1h 4440<40k"}
 {"t": "2026-12-08 16:53:49 WIB", "mint": "GG8iVd4BWvv9B4TVEaAqpiqVehVyzox7Mi7bG8aKpump", "sym": "MOGMAS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-08 16:55:21 WIB", "mint": "5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump", "sym": "Even", "reason": "vol1h 98<40k"}
+{"t": "2026-12-08 16:55:22 WIB", "mint": "yPcCWoEKbnneXfHTJ713d3Zm2deDFCbxrBvEE2Mpump", "sym": "WAJ", "reason": "vol1h 249<40k"}
+{"t": "2026-12-08 16:56:09 WIB", "mint": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump", "sym": "Panda", "reason": "vol1h 138<40k"}
+{"t": "2026-12-08 16:56:55 WIB", "mint": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5", "sym": "TENDIES", "reason": "vol1h 1246<40k"}
