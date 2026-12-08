@@ -19635,3 +19635,8 @@
 {"t": "2026-12-08 15:40:15 WIB", "mint": "HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump", "sym": "PFP", "reason": "liq 13108<20k"}
 {"t": "2026-12-08 15:41:02 WIB", "mint": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump", "sym": "CALLIT", "reason": "vol1h 98<40k"}
 {"t": "2026-12-08 15:41:48 WIB", "mint": "6KDh3wLSZMg37nnU7prtKZr7Rut7WQGSf33Vp1G7pump", "sym": "ANSEM", "reason": "vol1h 129<40k"}
+{"t": "2026-12-08 15:44:05 WIB", "mint": "Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump", "sym": "CALL", "reason": "vol1h 46<40k"}
+{"t": "2026-12-08 15:44:07 WIB", "mint": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump", "sym": "GIANT", "reason": "vol1h 804<40k"}
+{"t": "2026-12-08 15:44:53 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 492<40k"}
+{"t": "2026-12-08 15:44:55 WIB", "mint": "C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump", "sym": "ALM", "reason": "liq 1311<20k"}
+{"t": "2026-12-08 15:46:27 WIB", "mint": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump", "sym": "MIM", "reason": "risk:Creator history of rugged tokens"}
