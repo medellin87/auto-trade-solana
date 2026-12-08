@@ -15514,3 +15514,10 @@
 {"t": "2026-12-09 03:56:31 WIB", "mint": "BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-09 03:56:32 WIB", "mint": "bLamehFr4YQzAJWDj13F8cppMtAMDT8piSJhHGvcy6W", "sym": "Blame", "reason": "vol1h 23049<40k"}
 {"t": "2026-12-09 03:56:34 WIB", "mint": "HBj61UeW5Ff6UBPp7pjvmiR4drceDMu7rxe1VVZ83aMx", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-09 03:57:20 WIB", "mint": "3D7HKm8ZyEjS2QLNb6Nppi41dJSEJZL2shdmery6pump", "sym": "BWICK", "reason": "vol1h 19487<40k"}
+{"t": "2026-12-09 03:57:22 WIB", "mint": "Yd2WuFb2dBiiSbtY4m5kwBpfPdzLVtQaAUPv1ThqUmB", "sym": "STATS", "reason": "vol1h 981<40k"}
+{"t": "2026-12-09 03:58:21 WIB", "mint": "9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q", "sym": "DUDU", "reason": "vol1h 0<40k"}
+{"t": "2026-12-09 03:58:23 WIB", "mint": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump", "sym": "CATMAS", "reason": "vol1h 1375<40k"}
+{"t": "2026-12-09 03:58:24 WIB", "mint": "FB8FFXxjiuyniZxw5mzedhu3GwZJsqHM3Looy3dkpump", "sym": "GIFTS", "reason": "liq 6025<20k"}
+{"t": "2026-12-09 03:58:26 WIB", "mint": "32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9", "sym": "Dolly", "reason": "vol1h 4953<40k"}
+{"t": "2026-12-09 03:59:13 WIB", "mint": "9UQJh68FYFAdXgUQYZQXjdk7WrPdDMZY7zH9gG9ZywV6", "sym": "ANEX", "reason": "vol1h 0<40k"}
