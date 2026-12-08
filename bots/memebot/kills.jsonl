@@ -15502,3 +15502,6 @@
 {"t": "2026-12-09 03:46:25 WIB", "mint": "CjH7ZrLQoM7ynnXq9LwZXn5YB6QvQd6qzPUQTrsMqbit", "sym": "QI", "reason": "vol1h 19173<40k"}
 {"t": "2026-12-09 03:46:27 WIB", "mint": "D87VQjKfM8yAJMf3FiFHwimWeUZsLgt5W3W7aQwjpump", "sym": "Snowflake", "reason": "vol1h 4254<40k"}
 {"t": "2026-12-09 03:47:13 WIB", "mint": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump", "sym": "ballhog", "reason": "vol1h 4983<40k"}
+{"t": "2026-12-09 03:47:35 WIB", "mint": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-09 03:47:51 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 3420<40k"}
+{"t": "2026-12-09 03:49:23 WIB", "mint": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn", "sym": "jim", "reason": "top10 37.4%>25"}
