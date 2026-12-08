@@ -15553,3 +15553,8 @@
 {"t": "2026-12-09 04:21:04 WIB", "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH", "sym": "SATS", "reason": "score 0.488<0.6"}
 {"t": "2026-12-09 04:21:05 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 4548<40k"}
 {"t": "2026-12-09 04:24:07 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 1540<40k"}
+{"t": "2026-12-09 04:25:40 WIB", "mint": "4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump", "sym": "401k", "reason": "top10 28.9%>25"}
+{"t": "2026-12-09 04:25:42 WIB", "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump", "sym": "1000XMAS", "reason": "vol1h 6263<40k"}
+{"t": "2026-12-09 04:26:28 WIB", "mint": "BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump", "sym": "INU", "reason": "liq 1261<20k"}
+{"t": "2026-12-09 04:26:30 WIB", "mint": "bLamehFr4YQzAJWDj13F8cppMtAMDT8piSJhHGvcy6W", "sym": "Blame", "reason": "liq 4660<20k"}
+{"t": "2026-12-09 04:26:31 WIB", "mint": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump", "sym": "CALLIT", "reason": "vol1h 252<40k"}
