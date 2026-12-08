@@ -19545,3 +19545,7 @@
 {"t": "2026-12-08 14:11:03 WIB", "mint": "6KDh3wLSZMg37nnU7prtKZr7Rut7WQGSf33Vp1G7pump", "sym": "ANSEM", "reason": "vol1h 673<40k"}
 {"t": "2026-12-08 14:13:19 WIB", "mint": "Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump", "sym": "CALL", "reason": "liq 1306<20k"}
 {"t": "2026-12-08 14:15:36 WIB", "mint": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump", "sym": "MIM", "reason": "score 0.527<0.6"}
+{"t": "2026-12-08 14:17:53 WIB", "mint": "ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5", "sym": "CRYPTO", "reason": "vol1h 10<40k"}
+{"t": "2026-12-08 14:17:55 WIB", "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump", "sym": "Flokimas", "reason": "vol1h 21124<40k"}
+{"t": "2026-12-08 14:20:11 WIB", "mint": "D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ", "sym": "ALM", "reason": "vol1h 22872<40k"}
+{"t": "2026-12-08 14:20:13 WIB", "mint": "3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump", "sym": "runner", "reason": "vol1h 1<40k"}
