@@ -18994,3 +18994,7 @@
 {"t": "2026-12-08 07:14:19 WIB", "mint": "7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu", "sym": "Washington", "reason": "liq 11992<20k"}
 {"t": "2026-12-08 07:14:21 WIB", "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump", "sym": "Cooke", "reason": "vol1h 59<40k"}
 {"t": "2026-12-08 07:15:08 WIB", "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump", "sym": "LOR", "reason": "vol1h 809<40k"}
+{"t": "2026-12-08 07:16:39 WIB", "mint": "9FTZq95NkvZjGwxDPxTFJrJfCXZ2tARfpiXaLtqN481v", "sym": "ARS", "reason": "liq 2030<20k"}
+{"t": "2026-12-08 07:17:26 WIB", "mint": "BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump", "sym": "Washington", "reason": "liq 1230<20k"}
+{"t": "2026-12-08 07:17:28 WIB", "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump", "sym": "LAURA", "reason": "score 0.548<0.6"}
+{"t": "2026-12-08 07:17:30 WIB", "mint": "FptoJXuz6whZMpWe88sjeYDHvQDVeZVe9WPbyGo2pump", "sym": "Nika", "reason": "vol1h 25032<40k"}
