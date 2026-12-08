@@ -19610,3 +19610,6 @@
 {"t": "2026-12-08 15:16:16 WIB", "mint": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump", "sym": "MIM", "reason": "score 0.447<0.6"}
 {"t": "2026-12-08 15:18:33 WIB", "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump", "sym": "Flokimas", "reason": "vol1h 25804<40k"}
 {"t": "2026-12-08 15:18:34 WIB", "mint": "ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5", "sym": "CRYPTO", "reason": "vol1h 1<40k"}
+{"t": "2026-12-08 15:19:21 WIB", "mint": "Dxg4wTqJ1tzLHtRt2iKfHGmdVGXq2VqvuAjBuWopump", "sym": "BUNKER", "reason": "vol1h 16151<40k"}
+{"t": "2026-12-08 15:20:53 WIB", "mint": "3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump", "sym": "runner", "reason": "vol1h 40<40k"}
+{"t": "2026-12-08 15:20:54 WIB", "mint": "D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ", "sym": "ALM", "reason": "liq 4720<20k"}
