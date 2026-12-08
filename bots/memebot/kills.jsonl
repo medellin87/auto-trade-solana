@@ -15429,3 +15429,7 @@
 {"t": "2026-12-09 02:50:46 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 846<40k"}
 {"t": "2026-12-09 02:53:03 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 2072<40k"}
 {"t": "2026-12-09 02:54:35 WIB", "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump", "sym": "1000XMAS", "reason": "vol1h 396<40k"}
+{"t": "2026-12-09 02:55:21 WIB", "mint": "HBj61UeW5Ff6UBPp7pjvmiR4drceDMu7rxe1VVZ83aMx", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-09 02:57:38 WIB", "mint": "9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q", "sym": "DUDU", "reason": "vol1h 0<40k"}
+{"t": "2026-12-09 02:57:40 WIB", "mint": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump", "sym": "CATMAS", "reason": "vol1h 1641<40k"}
+{"t": "2026-12-09 02:57:41 WIB", "mint": "32pzYwRQTSaFLU5RYuk1fgCE1WstsBSZuZfLFb8ZgVy9", "sym": "Dolly", "reason": "liq 6564<20k"}
