@@ -19323,3 +19323,5 @@
 {"t": "2026-12-08 11:14:26 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 4400<40k"}
 {"t": "2026-12-08 11:15:13 WIB", "mint": "14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump", "sym": "GRINDOOR", "reason": "liq 1286<20k"}
 {"t": "2026-12-08 11:15:59 WIB", "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump", "sym": "Flokimas", "reason": "vol1h 33160<40k"}
+{"t": "2026-12-08 11:18:23 WIB", "mint": "3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump", "sym": "runner", "reason": "liq 0<20k"}
+{"t": "2026-12-08 11:19:10 WIB", "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump", "sym": "LOR", "reason": "vol1h 147<40k"}
