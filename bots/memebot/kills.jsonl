@@ -19838,3 +19838,6 @@
 {"t": "2026-12-08 18:45:53 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2020<40k"}
 {"t": "2026-12-08 18:45:55 WIB", "mint": "C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump", "sym": "ALM", "reason": "vol1h 13<40k"}
 {"t": "2026-12-08 18:47:27 WIB", "mint": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH", "sym": "SATOSHI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-08 18:49:44 WIB", "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump", "sym": "Flokimas", "reason": "score 0.549<0.6"}
+{"t": "2026-12-08 18:50:30 WIB", "mint": "BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi", "sym": "PENGUIN", "reason": "vol1h 23602<40k"}
+{"t": "2026-12-08 18:50:32 WIB", "mint": "Dxg4wTqJ1tzLHtRt2iKfHGmdVGXq2VqvuAjBuWopump", "sym": "BUNKER", "reason": "vol1h 0<40k"}
