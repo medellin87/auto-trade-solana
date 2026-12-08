@@ -15043,3 +15043,7 @@
 {"t": "2026-12-08 21:50:02 WIB", "mint": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c", "sym": "PQM", "reason": "liq 3170<20k"}
 {"t": "2026-12-08 21:50:49 WIB", "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump", "sym": "Flokimas", "reason": "score 0.475<0.6"}
 {"t": "2026-12-08 21:51:36 WIB", "mint": "H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump", "sym": "SPACEDOG", "reason": "liq 14095<20k"}
+{"t": "2026-12-08 21:53:52 WIB", "mint": "9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q", "sym": "DUDU", "reason": "vol1h 20<40k"}
+{"t": "2026-12-08 21:54:39 WIB", "mint": "H2Z1KXQMxe81JRbRb6h3L34f14JSK4AJdBJQFpnfpump", "sym": "SON", "reason": "vol1h 968<40k"}
+{"t": "2026-12-08 21:54:40 WIB", "mint": "9UQJh68FYFAdXgUQYZQXjdk7WrPdDMZY7zH9gG9ZywV6", "sym": "ANEX", "reason": "vol1h 498<40k"}
+{"t": "2026-12-08 21:54:42 WIB", "mint": "4BFSd5c4Pt59Gfco7fWjHtQJge3cqTfMoC8cAx1spump", "sym": "SUZY", "reason": "vol1h 401<40k"}
