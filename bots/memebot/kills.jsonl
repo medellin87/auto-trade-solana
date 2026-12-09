@@ -16981,3 +16981,7 @@
 {"t": "2026-12-09 22:04:56 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2838<40k"}
 {"t": "2026-12-09 22:05:43 WIB", "mint": "BFKxiK5axsxDihb1KpuLY7Gd6FM1bXynK8TRoqPThQV5", "sym": "RobRun", "reason": "vol1h 978<40k"}
 {"t": "2026-12-09 22:05:44 WIB", "mint": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump", "sym": "LC", "reason": "vol1h 26005<40k"}
+{"t": "2026-12-09 22:06:31 WIB", "mint": "8miexXdAAzdxeeDRfk8otH4pX6MPoEtm5iBWcgF5bonk", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-09 22:06:33 WIB", "mint": "J3XkUfhpo2e6geMffWyF3uXmhb3zxiwb2ZJsidsipump", "sym": "YUZU", "reason": "liq 0<20k"}
+{"t": "2026-12-09 22:08:49 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 5099<40k"}
+{"t": "2026-12-09 22:08:51 WIB", "mint": "8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a", "sym": "one", "reason": "liq 3865<20k"}
