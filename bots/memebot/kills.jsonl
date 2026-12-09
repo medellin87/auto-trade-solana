@@ -16499,3 +16499,8 @@
 {"t": "2026-12-09 15:18:03 WIB", "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump", "sym": "ForeFork", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-09 15:20:20 WIB", "mint": "2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump", "sym": "W&K", "reason": "liq 17506<20k"}
 {"t": "2026-12-09 15:20:21 WIB", "mint": "9tHvaQ2kE384RmjVZ2GUEHntv4NKp2bZKY6WLykqpump", "sym": "Piket", "reason": "vol1h 107<40k"}
+{"t": "2026-12-09 15:21:08 WIB", "mint": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump", "sym": "Retail", "reason": "vol1h 11355<40k"}
+{"t": "2026-12-09 15:21:09 WIB", "mint": "4Bs2m7TZkCymT3MUhCSSouZP3tY6o64fDMWD4Ch5pump", "sym": "Children", "reason": "vol1h 7<40k"}
+{"t": "2026-12-09 15:21:11 WIB", "mint": "BBrfbq5MpD2z6eurn9TrSsJWNEmgMEmdZYbRjZRXQRUr", "sym": "QWANTA", "reason": "vol1h 523<40k"}
+{"t": "2026-12-09 15:21:13 WIB", "mint": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF", "sym": "URANUS", "reason": "top10 26.2%>25"}
+{"t": "2026-12-09 15:21:59 WIB", "mint": "6dJxCtHbx4DTugdypTBuQL6V4PH4empDy1gjUqkxpump", "sym": "terminal", "reason": "vol1h 22200<40k"}
