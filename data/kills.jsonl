@@ -1,8 +1,3 @@
-{"t": "2026-12-09 13:36:12 WIB", "mint": "CSjN863GMwZjnSos4U9Jp87HUDx15codxFak6zgWpump", "sym": "Insider", "reason": "liq 0<20k"}
-{"t": "2026-12-09 13:36:14 WIB", "mint": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump", "sym": "CALLIT", "reason": "vol1h 0<40k"}
-{"t": "2026-12-09 13:37:01 WIB", "mint": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump", "sym": "DUGE", "reason": "vol1h 48<40k"}
-{"t": "2026-12-09 13:38:32 WIB", "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump", "sym": "UEI", "reason": "score 0.332<0.6"}
-{"t": "2026-12-09 13:39:19 WIB", "mint": "key5rcWR8NWJW54WF3jAcHiHzmFDKzpSepMk2VWkaPQ", "sym": "Keyhole", "reason": "vol1h 1721<40k"}
 {"t": "2026-12-09 13:41:36 WIB", "mint": "5N5FqbHubQojvAK61ajYoUF6HSriVMGgPKjPwZvGxuoj", "sym": "FAVELA", "reason": "vol1h 0<40k"}
 {"t": "2026-12-09 13:42:22 WIB", "mint": "9XsWwrZxk6TrQdDjt7L6YDdQVWNoHnT7qTW3f7bmpump", "sym": "DOOM", "reason": "vol1h 692<40k"}
 {"t": "2026-12-09 13:44:39 WIB", "mint": "GsBRuefuafhyvNG4QMyxUPH1fH2JJdJCLHJuLqV9pump", "sym": "SENDOR", "reason": "vol1h 10149<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-09 13:56:26 WIB", "mint": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump", "sym": "Billy", "reason": "vol1h 152<40k"}
 {"t": "2026-12-09 13:56:27 WIB", "mint": "6iBHpKXtZu5aGXbtVrYd6KW2CGaLzSVzi389TBJNpump", "sym": "Solmas", "reason": "vol1h 3<40k"}
 {"t": "2026-12-09 13:57:14 WIB", "mint": "6aKeGtE1WrXPtqPGBPS9AUjUiDPKHdgVALq46XLEpump", "sym": "ARC", "reason": "vol1h 1515<40k"}
+{"t": "2026-12-09 13:58:00 WIB", "mint": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump", "sym": "UNRUG", "reason": "vol1h 650<40k"}
+{"t": "2026-12-09 13:58:02 WIB", "mint": "4DdyDnKPbbPj4ycDU7Lera2yKQJQG2yR5xn43Wfmpump", "sym": "DUMBMONEY", "reason": "vol1h 3<40k"}
+{"t": "2026-12-09 13:58:03 WIB", "mint": "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE", "sym": "vaporwave", "reason": "liq 0<20k"}
+{"t": "2026-12-09 13:58:50 WIB", "mint": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump", "sym": "max", "reason": "vol1h 15418<40k"}
+{"t": "2026-12-09 13:59:36 WIB", "mint": "5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump", "sym": "\u20bf", "reason": "vol1h 5181<40k"}
