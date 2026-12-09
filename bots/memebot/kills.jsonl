@@ -16449,3 +16449,7 @@
 {"t": "2026-12-09 14:36:55 WIB", "mint": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump", "sym": "CALLIT", "reason": "vol1h 5<40k"}
 {"t": "2026-12-09 14:38:27 WIB", "mint": "5zXwNXWQY8YU5wJjx5EBinjTzosB1d5xy7zfq34bpump", "sym": "$", "reason": "vol1h 33844<40k"}
 {"t": "2026-12-09 14:39:14 WIB", "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump", "sym": "UEI", "reason": "score 0.496<0.6"}
+{"t": "2026-12-09 14:42:15 WIB", "mint": "5N5FqbHubQojvAK61ajYoUF6HSriVMGgPKjPwZvGxuoj", "sym": "FAVELA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-09 14:43:02 WIB", "mint": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump", "sym": "der", "reason": "liq 11208<20k"}
+{"t": "2026-12-09 14:43:04 WIB", "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump", "sym": "LDR", "reason": "liq 15080<20k"}
+{"t": "2026-12-09 14:43:05 WIB", "mint": "9XsWwrZxk6TrQdDjt7L6YDdQVWNoHnT7qTW3f7bmpump", "sym": "DOOM", "reason": "vol1h 76<40k"}
