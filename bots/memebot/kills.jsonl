@@ -17379,3 +17379,6 @@
 {"t": "2026-12-10 02:59:53 WIB", "mint": "F83Yitcx3MpLPgYrLUnGnRcBmiEYeGz2QRUqAmbVpump", "sym": "BISCUITS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-10 03:00:40 WIB", "mint": "H1iuYpK5KfRPVkN3tGHhncyV8w8fKPNRxyQk4KNCpump", "sym": "MERKLE", "reason": "vol1h 10522<40k"}
 {"t": "2026-12-10 03:02:12 WIB", "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump", "sym": "Suzy", "reason": "vol1h 1048<40k"}
+{"t": "2026-12-10 03:03:45 WIB", "mint": "BCY7pwqYV3fqBRw7coiAUuWKWz81nFzsGAtKaDoPpump", "sym": "cashcow", "reason": "liq 0<20k"}
+{"t": "2026-12-10 03:03:47 WIB", "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump", "sym": "ZAP", "reason": "vol1h 5095<40k"}
+{"t": "2026-12-10 03:04:33 WIB", "mint": "28eFjDeKaojH6WiZTqXEP2egbJhduLEjHtR5uRq4pump", "sym": "Aliens", "reason": "vol1h 15778<40k"}
