@@ -17701,3 +17701,7 @@
 {"t": "2026-12-10 06:18:19 WIB", "mint": "8e8DXn3NVWjgRsZwASp6u46ANii6BVuRLNUggvugpump", "sym": "MAXX", "reason": "liq 6148<20k"}
 {"t": "2026-12-10 06:19:05 WIB", "mint": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump", "sym": "HOLD", "reason": "vol1h 5<40k"}
 {"t": "2026-12-10 06:19:07 WIB", "mint": "6CCjMfTiireR5uVpTEqJK2zGxaEyARgmRKz1JwRzpump", "sym": "REAP", "reason": "vol1h 9615<40k"}
+{"t": "2026-12-10 06:19:53 WIB", "mint": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump", "sym": "SPATE", "reason": "vol1h 18428<40k"}
+{"t": "2026-12-10 06:20:40 WIB", "mint": "EM5Pi7ihdeEScmgHsASVDQCpMnHiooo3TmvF6g7Lpump", "sym": "ALT", "reason": "liq 4167<20k"}
+{"t": "2026-12-10 06:20:41 WIB", "mint": "3a3EctgDaPRKtto7f8J2FpxbJou6hj87UkqAR2NKpump", "sym": "TABBY", "reason": "vol1h 124<40k"}
+{"t": "2026-12-10 06:20:43 WIB", "mint": "8mtLu7waiNqnA2pqxu72KehbJWnmDAZSAhfjpwuTpump", "sym": "Charlie", "reason": "vol1h 33575<40k"}
