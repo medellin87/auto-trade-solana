@@ -1,8 +1,3 @@
-{"t": "2026-12-10 02:27:26 WIB", "mint": "7YzSaFViC3rUsYvpNwn3jAk2cgMYnpoLVU1u6qo8pump", "sym": "401K", "reason": "vol1h 62<40k"}
-{"t": "2026-12-10 02:27:27 WIB", "mint": "C5rESMoTgMwPyzyWMaaMyvX41h9FADR7w3fhTn76pump", "sym": "Pink", "reason": "vol1h 0<40k"}
-{"t": "2026-12-10 02:27:29 WIB", "mint": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump", "sym": "QEYS", "reason": "vol1h 11925<40k"}
-{"t": "2026-12-10 02:28:15 WIB", "mint": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump", "sym": "401K", "reason": "liq 2255<20k"}
-{"t": "2026-12-10 02:28:17 WIB", "mint": "Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef", "sym": "PQC", "reason": "vol1h 106<40k"}
 {"t": "2026-12-10 02:29:48 WIB", "mint": "7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS", "sym": "MADDENGIFS", "reason": "vol1h 15031<40k"}
 {"t": "2026-12-10 02:29:50 WIB", "mint": "F83Yitcx3MpLPgYrLUnGnRcBmiEYeGz2QRUqAmbVpump", "sym": "BISCUITS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-10 02:30:36 WIB", "mint": "2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump", "sym": "Patchup", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-10 02:41:49 WIB", "mint": "5nvDXtrA7TYtPawX6dtqMhjHUE13GSZ7ttnRiGcFpump", "sym": "AU79", "reason": "vol1h 22137<40k"}
 {"t": "2026-12-10 02:41:51 WIB", "mint": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore", "sym": "FOREGONE", "reason": "vol1h 19107<40k"}
 {"t": "2026-12-10 02:42:37 WIB", "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump", "sym": "1000XMAS", "reason": "vol1h 273<40k"}
+{"t": "2026-12-10 02:44:09 WIB", "mint": "AYXk9DpAPPS1auGsiD2ZMtjRJSzzvVw8KpqVjdUxpump", "sym": "PERRY", "reason": "vol1h 12424<40k"}
+{"t": "2026-12-10 02:44:55 WIB", "mint": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump", "sym": "BUDDY", "reason": "vol1h 1450<40k"}
+{"t": "2026-12-10 02:44:57 WIB", "mint": "Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump", "sym": "Mittens", "reason": "liq 9934<20k"}
+{"t": "2026-12-10 02:45:44 WIB", "mint": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump", "sym": "TYRION", "reason": "liq 1375<20k"}
+{"t": "2026-12-10 02:45:45 WIB", "mint": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump", "sym": "UPDUCK", "reason": "score 0.485<0.6"}
