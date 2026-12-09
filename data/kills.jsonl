@@ -1,8 +1,3 @@
-{"t": "2026-12-09 13:25:39 WIB", "mint": "C8gsSYo7toXcNhxUPeM4hVTyWmnsBmAzBtdFMYe5pump", "sym": "BURN", "reason": "liq 0<20k"}
-{"t": "2026-12-09 13:25:41 WIB", "mint": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump", "sym": "Billy", "reason": "vol1h 3666<40k"}
-{"t": "2026-12-09 13:27:58 WIB", "mint": "4DdyDnKPbbPj4ycDU7Lera2yKQJQG2yR5xn43Wfmpump", "sym": "DUMBMONEY", "reason": "liq 0<20k"}
-{"t": "2026-12-09 13:27:59 WIB", "mint": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump", "sym": "UNRUG", "reason": "vol1h 37<40k"}
-{"t": "2026-12-09 13:28:01 WIB", "mint": "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE", "sym": "vaporwave", "reason": "liq 0<20k"}
 {"t": "2026-12-09 13:28:47 WIB", "mint": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump", "sym": "max", "reason": "liq 2535<20k"}
 {"t": "2026-12-09 13:28:49 WIB", "mint": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn", "sym": "jim", "reason": "vol1h 3945<40k"}
 {"t": "2026-12-09 13:31:05 WIB", "mint": "91vyP3wZUNDpkPisyQCGmtN7AgFnR2wDySNF6e8ypump", "sym": "FARTMAS", "reason": "vol1h 29<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-09 13:46:12 WIB", "mint": "6qj45vucSazLTwRcKT5H6XmHQHxdVQ7gJmNakUSsh39m", "sym": "\u00ae\ufe0f", "reason": "liq 12744<20k"}
 {"t": "2026-12-09 13:46:59 WIB", "mint": "8Tyexb1SDt2VRbPS5MgG1NB3s9DCdbJQHJtV8SANSfaJ", "sym": "MarioButt", "reason": "liq 0<20k"}
 {"t": "2026-12-09 13:47:00 WIB", "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump", "sym": "ForeFork", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-09 13:49:17 WIB", "mint": "9tHvaQ2kE384RmjVZ2GUEHntv4NKp2bZKY6WLykqpump", "sym": "Piket", "reason": "liq 18453<20k"}
+{"t": "2026-12-09 13:50:04 WIB", "mint": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump", "sym": "Retail", "reason": "liq 8382<20k"}
+{"t": "2026-12-09 13:50:05 WIB", "mint": "4Bs2m7TZkCymT3MUhCSSouZP3tY6o64fDMWD4Ch5pump", "sym": "Children", "reason": "vol1h 10<40k"}
+{"t": "2026-12-09 13:50:07 WIB", "mint": "BBrfbq5MpD2z6eurn9TrSsJWNEmgMEmdZYbRjZRXQRUr", "sym": "QWANTA", "reason": "vol1h 1263<40k"}
+{"t": "2026-12-09 13:50:08 WIB", "mint": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF", "sym": "URANUS", "reason": "vol1h 6015<40k"}
