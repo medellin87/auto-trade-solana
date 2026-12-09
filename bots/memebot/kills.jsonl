@@ -17604,3 +17604,5 @@
 {"t": "2026-12-10 05:17:10 WIB", "mint": "8e8DXn3NVWjgRsZwASp6u46ANii6BVuRLNUggvugpump", "sym": "MAXX", "reason": "liq 13586<20k"}
 {"t": "2026-12-10 05:17:56 WIB", "mint": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump", "sym": "HOLD", "reason": "liq 1594<20k"}
 {"t": "2026-12-10 05:17:58 WIB", "mint": "6CCjMfTiireR5uVpTEqJK2zGxaEyARgmRKz1JwRzpump", "sym": "REAP", "reason": "vol1h 5039<40k"}
+{"t": "2026-12-10 05:19:30 WIB", "mint": "JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump", "sym": "EXPERIMENT", "reason": "liq 15691<20k"}
+{"t": "2026-12-10 05:19:31 WIB", "mint": "3a3EctgDaPRKtto7f8J2FpxbJou6hj87UkqAR2NKpump", "sym": "TABBY", "reason": "vol1h 18181<40k"}
