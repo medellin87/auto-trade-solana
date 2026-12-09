@@ -17622,3 +17622,4 @@
 {"t": "2026-12-10 05:33:24 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "LP locked 61%<90"}
 {"t": "2026-12-10 05:33:25 WIB", "mint": "5L1jSEAQUonnjScXbW4861JHFei286rdJnNqLN93bond", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-10 05:33:27 WIB", "mint": "9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat", "sym": "CAT", "reason": "vol1h 16510<40k"}
+{"t": "2026-12-10 05:34:59 WIB", "mint": "4PDTNapHGtoD7V6SbTK8pQpL2g6p8BoFKoGcZA6Ypump", "sym": "SCOPE", "reason": "vol1h 88<40k"}
