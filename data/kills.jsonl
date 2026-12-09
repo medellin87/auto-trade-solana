@@ -1,7 +1,3 @@
-{"t": "2026-12-10 03:07:40 WIB", "mint": "2EKe1NJP5Bmbbjmv579wQjavNNzocsgBDdTYV6xSpump", "sym": "BOB", "reason": "vol1h 213<40k"}
-{"t": "2026-12-10 03:08:27 WIB", "mint": "6yBriiw6ukJLS5uoZ2VmtPAF7P3geWvNFoF8B3rPAPrR", "sym": "LC", "reason": "vol1h 0<40k"}
-{"t": "2026-12-10 03:09:14 WIB", "mint": "3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC", "sym": "gwekko", "reason": "liq 12838<20k"}
-{"t": "2026-12-10 03:09:15 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 846<40k"}
 {"t": "2026-12-10 03:09:17 WIB", "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump", "sym": "LIANG", "reason": "vol1h 11761<40k"}
 {"t": "2026-12-10 03:10:03 WIB", "mint": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump", "sym": "LC", "reason": "vol1h 3634<40k"}
 {"t": "2026-12-10 03:10:05 WIB", "mint": "7Yhdv1qDDbS7q6p6MVLsTzohugnAAGnKU4LXugHApump", "sym": "TYRION", "reason": "vol1h 6350<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-10 03:25:47 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 03:26:09 WIB", "mint": "BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 03:26:30 WIB", "mint": "5e7hA6uwV3uA7rhukaEF6shYXQy1ctHJLvzrZ5Yso1o1", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 03:27:57 WIB", "mint": "YPHVSWZGnXHSKEe2StszBbM9MV6nyVZWhmrDsZdrZ5e", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 03:28:19 WIB", "mint": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 03:29:45 WIB", "mint": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 03:29:59 WIB", "mint": "Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump", "sym": "?", "reason": "err HTTP Error 500: Internal Server Error"}
