@@ -16528,3 +16528,6 @@
 {"t": "2026-12-09 15:39:04 WIB", "mint": "5zXwNXWQY8YU5wJjx5EBinjTzosB1d5xy7zfq34bpump", "sym": "$", "reason": "vol1h 0<40k"}
 {"t": "2026-12-09 15:39:51 WIB", "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump", "sym": "UEI", "reason": "score 0.558<0.6"}
 {"t": "2026-12-09 15:41:22 WIB", "mint": "9tQhGnTxS6yHYZFPEAX2XzXNmgUSKRA5NJuUUp6Kpump", "sym": "limecat", "reason": "vol1h 19766<40k"}
+{"t": "2026-12-09 15:43:39 WIB", "mint": "SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump", "sym": "der", "reason": "liq 1633<20k"}
+{"t": "2026-12-09 15:43:41 WIB", "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump", "sym": "LDR", "reason": "score 0.437<0.6"}
+{"t": "2026-12-09 15:43:42 WIB", "mint": "9XsWwrZxk6TrQdDjt7L6YDdQVWNoHnT7qTW3f7bmpump", "sym": "DOOM", "reason": "vol1h 446<40k"}
