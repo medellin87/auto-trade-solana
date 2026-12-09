@@ -1,8 +1,3 @@
-{"t": "2026-12-10 05:49:21 WIB", "mint": "MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump", "sym": "SPATE", "reason": "vol1h 35923<40k"}
-{"t": "2026-12-10 05:50:07 WIB", "mint": "EM5Pi7ihdeEScmgHsASVDQCpMnHiooo3TmvF6g7Lpump", "sym": "ALT", "reason": "liq 10243<20k"}
-{"t": "2026-12-10 05:50:09 WIB", "mint": "3a3EctgDaPRKtto7f8J2FpxbJou6hj87UkqAR2NKpump", "sym": "TABBY", "reason": "vol1h 11591<40k"}
-{"t": "2026-12-10 05:50:10 WIB", "mint": "8mtLu7waiNqnA2pqxu72KehbJWnmDAZSAhfjpwuTpump", "sym": "Charlie", "reason": "vol1h 14444<40k"}
-{"t": "2026-12-10 05:54:42 WIB", "mint": "3MK7nzZds1jH8c8PFbLr1HunZxfwtd36VGGiEBVfpump", "sym": "CAT", "reason": "vol1h 22328<40k"}
 {"t": "2026-12-10 05:55:29 WIB", "mint": "3LiHUVv9pf1HTiC3XD4szSBFFxhhXWaHrjfQp53ipump", "sym": "CALLPOT", "reason": "vol1h 7174<40k"}
 {"t": "2026-12-10 05:55:30 WIB", "mint": "7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump", "sym": "ELONMOTES", "reason": "liq 5315<20k"}
 {"t": "2026-12-10 05:56:17 WIB", "mint": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump", "sym": "NRLS", "reason": "liq 9200<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-10 06:10:21 WIB", "mint": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump", "sym": "BUDDY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-10 06:10:22 WIB", "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump", "sym": "ForeFork", "reason": "vol1h 69<40k"}
 {"t": "2026-12-10 06:10:24 WIB", "mint": "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump", "sym": "Buttcoin", "reason": "vol1h 11418<40k"}
+{"t": "2026-12-10 06:10:25 WIB", "mint": "6T5vWx7WCWqbRb2MqtzXJ812JSeQyTKbFwpRRKHhpump", "sym": "STAMP", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 06:10:27 WIB", "mint": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump", "sym": "WW", "reason": "vol1h 235<40k"}
+{"t": "2026-12-10 06:10:28 WIB", "mint": "Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef", "sym": "PQC", "reason": "vol1h 596<40k"}
+{"t": "2026-12-10 06:11:15 WIB", "mint": "2uz25np1i5T6Wpfc215qzLsJda4hraNtMhG7NjmPrune", "sym": "HashRune", "reason": "vol1h 9682<40k"}
+{"t": "2026-12-10 06:12:46 WIB", "mint": "Hp3ccXfctSUStbq4SaxH1MExFqinrLYo8RGFDULRpump", "sym": "Dollar", "reason": "liq 0<20k"}
