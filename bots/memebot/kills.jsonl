@@ -16913,3 +16913,6 @@
 {"t": "2026-12-09 21:12:02 WIB", "mint": "AxbgktWAFvRw61CZbBtsaazEw8WSYC2UZLJdYVWZviVZ", "sym": "QROOT", "reason": "vol1h 11939<40k"}
 {"t": "2026-12-09 21:14:19 WIB", "mint": "7yFs9vnakgweuHAxhpBVFwuCAinBhodeqtf4thn1Lean", "sym": "LEANPAD", "reason": "vol1h 22096<40k"}
 {"t": "2026-12-09 21:15:51 WIB", "mint": "9XsWwrZxk6TrQdDjt7L6YDdQVWNoHnT7qTW3f7bmpump", "sym": "DOOM", "reason": "vol1h 450<40k"}
+{"t": "2026-12-09 21:18:08 WIB", "mint": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump", "sym": "Clownflare", "reason": "vol1h 11317<40k"}
+{"t": "2026-12-09 21:18:09 WIB", "mint": "6u9uR1S267GmDehzdBqvtwv773JBbg88XbrBah95pump", "sym": "Karaba\u015f", "reason": "liq 0<20k"}
+{"t": "2026-12-09 21:19:41 WIB", "mint": "9LNvYtVDauQyy9sCkWRHc51FJ7FVp4kHt7wCiQbVpump", "sym": "dog", "reason": "liq 0<20k"}
