@@ -1,5 +1,3 @@
-{"t": "2026-12-09 14:19:38 WIB", "mint": "9tHvaQ2kE384RmjVZ2GUEHntv4NKp2bZKY6WLykqpump", "sym": "Piket", "reason": "liq 15659<20k"}
-{"t": "2026-12-09 14:20:25 WIB", "mint": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump", "sym": "Retail", "reason": "vol1h 31618<40k"}
 {"t": "2026-12-09 14:20:27 WIB", "mint": "4Bs2m7TZkCymT3MUhCSSouZP3tY6o64fDMWD4Ch5pump", "sym": "Children", "reason": "vol1h 2<40k"}
 {"t": "2026-12-09 14:20:28 WIB", "mint": "BBrfbq5MpD2z6eurn9TrSsJWNEmgMEmdZYbRjZRXQRUr", "sym": "QWANTA", "reason": "vol1h 1561<40k"}
 {"t": "2026-12-09 14:20:30 WIB", "mint": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF", "sym": "URANUS", "reason": "vol1h 15082<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-09 14:36:07 WIB", "mint": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump", "sym": "FOLD", "reason": "vol1h 36188<40k"}
 {"t": "2026-12-09 14:36:54 WIB", "mint": "CSjN863GMwZjnSos4U9Jp87HUDx15codxFak6zgWpump", "sym": "Insider", "reason": "vol1h 707<40k"}
 {"t": "2026-12-09 14:36:55 WIB", "mint": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump", "sym": "CALLIT", "reason": "vol1h 5<40k"}
+{"t": "2026-12-09 14:38:27 WIB", "mint": "5zXwNXWQY8YU5wJjx5EBinjTzosB1d5xy7zfq34bpump", "sym": "$", "reason": "vol1h 33844<40k"}
+{"t": "2026-12-09 14:39:14 WIB", "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump", "sym": "UEI", "reason": "score 0.496<0.6"}
