@@ -17075,3 +17075,6 @@
 {"t": "2026-12-09 23:17:19 WIB", "mint": "5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump", "sym": "Minis", "reason": "vol1h 25243<40k"}
 {"t": "2026-12-09 23:18:51 WIB", "mint": "3xZSxnNt5Dmw4aRtV7VNgxWoyDnnfmgukMMMKehapump", "sym": "KLTH", "reason": "vol1h 37922<40k"}
 {"t": "2026-12-09 23:18:53 WIB", "mint": "CSFHKpDLBoubTknH3WbyiJ4wHRNhUWfHRi8R6f9HBWU8", "sym": "profit", "reason": "liq 0<20k"}
+{"t": "2026-12-09 23:21:55 WIB", "mint": "5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump", "sym": "Engrave", "reason": "vol1h 9527<40k"}
+{"t": "2026-12-09 23:21:56 WIB", "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump", "sym": "ForeFork", "reason": "vol1h 26<40k"}
+{"t": "2026-12-09 23:21:58 WIB", "mint": "9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh", "sym": "QC", "reason": "vol1h 2235<40k"}
