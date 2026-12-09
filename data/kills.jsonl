@@ -1,8 +1,3 @@
-{"t": "2026-12-10 03:11:39 WIB", "mint": "8v6QPLVosppiwts7DEhfqz4EdTXyGnSBny1yS5HCpump", "sym": "RUNSANTA", "reason": "vol1h 1581<40k"}
-{"t": "2026-12-10 03:11:40 WIB", "mint": "DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump", "sym": "smol", "reason": "liq 19227<20k"}
-{"t": "2026-12-10 03:12:27 WIB", "mint": "5nvDXtrA7TYtPawX6dtqMhjHUE13GSZ7ttnRiGcFpump", "sym": "AU79", "reason": "vol1h 35318<40k"}
-{"t": "2026-12-10 03:12:28 WIB", "mint": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore", "sym": "FOREGONE", "reason": "vol1h 27896<40k"}
-{"t": "2026-12-10 03:13:15 WIB", "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump", "sym": "1000XMAS", "reason": "vol1h 97<40k"}
 {"t": "2026-12-10 03:14:47 WIB", "mint": "AYXk9DpAPPS1auGsiD2ZMtjRJSzzvVw8KpqVjdUxpump", "sym": "PERRY", "reason": "vol1h 19775<40k"}
 {"t": "2026-12-10 03:15:33 WIB", "mint": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump", "sym": "BUDDY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-10 03:15:35 WIB", "mint": "Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump", "sym": "Mittens", "reason": "liq 10971<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-10 03:31:47 WIB", "mint": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 03:32:09 WIB", "mint": "F83Yitcx3MpLPgYrLUnGnRcBmiEYeGz2QRUqAmbVpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 03:32:30 WIB", "mint": "H1iuYpK5KfRPVkN3tGHhncyV8w8fKPNRxyQk4KNCpump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 03:33:57 WIB", "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 03:34:18 WIB", "mint": "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump", "sym": "?", "reason": "err HTTP Error 522: <none>"}
+{"t": "2026-12-10 03:35:24 WIB", "mint": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 03:35:46 WIB", "mint": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 03:36:07 WIB", "mint": "BCY7pwqYV3fqBRw7coiAUuWKWz81nFzsGAtKaDoPpump", "sym": "?", "reason": "err The read operation timed out"}
