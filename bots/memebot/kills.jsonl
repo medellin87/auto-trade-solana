@@ -16146,3 +16146,8 @@
 {"t": "2026-12-09 11:02:52 WIB", "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump", "sym": "1000XMAS", "reason": "vol1h 2417<40k"}
 {"t": "2026-12-09 11:03:39 WIB", "mint": "57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK", "sym": "GIRO", "reason": "vol1h 6546<40k"}
 {"t": "2026-12-09 11:03:41 WIB", "mint": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump", "sym": "CALLIT", "reason": "vol1h 7<40k"}
+{"t": "2026-12-09 11:05:14 WIB", "mint": "6qEFtveAQsKjNfZ315j62zPDaFGANGDZvM96AXbepump", "sym": "Godgwawa", "reason": "liq 0<20k"}
+{"t": "2026-12-09 11:06:01 WIB", "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump", "sym": "UEI", "reason": "score 0.483<0.6"}
+{"t": "2026-12-09 11:06:02 WIB", "mint": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump", "sym": "CATMAS", "reason": "vol1h 2736<40k"}
+{"t": "2026-12-09 11:06:49 WIB", "mint": "key5rcWR8NWJW54WF3jAcHiHzmFDKzpSepMk2VWkaPQ", "sym": "Keyhole", "reason": "vol1h 25052<40k"}
+{"t": "2026-12-09 11:07:36 WIB", "mint": "BotfADgu3QofP4ksxnrMtXuGJWtggjX4HW4JYzuZuB1D", "sym": "?", "reason": "no solana pair"}
