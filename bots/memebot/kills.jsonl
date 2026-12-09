@@ -17757,3 +17757,6 @@
 {"t": "2026-12-10 06:51:17 WIB", "mint": "EM5Pi7ihdeEScmgHsASVDQCpMnHiooo3TmvF6g7Lpump", "sym": "ALT", "reason": "vol1h 19380<40k"}
 {"t": "2026-12-10 06:51:18 WIB", "mint": "8mtLu7waiNqnA2pqxu72KehbJWnmDAZSAhfjpwuTpump", "sym": "Charlie", "reason": "vol1h 30420<40k"}
 {"t": "2026-12-10 06:53:35 WIB", "mint": "8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump", "sym": "$1", "reason": "liq 19090<20k"}
+{"t": "2026-12-10 06:55:07 WIB", "mint": "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG", "sym": "DOG", "reason": "liq 0<20k"}
+{"t": "2026-12-10 06:55:53 WIB", "mint": "3MK7nzZds1jH8c8PFbLr1HunZxfwtd36VGGiEBVfpump", "sym": "CAT", "reason": "vol1h 1126<40k"}
+{"t": "2026-12-10 06:56:40 WIB", "mint": "7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump", "sym": "ELONMOTES", "reason": "vol1h 923<40k"}
