@@ -17121,3 +17121,5 @@
 {"t": "2026-12-09 23:55:22 WIB", "mint": "7YzSaFViC3rUsYvpNwn3jAk2cgMYnpoLVU1u6qo8pump", "sym": "401K", "reason": "vol1h 34683<40k"}
 {"t": "2026-12-09 23:56:09 WIB", "mint": "5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump", "sym": "one", "reason": "vol1h 0<40k"}
 {"t": "2026-12-09 23:56:55 WIB", "mint": "Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef", "sym": "PQC", "reason": "vol1h 3650<40k"}
+{"t": "2026-12-09 23:59:12 WIB", "mint": "2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump", "sym": "Patchup", "reason": "liq 15930<20k"}
+{"t": "2026-12-09 23:59:59 WIB", "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump", "sym": "Suzy", "reason": "vol1h 3032<40k"}
