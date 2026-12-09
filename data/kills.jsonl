@@ -1,8 +1,3 @@
-{"t": "2026-12-10 06:40:51 WIB", "mint": "14LDSTYaRtuwZdq6DAAPqzGqBb2e6JNiyACcggX3CB9r", "sym": "SGNIR", "reason": "vol1h 0<40k"}
-{"t": "2026-12-10 06:40:52 WIB", "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump", "sym": "ZAP", "reason": "vol1h 3634<40k"}
-{"t": "2026-12-10 06:40:54 WIB", "mint": "6T5vWx7WCWqbRb2MqtzXJ812JSeQyTKbFwpRRKHhpump", "sym": "STAMP", "reason": "vol1h 18<40k"}
-{"t": "2026-12-10 06:40:55 WIB", "mint": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump", "sym": "Retail", "reason": "vol1h 1176<40k"}
-{"t": "2026-12-10 06:40:57 WIB", "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump", "sym": "ForeFork", "reason": "vol1h 120<40k"}
 {"t": "2026-12-10 06:41:44 WIB", "mint": "28exj2e3WN9pnbLNj4Dyd1SJqaDz5j8QtY4XuCeopump", "sym": "BTC", "reason": "vol1h 17224<40k"}
 {"t": "2026-12-10 06:41:45 WIB", "mint": "2uz25np1i5T6Wpfc215qzLsJda4hraNtMhG7NjmPrune", "sym": "HashRune", "reason": "vol1h 3647<40k"}
 {"t": "2026-12-10 06:43:19 WIB", "mint": "Hp3ccXfctSUStbq4SaxH1MExFqinrLYo8RGFDULRpump", "sym": "Dollar", "reason": "liq 0<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-10 06:55:07 WIB", "mint": "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG", "sym": "DOG", "reason": "liq 0<20k"}
 {"t": "2026-12-10 06:55:53 WIB", "mint": "3MK7nzZds1jH8c8PFbLr1HunZxfwtd36VGGiEBVfpump", "sym": "CAT", "reason": "vol1h 1126<40k"}
 {"t": "2026-12-10 06:56:40 WIB", "mint": "7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump", "sym": "ELONMOTES", "reason": "vol1h 923<40k"}
+{"t": "2026-12-10 06:57:27 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 6230<40k"}
+{"t": "2026-12-10 06:57:28 WIB", "mint": "aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump", "sym": "NRLS", "reason": "vol1h 31039<40k"}
+{"t": "2026-12-10 06:59:00 WIB", "mint": "AV58rr7KbSYbUndD7typm5WiLjgajzWiufq837Ucpump", "sym": "Stacymas", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 06:59:47 WIB", "mint": "BVqJRt9JZXrg7UDCfL9vJxygipNrPijoC8bpd5Mn9KQV", "sym": "SpiderMan", "reason": "vol1h 29387<40k"}
+{"t": "2026-12-10 06:59:48 WIB", "mint": "5ToPmheagpveoYH1sY7FBbQ2gRWrAoKzXPLXPKc7BEAR", "sym": "BJ", "reason": "vol1h 12957<40k"}
