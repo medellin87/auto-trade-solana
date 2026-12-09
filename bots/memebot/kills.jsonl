@@ -17735,3 +17735,7 @@
 {"t": "2026-12-10 06:40:54 WIB", "mint": "6T5vWx7WCWqbRb2MqtzXJ812JSeQyTKbFwpRRKHhpump", "sym": "STAMP", "reason": "vol1h 18<40k"}
 {"t": "2026-12-10 06:40:55 WIB", "mint": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump", "sym": "Retail", "reason": "vol1h 1176<40k"}
 {"t": "2026-12-10 06:40:57 WIB", "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump", "sym": "ForeFork", "reason": "vol1h 120<40k"}
+{"t": "2026-12-10 06:41:44 WIB", "mint": "28exj2e3WN9pnbLNj4Dyd1SJqaDz5j8QtY4XuCeopump", "sym": "BTC", "reason": "vol1h 17224<40k"}
+{"t": "2026-12-10 06:41:45 WIB", "mint": "2uz25np1i5T6Wpfc215qzLsJda4hraNtMhG7NjmPrune", "sym": "HashRune", "reason": "vol1h 3647<40k"}
+{"t": "2026-12-10 06:43:19 WIB", "mint": "Hp3ccXfctSUStbq4SaxH1MExFqinrLYo8RGFDULRpump", "sym": "Dollar", "reason": "liq 0<20k"}
+{"t": "2026-12-10 06:44:06 WIB", "mint": "2Rp9719D8MLMYXVkNYkj8gJxZGra1H9uXzP1UooLpump", "sym": "Gaberil", "reason": "vol1h 0<40k"}
