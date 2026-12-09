@@ -1,15 +1,3 @@
-{"t": "2026-12-10 03:56:31 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 04:00:07 WIB", "mint": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 04:00:18 WIB", "mint": "Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump", "sym": "?", "reason": "err HTTP Error 500: Internal Server Error"}
-{"t": "2026-12-10 04:01:46 WIB", "mint": "F5FKx32VRZQZvJkqpsEoQVeHEj3pmUnXkWuihKDspump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 04:02:07 WIB", "mint": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 04:02:29 WIB", "mint": "H1iuYpK5KfRPVkN3tGHhncyV8w8fKPNRxyQk4KNCpump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 04:03:47 WIB", "mint": "4PDTNapHGtoD7V6SbTK8pQpL2g6p8BoFKoGcZA6Ypump", "sym": "?", "reason": "err HTTP Error 500: Internal Server Error"}
-{"t": "2026-12-10 04:05:13 WIB", "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 04:05:19 WIB", "mint": "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump", "sym": "?", "reason": "err HTTP Error 500: Internal Server Error"}
-{"t": "2026-12-10 04:06:46 WIB", "mint": "BCY7pwqYV3fqBRw7coiAUuWKWz81nFzsGAtKaDoPpump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 04:07:08 WIB", "mint": "28eFjDeKaojH6WiZTqXEP2egbJhduLEjHtR5uRq4pump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 04:08:14 WIB", "mint": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 04:08:19 WIB", "mint": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump", "sym": "CATMAS", "reason": "vol1h 59<40k"}
 {"t": "2026-12-10 04:08:41 WIB", "mint": "MeszkDPUmF5mvnHnK66hTZ2j8A5DaUXbuBq31Awpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 04:09:02 WIB", "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump", "sym": "?", "reason": "err The read operation timed out"}
@@ -28,3 +16,15 @@
 {"t": "2026-12-10 04:12:39 WIB", "mint": "3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC", "sym": "gwekko", "reason": "vol1h 9384<40k"}
 {"t": "2026-12-10 04:13:00 WIB", "mint": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump", "sym": "QNTS", "reason": "vol1h 5264<40k"}
 {"t": "2026-12-10 04:13:21 WIB", "mint": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 04:14:08 WIB", "mint": "FzSxyXnvYBSNTeAwM4AXAH7Co49HhwZy9kzXFKcxpump", "sym": "GITCHECKR", "reason": "vol1h 359<40k"}
+{"t": "2026-12-10 04:14:10 WIB", "mint": "5nvDXtrA7TYtPawX6dtqMhjHUE13GSZ7ttnRiGcFpump", "sym": "AU79", "reason": "vol1h 7775<40k"}
+{"t": "2026-12-10 04:14:11 WIB", "mint": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump", "sym": "LC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 04:14:13 WIB", "mint": "38csQhbiRZo2D2jWaz3utcSzj8QxoHe61f5f2kpcRgqG", "sym": "PATERYK", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 04:14:14 WIB", "mint": "8v6QPLVosppiwts7DEhfqz4EdTXyGnSBny1yS5HCpump", "sym": "RUNSANTA", "reason": "vol1h 259<40k"}
+{"t": "2026-12-10 04:14:16 WIB", "mint": "2NR1QyU8QBuW6C8cdady7MZEiNkwDRh28A2nsCHFpump", "sym": "TSE", "reason": "liq 0<20k"}
+{"t": "2026-12-10 04:14:17 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 277<40k"}
+{"t": "2026-12-10 04:14:19 WIB", "mint": "DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump", "sym": "smol", "reason": "vol1h 15571<40k"}
+{"t": "2026-12-10 04:14:21 WIB", "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump", "sym": "LIANG", "reason": "vol1h 634<40k"}
+{"t": "2026-12-10 04:14:23 WIB", "mint": "6yBriiw6ukJLS5uoZ2VmtPAF7P3geWvNFoF8B3rPAPrR", "sym": "LC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 04:14:24 WIB", "mint": "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE", "sym": "vaporwave", "reason": "vol1h 9<40k"}
+{"t": "2026-12-10 04:14:26 WIB", "mint": "H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore", "sym": "FOREGONE", "reason": "vol1h 19196<40k"}
