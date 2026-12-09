@@ -17615,3 +17615,10 @@
 {"t": "2026-12-10 05:27:57 WIB", "mint": "5NF6JqdDFrPmVCS7zSFKhex4zjJ8oaprW6GDKXVxCC6e", "sym": "STRKFUN", "reason": "vol1h 37614<40k"}
 {"t": "2026-12-10 05:28:44 WIB", "mint": "3Trt4RXgMsEgYUApfXBnTAcuGfcScAWcBkhXHYoipump", "sym": "CloutFlare", "reason": "liq 0<20k"}
 {"t": "2026-12-10 05:29:31 WIB", "mint": "C9HiugESEPRWyjSSZZsppE3kmgC9RNz6UAi3s5yY3JJf", "sym": "UG", "reason": "vol1h 5766<40k"}
+{"t": "2026-12-10 05:31:02 WIB", "mint": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW", "sym": "QWALLET", "reason": "liq 9166<20k"}
+{"t": "2026-12-10 05:31:04 WIB", "mint": "7ajLNzgegePf61bdckfg6QHVaTrUJ67SxYvrQp91pump", "sym": "Huang", "reason": "vol1h 34728<40k"}
+{"t": "2026-12-10 05:31:05 WIB", "mint": "3vWZ2svaaH1DhUKvPG4kbUy3b5SVF8VUEZVgKSgQpump", "sym": "FOMOBALL", "reason": "liq 2063<20k"}
+{"t": "2026-12-10 05:32:37 WIB", "mint": "9TQXnzB67HLcr9GGb1a7rMqGTE6NSqrtuskiZCuJRWXH", "sym": "1", "reason": "liq 0<20k"}
+{"t": "2026-12-10 05:33:24 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "LP locked 61%<90"}
+{"t": "2026-12-10 05:33:25 WIB", "mint": "5L1jSEAQUonnjScXbW4861JHFei286rdJnNqLN93bond", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-10 05:33:27 WIB", "mint": "9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat", "sym": "CAT", "reason": "vol1h 16510<40k"}
