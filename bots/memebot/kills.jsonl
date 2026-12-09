@@ -17353,3 +17353,6 @@
 {"t": "2026-12-10 02:44:57 WIB", "mint": "Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump", "sym": "Mittens", "reason": "liq 9934<20k"}
 {"t": "2026-12-10 02:45:44 WIB", "mint": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump", "sym": "TYRION", "reason": "liq 1375<20k"}
 {"t": "2026-12-10 02:45:45 WIB", "mint": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump", "sym": "UPDUCK", "reason": "score 0.485<0.6"}
+{"t": "2026-12-10 02:48:02 WIB", "mint": "14LDSTYaRtuwZdq6DAAPqzGqBb2e6JNiyACcggX3CB9r", "sym": "SGNIR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 02:48:04 WIB", "mint": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump", "sym": "KOTAKO", "reason": "vol1h 30745<40k"}
+{"t": "2026-12-10 02:48:50 WIB", "mint": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump", "sym": "Wheel", "reason": "vol1h 160<40k"}
