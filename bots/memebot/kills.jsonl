@@ -16514,3 +16514,5 @@
 {"t": "2026-12-09 15:28:57 WIB", "mint": "AQqJcHPm6BbVqtSdEgBEABHsHEBCymeY24mpjCX6zray", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-09 15:28:58 WIB", "mint": "4DdyDnKPbbPj4ycDU7Lera2yKQJQG2yR5xn43Wfmpump", "sym": "DUMBMONEY", "reason": "vol1h 5<40k"}
 {"t": "2026-12-09 15:29:00 WIB", "mint": "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE", "sym": "vaporwave", "reason": "vol1h 11602<40k"}
+{"t": "2026-12-09 15:29:47 WIB", "mint": "cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump", "sym": "max", "reason": "vol1h 144<40k"}
+{"t": "2026-12-09 15:30:33 WIB", "mint": "5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump", "sym": "\u20bf", "reason": "liq 7405<20k"}
