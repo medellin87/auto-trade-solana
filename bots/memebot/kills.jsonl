@@ -17466,3 +17466,7 @@
 {"t": "2026-12-10 03:56:31 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 04:00:07 WIB", "mint": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 04:00:18 WIB", "mint": "Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump", "sym": "?", "reason": "err HTTP Error 500: Internal Server Error"}
+{"t": "2026-12-10 04:01:46 WIB", "mint": "F5FKx32VRZQZvJkqpsEoQVeHEj3pmUnXkWuihKDspump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 04:02:07 WIB", "mint": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 04:02:29 WIB", "mint": "H1iuYpK5KfRPVkN3tGHhncyV8w8fKPNRxyQk4KNCpump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 04:03:47 WIB", "mint": "4PDTNapHGtoD7V6SbTK8pQpL2g6p8BoFKoGcZA6Ypump", "sym": "?", "reason": "err HTTP Error 500: Internal Server Error"}

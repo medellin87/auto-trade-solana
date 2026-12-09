@@ -1,7 +1,3 @@
-{"t": "2026-12-10 03:39:21 WIB", "mint": "C5rESMoTgMwPyzyWMaaMyvX41h9FADR7w3fhTn76pump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 03:39:43 WIB", "mint": "28eFjDeKaojH6WiZTqXEP2egbJhduLEjHtR5uRq4pump", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 03:40:04 WIB", "mint": "Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef", "sym": "?", "reason": "err The read operation timed out"}
-{"t": "2026-12-10 03:41:31 WIB", "mint": "3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 03:41:52 WIB", "mint": "7Yhdv1qDDbS7q6p6MVLsTzohugnAAGnKU4LXugHApump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 03:42:14 WIB", "mint": "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 03:43:21 WIB", "mint": "FzSxyXnvYBSNTeAwM4AXAH7Co49HhwZy9kzXFKcxpump", "sym": "?", "reason": "err The read operation timed out"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-10 03:56:31 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 04:00:07 WIB", "mint": "3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump", "sym": "?", "reason": "err The read operation timed out"}
 {"t": "2026-12-10 04:00:18 WIB", "mint": "Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump", "sym": "?", "reason": "err HTTP Error 500: Internal Server Error"}
+{"t": "2026-12-10 04:01:46 WIB", "mint": "F5FKx32VRZQZvJkqpsEoQVeHEj3pmUnXkWuihKDspump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 04:02:07 WIB", "mint": "HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 04:02:29 WIB", "mint": "H1iuYpK5KfRPVkN3tGHhncyV8w8fKPNRxyQk4KNCpump", "sym": "?", "reason": "err The read operation timed out"}
+{"t": "2026-12-10 04:03:47 WIB", "mint": "4PDTNapHGtoD7V6SbTK8pQpL2g6p8BoFKoGcZA6Ypump", "sym": "?", "reason": "err HTTP Error 500: Internal Server Error"}
