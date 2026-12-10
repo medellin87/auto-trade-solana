@@ -1,8 +1,3 @@
-{"t": "2026-12-10 12:54:37 WIB", "mint": "38csQhbiRZo2D2jWaz3utcSzj8QxoHe61f5f2kpcRgqG", "sym": "PATERYK", "reason": "vol1h 0<40k"}
-{"t": "2026-12-10 12:54:38 WIB", "mint": "FHxjGSTgW4xLeUUq8Kh9RGm5mwz8rFTt7Yv8X454SL3c", "sym": "Vaults", "reason": "vol1h 24513<40k"}
-{"t": "2026-12-10 12:54:40 WIB", "mint": "FzSxyXnvYBSNTeAwM4AXAH7Co49HhwZy9kzXFKcxpump", "sym": "GITCHECKR", "reason": "vol1h 52<40k"}
-{"t": "2026-12-10 12:55:26 WIB", "mint": "CgZmqDZoSpj6ArT4nqihrYRXbAADCac8rAobsJmdpump", "sym": "coc", "reason": "liq 11619<20k"}
-{"t": "2026-12-10 12:56:13 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 836<40k"}
 {"t": "2026-12-10 12:57:45 WIB", "mint": "31HLyzxd56UB5Zq4G25SuJ26cK1ZvLw3jFwEyA9Gpump", "sym": "MrComputer", "reason": "vol1h 1241<40k"}
 {"t": "2026-12-10 12:58:32 WIB", "mint": "66fD7QVhogvZ9ikbXUCkTTAvwAjqC8tffCijuc2Apump", "sym": "NEBULA", "reason": "top10 26.4%>25"}
 {"t": "2026-12-10 12:58:33 WIB", "mint": "E21TdmMEcoo2Vwsu5UhDFgr9LXJMAVxPFhuFuCwTpump", "sym": "Clavmas", "reason": "vol1h 32<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-10 13:18:38 WIB", "mint": "14LDSTYaRtuwZdq6DAAPqzGqBb2e6JNiyACcggX3CB9r", "sym": "SGNIR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-10 13:18:41 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "LP locked 34%<90"}
 {"t": "2026-12-10 13:19:27 WIB", "mint": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump", "sym": "SPRTN", "reason": "vol1h 663<40k"}
+{"t": "2026-12-10 13:22:31 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 5903<40k"}
+{"t": "2026-12-10 13:23:18 WIB", "mint": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump", "sym": "QUANTICULAR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 13:24:04 WIB", "mint": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump", "sym": "QDOGE", "reason": "vol1h 7452<40k"}
+{"t": "2026-12-10 13:24:06 WIB", "mint": "EwbXGQzHJ9MQu6Bt2FYiiCgT4383BQhNB5RaWFippump", "sym": "POPDOG", "reason": "vol1h 78<40k"}
+{"t": "2026-12-10 13:24:08 WIB", "mint": "D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump", "sym": "QOGE", "reason": "liq 5165<20k"}
