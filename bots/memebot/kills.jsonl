@@ -18459,3 +18459,5 @@
 {"t": "2026-12-10 14:59:56 WIB", "mint": "66fD7QVhogvZ9ikbXUCkTTAvwAjqC8tffCijuc2Apump", "sym": "NEBULA", "reason": "vol1h 12224<40k"}
 {"t": "2026-12-10 14:59:57 WIB", "mint": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza", "sym": "LAMPORT", "reason": "liq 11165<20k"}
 {"t": "2026-12-10 15:00:44 WIB", "mint": "CmTSegKDyRiEUWiyX9Qpm1zaSEJuXaK5yQufBVzvpump", "sym": "INCS", "reason": "liq 0<20k"}
+{"t": "2026-12-10 15:03:48 WIB", "mint": "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG", "sym": "DOG", "reason": "vol1h 27<40k"}
+{"t": "2026-12-10 15:03:49 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 788<40k"}
