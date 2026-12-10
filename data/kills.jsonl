@@ -1,9 +1,3 @@
-{"t": "2026-12-11 05:48:40 WIB", "mint": "GxMbJSGUpUanPWWqM8dwPQEVds1LvzHVhz6Y6gnCETCH", "sym": "QPM", "reason": "vol1h 9618<40k"}
-{"t": "2026-12-11 05:48:42 WIB", "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump", "sym": "QuantOS", "reason": "vol1h 888<40k"}
-{"t": "2026-12-11 05:49:28 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 243<40k"}
-{"t": "2026-12-11 05:50:15 WIB", "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump", "sym": "QLAUDIA", "reason": "score 0.216<0.6"}
-{"t": "2026-12-11 05:51:02 WIB", "mint": "8xKZ1yzPFGG1hfsqwPR2tGWsSMx9rJWQGJKiYjKUCLRx", "sym": "CLARYX", "reason": "vol1h 231<40k"}
-{"t": "2026-12-11 05:51:03 WIB", "mint": "9jpikP3Ty3ia7peyetDYhRxUY2tquz8Tz9ziTNbnpump", "sym": "DARKWOLF", "reason": "vol1h 1266<40k"}
 {"t": "2026-12-11 05:52:35 WIB", "mint": "yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump", "sym": "QWOJAK", "reason": "liq 1186<20k"}
 {"t": "2026-12-11 05:54:52 WIB", "mint": "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices", "sym": "VOICES", "reason": "vol1h 32298<40k"}
 {"t": "2026-12-11 05:57:09 WIB", "mint": "3w72urWeRghUoJrezFWvC276ErDw4Fc75JpoBB5kpump", "sym": "Durio", "reason": "vol1h 0<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-11 06:06:39 WIB", "mint": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump", "sym": "QGUY", "reason": "vol1h 2384<40k"}
 {"t": "2026-12-11 06:07:26 WIB", "mint": "CJrCYaJejwWjvtqA88NkYfQ4MxY2RMyd3nqztsstpump", "sym": "GLYPH", "reason": "vol1h 5170<40k"}
 {"t": "2026-12-11 06:07:28 WIB", "mint": "AkRPVSyxxduU3tJogs8TmGL4duLgntojcc4EriLKpump", "sym": "Owed", "reason": "vol1h 283<40k"}
+{"t": "2026-12-11 06:08:14 WIB", "mint": "DXeh8LErKg2WtetfbdwBHvX8PP76gZLZyQJghuY1pump", "sym": "ROCK", "reason": "liq 0<20k"}
+{"t": "2026-12-11 06:08:16 WIB", "mint": "GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f", "sym": "QOOMER", "reason": "vol1h 0<40k"}
+{"t": "2026-12-11 06:08:17 WIB", "mint": "B68uSi1vNuhL3fX7LbcQG9sqyMS99gcnHeWm5Dt1ETCH", "sym": "COMBO", "reason": "vol1h 25092<40k"}
+{"t": "2026-12-11 06:10:36 WIB", "mint": "nacrer4Y4TmMnaQAywGxgd7XxFT1j2sJVHfnUamCmJV", "sym": "NACRE", "reason": "vol1h 181<40k"}
+{"t": "2026-12-11 06:10:37 WIB", "mint": "5MkK55ikUF9TLhUYKmzrJVdZWxQwsE1kUhxNuDgGpump", "sym": "CALL", "reason": "liq 0<20k"}
+{"t": "2026-12-11 06:10:39 WIB", "mint": "FUWA4W5jqJgmyUjr2BaxWDu1pD4zkj7HXSDo5zTqpump", "sym": "NEMO", "reason": "vol1h 254<40k"}
