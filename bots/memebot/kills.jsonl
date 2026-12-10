@@ -18507,3 +18507,5 @@
 {"t": "2026-12-10 15:38:49 WIB", "mint": "4CaJXJBSdswGbLtYYn9rvbAVJnPGRqTh7c4BpyYUpump", "sym": "QALL", "reason": "vol1h 1265<40k"}
 {"t": "2026-12-10 15:42:36 WIB", "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "sym": "SB", "reason": "vol1h 9932<40k"}
 {"t": "2026-12-10 15:42:38 WIB", "mint": "5rV9rWUtMXjufNkvtLj7zQiYuvU3MnJsf6pAykR8pump", "sym": "Qubit", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 15:43:24 WIB", "mint": "GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump", "sym": "Satoshi", "reason": "liq 0<20k"}
+{"t": "2026-12-10 15:44:56 WIB", "mint": "DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump", "sym": "NEBULA", "reason": "vol1h 6278<40k"}
