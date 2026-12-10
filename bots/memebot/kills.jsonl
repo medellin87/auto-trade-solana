@@ -18745,3 +18745,6 @@
 {"t": "2026-12-10 19:12:51 WIB", "mint": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump", "sym": "NEURABRAIN", "reason": "vol1h 0<40k"}
 {"t": "2026-12-10 19:12:53 WIB", "mint": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump", "sym": "QTC", "reason": "vol1h 1459<40k"}
 {"t": "2026-12-10 19:12:54 WIB", "mint": "ALcRNeHJn7mavuBNozTDCVjYQFoKK3otHZobrDDopump", "sym": "NUPU", "reason": "vol1h 17528<40k"}
+{"t": "2026-12-10 19:15:56 WIB", "mint": "8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump", "sym": "CONFESS", "reason": "liq 7435<20k"}
+{"t": "2026-12-10 19:16:43 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "ASAMI", "reason": "vol1h 2226<40k"}
+{"t": "2026-12-10 19:16:44 WIB", "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH", "sym": "QBTC", "reason": "vol1h 0<40k"}
