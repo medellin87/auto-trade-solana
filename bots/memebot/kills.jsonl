@@ -18124,3 +18124,5 @@
 {"t": "2026-12-10 10:46:06 WIB", "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump", "sym": "ForeFork", "reason": "vol1h 5<40k"}
 {"t": "2026-12-10 10:46:53 WIB", "mint": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump", "sym": "SPRTN", "reason": "vol1h 2387<40k"}
 {"t": "2026-12-10 10:46:54 WIB", "mint": "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG", "sym": "TITCOIN", "reason": "vol1h 21141<40k"}
+{"t": "2026-12-10 10:50:00 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1755<40k"}
+{"t": "2026-12-10 10:50:47 WIB", "mint": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump", "sym": "QUANTICULAR", "reason": "liq 15266<20k"}
