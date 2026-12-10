@@ -19045,3 +19045,9 @@
 {"t": "2026-12-10 23:22:17 WIB", "mint": "61KRgATsidVWrDoNsHCstnXRKRCPFUCZU2oVGhGt2TKx", "sym": "LOOP", "reason": "vol1h 14044<40k"}
 {"t": "2026-12-10 23:22:19 WIB", "mint": "ABaShp54AVdijgRvQ9FVMQxFaSpg2N2y8DzaLxX6pump", "sym": "meep", "reason": "vol1h 80<40k"}
 {"t": "2026-12-10 23:23:51 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 1344<40k"}
+{"t": "2026-12-10 23:24:38 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "LP locked 34%<90"}
+{"t": "2026-12-10 23:24:39 WIB", "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH", "sym": "QBTC", "reason": "vol1h 34890<40k"}
+{"t": "2026-12-10 23:25:26 WIB", "mint": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz", "sym": "ZINU", "reason": "liq 12606<20k"}
+{"t": "2026-12-10 23:25:28 WIB", "mint": "DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump", "sym": "1", "reason": "liq 13522<20k"}
+{"t": "2026-12-10 23:26:14 WIB", "mint": "FpMtPA26TtzoZnkdRSzbb6gfLWdyDfYCzwiwFgWwGfL6", "sym": "niggly", "reason": "vol1h 2507<40k"}
+{"t": "2026-12-10 23:27:01 WIB", "mint": "4qXotoBr2QZHW1x7ENZr8WNo9RGbfBw5GpiSZ9Dvpump", "sym": "2027", "reason": "vol1h 1749<40k"}
