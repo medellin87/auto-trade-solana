@@ -18211,3 +18211,7 @@
 {"t": "2026-12-10 11:47:10 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "LP locked 61%<90"}
 {"t": "2026-12-10 11:47:11 WIB", "mint": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump", "sym": "ForeFork", "reason": "vol1h 0<40k"}
 {"t": "2026-12-10 11:47:58 WIB", "mint": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump", "sym": "SPRTN", "reason": "vol1h 1703<40k"}
+{"t": "2026-12-10 11:49:30 WIB", "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL", "sym": "QEPE", "reason": "score 0.578<0.6"}
+{"t": "2026-12-10 11:50:17 WIB", "mint": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump", "sym": "QOGE", "reason": "liq 15678<20k"}
+{"t": "2026-12-10 11:51:04 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 741<40k"}
+{"t": "2026-12-10 11:51:50 WIB", "mint": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump", "sym": "QUANTICULAR", "reason": "vol1h 28116<40k"}
