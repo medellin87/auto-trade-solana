@@ -17940,3 +17940,6 @@
 {"t": "2026-12-10 08:50:36 WIB", "mint": "52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa", "sym": "SCAT", "reason": "liq 0<20k"}
 {"t": "2026-12-10 08:50:37 WIB", "mint": "EnP6XB4NCv9AFoGzBSE1kSE5yyzFP8GH7zsJg2B8pump", "sym": "XWAP", "reason": "vol1h 1<40k"}
 {"t": "2026-12-10 08:50:39 WIB", "mint": "811v4FerP6cky2TZMLpPFz24vXMRpjPccQX51rvzpump", "sym": "YUZU", "reason": "vol1h 132<40k"}
+{"t": "2026-12-10 08:51:25 WIB", "mint": "B8qrvpGZBHFg8hYACRiKywiMy73Qu6oY9xWgeTKqBYAt", "sym": "2017", "reason": "vol1h 724<40k"}
+{"t": "2026-12-10 08:51:27 WIB", "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump", "sym": "SHRINCS", "reason": "liq 19614<20k"}
+{"t": "2026-12-10 08:52:59 WIB", "mint": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump", "sym": "bun", "reason": "vol1h 10653<40k"}
