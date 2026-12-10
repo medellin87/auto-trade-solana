@@ -1,8 +1,3 @@
-{"t": "2026-12-10 14:25:37 WIB", "mint": "8v6QPLVosppiwts7DEhfqz4EdTXyGnSBny1yS5HCpump", "sym": "RUNSANTA", "reason": "vol1h 0<40k"}
-{"t": "2026-12-10 14:25:39 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 4024<40k"}
-{"t": "2026-12-10 14:25:40 WIB", "mint": "38csQhbiRZo2D2jWaz3utcSzj8QxoHe61f5f2kpcRgqG", "sym": "PATERYK", "reason": "vol1h 0<40k"}
-{"t": "2026-12-10 14:25:42 WIB", "mint": "FHxjGSTgW4xLeUUq8Kh9RGm5mwz8rFTt7Yv8X454SL3c", "sym": "Vaults", "reason": "vol1h 1<40k"}
-{"t": "2026-12-10 14:26:29 WIB", "mint": "CgZmqDZoSpj6ArT4nqihrYRXbAADCac8rAobsJmdpump", "sym": "coc", "reason": "vol1h 26690<40k"}
 {"t": "2026-12-10 14:27:15 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 1087<40k"}
 {"t": "2026-12-10 14:28:02 WIB", "mint": "12kiqhN9ywvSgg4YwDnLvxZ5YC8VipkxFdHFH1G8hWrZ", "sym": "COMIC", "reason": "vol1h 336<40k"}
 {"t": "2026-12-10 14:28:03 WIB", "mint": "CPnYPg85uM9J6VuVAdTS6HNXnSReRNYE7LJvzLCYpump", "sym": "2027", "reason": "liq 7259<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-10 14:42:08 WIB", "mint": "29d1RnBRzcjxobhkxFCsxzaWsxzYSUkFXY8mgP6Vpump", "sym": "Haji", "reason": "vol1h 7263<40k"}
 {"t": "2026-12-10 14:44:25 WIB", "mint": "DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump", "sym": "NEBULA", "reason": "vol1h 22566<40k"}
 {"t": "2026-12-10 14:45:56 WIB", "mint": "3gVoT2jMFisyEWMrrpZQRA4m7gsRPZgFpU7gdqrkpump", "sym": "BEANCAT", "reason": "vol1h 1914<40k"}
+{"t": "2026-12-10 14:48:13 WIB", "mint": "xG664DgUrE1HKHmVD8pzaxZnfoWzDKsw98CMnw7pump", "sym": "QINU", "reason": "vol1h 27789<40k"}
+{"t": "2026-12-10 14:49:45 WIB", "mint": "5CBZxgwGcQ1NcFrK5oStzdzTG3YLqrjdGP4mjZs2pump", "sym": "PumpScribe", "reason": "vol1h 143<40k"}
+{"t": "2026-12-10 14:49:47 WIB", "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump", "sym": "Lucy", "reason": "vol1h 2337<40k"}
+{"t": "2026-12-10 14:49:48 WIB", "mint": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump", "sym": "WW", "reason": "vol1h 2010<40k"}
+{"t": "2026-12-10 14:49:50 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "LP locked 34%<90"}
