@@ -18604,3 +18604,7 @@
 {"t": "2026-12-10 17:11:39 WIB", "mint": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump", "sym": "QTC", "reason": "liq 6824<20k"}
 {"t": "2026-12-10 17:13:10 WIB", "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "sym": "SB", "reason": "vol1h 1047<40k"}
 {"t": "2026-12-10 17:13:57 WIB", "mint": "GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump", "sym": "Satoshi", "reason": "vol1h 3926<40k"}
+{"t": "2026-12-10 17:15:29 WIB", "mint": "DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump", "sym": "NEBULA", "reason": "vol1h 5637<40k"}
+{"t": "2026-12-10 17:15:30 WIB", "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH", "sym": "QBTC", "reason": "vol1h 8229<40k"}
+{"t": "2026-12-10 17:17:02 WIB", "mint": "Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump", "sym": "DEBTDOG", "reason": "vol1h 21515<40k"}
+{"t": "2026-12-10 17:17:04 WIB", "mint": "2k8X6aFHMrNHwVw9SotsRziHyvHfVptL44k1YuRnpump", "sym": "dcock", "reason": "vol1h 0<40k"}
