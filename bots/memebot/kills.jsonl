@@ -18593,3 +18593,6 @@
 {"t": "2026-12-10 17:00:50 WIB", "mint": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza", "sym": "LAMPORT", "reason": "vol1h 19480<40k"}
 {"t": "2026-12-10 17:01:36 WIB", "mint": "A5AE39wYsJC8pNDTbb8ceYpphoEMK83SZ6KTDubuwsdm", "sym": "WISDOM", "reason": "vol1h 21623<40k"}
 {"t": "2026-12-10 17:01:38 WIB", "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "sym": "TWO", "reason": "vol1h 20849<40k"}
+{"t": "2026-12-10 17:04:40 WIB", "mint": "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG", "sym": "DOG", "reason": "vol1h 33<40k"}
+{"t": "2026-12-10 17:04:41 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 952<40k"}
+{"t": "2026-12-10 17:05:28 WIB", "mint": "8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump", "sym": "NEURABOOK", "reason": "liq 1264<20k"}
