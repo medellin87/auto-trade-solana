@@ -1,8 +1,3 @@
-{"t": "2026-12-11 02:05:29 WIB", "mint": "4uCFxDBzH7NnXsxdiKVUN3qbibmenR6CquLUMkrapump", "sym": "SUKI", "reason": "vol1h 1812<40k"}
-{"t": "2026-12-11 02:07:01 WIB", "mint": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump", "sym": "SHT", "reason": "vol1h 16575<40k"}
-{"t": "2026-12-11 02:07:48 WIB", "mint": "HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump", "sym": "FREEMAP", "reason": "liq 14504<20k"}
-{"t": "2026-12-11 02:10:49 WIB", "mint": "3HiMg5m2bPB3Cazd7u5QLNDG4ndHwX46T7DaWbXEpump", "sym": "URANUS", "reason": "vol1h 472<40k"}
-{"t": "2026-12-11 02:10:51 WIB", "mint": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump", "sym": "GNOME", "reason": "vol1h 2311<40k"}
 {"t": "2026-12-11 02:11:38 WIB", "mint": "61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump", "sym": "BASKO", "reason": "liq 16873<20k"}
 {"t": "2026-12-11 02:12:24 WIB", "mint": "2YPWT4QK1Why57mxBZGwBAFckBC4nLwEAL2t6CcCQtvw", "sym": "FCAT", "reason": "vol1h 329<40k"}
 {"t": "2026-12-11 02:12:26 WIB", "mint": "LpBX7d6s763mbt2xgFNY6nKBtsgADJSsNNEPGaZpump", "sym": "TRENCHES", "reason": "liq 8193<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-11 02:27:16 WIB", "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH", "sym": "QBTC", "reason": "vol1h 7330<40k"}
 {"t": "2026-12-11 02:28:03 WIB", "mint": "4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump", "sym": "PUMPCHAN", "reason": "liq 17858<20k"}
 {"t": "2026-12-11 02:28:49 WIB", "mint": "FpMtPA26TtzoZnkdRSzbb6gfLWdyDfYCzwiwFgWwGfL6", "sym": "niggly", "reason": "vol1h 475<40k"}
+{"t": "2026-12-11 02:30:21 WIB", "mint": "6nTsBB83BbXz6iyh7HB9oCKDu1jTSVVur6eKrtDdpump", "sym": "NLS", "reason": "vol1h 21<40k"}
+{"t": "2026-12-11 02:30:23 WIB", "mint": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump", "sym": "qrBTC", "reason": "LP locked 66%<90"}
+{"t": "2026-12-11 02:31:11 WIB", "mint": "9QkTgAQwfwZgwFVjUPj63c8Xfp61oHZTH615ETLt3eGV", "sym": "2026", "reason": "vol1h 32904<40k"}
+{"t": "2026-12-11 02:31:13 WIB", "mint": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH", "sym": "ABTC", "reason": "liq 18066<20k"}
+{"t": "2026-12-11 02:31:59 WIB", "mint": "3jbz2QrC86HUJ9N17wpfUqNLqS3uLobpgbtN2fiipump", "sym": "SAFUSHI", "reason": "vol1h 0<40k"}
