@@ -18496,3 +18496,8 @@
 {"t": "2026-12-10 15:30:16 WIB", "mint": "CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza", "sym": "LAMPORT", "reason": "liq 10718<20k"}
 {"t": "2026-12-10 15:31:03 WIB", "mint": "CmTSegKDyRiEUWiyX9Qpm1zaSEJuXaK5yQufBVzvpump", "sym": "INCS", "reason": "liq 0<20k"}
 {"t": "2026-12-10 15:31:04 WIB", "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "sym": "TWO", "reason": "vol1h 10754<40k"}
+{"t": "2026-12-10 15:34:06 WIB", "mint": "Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG", "sym": "DOG", "reason": "vol1h 50<40k"}
+{"t": "2026-12-10 15:34:08 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 2371<40k"}
+{"t": "2026-12-10 15:36:25 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 16742<40k"}
+{"t": "2026-12-10 15:36:26 WIB", "mint": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU", "sym": "SC", "reason": "liq 19461<20k"}
+{"t": "2026-12-10 15:36:28 WIB", "mint": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump", "sym": "satoshipad", "reason": "liq 13912<20k"}
