@@ -18608,3 +18608,6 @@
 {"t": "2026-12-10 17:15:30 WIB", "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH", "sym": "QBTC", "reason": "vol1h 8229<40k"}
 {"t": "2026-12-10 17:17:02 WIB", "mint": "Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump", "sym": "DEBTDOG", "reason": "vol1h 21515<40k"}
 {"t": "2026-12-10 17:17:04 WIB", "mint": "2k8X6aFHMrNHwVw9SotsRziHyvHfVptL44k1YuRnpump", "sym": "dcock", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 17:18:35 WIB", "mint": "ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump", "sym": "Soul", "reason": "vol1h 28200<40k"}
+{"t": "2026-12-10 17:20:07 WIB", "mint": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump", "sym": "TAPPR", "reason": "liq 13590<20k"}
+{"t": "2026-12-10 17:20:54 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "LP locked 34%<90"}
