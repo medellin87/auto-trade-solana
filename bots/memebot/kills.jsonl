@@ -18484,3 +18484,8 @@
 {"t": "2026-12-10 15:21:41 WIB", "mint": "DKycvw2aNUKvDxkFMKrDtzKG77RSfYdQZXjNNsv6pump", "sym": "wifmas", "reason": "liq 0<20k"}
 {"t": "2026-12-10 15:22:28 WIB", "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL", "sym": "QEPE", "reason": "score 0.572<0.6"}
 {"t": "2026-12-10 15:24:00 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 435<40k"}
+{"t": "2026-12-10 15:24:47 WIB", "mint": "8sDk2ub3RptuQvbX9emxPv78fsnSSFiSnS3vetYkpump", "sym": "Pablo", "reason": "liq 0<20k"}
+{"t": "2026-12-10 15:25:33 WIB", "mint": "8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump", "sym": "Pablo ", "reason": "vol1h 33983<40k"}
+{"t": "2026-12-10 15:26:20 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 948<40k"}
+{"t": "2026-12-10 15:26:22 WIB", "mint": "FHxjGSTgW4xLeUUq8Kh9RGm5mwz8rFTt7Yv8X454SL3c", "sym": "Vaults", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 15:27:08 WIB", "mint": "CgZmqDZoSpj6ArT4nqihrYRXbAADCac8rAobsJmdpump", "sym": "coc", "reason": "vol1h 7063<40k"}
