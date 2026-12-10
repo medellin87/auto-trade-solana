@@ -19280,3 +19280,5 @@
 {"t": "2026-12-11 02:12:26 WIB", "mint": "LpBX7d6s763mbt2xgFNY6nKBtsgADJSsNNEPGaZpump", "sym": "TRENCHES", "reason": "liq 8193<20k"}
 {"t": "2026-12-11 02:13:12 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 5444<40k"}
 {"t": "2026-12-11 02:13:14 WIB", "mint": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump", "sym": "trust", "reason": "liq 19247<20k"}
+{"t": "2026-12-11 02:14:45 WIB", "mint": "28f5iZ2saL6HhREWdDfBGe3VvLWH4GuAiXE9Z6pipump", "sym": "moin", "reason": "vol1h 0<40k"}
+{"t": "2026-12-11 02:15:32 WIB", "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump", "sym": "QuantOS", "reason": "vol1h 12529<40k"}

@@ -1,5 +1,3 @@
-{"t": "2026-12-11 01:54:26 WIB", "mint": "ChoP3MPvcLri9pca9cxqf5EVgjeUtt8piiVK1vJPETCH", "sym": "SATOSHI", "reason": "liq 0<20k"}
-{"t": "2026-12-11 01:55:58 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 2643<40k"}
 {"t": "2026-12-11 01:56:44 WIB", "mint": "CxAktBtTwGmF4LihwhE1UUEk7NUdvFnTTEyciZarpump", "sym": "STNKR", "reason": "liq 0<20k"}
 {"t": "2026-12-11 01:56:46 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "vol1h 75<40k"}
 {"t": "2026-12-11 01:56:47 WIB", "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH", "sym": "QBTC", "reason": "vol1h 10435<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-11 02:12:26 WIB", "mint": "LpBX7d6s763mbt2xgFNY6nKBtsgADJSsNNEPGaZpump", "sym": "TRENCHES", "reason": "liq 8193<20k"}
 {"t": "2026-12-11 02:13:12 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 5444<40k"}
 {"t": "2026-12-11 02:13:14 WIB", "mint": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump", "sym": "trust", "reason": "liq 19247<20k"}
+{"t": "2026-12-11 02:14:45 WIB", "mint": "28f5iZ2saL6HhREWdDfBGe3VvLWH4GuAiXE9Z6pipump", "sym": "moin", "reason": "vol1h 0<40k"}
+{"t": "2026-12-11 02:15:32 WIB", "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump", "sym": "QuantOS", "reason": "vol1h 12529<40k"}
