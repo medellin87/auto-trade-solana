@@ -18770,3 +18770,6 @@
 {"t": "2026-12-10 19:33:04 WIB", "mint": "5Y7PUzZbSQbzgDjtPh69wTGZERd5EX5oMmvECU5METCH", "sym": "BUDDY", "reason": "liq 0<20k"}
 {"t": "2026-12-10 19:33:06 WIB", "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "sym": "TWO", "reason": "score 0.466<0.6"}
 {"t": "2026-12-10 19:33:08 WIB", "mint": "A5AE39wYsJC8pNDTbb8ceYpphoEMK83SZ6KTDubuwsdm", "sym": "WISDOM", "reason": "vol1h 1305<40k"}
+{"t": "2026-12-10 19:36:10 WIB", "mint": "EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump", "sym": "Snowball", "reason": "liq 9036<20k"}
+{"t": "2026-12-10 19:36:11 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 1789<40k"}
+{"t": "2026-12-10 19:36:13 WIB", "mint": "GWWZhkokPmmJwt8xfYBYUHZMM3jcznp9ULVUooSUpump", "sym": "Walking", "reason": "vol1h 11356<40k"}
