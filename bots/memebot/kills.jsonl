@@ -18599,3 +18599,6 @@
 {"t": "2026-12-10 17:07:00 WIB", "mint": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU", "sym": "SC", "reason": "score 0.551<0.6"}
 {"t": "2026-12-10 17:07:02 WIB", "mint": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump", "sym": "satoshipad", "reason": "vol1h 17196<40k"}
 {"t": "2026-12-10 17:07:49 WIB", "mint": "6icJeJwPdPdfRH9teSJDzsbMSzyRo9aHzP6TW3dihpos", "sym": "CA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 17:11:36 WIB", "mint": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump", "sym": "NEURABRAIN", "reason": "vol1h 0<40k"}
+{"t": "2026-12-10 17:11:37 WIB", "mint": "ALcRNeHJn7mavuBNozTDCVjYQFoKK3otHZobrDDopump", "sym": "NUPU", "reason": "liq 8803<20k"}
+{"t": "2026-12-10 17:11:39 WIB", "mint": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump", "sym": "QTC", "reason": "liq 6824<20k"}
