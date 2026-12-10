@@ -19101,3 +19101,7 @@
 {"t": "2026-12-11 00:02:42 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 328<40k"}
 {"t": "2026-12-11 00:03:29 WIB", "mint": "8DiTeHBtPfm8PZco9nvE9yUkrHttzQW5EZMa3LND7A67", "sym": "BTC", "reason": "vol1h 5274<40k"}
 {"t": "2026-12-11 00:03:30 WIB", "mint": "4uCFxDBzH7NnXsxdiKVUN3qbibmenR6CquLUMkrapump", "sym": "SUKI", "reason": "vol1h 3529<40k"}
+{"t": "2026-12-11 00:05:47 WIB", "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump", "sym": "TWO", "reason": "score 0.439<0.6"}
+{"t": "2026-12-11 00:05:49 WIB", "mint": "E7ZbbQbAsa1PxNuyjxRfj7phkCVmbP5KLYL2hkL4pump", "sym": "call", "reason": "liq 14326<20k"}
+{"t": "2026-12-11 00:06:35 WIB", "mint": "7o2dbjQKkvo67Wpi3BRjrQgsMryd7vRH9UVHLWsJETCH", "sym": "MCAFEE", "reason": "vol1h 1<40k"}
+{"t": "2026-12-11 00:06:37 WIB", "mint": "EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump", "sym": "NEURABOOK", "reason": "vol1h 13721<40k"}
