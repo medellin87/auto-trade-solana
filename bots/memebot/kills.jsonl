@@ -19174,3 +19174,9 @@
 {"t": "2026-12-11 00:55:46 WIB", "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH", "sym": "QBTC", "reason": "vol1h 18504<40k"}
 {"t": "2026-12-11 00:56:33 WIB", "mint": "4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump", "sym": "PUMPCHAN", "reason": "liq 14867<20k"}
 {"t": "2026-12-11 00:56:35 WIB", "mint": "465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz", "sym": "ZINU", "reason": "liq 12059<20k"}
+{"t": "2026-12-11 00:57:21 WIB", "mint": "FpMtPA26TtzoZnkdRSzbb6gfLWdyDfYCzwiwFgWwGfL6", "sym": "niggly", "reason": "vol1h 555<40k"}
+{"t": "2026-12-11 00:58:53 WIB", "mint": "6nTsBB83BbXz6iyh7HB9oCKDu1jTSVVur6eKrtDdpump", "sym": "NLS", "reason": "vol1h 125<40k"}
+{"t": "2026-12-11 00:58:55 WIB", "mint": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump", "sym": "qrBTC", "reason": "LP locked 66%<90"}
+{"t": "2026-12-11 00:58:56 WIB", "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump", "sym": "BITPE", "reason": "top10 29.9%>25"}
+{"t": "2026-12-11 00:59:43 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 699<40k"}
+{"t": "2026-12-11 00:59:44 WIB", "mint": "HMgcwtuHHsVtYk48X2CKPewYaFNrxPLaPaftKP3s5aYK", "sym": "RNG", "reason": "vol1h 5382<40k"}
