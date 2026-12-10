@@ -18864,3 +18864,6 @@
 {"t": "2026-12-10 20:52:15 WIB", "mint": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump", "sym": "TAPPR", "reason": "vol1h 8710<40k"}
 {"t": "2026-12-10 20:53:02 WIB", "mint": "2C39M7P2pmEFCRzhQ3uYUmJnXhyDT5t6mtk3KgM4ADKc", "sym": "INGOT", "reason": "vol1h 9<40k"}
 {"t": "2026-12-10 20:53:04 WIB", "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump", "sym": "HOLD", "reason": "LP locked 34%<90"}
+{"t": "2026-12-10 20:53:51 WIB", "mint": "5ZAxpxEYbUgVjrWJRs2a1deyezbKEHaxncqp4UyCpump", "sym": "THREE", "reason": "vol1h 7408<40k"}
+{"t": "2026-12-10 20:53:52 WIB", "mint": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump", "sym": "SPRTN", "reason": "vol1h 12<40k"}
+{"t": "2026-12-10 20:56:11 WIB", "mint": "6nTsBB83BbXz6iyh7HB9oCKDu1jTSVVur6eKrtDdpump", "sym": "NLS", "reason": "vol1h 3998<40k"}
