@@ -19545,3 +19545,8 @@
 {"t": "2026-12-11 05:09:17 WIB", "mint": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump", "sym": "ABTC", "reason": "score 0.38<0.6"}
 {"t": "2026-12-11 05:09:18 WIB", "mint": "nacrer4Y4TmMnaQAywGxgd7XxFT1j2sJVHfnUamCmJV", "sym": "NACRE", "reason": "liq 0<20k"}
 {"t": "2026-12-11 05:10:05 WIB", "mint": "7wm1QLeBW9x3KLDneCMuSc8fQMhXoQ9cPZ6eVTiepump", "sym": "HASHD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-11 05:13:07 WIB", "mint": "2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump", "sym": "RTM", "reason": "vol1h 11550<40k"}
+{"t": "2026-12-11 05:13:08 WIB", "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump", "sym": "Jellykit", "reason": "vol1h 1439<40k"}
+{"t": "2026-12-11 05:13:55 WIB", "mint": "3HiMg5m2bPB3Cazd7u5QLNDG4ndHwX46T7DaWbXEpump", "sym": "URANUS", "reason": "vol1h 47<40k"}
+{"t": "2026-12-11 05:13:56 WIB", "mint": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump", "sym": "GNOME", "reason": "vol1h 5000<40k"}
+{"t": "2026-12-11 05:14:43 WIB", "mint": "Asi3YqaDTKKHz3VEaWctBCQTM9PAk8PqTwgv1puRUNE", "sym": "RUNE", "reason": "vol1h 14818<40k"}
