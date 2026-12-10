@@ -1,8 +1,3 @@
-{"t": "2026-12-11 01:56:47 WIB", "mint": "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH", "sym": "QBTC", "reason": "vol1h 10435<40k"}
-{"t": "2026-12-11 01:57:34 WIB", "mint": "4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump", "sym": "PUMPCHAN", "reason": "liq 17012<20k"}
-{"t": "2026-12-11 01:58:20 WIB", "mint": "FpMtPA26TtzoZnkdRSzbb6gfLWdyDfYCzwiwFgWwGfL6", "sym": "niggly", "reason": "vol1h 626<40k"}
-{"t": "2026-12-11 01:59:52 WIB", "mint": "6nTsBB83BbXz6iyh7HB9oCKDu1jTSVVur6eKrtDdpump", "sym": "NLS", "reason": "vol1h 42<40k"}
-{"t": "2026-12-11 01:59:54 WIB", "mint": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump", "sym": "qrBTC", "reason": "LP locked 66%<90"}
 {"t": "2026-12-11 02:00:42 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 899<40k"}
 {"t": "2026-12-11 02:00:44 WIB", "mint": "9QkTgAQwfwZgwFVjUPj63c8Xfp61oHZTH615ETLt3eGV", "sym": "2026", "reason": "vol1h 7512<40k"}
 {"t": "2026-12-11 02:00:45 WIB", "mint": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH", "sym": "ABTC", "reason": "liq 13507<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-11 02:15:32 WIB", "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump", "sym": "QuantOS", "reason": "vol1h 12529<40k"}
 {"t": "2026-12-11 02:17:52 WIB", "mint": "8xKZ1yzPFGG1hfsqwPR2tGWsSMx9rJWQGJKiYjKUCLRx", "sym": "CLARYX", "reason": "vol1h 1679<40k"}
 {"t": "2026-12-11 02:18:39 WIB", "mint": "J9CLX4NHGJuxARojbQnBhVYjA1bHBrfusGfzPjn8pump", "sym": "Edge", "reason": "vol1h 36191<40k"}
+{"t": "2026-12-11 02:21:41 WIB", "mint": "3dHxNgJKKeQEUzqhirYx9tAzF7i2AVSTCGki3stGpump", "sym": "KOVA", "reason": "vol1h 3175<40k"}
+{"t": "2026-12-11 02:21:42 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "ASAMI", "reason": "vol1h 1592<40k"}
+{"t": "2026-12-11 02:21:44 WIB", "mint": "C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump", "sym": "ALPHABET", "reason": "vol1h 16763<40k"}
+{"t": "2026-12-11 02:22:30 WIB", "mint": "6tdMznSKUgxZtgTRXnbfBECbrh7cccsnTzbrsVThETCH", "sym": "BITCORN", "reason": "vol1h 9214<40k"}
+{"t": "2026-12-11 02:22:32 WIB", "mint": "5Ss4nVmaDSneAu7dYZzYMkYefqL1E9HeR2QgQuaApump", "sym": "PHALANX", "reason": "vol1h 21264<40k"}
