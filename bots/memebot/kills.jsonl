@@ -19312,3 +19312,7 @@
 {"t": "2026-12-11 02:34:22 WIB", "mint": "2cQJaEy5a83Z9YBJzxt58Suy3yzAfTmysuC5Bj6Upump", "sym": "NOOB", "reason": "vol1h 0<40k"}
 {"t": "2026-12-11 02:34:24 WIB", "mint": "DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump", "sym": "Caesar", "reason": "liq 15471<20k"}
 {"t": "2026-12-11 02:35:10 WIB", "mint": "8H6ab2dcyzsVskP3LK6q5eQrX9q7N2eVW2bvivxapump", "sym": "call", "reason": "vol1h 20217<40k"}
+{"t": "2026-12-11 02:35:57 WIB", "mint": "DuvLBo81JQxK2MmbseVCLKKBE4RS2ULQV7r9nLTXETCH", "sym": "BC", "reason": "vol1h 10609<40k"}
+{"t": "2026-12-11 02:35:58 WIB", "mint": "4uCFxDBzH7NnXsxdiKVUN3qbibmenR6CquLUMkrapump", "sym": "SUKI", "reason": "vol1h 2383<40k"}
+{"t": "2026-12-11 02:37:30 WIB", "mint": "FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump", "sym": "SHT", "reason": "vol1h 21202<40k"}
+{"t": "2026-12-11 02:38:17 WIB", "mint": "HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump", "sym": "FREEMAP", "reason": "liq 14358<20k"}
