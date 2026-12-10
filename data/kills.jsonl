@@ -1,5 +1,3 @@
-{"t": "2026-12-10 17:11:36 WIB", "mint": "HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump", "sym": "NEURABRAIN", "reason": "vol1h 0<40k"}
-{"t": "2026-12-10 17:11:37 WIB", "mint": "ALcRNeHJn7mavuBNozTDCVjYQFoKK3otHZobrDDopump", "sym": "NUPU", "reason": "liq 8803<20k"}
 {"t": "2026-12-10 17:11:39 WIB", "mint": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump", "sym": "QTC", "reason": "liq 6824<20k"}
 {"t": "2026-12-10 17:13:10 WIB", "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "sym": "SB", "reason": "vol1h 1047<40k"}
 {"t": "2026-12-10 17:13:57 WIB", "mint": "GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump", "sym": "Satoshi", "reason": "vol1h 3926<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-10 17:34:53 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 223<40k"}
 {"t": "2026-12-10 17:35:40 WIB", "mint": "HyCMgrFDaeAaR9CX2XNQQxf6HeK7Kp51HgWDQBKXy84H", "sym": "QLEAF", "reason": "vol1h 5048<40k"}
 {"t": "2026-12-10 17:35:41 WIB", "mint": "8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump", "sym": "NEURABOOK", "reason": "vol1h 39339<40k"}
+{"t": "2026-12-10 17:37:14 WIB", "mint": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU", "sym": "SC", "reason": "score 0.476<0.6"}
+{"t": "2026-12-10 17:38:00 WIB", "mint": "6icJeJwPdPdfRH9teSJDzsbMSzyRo9aHzP6TW3dihpos", "sym": "CA", "reason": "vol1h 0<40k"}
