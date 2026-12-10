@@ -1,9 +1,3 @@
-{"t": "2026-12-11 05:15:31 WIB", "mint": "2YPWT4QK1Why57mxBZGwBAFckBC4nLwEAL2t6CcCQtvw", "sym": "FCAT", "reason": "vol1h 55<40k"}
-{"t": "2026-12-11 05:16:18 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1488<40k"}
-{"t": "2026-12-11 05:16:19 WIB", "mint": "AyZdsP5cb5NvJm6pAJw5Ca3ZUSiEDC1tmNf6pVzYpump", "sym": ".", "reason": "liq 0<20k"}
-{"t": "2026-12-11 05:17:51 WIB", "mint": "28f5iZ2saL6HhREWdDfBGe3VvLWH4GuAiXE9Z6pipump", "sym": "moin", "reason": "vol1h 0<40k"}
-{"t": "2026-12-11 05:18:38 WIB", "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump", "sym": "QuantOS", "reason": "vol1h 3914<40k"}
-{"t": "2026-12-11 05:18:39 WIB", "mint": "GxMbJSGUpUanPWWqM8dwPQEVds1LvzHVhz6Y6gnCETCH", "sym": "QPM", "reason": "vol1h 13256<40k"}
 {"t": "2026-12-11 05:19:26 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 255<40k"}
 {"t": "2026-12-11 05:20:12 WIB", "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump", "sym": "QLAUDIA", "reason": "vol1h 24091<40k"}
 {"t": "2026-12-11 05:20:59 WIB", "mint": "9jpikP3Ty3ia7peyetDYhRxUY2tquz8Tz9ziTNbnpump", "sym": "DARKWOLF", "reason": "vol1h 875<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-11 05:32:57 WIB", "mint": "A7BaVw1Bw6wXZfhEJJjbEqoHfPFARcGxxSaK4qLs5hsY", "sym": "THOU", "reason": "vol1h 6692<40k"}
 {"t": "2026-12-11 05:33:44 WIB", "mint": "6nTsBB83BbXz6iyh7HB9oCKDu1jTSVVur6eKrtDdpump", "sym": "NLS", "reason": "vol1h 3<40k"}
 {"t": "2026-12-11 05:33:45 WIB", "mint": "B7e4nEFFZcPj5i1E3pg8HNfm4LFucAUNVQZ82Yd3tech", "sym": "MER", "reason": "vol1h 1431<40k"}
+{"t": "2026-12-11 05:34:32 WIB", "mint": "EK5V53zfai2FY6Y9n2hUQzEFKHHBPzUnxTCgHoovBAGS", "sym": "GIVE", "reason": "liq 7559<20k"}
+{"t": "2026-12-11 05:34:33 WIB", "mint": "BMDLWFshKuNVvb4wXehg8fmtZfJNxQt7ERQerMCKP2i3", "sym": "RI", "reason": "liq 0<20k"}
+{"t": "2026-12-11 05:34:35 WIB", "mint": "ApFAMGJ8P1BhDpUFWe1S88cKQMzuus1Fen6Frb7rpump", "sym": "CC", "reason": "vol1h 19224<40k"}
+{"t": "2026-12-11 05:36:07 WIB", "mint": "59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump", "sym": "QGUY", "reason": "vol1h 2127<40k"}
+{"t": "2026-12-11 05:36:53 WIB", "mint": "CJrCYaJejwWjvtqA88NkYfQ4MxY2RMyd3nqztsstpump", "sym": "GLYPH", "reason": "vol1h 13795<40k"}
+{"t": "2026-12-11 05:36:55 WIB", "mint": "AkRPVSyxxduU3tJogs8TmGL4duLgntojcc4EriLKpump", "sym": "Owed", "reason": "vol1h 9664<40k"}
