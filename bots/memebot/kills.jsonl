@@ -16525,3 +16525,7 @@
 {"t": "2026-12-12 04:23:23 WIB", "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "sym": "SB", "reason": "vol1h 852<40k"}
 {"t": "2026-12-12 04:23:25 WIB", "mint": "WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump", "sym": "QSATOSHI", "reason": "liq 1176<20k"}
 {"t": "2026-12-12 04:23:26 WIB", "mint": "Da2jB5Sya5cfYjmUP4nShFALxgkbztBeD28TPYMPL9RC", "sym": "QUANTA", "reason": "vol1h 7136<40k"}
+{"t": "2026-12-12 04:24:58 WIB", "mint": "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump", "sym": "BCAT", "reason": "vol1h 3040<40k"}
+{"t": "2026-12-12 04:25:45 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "ASAMI", "reason": "vol1h 1779<40k"}
+{"t": "2026-12-12 04:26:31 WIB", "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump", "sym": "BITPE", "reason": "vol1h 3173<40k"}
+{"t": "2026-12-12 04:26:33 WIB", "mint": "CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump", "sym": "DREAM", "reason": "liq 10895<20k"}
