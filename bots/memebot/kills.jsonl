@@ -16419,3 +16419,7 @@
 {"t": "2026-12-12 03:11:42 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 2727<40k"}
 {"t": "2026-12-12 03:12:29 WIB", "mint": "6jHK9vduJLZbmCA1SdgNHx3kggsQ1kV6RoF3n6xdpump", "sym": "BELIEVE", "reason": "vol1h 14<40k"}
 {"t": "2026-12-12 03:12:30 WIB", "mint": "23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump", "sym": "\u30d1\u30f3\u30c1", "reason": "vol1h 3523<40k"}
+{"t": "2026-12-12 03:14:02 WIB", "mint": "98KEXmWRHM1YDN8jT2ojz57ecuZqbiXPZ1L3cEdCpump", "sym": "wwwbtc", "reason": "liq 0<20k"}
+{"t": "2026-12-12 03:14:03 WIB", "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump", "sym": "Jellykit", "reason": "vol1h 144<40k"}
+{"t": "2026-12-12 03:14:50 WIB", "mint": "7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump", "sym": "\u30d1\u30f3\u30c1", "reason": "liq 6592<20k"}
+{"t": "2026-12-12 03:14:51 WIB", "mint": "2EUTWoPgA3DSso2BT3D67yjSmprPoXTc8JNiuAp3pump", "sym": "PUMPY", "reason": "vol1h 0<40k"}
