@@ -16653,3 +16653,7 @@
 {"t": "2026-12-12 05:57:47 WIB", "mint": "CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump", "sym": "DREAM", "reason": "vol1h 4065<40k"}
 {"t": "2026-12-12 05:58:33 WIB", "mint": "D1kHD9qpaBs7GAGTKRp3LxxJcAAk5yMMvPsAh5iDpump", "sym": "AppleFork", "reason": "vol1h 1668<40k"}
 {"t": "2026-12-12 05:58:35 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 15976<40k"}
+{"t": "2026-12-12 05:59:22 WIB", "mint": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump", "sym": "TA", "reason": "vol1h 35688<40k"}
+{"t": "2026-12-12 05:59:23 WIB", "mint": "CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump", "sym": "ASI", "reason": "liq 1548<20k"}
+{"t": "2026-12-12 05:59:25 WIB", "mint": "5cid16imT4VGKrfwsy65THwhKsSWUxGL8mSwZhMppump", "sym": "QR", "reason": "vol1h 14036<40k"}
+{"t": "2026-12-12 06:00:57 WIB", "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump", "sym": "CALYPSO", "reason": "score 0.383<0.6"}
