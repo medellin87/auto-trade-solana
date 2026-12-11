@@ -15218,3 +15218,7 @@
 {"t": "2026-12-11 12:23:06 WIB", "mint": "567f47nbZJqnatd7xNJXyMFQLTd3k2R1arr2UmQipump", "sym": "SWIPR", "reason": "vol1h 7524<40k"}
 {"t": "2026-12-11 12:23:53 WIB", "mint": "DAxAKKtriLDmaSpUH7XkokarcAS18FwHP53MaZDzpump", "sym": "CALL", "reason": "liq 0<20k"}
 {"t": "2026-12-11 12:24:39 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 6610<40k"}
+{"t": "2026-12-11 12:26:13 WIB", "mint": "28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump", "sym": "QuantOS", "reason": "vol1h 4<40k"}
+{"t": "2026-12-11 12:26:14 WIB", "mint": "GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV", "sym": "SKETCHY", "reason": "vol1h 9573<40k"}
+{"t": "2026-12-11 12:27:01 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 75<40k"}
+{"t": "2026-12-11 12:27:48 WIB", "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump", "sym": "QLAUDIA", "reason": "score 0.304<0.6"}
