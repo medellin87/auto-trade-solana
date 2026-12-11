@@ -15175,3 +15175,7 @@
 {"t": "2026-12-11 11:56:26 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 358<40k"}
 {"t": "2026-12-11 11:56:28 WIB", "mint": "GTBKH1mKTpT7bPdnTcgUz5BD44HYyeBk11E4gCJepump", "sym": "TQI", "reason": "vol1h 463<40k"}
 {"t": "2026-12-11 11:57:15 WIB", "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump", "sym": "QLAUDIA", "reason": "score 0.392<0.6"}
+{"t": "2026-12-11 11:58:01 WIB", "mint": "8xKZ1yzPFGG1hfsqwPR2tGWsSMx9rJWQGJKiYjKUCLRx", "sym": "CLARYX", "reason": "vol1h 0<40k"}
+{"t": "2026-12-11 11:58:03 WIB", "mint": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a", "sym": "MOONCAT", "reason": "liq 0<20k"}
+{"t": "2026-12-11 11:58:49 WIB", "mint": "8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump", "sym": "FTKC", "reason": "vol1h 182<40k"}
+{"t": "2026-12-11 11:59:36 WIB", "mint": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump", "sym": "CLAVTOSHI", "reason": "LP locked 58%<90"}
