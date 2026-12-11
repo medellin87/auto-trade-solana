@@ -16207,3 +16207,7 @@
 {"t": "2026-12-12 00:42:30 WIB", "mint": "7Tfr8yt5i8FhqfSSzdrQx1edjZSWiU5atyVavaUCpump", "sym": "Mog", "reason": "liq 11521<20k"}
 {"t": "2026-12-12 00:42:32 WIB", "mint": "F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump", "sym": "PUNCH", "reason": "LP locked 52%<90"}
 {"t": "2026-12-12 00:42:37 WIB", "mint": "8X5Ts6M7KeMqm8eEMcXKEJabyQ4583xpYqiMuNxapump", "sym": "PUNCH", "reason": "liq 11356<20k"}
+{"t": "2026-12-12 00:44:09 WIB", "mint": "PEmqhnpud6tJTzQzPPa2aTAWhKudQtK2qjZfeecUZEC", "sym": "ZECSNARK", "reason": "vol1h 0<40k"}
+{"t": "2026-12-12 00:44:10 WIB", "mint": "B68uSi1vNuhL3fX7LbcQG9sqyMS99gcnHeWm5Dt1ETCH", "sym": "COMBO", "reason": "vol1h 154<40k"}
+{"t": "2026-12-12 00:44:12 WIB", "mint": "98qEi32f1v6bUTVfWyEU1yL5EiSraFHEUFvSW75Rkray", "sym": "KORE", "reason": "vol1h 7<40k"}
+{"t": "2026-12-12 00:44:13 WIB", "mint": "4LPzsjnMAxVWdaySJGj3MALUhuHdvjsHbJibDKVTpump", "sym": "monk", "reason": "vol1h 0<40k"}
