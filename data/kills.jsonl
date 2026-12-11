@@ -1,8 +1,3 @@
-{"t": "2026-12-12 05:06:59 WIB", "mint": "DCFm5iHpjsvfFwT8LX9MBZWfa4eaQhy5Nzogf3ispump", "sym": "Calypso", "reason": "vol1h 0<40k"}
-{"t": "2026-12-12 05:07:46 WIB", "mint": "Du9XqPEsreX3qRWZf7qrNDaHKZD4wGx5SHXEFQebpump", "sym": "BABYTRUMP", "reason": "liq 2652<20k"}
-{"t": "2026-12-12 05:08:32 WIB", "mint": "5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump", "sym": "Ape", "reason": "liq 0<20k"}
-{"t": "2026-12-12 05:09:19 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 864<40k"}
-{"t": "2026-12-12 05:10:05 WIB", "mint": "9vJzcwSrtRwpiKZWPJAGGNyXy41dHTDgkMTQPj3bpump", "sym": "STARKPAD", "reason": "vol1h 4220<40k"}
 {"t": "2026-12-12 05:11:37 WIB", "mint": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump", "sym": "CALYPSO", "reason": "vol1h 32<40k"}
 {"t": "2026-12-12 05:13:09 WIB", "mint": "A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump", "sym": "honse", "reason": "vol1h 991<40k"}
 {"t": "2026-12-12 05:13:10 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 697<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-12 05:28:02 WIB", "mint": "3CvrWupdTaTezCMDT9KnoMx2dXHzC7QMEDs89CtNpump", "sym": "TRUMP", "reason": "vol1h 1<40k"}
 {"t": "2026-12-12 05:28:03 WIB", "mint": "D1kHD9qpaBs7GAGTKRp3LxxJcAAk5yMMvPsAh5iDpump", "sym": "AppleFork", "reason": "vol1h 2526<40k"}
 {"t": "2026-12-12 05:28:05 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 21715<40k"}
+{"t": "2026-12-12 05:28:52 WIB", "mint": "GHQeG3cKBkySK5jocNUvMrBGFvKkEPSbg4UvY5rZpump", "sym": "TA", "reason": "vol1h 34487<40k"}
+{"t": "2026-12-12 05:28:53 WIB", "mint": "CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump", "sym": "ASI", "reason": "liq 1290<20k"}
+{"t": "2026-12-12 05:28:55 WIB", "mint": "5cid16imT4VGKrfwsy65THwhKsSWUxGL8mSwZhMppump", "sym": "QR", "reason": "vol1h 10368<40k"}
+{"t": "2026-12-12 05:30:27 WIB", "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump", "sym": "CALYPSO", "reason": "score 0.531<0.6"}
+{"t": "2026-12-12 05:31:13 WIB", "mint": "DzwmSF4KrbPD22VFRFMpaqRMk4H3yBraN5AQMnaupump", "sym": "BITPENGU", "reason": "vol1h 2<40k"}
