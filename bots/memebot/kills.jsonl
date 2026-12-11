@@ -15134,3 +15134,8 @@
 {"t": "2026-12-11 11:27:30 WIB", "mint": "8xKZ1yzPFGG1hfsqwPR2tGWsSMx9rJWQGJKiYjKUCLRx", "sym": "CLARYX", "reason": "vol1h 17<40k"}
 {"t": "2026-12-11 11:28:16 WIB", "mint": "8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump", "sym": "FTKC", "reason": "vol1h 166<40k"}
 {"t": "2026-12-11 11:29:03 WIB", "mint": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump", "sym": "CLAVTOSHI", "reason": "LP locked 58%<90"}
+{"t": "2026-12-11 11:31:20 WIB", "mint": "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices", "sym": "VOICES", "reason": "vol1h 50<40k"}
+{"t": "2026-12-11 11:31:21 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 21871<40k"}
+{"t": "2026-12-11 11:31:23 WIB", "mint": "9AAKv4qP2YBTZFMHUi7ybePcCzPnPF8KhuHFbCFGpump", "sym": "MOSH", "reason": "vol1h 8182<40k"}
+{"t": "2026-12-11 11:31:24 WIB", "mint": "4S6EM9GHUAxa2ZVkdaAHa9cu6xrvWdwADzjjwFyRpump", "sym": "MM", "reason": "liq 0<20k"}
+{"t": "2026-12-11 11:32:11 WIB", "mint": "6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump", "sym": "STATUS", "reason": "liq 0<20k"}
