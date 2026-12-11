@@ -15042,3 +15042,6 @@
 {"t": "2026-12-11 10:26:30 WIB", "mint": "8xKZ1yzPFGG1hfsqwPR2tGWsSMx9rJWQGJKiYjKUCLRx", "sym": "CLARYX", "reason": "vol1h 17<40k"}
 {"t": "2026-12-11 10:27:17 WIB", "mint": "8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump", "sym": "FTKC", "reason": "vol1h 71<40k"}
 {"t": "2026-12-11 10:28:04 WIB", "mint": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump", "sym": "CLAVTOSHI", "reason": "LP locked 58%<90"}
+{"t": "2026-12-11 10:30:21 WIB", "mint": "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices", "sym": "VOICES", "reason": "vol1h 911<40k"}
+{"t": "2026-12-11 10:30:22 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 29975<40k"}
+{"t": "2026-12-11 10:30:24 WIB", "mint": "9AAKv4qP2YBTZFMHUi7ybePcCzPnPF8KhuHFbCFGpump", "sym": "MOSH", "reason": "liq 0<20k"}
