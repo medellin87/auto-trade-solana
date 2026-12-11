@@ -1,9 +1,3 @@
-{"t": "2026-12-12 04:18:43 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 1622<40k"}
-{"t": "2026-12-12 04:19:30 WIB", "mint": "27mNUSGay5N1i61dCMGhpMAvAsFGzSuvfTbyrp2ipump", "sym": "Spaceplug", "reason": "vol1h 19<40k"}
-{"t": "2026-12-12 04:19:32 WIB", "mint": "7oaTR3m3aJxnkxx7V4Kub1dpZ3egFTYgAkqqEutGpump", "sym": "HSTS", "reason": "vol1h 0<40k"}
-{"t": "2026-12-12 04:19:33 WIB", "mint": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump", "sym": "Up", "reason": "liq 1453<20k"}
-{"t": "2026-12-12 04:21:50 WIB", "mint": "ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump", "sym": "GOAT", "reason": "vol1h 1175<40k"}
-{"t": "2026-12-12 04:22:37 WIB", "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc", "sym": "PUNCH", "reason": "vol1h 3677<40k"}
 {"t": "2026-12-12 04:23:23 WIB", "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "sym": "SB", "reason": "vol1h 852<40k"}
 {"t": "2026-12-12 04:23:25 WIB", "mint": "WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump", "sym": "QSATOSHI", "reason": "liq 1176<20k"}
 {"t": "2026-12-12 04:23:26 WIB", "mint": "Da2jB5Sya5cfYjmUP4nShFALxgkbztBeD28TPYMPL9RC", "sym": "QUANTA", "reason": "vol1h 7136<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-12 04:41:14 WIB", "mint": "9pk8nz8SWVvDW6tPz4dDTW7pQrZ7oYY6TWA8fmURqBTC", "sym": "KEYSTONE", "reason": "vol1h 11595<40k"}
 {"t": "2026-12-12 04:41:16 WIB", "mint": "5yRwXk8mTnPS6GxbFxafmBBgD7EtUaLsA8ZRnRN4pump", "sym": "STRANGERS", "reason": "vol1h 53<40k"}
 {"t": "2026-12-12 04:41:17 WIB", "mint": "8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump", "sym": "CALYPSO", "reason": "liq 1232<20k"}
+{"t": "2026-12-12 04:42:49 WIB", "mint": "A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump", "sym": "honse", "reason": "vol1h 39153<40k"}
+{"t": "2026-12-12 04:42:50 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 2494<40k"}
+{"t": "2026-12-12 04:44:23 WIB", "mint": "8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump", "sym": "DACALY", "reason": "top10 37.3%>25"}
+{"t": "2026-12-12 04:45:09 WIB", "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump", "sym": "Jellykit", "reason": "vol1h 1566<40k"}
+{"t": "2026-12-12 04:45:11 WIB", "mint": "5x2sVj9KKyUnv7RpWBmvbwpqvqPokaH9mq53qeQYpump", "sym": "TKNS", "reason": "vol1h 29550<40k"}
+{"t": "2026-12-12 04:45:13 WIB", "mint": "5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump", "sym": "TRUMP", "reason": "top10 27.3%>25"}
