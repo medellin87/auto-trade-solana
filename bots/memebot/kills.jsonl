@@ -17151,3 +17151,7 @@
 {"t": "2026-12-12 12:42:57 WIB", "mint": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump", "sym": "MoonPepe", "reason": "liq 1280<20k"}
 {"t": "2026-12-12 12:42:58 WIB", "mint": "GBQWH2aTPEZc1AkZhSg31UaheG2TjNPjdR4kKQuspump", "sym": "COK", "reason": "vol1h 42<40k"}
 {"t": "2026-12-12 12:43:45 WIB", "mint": "6FucAo2MMyduMGQ47Uo4xUYkhHHifzcFFuuKEygipump", "sym": "ASTRA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-12 12:45:17 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 602<40k"}
+{"t": "2026-12-12 12:45:18 WIB", "mint": "Eba6XEQku1iQ5ZCLDMQ82QEfjzZmpFGQxFTTNpq7YHML", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-12 12:46:05 WIB", "mint": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump", "sym": "ASTRA", "reason": "vol1h 13953<40k"}
+{"t": "2026-12-12 12:46:07 WIB", "mint": "FiRev3PGspbbTnSXbcZx2bkuYcQkVUoW7LTbTiWbwPL7", "sym": "ignite", "reason": "vol1h 34722<40k"}
