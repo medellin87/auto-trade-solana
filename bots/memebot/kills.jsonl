@@ -18055,3 +18055,7 @@
 {"t": "2026-12-13 02:23:55 WIB", "mint": "HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump", "sym": "BINARY", "reason": "liq 17213<20k"}
 {"t": "2026-12-13 02:25:27 WIB", "mint": "28jR6yJiWtDfXLEqnqygznCCyHroUCacVqxaT5ghpump", "sym": "Imani", "reason": "vol1h 315<40k"}
 {"t": "2026-12-13 02:25:28 WIB", "mint": "DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump", "sym": "MOUTH ", "reason": "vol1h 35148<40k"}
+{"t": "2026-12-13 02:27:00 WIB", "mint": "FTLJdc8JjibSAYtteRFLuyyGYKDvNWKE6GTsMWrFpump", "sym": "CREATOR", "reason": "vol1h 1748<40k"}
+{"t": "2026-12-13 02:28:32 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 19215<40k"}
+{"t": "2026-12-13 02:28:33 WIB", "mint": "AVo4eAuJH1yS4KyQBS2HodEfCU3kfVEWWtu3k1wopump", "sym": "TPB", "reason": "vol1h 690<40k"}
+{"t": "2026-12-13 02:29:20 WIB", "mint": "8hiE76BN44W4Ewy8c2NeokSXExyN4UHFP29ZFDKdH9Xg", "sym": "SI", "reason": "vol1h 0<40k"}
