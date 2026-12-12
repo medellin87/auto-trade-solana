@@ -17440,3 +17440,6 @@
 {"t": "2026-12-12 16:54:49 WIB", "mint": "9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE", "sym": "SHLONG", "reason": "vol1h 103<40k"}
 {"t": "2026-12-12 16:55:35 WIB", "mint": "Cugqm8hE8fDJpV5phhRnRtQGsjDGKARve2E8HDbnfeed", "sym": "NFEED", "reason": "vol1h 423<40k"}
 {"t": "2026-12-12 16:56:22 WIB", "mint": "AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump", "sym": "MM", "reason": "vol1h 26766<40k"}
+{"t": "2026-12-12 16:58:38 WIB", "mint": "GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa", "sym": "Pizza", "reason": "liq 13434<20k"}
+{"t": "2026-12-12 16:58:40 WIB", "mint": "HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump", "sym": "SCORCH", "reason": "liq 4387<20k"}
+{"t": "2026-12-12 16:59:27 WIB", "mint": "6ASqqJjxJo769d7qB4iacKUCsiC5PFMHJeqd3AnUpump", "sym": "RELAY", "reason": "vol1h 56<40k"}
