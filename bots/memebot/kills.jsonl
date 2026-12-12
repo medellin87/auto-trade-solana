@@ -17376,3 +17376,8 @@
 {"t": "2026-12-12 15:54:34 WIB", "mint": "9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE", "sym": "SHLONG", "reason": "vol1h 125<40k"}
 {"t": "2026-12-12 15:55:20 WIB", "mint": "Cugqm8hE8fDJpV5phhRnRtQGsjDGKARve2E8HDbnfeed", "sym": "NFEED", "reason": "vol1h 5942<40k"}
 {"t": "2026-12-12 15:56:07 WIB", "mint": "AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump", "sym": "MM", "reason": "vol1h 32079<40k"}
+{"t": "2026-12-12 15:59:08 WIB", "mint": "6ASqqJjxJo769d7qB4iacKUCsiC5PFMHJeqd3AnUpump", "sym": "RELAY", "reason": "vol1h 439<40k"}
+{"t": "2026-12-12 15:59:55 WIB", "mint": "6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM", "sym": "MM", "reason": "vol1h 8011<40k"}
+{"t": "2026-12-12 16:00:42 WIB", "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc", "sym": "PUNCH", "reason": "vol1h 1724<40k"}
+{"t": "2026-12-12 16:00:43 WIB", "mint": "GHwx87cFqJLJxFQQQopzdNukYnyYLBTg5BdRscqFpump", "sym": "BRUCE", "reason": "vol1h 114<40k"}
+{"t": "2026-12-12 16:00:45 WIB", "mint": "6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump", "sym": "ezra", "reason": "liq 1806<20k"}
