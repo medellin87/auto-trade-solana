@@ -1,9 +1,3 @@
-{"t": "2026-12-12 08:29:55 WIB", "mint": "B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA", "sym": "BI", "reason": "liq 0<20k"}
-{"t": "2026-12-12 08:30:42 WIB", "mint": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump", "sym": "mayaworld", "reason": "liq 0<20k"}
-{"t": "2026-12-12 08:30:43 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 7387<40k"}
-{"t": "2026-12-12 08:34:30 WIB", "mint": "3CLmMc19aDoFFXibwFZnLJTCdnbFwaYrEjwGr5zhpump", "sym": "ICEAGE", "reason": "vol1h 100<40k"}
-{"t": "2026-12-12 08:35:17 WIB", "mint": "28hPdY4xH8b5Uefr8Dvf9XTnLZEyb6giTH9QD9sTpump", "sym": "puchi", "reason": "vol1h 0<40k"}
-{"t": "2026-12-12 08:35:18 WIB", "mint": "B7B4Mv7swtMewfCnWVN5AaShPhKwrqQaErarfjJMpump", "sym": "whitecapy", "reason": "vol1h 0<40k"}
 {"t": "2026-12-12 08:36:05 WIB", "mint": "7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump", "sym": "SATCAT", "reason": "vol1h 36<40k"}
 {"t": "2026-12-12 08:36:51 WIB", "mint": "C93gFjfebtG6RxSkMDcQo9pwnG6qHF4RfEt5axGEpump", "sym": "Crypto", "reason": "vol1h 114<40k"}
 {"t": "2026-12-12 08:36:53 WIB", "mint": "GinTA2aXEET2DEL32X9MmA3rk1m8EbupZc2JTUsipump", "sym": "Snowball", "reason": "liq 1629<20k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-12 08:58:30 WIB", "mint": "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump", "sym": "BCAT", "reason": "vol1h 1057<40k"}
 {"t": "2026-12-12 08:58:32 WIB", "mint": "1xBnDUVvWQr5ZcZwjUdTmi7yzrR4H61yekNbtPppump", "sym": "GIFT", "reason": "vol1h 5236<40k"}
 {"t": "2026-12-12 08:59:18 WIB", "mint": "CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS", "sym": "CRYPTO", "reason": "vol1h 25281<40k"}
+{"t": "2026-12-12 09:00:05 WIB", "mint": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump", "sym": "HUSS", "reason": "vol1h 226<40k"}
+{"t": "2026-12-12 09:00:06 WIB", "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump", "sym": "BITPE", "reason": "vol1h 3<40k"}
+{"t": "2026-12-12 09:00:08 WIB", "mint": "B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA", "sym": "BI", "reason": "liq 0<20k"}
+{"t": "2026-12-12 09:00:54 WIB", "mint": "2b95VpWdCN7QsR6LfjEJB7TBQ3wWvvTCAwypEsqHpump", "sym": "FRIENDS", "reason": "vol1h 17541<40k"}
+{"t": "2026-12-12 09:00:56 WIB", "mint": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump", "sym": "mayaworld", "reason": "vol1h 30799<40k"}
+{"t": "2026-12-12 09:00:58 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 8463<40k"}
