@@ -1,8 +1,3 @@
-{"t": "2026-12-12 09:28:47 WIB", "mint": "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump", "sym": "BCAT", "reason": "vol1h 519<40k"}
-{"t": "2026-12-12 09:28:48 WIB", "mint": "1xBnDUVvWQr5ZcZwjUdTmi7yzrR4H61yekNbtPppump", "sym": "GIFT", "reason": "vol1h 41<40k"}
-{"t": "2026-12-12 09:29:35 WIB", "mint": "CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS", "sym": "CRYPTO", "reason": "vol1h 2016<40k"}
-{"t": "2026-12-12 09:30:22 WIB", "mint": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump", "sym": "HUSS", "reason": "vol1h 309<40k"}
-{"t": "2026-12-12 09:30:23 WIB", "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump", "sym": "BITPE", "reason": "vol1h 75<40k"}
 {"t": "2026-12-12 09:30:25 WIB", "mint": "B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA", "sym": "BI", "reason": "vol1h 12741<40k"}
 {"t": "2026-12-12 09:31:11 WIB", "mint": "2b95VpWdCN7QsR6LfjEJB7TBQ3wWvvTCAwypEsqHpump", "sym": "FRIENDS", "reason": "vol1h 29208<40k"}
 {"t": "2026-12-12 09:31:13 WIB", "mint": "8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump", "sym": "mayaworld", "reason": "liq 6872<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-12 09:50:10 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 5209<40k"}
 {"t": "2026-12-12 09:51:42 WIB", "mint": "X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump", "sym": "TRUMP", "reason": "liq 6576<20k"}
 {"t": "2026-12-12 09:51:44 WIB", "mint": "3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump", "sym": "TINU", "reason": "liq 1214<20k"}
+{"t": "2026-12-12 09:53:15 WIB", "mint": "BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump", "sym": "Qsafe", "reason": "vol1h 30<40k"}
+{"t": "2026-12-12 09:53:17 WIB", "mint": "Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump", "sym": "TRUMPMAS", "reason": "liq 9504<20k"}
+{"t": "2026-12-12 09:54:04 WIB", "mint": "2xtqYnLwCdzdd7SeYjeHVJZ5z6qWFdBQKQ1i8M2ypump", "sym": "NEURABOTS", "reason": "vol1h 17884<40k"}
+{"t": "2026-12-12 09:54:05 WIB", "mint": "7oaTR3m3aJxnkxx7V4Kub1dpZ3egFTYgAkqqEutGpump", "sym": "HSTS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-12 09:54:52 WIB", "mint": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump", "sym": "ELON", "reason": "liq 15370<20k"}
