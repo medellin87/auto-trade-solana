@@ -1,5 +1,3 @@
-{"t": "2026-12-12 14:57:29 WIB", "mint": "DqZZwgbrnEfNrkrZoGQF99YpgNUTR8DbPgtSNJMGpump", "sym": "DRUM", "reason": "vol1h 17204<40k"}
-{"t": "2026-12-12 14:58:16 WIB", "mint": "6ASqqJjxJo769d7qB4iacKUCsiC5PFMHJeqd3AnUpump", "sym": "RELAY", "reason": "vol1h 15075<40k"}
 {"t": "2026-12-12 14:59:03 WIB", "mint": "6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM", "sym": "MM", "reason": "liq 7302<20k"}
 {"t": "2026-12-12 15:00:35 WIB", "mint": "GHwx87cFqJLJxFQQQopzdNukYnyYLBTg5BdRscqFpump", "sym": "BRUCE", "reason": "vol1h 3142<40k"}
 {"t": "2026-12-12 15:00:36 WIB", "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc", "sym": "PUNCH", "reason": "vol1h 5012<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-12 15:20:02 WIB", "mint": "Fcf4vhsQqrQYkh3s9G2nDU1xjcj41B8uQWRcWh7dpump", "sym": "TRUMPMAS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-12 15:20:51 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "top10 26.2%>25"}
 {"t": "2026-12-12 15:20:53 WIB", "mint": "2iQUdwhgR2r4fWZgVNkSsZ3Wjb1JRwYZoGnyC8oqpump", "sym": "PUMPCAT", "reason": "vol1h 99<40k"}
+{"t": "2026-12-12 15:20:54 WIB", "mint": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump", "sym": "MOMMALIEN", "reason": "liq 10116<20k"}
+{"t": "2026-12-12 15:23:56 WIB", "mint": "AUY2ErFbmapMzZX7YRn51iGCENzvZmmpd6aYCgUpump", "sym": "GAS", "reason": "liq 0<20k"}
