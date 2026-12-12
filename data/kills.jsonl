@@ -1,5 +1,3 @@
-{"t": "2026-12-13 06:06:35 WIB", "mint": "2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump", "sym": "RAIDB", "reason": "vol1h 1255<40k"}
-{"t": "2026-12-13 06:06:36 WIB", "mint": "CHtXwJ3qa2ozS9vQkxhR3MmNwkoUqkh3icGXgZPepump", "sym": "FEAR", "reason": "vol1h 59<40k"}
 {"t": "2026-12-13 06:07:23 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 6665<40k"}
 {"t": "2026-12-13 06:07:24 WIB", "mint": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump", "sym": "strata", "reason": "liq 2475<20k"}
 {"t": "2026-12-13 06:08:56 WIB", "mint": "8DQeFP3BafhDYSqpbzfd43X7VKfpm1F2df87Yurkotqb", "sym": "TOKEN", "reason": "vol1h 4150<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-13 06:24:33 WIB", "mint": "CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG", "sym": "MONTY", "reason": "vol1h 1017<40k"}
 {"t": "2026-12-13 06:25:20 WIB", "mint": "5swEmq89p65FCWoma59GCzuUpvQJWa6jDn8ap6y2pump", "sym": "Bottled", "reason": "vol1h 7923<40k"}
 {"t": "2026-12-13 06:26:06 WIB", "mint": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump", "sym": "POINTLESS", "reason": "vol1h 1422<40k"}
+{"t": "2026-12-13 06:27:38 WIB", "mint": "8HeifLPTACYzC1CRLsQxJnN3jmhf9P3yqC8Gf3AMpump", "sym": "SUPER", "reason": "vol1h 221<40k"}
+{"t": "2026-12-13 06:28:25 WIB", "mint": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump", "sym": "BEATCAT", "reason": "LP locked 81%<90"}
