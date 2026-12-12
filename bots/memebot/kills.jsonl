@@ -17805,3 +17805,7 @@
 {"t": "2026-12-12 23:00:47 WIB", "mint": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH", "sym": "ADAM", "reason": "score 0.498<0.6"}
 {"t": "2026-12-12 23:01:34 WIB", "mint": "hgHW1zGZepzEAJTwoRcVKcseNyy3DHKSyjdKQDXpump", "sym": "peguen", "reason": "vol1h 1124<40k"}
 {"t": "2026-12-12 23:01:35 WIB", "mint": "2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump", "sym": "RAIDB", "reason": "vol1h 3232<40k"}
+{"t": "2026-12-12 23:02:22 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 21264<40k"}
+{"t": "2026-12-12 23:03:08 WIB", "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg", "sym": "Rizzmas", "reason": "vol1h 341<40k"}
+{"t": "2026-12-12 23:03:55 WIB", "mint": "365J8N3c3KqdyzbGrr3VnarXSYAoT6dJN8HpbWuxpump", "sym": "TWIN", "reason": "vol1h 39<40k"}
+{"t": "2026-12-12 23:04:41 WIB", "mint": "DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4", "sym": "PUMPMAS", "reason": "liq 16291<20k"}
