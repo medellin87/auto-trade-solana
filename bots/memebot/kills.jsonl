@@ -18175,3 +18175,7 @@
 {"t": "2026-12-13 03:51:50 WIB", "mint": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack", "sym": "JACK", "reason": "vol1h 40<40k"}
 {"t": "2026-12-13 03:51:52 WIB", "mint": "5kiFMBzDU7rcP1hQmgFTyLNCa6YHTnTCSrqhjuKvpump", "sym": "MAKERS", "reason": "vol1h 16187<40k"}
 {"t": "2026-12-13 03:51:53 WIB", "mint": "CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG", "sym": "MONTY", "reason": "liq 4611<20k"}
+{"t": "2026-12-13 03:53:25 WIB", "mint": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump", "sym": "POINTLESS", "reason": "vol1h 3197<40k"}
+{"t": "2026-12-13 03:54:12 WIB", "mint": "9DEdYWDMef3gvso1ypxMNCx4A7kpFiqF14NmNkXwbk6N", "sym": "LDOG", "reason": "vol1h 6542<40k"}
+{"t": "2026-12-13 03:54:58 WIB", "mint": "HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump", "sym": "BINARY", "reason": "liq 16294<20k"}
+{"t": "2026-12-13 03:55:00 WIB", "mint": "HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump", "sym": "Reservoir", "reason": "vol1h 2687<40k"}
