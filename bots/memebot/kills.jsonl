@@ -17116,3 +17116,8 @@
 {"t": "2026-12-12 12:14:56 WIB", "mint": "Eba6XEQku1iQ5ZCLDMQ82QEfjzZmpFGQxFTTNpq7YHML", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-12 12:15:42 WIB", "mint": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump", "sym": "ASTRA", "reason": "vol1h 36814<40k"}
 {"t": "2026-12-12 12:15:44 WIB", "mint": "FiRev3PGspbbTnSXbcZx2bkuYcQkVUoW7LTbTiWbwPL7", "sym": "ignite", "reason": "liq 0<20k"}
+{"t": "2026-12-12 12:18:01 WIB", "mint": "Fcf4vhsQqrQYkh3s9G2nDU1xjcj41B8uQWRcWh7dpump", "sym": "TRUMPMAS", "reason": "liq 1146<20k"}
+{"t": "2026-12-12 12:18:03 WIB", "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump", "sym": "BEAT", "reason": "liq 12851<20k"}
+{"t": "2026-12-12 12:18:49 WIB", "mint": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump", "sym": "doge64", "reason": "vol1h 15651<40k"}
+{"t": "2026-12-12 12:18:51 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 14132<40k"}
+{"t": "2026-12-12 12:18:53 WIB", "mint": "2iQUdwhgR2r4fWZgVNkSsZ3Wjb1JRwYZoGnyC8oqpump", "sym": "PUMPCAT", "reason": "vol1h 33420<40k"}
