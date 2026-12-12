@@ -1,10 +1,3 @@
-{"t": "2026-12-12 06:51:41 WIB", "mint": "GATcmKh5yUPN9oqcDMPBt2m7k2JhjjtMH9iyxQmUAYmr", "sym": "QNT", "reason": "vol1h 21327<40k"}
-{"t": "2026-12-12 06:51:43 WIB", "mint": "7oaTR3m3aJxnkxx7V4Kub1dpZ3egFTYgAkqqEutGpump", "sym": "HSTS", "reason": "vol1h 0<40k"}
-{"t": "2026-12-12 06:53:59 WIB", "mint": "ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump", "sym": "GOAT", "reason": "vol1h 502<40k"}
-{"t": "2026-12-12 06:54:46 WIB", "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc", "sym": "PUNCH", "reason": "vol1h 5078<40k"}
-{"t": "2026-12-12 06:55:33 WIB", "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "sym": "SB", "reason": "vol1h 278<40k"}
-{"t": "2026-12-12 06:56:19 WIB", "mint": "A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim", "sym": "CASHPAD", "reason": "vol1h 3606<40k"}
-{"t": "2026-12-12 06:57:06 WIB", "mint": "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump", "sym": "BCAT", "reason": "vol1h 1527<40k"}
 {"t": "2026-12-12 06:57:53 WIB", "mint": "CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS", "sym": "CRYPTO", "reason": "liq 18635<20k"}
 {"t": "2026-12-12 06:57:54 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "ASAMI", "reason": "vol1h 1725<40k"}
 {"t": "2026-12-12 06:58:41 WIB", "mint": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump", "sym": "HUSS", "reason": "vol1h 3253<40k"}
@@ -28,3 +21,10 @@
 {"t": "2026-12-12 07:10:29 WIB", "mint": "5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump", "sym": "Ape", "reason": "liq 10775<20k"}
 {"t": "2026-12-12 07:11:15 WIB", "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump", "sym": "Chadmas", "reason": "vol1h 2856<40k"}
 {"t": "2026-12-12 07:15:02 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 1917<40k"}
+{"t": "2026-12-12 07:15:49 WIB", "mint": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK", "sym": "cncbunni", "reason": "vol1h 6009<40k"}
+{"t": "2026-12-12 07:16:35 WIB", "mint": "6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b", "sym": "CALYPSO", "reason": "liq 5128<20k"}
+{"t": "2026-12-12 07:16:37 WIB", "mint": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD", "sym": "Glyph", "reason": "vol1h 24243<40k"}
+{"t": "2026-12-12 07:16:38 WIB", "mint": "8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump", "sym": "DACALY", "reason": "vol1h 23<40k"}
+{"t": "2026-12-12 07:18:10 WIB", "mint": "7UBxPK1fHDv64sPoU1sv2v3HLpVR8PAQsN3JjhCqETCH", "sym": "POW", "reason": "vol1h 0<40k"}
+{"t": "2026-12-12 07:18:12 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 11308<40k"}
+{"t": "2026-12-12 07:18:13 WIB", "mint": "BoAaiWFbWUQjs8PucgW2eZMheAPyTE71tmFpf5Wo3S5t", "sym": "SATOESHI", "reason": "vol1h 0<40k"}
