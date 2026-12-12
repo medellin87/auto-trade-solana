@@ -18077,3 +18077,7 @@
 {"t": "2026-12-13 02:41:00 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 8624<40k"}
 {"t": "2026-12-13 02:41:02 WIB", "mint": "JBuYExmuAZjsjRGfuK3mU87Mc1VEt12fR9puT6bHETCH", "sym": "BITTY", "reason": "vol1h 1212<40k"}
 {"t": "2026-12-13 02:41:48 WIB", "mint": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump", "sym": "CRAP", "reason": "liq 17329<20k"}
+{"t": "2026-12-13 02:43:20 WIB", "mint": "FU433KZBPdoXEw9HeL3SKDR4ePPrm1h9Wfyxfz3Spump", "sym": "WLFI", "reason": "vol1h 206<40k"}
+{"t": "2026-12-13 02:44:07 WIB", "mint": "krBNmCgWwbp679ppanisgdbnDTLWZLJ68uEoB2ifLop", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-13 02:44:08 WIB", "mint": "29JU4mA9A66F6GLkdGUwL3rKdBpL8Mw6VZZHb8t8pump", "sym": "ORANMAMA", "reason": "vol1h 765<40k"}
+{"t": "2026-12-13 02:44:55 WIB", "mint": "8uwyUYwfVNvUXka5HkHnyW4Ms4biisdocqLerKt13JYp", "sym": "MOONCAT", "reason": "liq 0<20k"}
