@@ -17998,3 +17998,7 @@
 {"t": "2026-12-13 01:43:25 WIB", "mint": "krBNmCgWwbp679ppanisgdbnDTLWZLJ68uEoB2ifLop", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-13 01:43:27 WIB", "mint": "A4piRJPvJQk4A5AXRtjQkyoHmbxGdvb9u9oFofj2ENQR", "sym": "ENQR", "reason": "vol1h 2327<40k"}
 {"t": "2026-12-13 01:43:28 WIB", "mint": "29JU4mA9A66F6GLkdGUwL3rKdBpL8Mw6VZZHb8t8pump", "sym": "ORANMAMA", "reason": "vol1h 353<40k"}
+{"t": "2026-12-13 01:44:15 WIB", "mint": "C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray", "sym": "QSD", "reason": "vol1h 7095<40k"}
+{"t": "2026-12-13 01:45:01 WIB", "mint": "A9ysh156UYKjLeCStTQRt8EmsArKhpER8MGvsnyDLHAX", "sym": "HAX", "reason": "vol1h 455<40k"}
+{"t": "2026-12-13 01:45:48 WIB", "mint": "6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP", "sym": "GULP", "reason": "liq 14763<20k"}
+{"t": "2026-12-13 01:45:49 WIB", "mint": "AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump", "sym": "Godball", "reason": "vol1h 228<40k"}
