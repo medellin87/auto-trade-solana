@@ -16840,3 +16840,8 @@
 {"t": "2026-12-12 08:13:34 WIB", "mint": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC", "sym": "gat", "reason": "liq 2614<20k"}
 {"t": "2026-12-12 08:15:50 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 6159<40k"}
 {"t": "2026-12-12 08:16:37 WIB", "mint": "8nH58gG6D4UXWdEtjp9Vt58y8MQPzSyafYnVPEC3ADBK", "sym": "cncbunni", "reason": "vol1h 1133<40k"}
+{"t": "2026-12-12 08:17:24 WIB", "mint": "6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b", "sym": "CALYPSO", "reason": "vol1h 11942<40k"}
+{"t": "2026-12-12 08:17:26 WIB", "mint": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD", "sym": "Glyph", "reason": "top10 26.0%>25"}
+{"t": "2026-12-12 08:18:57 WIB", "mint": "7UBxPK1fHDv64sPoU1sv2v3HLpVR8PAQsN3JjhCqETCH", "sym": "POW", "reason": "vol1h 0<40k"}
+{"t": "2026-12-12 08:18:59 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 4687<40k"}
+{"t": "2026-12-12 08:19:00 WIB", "mint": "BoAaiWFbWUQjs8PucgW2eZMheAPyTE71tmFpf5Wo3S5t", "sym": "SATOESHI", "reason": "vol1h 0<40k"}
