@@ -17695,3 +17695,6 @@
 {"t": "2026-12-12 21:17:20 WIB", "mint": "2evTFEdWMAAGRRJH8W2UJT2pt9hitcA1hkU6VDvSpump", "sym": "SOL", "reason": "vol1h 0<40k"}
 {"t": "2026-12-12 21:18:51 WIB", "mint": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack", "sym": "JACK", "reason": "vol1h 2592<40k"}
 {"t": "2026-12-12 21:20:23 WIB", "mint": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump", "sym": "POINTLESS", "reason": "vol1h 23379<40k"}
+{"t": "2026-12-12 21:20:24 WIB", "mint": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump", "sym": "DOOMSDAY", "reason": "vol1h 1036<40k"}
+{"t": "2026-12-12 21:20:26 WIB", "mint": "Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump", "sym": "COT", "reason": "vol1h 520<40k"}
+{"t": "2026-12-12 21:21:57 WIB", "mint": "BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump", "sym": "MANK", "reason": "liq 2435<20k"}
