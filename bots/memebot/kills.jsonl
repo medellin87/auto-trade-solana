@@ -19075,3 +19075,10 @@
 {"t": "2026-12-13 14:03:28 WIB", "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo", "sym": "FAUCAT", "reason": "score 0.196<0.6"}
 {"t": "2026-12-13 14:03:29 WIB", "mint": "7EP9isysHWtVJBAE1yN8kWwekXdk3qcnSyh9o7Vmpump", "sym": "TB", "reason": "vol1h 8<40k"}
 {"t": "2026-12-13 14:03:31 WIB", "mint": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump", "sym": "BTC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 14:06:32 WIB", "mint": "Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump", "sym": "zk256", "reason": "vol1h 37204<40k"}
+{"t": "2026-12-13 14:07:19 WIB", "mint": "EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q", "sym": "SMH", "reason": "vol1h 8<40k"}
+{"t": "2026-12-13 14:07:20 WIB", "mint": "DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump", "sym": "Jo\u00e3o", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 14:08:07 WIB", "mint": "FemqKZ91eHuUswF5EzUCNCQPhyKi2Fk757tirCd4TRRA", "sym": "TERRA", "reason": "vol1h 7<40k"}
+{"t": "2026-12-13 14:08:09 WIB", "mint": "6FZFK8MSmgfdrAjt7EhTVAZ5AKaeetbheQ6LyBHBHNSM", "sym": "QUMINT", "reason": "vol1h 157<40k"}
+{"t": "2026-12-13 14:08:10 WIB", "mint": "DKeqW61MK6yjt3fSxQcfCxKkfXNFqbsjCeaTj4Evpump", "sym": "PUMPFLIX", "reason": "vol1h 1172<40k"}
+{"t": "2026-12-13 14:08:12 WIB", "mint": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd", "sym": "ZKCOIN", "reason": "liq 6991<20k"}
