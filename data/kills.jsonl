@@ -1,8 +1,3 @@
-{"t": "2026-12-13 23:16:24 WIB", "mint": "eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump", "sym": "NoV", "reason": "vol1h 32320<40k"}
-{"t": "2026-12-13 23:16:26 WIB", "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump", "sym": "Vibed", "reason": "vol1h 22703<40k"}
-{"t": "2026-12-13 23:16:27 WIB", "mint": "6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS", "sym": "EPEP", "reason": "vol1h 21816<40k"}
-{"t": "2026-12-13 23:17:14 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 7488<40k"}
-{"t": "2026-12-13 23:17:16 WIB", "mint": "op91nQPjuRtXB8V8npaNJnc1iG7fwTqc3WcTQ4Npump", "sym": "Envision", "reason": "vol1h 33<40k"}
 {"t": "2026-12-13 23:20:18 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1206<40k"}
 {"t": "2026-12-13 23:20:19 WIB", "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump", "sym": "BRUME", "reason": "liq 19446<20k"}
 {"t": "2026-12-13 23:20:21 WIB", "mint": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH", "sym": "DAEMON", "reason": "vol1h 4727<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-13 23:44:55 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 12193<40k"}
 {"t": "2026-12-13 23:45:41 WIB", "mint": "6FZFK8MSmgfdrAjt7EhTVAZ5AKaeetbheQ6LyBHBHNSM", "sym": "QUMINT", "reason": "vol1h 89<40k"}
 {"t": "2026-12-13 23:45:43 WIB", "mint": "3nTy3NxPKwsup6jL86sUdSXfxUYBt9ji7vbUS4fupump", "sym": "Sylvain", "reason": "vol1h 71<40k"}
+{"t": "2026-12-13 23:46:29 WIB", "mint": "eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump", "sym": "NoV", "reason": "vol1h 33060<40k"}
+{"t": "2026-12-13 23:46:31 WIB", "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump", "sym": "Vibed", "reason": "vol1h 9044<40k"}
+{"t": "2026-12-13 23:46:33 WIB", "mint": "6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS", "sym": "EPEP", "reason": "vol1h 37341<40k"}
+{"t": "2026-12-13 23:47:19 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 7545<40k"}
+{"t": "2026-12-13 23:47:21 WIB", "mint": "op91nQPjuRtXB8V8npaNJnc1iG7fwTqc3WcTQ4Npump", "sym": "Envision", "reason": "vol1h 1<40k"}
