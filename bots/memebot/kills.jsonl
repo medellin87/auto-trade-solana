@@ -18638,3 +18638,7 @@
 {"t": "2026-12-13 08:54:30 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1522<40k"}
 {"t": "2026-12-13 08:54:31 WIB", "mint": "2mcNM3oNfyeGpw8S3sdsLtPgpRB9XXfjw9KBQs28pump", "sym": "QOGE", "reason": "vol1h 2294<40k"}
 {"t": "2026-12-13 08:54:33 WIB", "mint": "9gpUapKiRq6XLC1mU8MBXH2BDy5Vg2nFaX4N9aHDpump", "sym": "GROW", "reason": "vol1h 167<40k"}
+{"t": "2026-12-13 09:00:37 WIB", "mint": "23jVQ6vkJvzSgSTkJpRYQy2rhRuBAHacYcGd1JRkpump", "sym": "OAI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 09:02:09 WIB", "mint": "Px42FCTjGgJAYhhPVMHXJRGCsSxQz1FGfta3jZapump", "sym": "Rep", "reason": "vol1h 33<40k"}
+{"t": "2026-12-13 09:02:10 WIB", "mint": "Hxo4Wv19fcGTQN5YbEDS5a9ghEBDNwcSXMfoCcYypump", "sym": "FLOOR", "reason": "liq 0<20k"}
+{"t": "2026-12-13 09:02:14 WIB", "mint": "6yeHh5622NkyhKK1T4EtV6ptnWujcE59AtfFFXrrpump", "sym": "Avalanche", "reason": "vol1h 60<40k"}
