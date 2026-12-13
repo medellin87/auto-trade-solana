@@ -18917,3 +18917,8 @@
 {"t": "2026-12-13 12:07:03 WIB", "mint": "FemqKZ91eHuUswF5EzUCNCQPhyKi2Fk757tirCd4TRRA", "sym": "TERRA", "reason": "vol1h 0<40k"}
 {"t": "2026-12-13 12:08:35 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 14681<40k"}
 {"t": "2026-12-13 12:08:36 WIB", "mint": "tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump", "sym": "Scroll", "reason": "vol1h 26357<40k"}
+{"t": "2026-12-13 12:10:08 WIB", "mint": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK", "sym": "Fatcoin", "reason": "liq 19534<20k"}
+{"t": "2026-12-13 12:10:10 WIB", "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe", "sym": "MORPH", "reason": "vol1h 3605<40k"}
+{"t": "2026-12-13 12:10:11 WIB", "mint": "8y8TstZfPBNpjjvjUhR9UjrohfPYpnFcHasqfb6ZrVfJ", "sym": "FEAT", "reason": "vol1h 24<40k"}
+{"t": "2026-12-13 12:10:58 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 1853<40k"}
+{"t": "2026-12-13 12:11:44 WIB", "mint": "CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse", "sym": "PULSE", "reason": "vol1h 39706<40k"}
