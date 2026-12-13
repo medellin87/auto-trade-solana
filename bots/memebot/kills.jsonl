@@ -18728,3 +18728,4 @@
 {"t": "2026-12-13 09:55:33 WIB", "mint": "G8HyD7QeNUdfbzcZWPG3jCJBF6MPLcfKZ3ULdJoTdead", "sym": "entropy", "reason": "vol1h 31379<40k"}
 {"t": "2026-12-13 09:55:34 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1545<40k"}
 {"t": "2026-12-13 09:55:36 WIB", "mint": "2mcNM3oNfyeGpw8S3sdsLtPgpRB9XXfjw9KBQs28pump", "sym": "QOGE", "reason": "vol1h 1334<40k"}
+{"t": "2026-12-13 10:00:08 WIB", "mint": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump", "sym": "BTC", "reason": "score 0.319<0.6"}
