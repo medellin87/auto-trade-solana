@@ -19734,3 +19734,6 @@
 {"t": "2026-12-13 21:38:16 WIB", "mint": "C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump", "sym": "BIRD", "reason": "liq 15163<20k"}
 {"t": "2026-12-13 21:39:02 WIB", "mint": "2DFNRzgyE6K7U63pBwo7mmdm9bmtmFgMqXh6gmdnpump", "sym": "PUMEGLE", "reason": "liq 5179<20k"}
 {"t": "2026-12-13 21:39:04 WIB", "mint": "2GN5keSaMBYqbPdkhogjgvBJjzomakjKB7PQgfc4pump", "sym": "VOLUMIZER", "reason": "vol1h 558<40k"}
+{"t": "2026-12-13 21:41:21 WIB", "mint": "2Ms9R1ZxWT7TgmfMxG91qaRHGxDwzCagABojZ2FqbUoK", "sym": "gambling", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 21:41:22 WIB", "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ", "sym": "QI", "reason": "vol1h 530<40k"}
+{"t": "2026-12-13 21:42:09 WIB", "mint": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump", "sym": "PRINTER", "reason": "vol1h 23005<40k"}
