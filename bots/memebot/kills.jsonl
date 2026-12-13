@@ -15170,3 +15170,7 @@
 {"t": "2026-12-14 03:40:15 WIB", "mint": "HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump", "sym": "Network", "reason": "vol1h 30444<40k"}
 {"t": "2026-12-14 03:41:01 WIB", "mint": "GrMTgb4YpU8fHB1h3JTJ2iJ6viYf91897T1VZh9EzvbU", "sym": "GAMBA", "reason": "vol1h 24378<40k"}
 {"t": "2026-12-14 03:41:03 WIB", "mint": "tQZfMJoZAtNFoanXHokeUA16fAEBViVQBTP1x62pump", "sym": "Teko", "reason": "vol1h 7491<40k"}
+{"t": "2026-12-14 03:42:35 WIB", "mint": "Cz9Y9btinRhd3oEHTYRBWFBsQPywXSg3d4pPnxLLpump", "sym": "FOREVER", "reason": "vol1h 1<40k"}
+{"t": "2026-12-14 03:42:36 WIB", "mint": "FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump", "sym": "tokens", "reason": "liq 0<20k"}
+{"t": "2026-12-14 03:44:53 WIB", "mint": "Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump", "sym": "DERP", "reason": "liq 1077<20k"}
+{"t": "2026-12-14 03:44:55 WIB", "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump", "sym": "HOGE", "reason": "vol1h 2464<40k"}
