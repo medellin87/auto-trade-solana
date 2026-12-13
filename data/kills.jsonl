@@ -1,7 +1,3 @@
-{"t": "2026-12-13 15:43:16 WIB", "mint": "63SgonPnRpqkuQntcKkXP4qFTMvQ2tBLNp9C8gRsDgkL", "sym": "GMBL", "reason": "vol1h 17899<40k"}
-{"t": "2026-12-13 15:43:18 WIB", "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump", "sym": "ZKOIN", "reason": "liq 7465<20k"}
-{"t": "2026-12-13 15:44:05 WIB", "mint": "CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse", "sym": "PULSE", "reason": "vol1h 36<40k"}
-{"t": "2026-12-13 15:46:21 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 6516<40k"}
 {"t": "2026-12-13 15:47:08 WIB", "mint": "2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump", "sym": "-\u203f-", "reason": "vol1h 0<40k"}
 {"t": "2026-12-13 15:47:10 WIB", "mint": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump", "sym": "CHEWNALD", "reason": "vol1h 1141<40k"}
 {"t": "2026-12-13 15:47:11 WIB", "mint": "FxBFT1ZkhUBpimBhj7rxNyJkxA68wxKQin5Cr4zVpump", "sym": "MMM", "reason": "vol1h 0<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-13 16:04:16 WIB", "mint": "ExFCewAeTp6VFAiH1cY2MLw5jaCBW2h3K77zdsSLpump", "sym": "SACK", "reason": "vol1h 4<40k"}
 {"t": "2026-12-13 16:05:03 WIB", "mint": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump", "sym": "BTC", "reason": "vol1h 0<40k"}
 {"t": "2026-12-13 16:05:50 WIB", "mint": "6kyCj4XaAP9wdPuhUips9nE45Zr4nH9Zii4Guj2Gpump", "sym": "GOATFACE", "reason": "vol1h 11078<40k"}
+{"t": "2026-12-13 16:06:36 WIB", "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ", "sym": "QI", "reason": "vol1h 870<40k"}
+{"t": "2026-12-13 16:08:08 WIB", "mint": "Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump", "sym": "zk256", "reason": "vol1h 14819<40k"}
+{"t": "2026-12-13 16:08:55 WIB", "mint": "7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump", "sym": "zk256", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-13 16:08:57 WIB", "mint": "EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q", "sym": "SMH", "reason": "vol1h 696<40k"}
