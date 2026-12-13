@@ -15294,3 +15294,6 @@
 {"t": "2026-12-14 05:06:51 WIB", "mint": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump", "sym": "$Popen", "reason": "vol1h 2854<40k"}
 {"t": "2026-12-14 05:07:38 WIB", "mint": "yPKdGNBD41vWouG1Dp6cMF1oLtAc9eN4TeUEmz3pump", "sym": "Discipline", "reason": "vol1h 31859<40k"}
 {"t": "2026-12-14 05:07:40 WIB", "mint": "DXA1nJYYEgwD3DuHPuNsPtPx2kTZprEPQB25263Uig3U", "sym": "PROMPTER", "reason": "vol1h 33594<40k"}
+{"t": "2026-12-14 05:09:11 WIB", "mint": "4gwZpCh8bdUvE4uAqXcuTGEYkgcX4BEiNsuW6qsspump", "sym": "Susanito", "reason": "liq 0<20k"}
+{"t": "2026-12-14 05:09:13 WIB", "mint": "CnErWFLc773JrUyCRsuEt5G8UmmUXHanrLqPwvhToQKC", "sym": "QKC", "reason": "vol1h 7198<40k"}
+{"t": "2026-12-14 05:09:59 WIB", "mint": "7VuwcSS4qVaWy7XyTi7EvBQ8BMsrAprJFK3oNvuwpump", "sym": "MUTATE", "reason": "vol1h 390<40k"}
