@@ -19825,3 +19825,6 @@
 {"t": "2026-12-13 22:50:11 WIB", "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump", "sym": "BRUME", "reason": "rugcheck data unavailable"}
 {"t": "2026-12-13 22:50:13 WIB", "mint": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH", "sym": "DAEMON", "reason": "vol1h 5815<40k"}
 {"t": "2026-12-13 22:50:14 WIB", "mint": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump", "sym": "VAGUEPOST", "reason": "vol1h 396<40k"}
+{"t": "2026-12-13 22:54:01 WIB", "mint": "2HEa4uY2AfQ1ci6nUJXsDzkjpM2T9b4EvNB8b3D4ETCH", "sym": "ECCHI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 22:54:03 WIB", "mint": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo", "sym": "FUCKOFF", "reason": "vol1h 27189<40k"}
+{"t": "2026-12-13 22:54:49 WIB", "mint": "CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump", "sym": "FOMOCAT", "reason": "vol1h 1233<40k"}
