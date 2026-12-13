@@ -15392,3 +15392,10 @@
 {"t": "2026-12-14 06:14:04 WIB", "mint": "6BS9upcimVfjPoUkLLUnBGFAtLwRidiYewREBPeWpump", "sym": "Promptr", "reason": "vol1h 0<40k"}
 {"t": "2026-12-14 06:14:06 WIB", "mint": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump", "sym": "ASSet", "reason": "liq 19517<20k"}
 {"t": "2026-12-14 06:14:52 WIB", "mint": "FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump", "sym": "tokens", "reason": "vol1h 25<40k"}
+{"t": "2026-12-14 06:15:39 WIB", "mint": "B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump", "sym": "MAKER", "reason": "vol1h 5566<40k"}
+{"t": "2026-12-14 06:15:41 WIB", "mint": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump", "sym": "CALLDROP", "reason": "vol1h 383<40k"}
+{"t": "2026-12-14 06:17:12 WIB", "mint": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH", "sym": "YHCTE", "reason": "vol1h 1326<40k"}
+{"t": "2026-12-14 06:17:14 WIB", "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump", "sym": "HOGE", "reason": "vol1h 874<40k"}
+{"t": "2026-12-14 06:17:15 WIB", "mint": "3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump", "sym": "GIN", "reason": "vol1h 17284<40k"}
+{"t": "2026-12-14 06:18:02 WIB", "mint": "8WCp1tuMZDSywUNraVEi3E1RgFGKfQQPiuhQqccjETCH", "sym": "BITCAT", "reason": "liq 11466<20k"}
+{"t": "2026-12-14 06:18:04 WIB", "mint": "EFMCQGuT7uMLVjwDwUkUbeL7rTLZCLYmhk1UtjTUpump", "sym": "wuf", "reason": "vol1h 8525<40k"}
