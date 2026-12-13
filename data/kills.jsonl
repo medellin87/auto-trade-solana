@@ -1,8 +1,3 @@
-{"t": "2026-12-13 10:15:14 WIB", "mint": "8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM", "sym": "Floor", "reason": "liq 17895<20k"}
-{"t": "2026-12-13 10:15:16 WIB", "mint": "CZFuSZCZfSr97vXE9bWLomqaRiDzjwsQtrsz7VNMR52s", "sym": "OWM", "reason": "liq 5129<20k"}
-{"t": "2026-12-13 10:16:03 WIB", "mint": "ApFAMGJ8P1BhDpUFWe1S88cKQMzuus1Fen6Frb7rpump", "sym": "CC", "reason": "vol1h 282<40k"}
-{"t": "2026-12-13 10:16:04 WIB", "mint": "3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump", "sym": "RAGEPROMPT", "reason": "liq 15735<20k"}
-{"t": "2026-12-13 10:17:36 WIB", "mint": "59uvJjAacYAY7MzzrvBeMt3mviXQq55v3ch4VbEvpump", "sym": "Fatcoin", "reason": "liq 0<20k"}
 {"t": "2026-12-13 10:17:37 WIB", "mint": "EkWHGxo3xrZKrpxH7xjUnYnoKCrecwHrkWrdzLwXG7UP", "sym": "UP", "reason": "vol1h 2473<40k"}
 {"t": "2026-12-13 10:17:39 WIB", "mint": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump", "sym": "AMM", "reason": "vol1h 22562<40k"}
 {"t": "2026-12-13 10:19:10 WIB", "mint": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump", "sym": "JEWDOLPH", "reason": "liq 13995<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-13 10:35:30 WIB", "mint": "FemqKZ91eHuUswF5EzUCNCQPhyKi2Fk757tirCd4TRRA", "sym": "TERRA", "reason": "vol1h 24<40k"}
 {"t": "2026-12-13 10:37:02 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "top10 27.3%>25"}
 {"t": "2026-12-13 10:37:04 WIB", "mint": "DHahqL6nkfT4aHRpSs4QnuTqWipDwuFnezese7SYpump", "sym": "Kittens", "reason": "vol1h 3213<40k"}
+{"t": "2026-12-13 10:38:36 WIB", "mint": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK", "sym": "Fatcoin", "reason": "top10 25.6%>25"}
+{"t": "2026-12-13 10:38:38 WIB", "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe", "sym": "MORPH", "reason": "vol1h 7278<40k"}
+{"t": "2026-12-13 10:38:39 WIB", "mint": "8y8TstZfPBNpjjvjUhR9UjrohfPYpnFcHasqfb6ZrVfJ", "sym": "FEAT", "reason": "vol1h 18011<40k"}
+{"t": "2026-12-13 10:39:26 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 2281<40k"}
+{"t": "2026-12-13 10:40:12 WIB", "mint": "BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump", "sym": "Obby", "reason": "vol1h 77<40k"}
