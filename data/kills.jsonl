@@ -1,10 +1,3 @@
-{"t": "2026-12-13 06:37:10 WIB", "mint": "HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump", "sym": "DOGEMINER", "reason": "vol1h 7<40k"}
-{"t": "2026-12-13 06:37:12 WIB", "mint": "AT13ipG8K4HDyEJm3H1ZVQV2Bw8sihewoLQReSMsYo3o", "sym": "AU79", "reason": "vol1h 1195<40k"}
-{"t": "2026-12-13 06:37:13 WIB", "mint": "2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump", "sym": "RAIDB", "reason": "vol1h 1542<40k"}
-{"t": "2026-12-13 06:37:15 WIB", "mint": "CHtXwJ3qa2ozS9vQkxhR3MmNwkoUqkh3icGXgZPepump", "sym": "FEAR", "reason": "vol1h 57<40k"}
-{"t": "2026-12-13 06:38:02 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 8227<40k"}
-{"t": "2026-12-13 06:38:03 WIB", "mint": "tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump", "sym": "strata", "reason": "vol1h 3692<40k"}
-{"t": "2026-12-13 06:39:35 WIB", "mint": "HhyUQ5JphHmPpHmZBm36B1EtsEiregATHdCM3oVrBALL", "sym": "HEARTBALL", "reason": "vol1h 31943<40k"}
 {"t": "2026-12-13 06:39:36 WIB", "mint": "w7ejvKjW4opcsq8uEfZ7PS6coijUNuYPVFVuCSWpump", "sym": "AMM", "reason": "liq 8253<20k"}
 {"t": "2026-12-13 06:39:38 WIB", "mint": "7ZtH2pmPhD6dPP3VuAevVYqSTiBpapP1Jhucf19pump", "sym": "BLASTER", "reason": "vol1h 34573<40k"}
 {"t": "2026-12-13 06:40:25 WIB", "mint": "CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump", "sym": "FOMOCAT", "reason": "vol1h 842<40k"}
@@ -28,3 +21,10 @@
 {"t": "2026-12-13 06:55:56 WIB", "mint": "5swEmq89p65FCWoma59GCzuUpvQJWa6jDn8ap6y2pump", "sym": "Bottled", "reason": "vol1h 3483<40k"}
 {"t": "2026-12-13 06:56:43 WIB", "mint": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump", "sym": "POINTLESS", "reason": "vol1h 1391<40k"}
 {"t": "2026-12-13 06:59:00 WIB", "mint": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump", "sym": "BEATCAT", "reason": "LP locked 81%<90"}
+{"t": "2026-12-13 07:00:32 WIB", "mint": "EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q", "sym": "SMH", "reason": "vol1h 4219<40k"}
+{"t": "2026-12-13 07:01:18 WIB", "mint": "FemqKZ91eHuUswF5EzUCNCQPhyKi2Fk757tirCd4TRRA", "sym": "TERRA", "reason": "vol1h 36952<40k"}
+{"t": "2026-12-13 07:01:20 WIB", "mint": "FTLJdc8JjibSAYtteRFLuyyGYKDvNWKE6GTsMWrFpump", "sym": "CREATOR", "reason": "vol1h 45<40k"}
+{"t": "2026-12-13 07:02:07 WIB", "mint": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump", "sym": "COWORKER", "reason": "vol1h 238<40k"}
+{"t": "2026-12-13 07:02:55 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 13177<40k"}
+{"t": "2026-12-13 07:02:57 WIB", "mint": "CxZgXrHgTgTCmef34w2vo1NDbGv4y6DreGHS3fNGpump", "sym": "buddy", "reason": "vol1h 13<40k"}
+{"t": "2026-12-13 07:02:59 WIB", "mint": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump", "sym": "PUMPBEAT", "reason": "liq 1192<20k"}
