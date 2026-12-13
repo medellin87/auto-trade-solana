@@ -15002,3 +15002,8 @@
 {"t": "2026-12-14 01:28:23 WIB", "mint": "6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump", "sym": "MiaoMiao", "reason": "liq 4698<20k"}
 {"t": "2026-12-14 01:29:10 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 110<40k"}
 {"t": "2026-12-14 01:29:57 WIB", "mint": "5Ed1nqBPSRUj9yvZn6VwPp1ZG6Xyfz9pWMwGfQfoMUvK", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-14 01:30:43 WIB", "mint": "645w4DQbAAnzvk3ZPFdd2uBbzn6DJLfo8wQumC5Bpump", "sym": "BASKET", "reason": "vol1h 16023<40k"}
+{"t": "2026-12-14 01:31:30 WIB", "mint": "7MFoHgMMGUTZib5D91WNGMWYuehthGhiDUpvzNZGpump", "sym": "uTHIN", "reason": "vol1h 14805<40k"}
+{"t": "2026-12-14 01:31:32 WIB", "mint": "6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump", "sym": "BEATCAT", "reason": "liq 1166<20k"}
+{"t": "2026-12-14 01:32:18 WIB", "mint": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump", "sym": "CRAP", "reason": "vol1h 10261<40k"}
+{"t": "2026-12-14 01:32:20 WIB", "mint": "BCsMnkszvLhD7qC8HiUbjH42B66NUmrX3jomfSLWpump", "sym": "-\u203f-", "reason": "vol1h 0<40k"}
