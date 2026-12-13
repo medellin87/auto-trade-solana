@@ -19820,3 +19820,8 @@
 {"t": "2026-12-13 22:46:58 WIB", "mint": "WGDw3SURqg8H4dEZkvupUtToaEi5y3eMc2qcv3Upump", "sym": "Catoshi", "reason": "vol1h 308<40k"}
 {"t": "2026-12-13 22:46:59 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 8359<40k"}
 {"t": "2026-12-13 22:47:01 WIB", "mint": "op91nQPjuRtXB8V8npaNJnc1iG7fwTqc3WcTQ4Npump", "sym": "Envision", "reason": "vol1h 14314<40k"}
+{"t": "2026-12-13 22:48:32 WIB", "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe", "sym": "MORPH", "reason": "vol1h 4335<40k"}
+{"t": "2026-12-13 22:50:04 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 338<40k"}
+{"t": "2026-12-13 22:50:11 WIB", "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump", "sym": "BRUME", "reason": "rugcheck data unavailable"}
+{"t": "2026-12-13 22:50:13 WIB", "mint": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH", "sym": "DAEMON", "reason": "vol1h 5815<40k"}
+{"t": "2026-12-13 22:50:14 WIB", "mint": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump", "sym": "VAGUEPOST", "reason": "vol1h 396<40k"}
