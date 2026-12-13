@@ -19967,3 +19967,8 @@
 {"t": "2026-12-14 00:58:03 WIB", "mint": "67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y", "sym": "WOMAN", "reason": "liq 14856<20k"}
 {"t": "2026-12-14 00:58:04 WIB", "mint": "6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump", "sym": "MiaoMiao", "reason": "liq 9346<20k"}
 {"t": "2026-12-14 00:58:51 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 210<40k"}
+{"t": "2026-12-14 00:59:37 WIB", "mint": "5Ed1nqBPSRUj9yvZn6VwPp1ZG6Xyfz9pWMwGfQfoMUvK", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-14 01:01:09 WIB", "mint": "7MFoHgMMGUTZib5D91WNGMWYuehthGhiDUpvzNZGpump", "sym": "uTHIN", "reason": "vol1h 14753<40k"}
+{"t": "2026-12-14 01:01:11 WIB", "mint": "6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump", "sym": "BEATCAT", "reason": "liq 1185<20k"}
+{"t": "2026-12-14 01:01:57 WIB", "mint": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump", "sym": "CRAP", "reason": "vol1h 1583<40k"}
+{"t": "2026-12-14 01:01:59 WIB", "mint": "BCsMnkszvLhD7qC8HiUbjH42B66NUmrX3jomfSLWpump", "sym": "-\u203f-", "reason": "vol1h 0<40k"}
