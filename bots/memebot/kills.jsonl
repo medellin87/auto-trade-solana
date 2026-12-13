@@ -14998,3 +14998,7 @@
 {"t": "2026-12-14 01:26:02 WIB", "mint": "BEchty1xzAiKynFFECgMpVU5gYrHnxJzhLb7467Apump", "sym": "XMASINU", "reason": "vol1h 8125<40k"}
 {"t": "2026-12-14 01:26:03 WIB", "mint": "CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump", "sym": "FOMOCAT", "reason": "vol1h 753<40k"}
 {"t": "2026-12-14 01:26:05 WIB", "mint": "Cys5Ty6RAf9YQwiSa8AVgUJJHk46jj8Vi354BJvTpump", "sym": "ENVOY", "reason": "vol1h 9868<40k"}
+{"t": "2026-12-14 01:28:22 WIB", "mint": "67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y", "sym": "WOMAN", "reason": "liq 11944<20k"}
+{"t": "2026-12-14 01:28:23 WIB", "mint": "6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump", "sym": "MiaoMiao", "reason": "liq 4698<20k"}
+{"t": "2026-12-14 01:29:10 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 110<40k"}
+{"t": "2026-12-14 01:29:57 WIB", "mint": "5Ed1nqBPSRUj9yvZn6VwPp1ZG6Xyfz9pWMwGfQfoMUvK", "sym": "?", "reason": "no solana pair"}
