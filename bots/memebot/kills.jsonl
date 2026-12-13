@@ -18869,3 +18869,5 @@
 {"t": "2026-12-13 11:31:52 WIB", "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo", "sym": "FAUCAT", "reason": "score 0.46<0.6"}
 {"t": "2026-12-13 11:31:53 WIB", "mint": "7EP9isysHWtVJBAE1yN8kWwekXdk3qcnSyh9o7Vmpump", "sym": "TB", "reason": "liq 0<20k"}
 {"t": "2026-12-13 11:31:55 WIB", "mint": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump", "sym": "BTC", "reason": "score 0.313<0.6"}
+{"t": "2026-12-13 11:33:27 WIB", "mint": "23jVQ6vkJvzSgSTkJpRYQy2rhRuBAHacYcGd1JRkpump", "sym": "OAI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 11:35:46 WIB", "mint": "EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q", "sym": "SMH", "reason": "vol1h 103<40k"}
