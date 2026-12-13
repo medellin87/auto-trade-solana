@@ -15346,3 +15346,8 @@
 {"t": "2026-12-14 05:42:48 WIB", "mint": "tQZfMJoZAtNFoanXHokeUA16fAEBViVQBTP1x62pump", "sym": "Teko", "reason": "vol1h 15<40k"}
 {"t": "2026-12-14 05:43:34 WIB", "mint": "6BS9upcimVfjPoUkLLUnBGFAtLwRidiYewREBPeWpump", "sym": "Promptr", "reason": "vol1h 0<40k"}
 {"t": "2026-12-14 05:44:21 WIB", "mint": "FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump", "sym": "tokens", "reason": "vol1h 32<40k"}
+{"t": "2026-12-14 05:45:07 WIB", "mint": "B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump", "sym": "MAKER", "reason": "liq 1964<20k"}
+{"t": "2026-12-14 05:45:09 WIB", "mint": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump", "sym": "CALLDROP", "reason": "liq 1786<20k"}
+{"t": "2026-12-14 05:46:41 WIB", "mint": "Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump", "sym": "DERP", "reason": "vol1h 0<40k"}
+{"t": "2026-12-14 05:46:42 WIB", "mint": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH", "sym": "YHCTE", "reason": "vol1h 1986<40k"}
+{"t": "2026-12-14 05:46:44 WIB", "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump", "sym": "HOGE", "reason": "vol1h 2365<40k"}
