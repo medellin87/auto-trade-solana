@@ -18772,3 +18772,7 @@
 {"t": "2026-12-13 10:23:02 WIB", "mint": "Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d", "sym": "CTO", "reason": "vol1h 146<40k"}
 {"t": "2026-12-13 10:23:48 WIB", "mint": "A9ysh156UYKjLeCStTQRt8EmsArKhpER8MGvsnyDLHAX", "sym": "HAX", "reason": "vol1h 628<40k"}
 {"t": "2026-12-13 10:24:35 WIB", "mint": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump", "sym": "Anticipate", "reason": "liq 6495<20k"}
+{"t": "2026-12-13 10:26:07 WIB", "mint": "G8HyD7QeNUdfbzcZWPG3jCJBF6MPLcfKZ3ULdJoTdead", "sym": "entropy", "reason": "liq 0<20k"}
+{"t": "2026-12-13 10:26:08 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 312<40k"}
+{"t": "2026-12-13 10:26:10 WIB", "mint": "2mcNM3oNfyeGpw8S3sdsLtPgpRB9XXfjw9KBQs28pump", "sym": "QOGE", "reason": "vol1h 1077<40k"}
+{"t": "2026-12-13 10:28:26 WIB", "mint": "5WKoW9Bheef6x2zzRA2PYoahvEPNNXozH2by6Hzcpump", "sym": "Jo\u00e3o", "reason": "vol1h 21149<40k"}
