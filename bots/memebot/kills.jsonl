@@ -18871,3 +18871,7 @@
 {"t": "2026-12-13 11:31:55 WIB", "mint": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump", "sym": "BTC", "reason": "score 0.313<0.6"}
 {"t": "2026-12-13 11:33:27 WIB", "mint": "23jVQ6vkJvzSgSTkJpRYQy2rhRuBAHacYcGd1JRkpump", "sym": "OAI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-13 11:35:46 WIB", "mint": "EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q", "sym": "SMH", "reason": "vol1h 103<40k"}
+{"t": "2026-12-13 11:36:34 WIB", "mint": "FTLJdc8JjibSAYtteRFLuyyGYKDvNWKE6GTsMWrFpump", "sym": "CREATOR", "reason": "vol1h 1<40k"}
+{"t": "2026-12-13 11:36:36 WIB", "mint": "FemqKZ91eHuUswF5EzUCNCQPhyKi2Fk757tirCd4TRRA", "sym": "TERRA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 11:38:07 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 30777<40k"}
+{"t": "2026-12-13 11:38:09 WIB", "mint": "DHahqL6nkfT4aHRpSs4QnuTqWipDwuFnezese7SYpump", "sym": "Kittens", "reason": "vol1h 1535<40k"}
