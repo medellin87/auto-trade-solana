@@ -19169,3 +19169,10 @@
 {"t": "2026-12-13 15:09:37 WIB", "mint": "8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump", "sym": "VOID", "reason": "liq 0<20k"}
 {"t": "2026-12-13 15:10:23 WIB", "mint": "tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump", "sym": "Scroll", "reason": "vol1h 34<40k"}
 {"t": "2026-12-13 15:10:25 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 13912<40k"}
+{"t": "2026-12-13 15:11:57 WIB", "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe", "sym": "MORPH", "reason": "vol1h 10107<40k"}
+{"t": "2026-12-13 15:11:58 WIB", "mint": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK", "sym": "Fatcoin", "reason": "vol1h 6494<40k"}
+{"t": "2026-12-13 15:12:00 WIB", "mint": "Ai9BSvdMFLC3zyezeoGFiNWYBXYCKTYonx3KX9x2pump", "sym": "ZKCOIN", "reason": "vol1h 7414<40k"}
+{"t": "2026-12-13 15:12:46 WIB", "mint": "63SgonPnRpqkuQntcKkXP4qFTMvQ2tBLNp9C8gRsDgkL", "sym": "GMBL", "reason": "vol1h 15850<40k"}
+{"t": "2026-12-13 15:12:48 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 1370<40k"}
+{"t": "2026-12-13 15:12:50 WIB", "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump", "sym": "ZKOIN", "reason": "liq 6822<20k"}
+{"t": "2026-12-13 15:13:36 WIB", "mint": "CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse", "sym": "PULSE", "reason": "vol1h 100<40k"}
