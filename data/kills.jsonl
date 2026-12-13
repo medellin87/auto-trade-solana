@@ -1,8 +1,3 @@
-{"t": "2026-12-13 06:52:51 WIB", "mint": "FXc6AYdyTTWEGFUSvuKwNXRRUqWqJ1maoSeAQCdVpump", "sym": "throwing", "reason": "liq 6454<20k"}
-{"t": "2026-12-13 06:52:53 WIB", "mint": "28jWVrf34GSMHjiocg9XSLTMY2T8FRrnpMWcsCGkpump", "sym": ":D", "reason": "vol1h 0<40k"}
-{"t": "2026-12-13 06:55:09 WIB", "mint": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack", "sym": "JACK", "reason": "vol1h 26<40k"}
-{"t": "2026-12-13 06:55:56 WIB", "mint": "5swEmq89p65FCWoma59GCzuUpvQJWa6jDn8ap6y2pump", "sym": "Bottled", "reason": "vol1h 3483<40k"}
-{"t": "2026-12-13 06:56:43 WIB", "mint": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump", "sym": "POINTLESS", "reason": "vol1h 1391<40k"}
 {"t": "2026-12-13 06:59:00 WIB", "mint": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump", "sym": "BEATCAT", "reason": "LP locked 81%<90"}
 {"t": "2026-12-13 07:00:32 WIB", "mint": "EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q", "sym": "SMH", "reason": "vol1h 4219<40k"}
 {"t": "2026-12-13 07:01:18 WIB", "mint": "FemqKZ91eHuUswF5EzUCNCQPhyKi2Fk757tirCd4TRRA", "sym": "TERRA", "reason": "vol1h 36952<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-13 07:07:53 WIB", "mint": "CHtXwJ3qa2ozS9vQkxhR3MmNwkoUqkh3icGXgZPepump", "sym": "FEAR", "reason": "vol1h 1<40k"}
 {"t": "2026-12-13 07:08:40 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 7001<40k"}
 {"t": "2026-12-13 07:09:27 WIB", "mint": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump", "sym": "BEATMAS", "reason": "top10 32.7%>25"}
+{"t": "2026-12-13 07:10:13 WIB", "mint": "HhyUQ5JphHmPpHmZBm36B1EtsEiregATHdCM3oVrBALL", "sym": "HEARTBALL", "reason": "liq 0<20k"}
+{"t": "2026-12-13 07:10:15 WIB", "mint": "w7ejvKjW4opcsq8uEfZ7PS6coijUNuYPVFVuCSWpump", "sym": "AMM", "reason": "liq 1641<20k"}
+{"t": "2026-12-13 07:10:16 WIB", "mint": "7ZtH2pmPhD6dPP3VuAevVYqSTiBpapP1Jhucf19pump", "sym": "BLASTER", "reason": "vol1h 16338<40k"}
+{"t": "2026-12-13 07:11:03 WIB", "mint": "CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump", "sym": "FOMOCAT", "reason": "vol1h 1093<40k"}
+{"t": "2026-12-13 07:11:50 WIB", "mint": "Ge6Zmn8wu6Lx8eNLX5ovCtBxz6F6bLX42cSaeR11zETH", "sym": "BABYPEPE", "reason": "vol1h 0<40k"}
