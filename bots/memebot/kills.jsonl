@@ -18555,3 +18555,10 @@
 {"t": "2026-12-13 08:04:10 WIB", "mint": "7nutA3kwRriaeaMXqNgGBaKZFRFNPZ1c1P6QV9KAETCH", "sym": "TAIL", "reason": "score 0.239<0.6"}
 {"t": "2026-12-13 08:04:11 WIB", "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump", "sym": "hacked", "reason": "vol1h 10809<40k"}
 {"t": "2026-12-13 08:04:13 WIB", "mint": "CxZgXrHgTgTCmef34w2vo1NDbGv4y6DreGHS3fNGpump", "sym": "buddy", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 08:05:02 WIB", "mint": "8hiE76BN44W4Ewy8c2NeokSXExyN4UHFP29ZFDKdH9Xg", "sym": "SI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-13 08:05:04 WIB", "mint": "DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9", "sym": "RETURN", "reason": "top10 27.4%>25"}
+{"t": "2026-12-13 08:05:50 WIB", "mint": "DoaUmUGLnubD7mTWh6N6tX4TpwAA5zfRR4NYEMMFpump", "sym": "Santa", "reason": "vol1h 64<40k"}
+{"t": "2026-12-13 08:05:52 WIB", "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe", "sym": "MORPH", "reason": "vol1h 21880<40k"}
+{"t": "2026-12-13 08:05:53 WIB", "mint": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH", "sym": "METH", "reason": "vol1h 33329<40k"}
+{"t": "2026-12-13 08:06:40 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 3576<40k"}
+{"t": "2026-12-13 08:07:27 WIB", "mint": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump", "sym": "DECINTERN", "reason": "score 0.484<0.6"}
