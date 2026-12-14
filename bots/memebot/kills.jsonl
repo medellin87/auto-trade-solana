@@ -16768,3 +16768,7 @@
 {"t": "2026-12-14 23:19:38 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1598<40k"}
 {"t": "2026-12-14 23:19:39 WIB", "mint": "Y8hCiF9e6KZxH3sj9MTfJKiUaFVFc1t9tphq7eUpump", "sym": "STEAMPAD", "reason": "vol1h 27278<40k"}
 {"t": "2026-12-14 23:19:41 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 3026<40k"}
+{"t": "2026-12-14 23:21:15 WIB", "mint": "3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump", "sym": "Fork", "reason": "vol1h 17245<40k"}
+{"t": "2026-12-14 23:22:01 WIB", "mint": "G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump", "sym": "BUNKER", "reason": "liq 0<20k"}
+{"t": "2026-12-14 23:22:03 WIB", "mint": "CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node", "sym": "Node\u00b2 ", "reason": "vol1h 28453<40k"}
+{"t": "2026-12-14 23:22:50 WIB", "mint": "GWdyPxmcKGGHhEiK7ErC2zGSFSNgT9Xzq4PkgEzWpump", "sym": "Chiikawa", "reason": "vol1h 3460<40k"}
