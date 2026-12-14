@@ -16951,3 +16951,10 @@
 {"t": "2026-12-15 01:21:58 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 3318<40k"}
 {"t": "2026-12-15 01:22:00 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 2345<40k"}
 {"t": "2026-12-15 01:24:19 WIB", "mint": "FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump", "sym": "LEECH", "reason": "liq 2925<20k"}
+{"t": "2026-12-15 01:25:50 WIB", "mint": "AtuLZSMn9R4q49o6mShjgiCLCbNSfnJ4B1ZLvoZdDuK", "sym": "HODL", "reason": "liq 0<20k"}
+{"t": "2026-12-15 01:25:52 WIB", "mint": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh", "sym": "PSTR", "reason": "LP locked 50%<90"}
+{"t": "2026-12-15 01:25:54 WIB", "mint": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump", "sym": "Solchy", "reason": "LP locked 59%<90"}
+{"t": "2026-12-15 01:25:56 WIB", "mint": "9rVe8vQre3a5qm1kDWzGs2dADNxbArRzMhf5vEY3pump", "sym": "CALL", "reason": "liq 4764<20k"}
+{"t": "2026-12-15 01:26:43 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 686<40k"}
+{"t": "2026-12-15 01:27:30 WIB", "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY", "sym": "CLANKER", "reason": "risk:Large Amount of LP Unlocked"}
+{"t": "2026-12-15 01:27:31 WIB", "mint": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump", "sym": "Hamunigiri", "reason": "liq 19653<20k"}
