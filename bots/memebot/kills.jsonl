@@ -17173,3 +17173,9 @@
 {"t": "2026-12-15 03:42:43 WIB", "mint": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump", "sym": "WEIGHTS", "reason": "score 0.344<0.6"}
 {"t": "2026-12-15 03:43:30 WIB", "mint": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft", "sym": "ABTC", "reason": "vol1h 27929<40k"}
 {"t": "2026-12-15 03:43:32 WIB", "mint": "BEchty1xzAiKynFFECgMpVU5gYrHnxJzhLb7467Apump", "sym": "XMASINU", "reason": "vol1h 1993<40k"}
+{"t": "2026-12-15 03:44:18 WIB", "mint": "5aowA6yU8SWSzUTgukNK4P3MfFwRrUfVmQwdy6P3SwkL", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-15 03:44:20 WIB", "mint": "5DuZddZxPZvj3SmZvASsn4pMjmnk63UAMWokwsaTrH1h", "sym": "Hotd0g", "reason": "vol1h 0<40k"}
+{"t": "2026-12-15 03:45:06 WIB", "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump", "sym": "snowball", "reason": "vol1h 14389<40k"}
+{"t": "2026-12-15 03:45:08 WIB", "mint": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH", "sym": "SB", "reason": "vol1h 858<40k"}
+{"t": "2026-12-15 03:45:55 WIB", "mint": "HxKZ81JZepBDs56cfLZ5zJWyaqxAsbyRVB3qsHNiQHxf", "sym": "Neo", "reason": "vol1h 1817<40k"}
+{"t": "2026-12-15 03:45:56 WIB", "mint": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump", "sym": "SI", "reason": "liq 19509<20k"}
