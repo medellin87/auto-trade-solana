@@ -17110,3 +17110,9 @@
 {"t": "2026-12-15 03:02:41 WIB", "mint": "8SJSqgyia75AHTMa9E8GQN4ZiKFwSdJkXG755fTHQqGW", "sym": "SC", "reason": "vol1h 25<40k"}
 {"t": "2026-12-15 03:02:42 WIB", "mint": "5a3tMqqj47d4GatHjsZXXy4y7NuMTHRaxYVRyU4gzec", "sym": "ZRUNE", "reason": "vol1h 0<40k"}
 {"t": "2026-12-15 03:02:44 WIB", "mint": "7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-15 03:03:30 WIB", "mint": "HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump", "sym": "Daxter", "reason": "vol1h 10374<40k"}
+{"t": "2026-12-15 03:04:17 WIB", "mint": "DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump", "sym": "WEC ", "reason": "vol1h 2<40k"}
+{"t": "2026-12-15 03:04:19 WIB", "mint": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P", "sym": "SUPERBOWL", "reason": "score 0.441<0.6"}
+{"t": "2026-12-15 03:05:51 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1809<40k"}
+{"t": "2026-12-15 03:05:52 WIB", "mint": "CWaPseDdaJ81iqofdHa8Cw3BgC3esFgFqpLwBn8dpump", "sym": "ENGRAM", "reason": "vol1h 15165<40k"}
+{"t": "2026-12-15 03:05:54 WIB", "mint": "ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH", "sym": "SATOSHI", "reason": "liq 0<20k"}
