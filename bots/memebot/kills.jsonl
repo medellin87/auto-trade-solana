@@ -15940,3 +15940,6 @@
 {"t": "2026-12-14 12:29:42 WIB", "mint": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump", "sym": "WEIGHTS", "reason": "vol1h 2759<40k"}
 {"t": "2026-12-14 12:30:28 WIB", "mint": "D5DM5FjpmLzNtoaAaxnvBo8aNXYnGP1Y4VC6MasRETCH", "sym": "GOLD", "reason": "vol1h 84<40k"}
 {"t": "2026-12-14 12:30:30 WIB", "mint": "f6nHoaaSYHgcm6HPtep7xrwSyFwuEqvYJX1WG5xpump", "sym": "kitchen", "reason": "vol1h 15824<40k"}
+{"t": "2026-12-14 12:32:04 WIB", "mint": "8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth", "sym": "margin", "reason": "vol1h 25878<40k"}
+{"t": "2026-12-14 12:32:05 WIB", "mint": "SVXioPN5kJgqffKZNUGB88e2HuGH5iuW9qoscrkpump", "sym": "PATHS", "reason": "vol1h 11531<40k"}
+{"t": "2026-12-14 12:34:22 WIB", "mint": "Pur3zaoTFPH91Lh1v4CN8aprCrqkPH9G7nwipCNYJYr", "sym": "PWT", "reason": "vol1h 12<40k"}
