@@ -16902,3 +16902,6 @@
 {"t": "2026-12-15 00:49:03 WIB", "mint": "39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump", "sym": "unmet", "reason": "vol1h 31972<40k"}
 {"t": "2026-12-15 00:49:50 WIB", "mint": "F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump", "sym": "CALLING", "reason": "top10 33.2%>25"}
 {"t": "2026-12-15 00:50:37 WIB", "mint": "FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump", "sym": "OpenGuy", "reason": "vol1h 3616<40k"}
+{"t": "2026-12-15 00:51:24 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1418<40k"}
+{"t": "2026-12-15 00:51:25 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 2152<40k"}
+{"t": "2026-12-15 00:53:42 WIB", "mint": "FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump", "sym": "LEECH", "reason": "liq 17104<20k"}
