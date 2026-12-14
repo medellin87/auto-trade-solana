@@ -16595,3 +16595,8 @@
 {"t": "2026-12-14 21:08:21 WIB", "mint": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump", "sym": "$Popen", "reason": "vol1h 3070<40k"}
 {"t": "2026-12-14 21:13:13 WIB", "mint": "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump", "sym": "SOLBRO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-14 21:13:14 WIB", "mint": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump", "sym": "MONO", "reason": "vol1h 19291<40k"}
+{"t": "2026-12-14 21:17:02 WIB", "mint": "5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump", "sym": "q-proof", "reason": "liq 0<20k"}
+{"t": "2026-12-14 21:17:48 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 4467<40k"}
+{"t": "2026-12-14 21:17:50 WIB", "mint": "2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu", "sym": "HOBO", "reason": "vol1h 708<40k"}
+{"t": "2026-12-14 21:17:52 WIB", "mint": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH", "sym": "ORDYNALS", "reason": "LP locked 58%<90"}
+{"t": "2026-12-14 21:17:53 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 3002<40k"}
