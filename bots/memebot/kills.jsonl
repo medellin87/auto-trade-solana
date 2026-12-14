@@ -17053,3 +17053,11 @@
 {"t": "2026-12-15 02:28:01 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 93<40k"}
 {"t": "2026-12-15 02:28:03 WIB", "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc", "sym": "PUNCH", "reason": "vol1h 8524<40k"}
 {"t": "2026-12-15 02:28:50 WIB", "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY", "sym": "CLANKER", "reason": "risk:Large Amount of LP Unlocked"}
+{"t": "2026-12-15 02:29:39 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 261<40k"}
+{"t": "2026-12-15 02:29:40 WIB", "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump", "sym": "Vibed", "reason": "vol1h 5677<40k"}
+{"t": "2026-12-15 02:29:42 WIB", "mint": "3JAcSCBcCHjhG7UAGXxVC1vwfCyTcU4X4Jv2GgHFupve", "sym": "P=VE", "reason": "liq 1348<20k"}
+{"t": "2026-12-15 02:29:44 WIB", "mint": "CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc", "sym": "BOX", "reason": "top10 57.4%>25"}
+{"t": "2026-12-15 02:29:45 WIB", "mint": "FwGCYQEYqSWANg39q3bhbHSWNKQ4u2p499HugPPBpump", "sym": "$KEPT", "reason": "vol1h 58<40k"}
+{"t": "2026-12-15 02:32:02 WIB", "mint": "8SJSqgyia75AHTMa9E8GQN4ZiKFwSdJkXG755fTHQqGW", "sym": "SC", "reason": "vol1h 775<40k"}
+{"t": "2026-12-15 02:32:04 WIB", "mint": "5a3tMqqj47d4GatHjsZXXy4y7NuMTHRaxYVRyU4gzec", "sym": "ZRUNE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-15 02:32:05 WIB", "mint": "7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR", "sym": "?", "reason": "no solana pair"}
