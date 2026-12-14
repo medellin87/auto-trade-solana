@@ -17207,3 +17207,5 @@
 {"t": "2026-12-15 04:01:39 WIB", "mint": "3JAcSCBcCHjhG7UAGXxVC1vwfCyTcU4X4Jv2GgHFupve", "sym": "P=VE", "reason": "vol1h 1055<40k"}
 {"t": "2026-12-15 04:01:41 WIB", "mint": "CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc", "sym": "BOX", "reason": "vol1h 4285<40k"}
 {"t": "2026-12-15 04:01:42 WIB", "mint": "FwGCYQEYqSWANg39q3bhbHSWNKQ4u2p499HugPPBpump", "sym": "$KEPT", "reason": "vol1h 1470<40k"}
+{"t": "2026-12-15 04:02:29 WIB", "mint": "GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu", "sym": "ANN", "reason": "liq 1417<20k"}
+{"t": "2026-12-15 04:04:46 WIB", "mint": "4CPtXcZVMdwtaSLKkFsvMaQr62Bkp2nqHhG23qTqpump", "sym": "BLOX", "reason": "vol1h 0<40k"}
