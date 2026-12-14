@@ -15615,3 +15615,5 @@
 {"t": "2026-12-14 08:37:46 WIB", "mint": "CJsEnLmh1kNqx7gDXp1egDH5oqmQu3xMgxJQg16apump", "sym": "SUPPORT", "reason": "vol1h 29069<40k"}
 {"t": "2026-12-14 08:37:48 WIB", "mint": "3srTEghGDmFBnrAEE9VhJxPgQt87WZd3kKjDU9mopump", "sym": "SOLAMAI", "reason": "vol1h 18025<40k"}
 {"t": "2026-12-14 08:39:20 WIB", "mint": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump", "sym": "BitDog", "reason": "liq 1742<20k"}
+{"t": "2026-12-14 08:40:06 WIB", "mint": "9zL51U7f4QuE5NpQVdSVMfkLfvyKtHvUTFGFKbnEpump", "sym": "PUNCHLST", "reason": "vol1h 63<40k"}
+{"t": "2026-12-14 08:40:08 WIB", "mint": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump", "sym": "$Popen", "reason": "vol1h 1983<40k"}
