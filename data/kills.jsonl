@@ -1,9 +1,3 @@
-{"t": "2026-12-15 02:35:15 WIB", "mint": "ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH", "sym": "SATOSHI", "reason": "liq 0<20k"}
-{"t": "2026-12-15 02:35:17 WIB", "mint": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump", "sym": "SI", "reason": "top10 29.7%>25"}
-{"t": "2026-12-15 02:36:49 WIB", "mint": "S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump", "sym": "Shitcoiners", "reason": "liq 1367<20k"}
-{"t": "2026-12-15 02:36:51 WIB", "mint": "2K728GJrWWXzhjRMGijLhGxpW7kL2hS8ZBVFpE7UzFAd", "sym": "fNFTs", "reason": "vol1h 8160<40k"}
-{"t": "2026-12-15 02:37:37 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 812<40k"}
-{"t": "2026-12-15 02:38:24 WIB", "mint": "28rMFMxErRrQ1qYbYB28R7btuuPQtmozGyAvVyPYpump", "sym": "FOCK", "reason": "vol1h 16853<40k"}
 {"t": "2026-12-15 02:38:25 WIB", "mint": "FC773fdv7r7bppWD58tiVFheMZt2qpvQEmoVebHYpump", "sym": "WST", "reason": "vol1h 118<40k"}
 {"t": "2026-12-15 02:39:12 WIB", "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump", "sym": "TWENIGHT", "reason": "vol1h 17857<40k"}
 {"t": "2026-12-15 02:39:14 WIB", "mint": "3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump", "sym": "SANTA", "reason": "vol1h 143<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-15 02:56:17 WIB", "mint": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe", "sym": "Skydive", "reason": "vol1h 20139<40k"}
 {"t": "2026-12-15 02:56:18 WIB", "mint": "GV9Yzop2sPKVASwH4y6JagkUoCcaC2DY79mhBZvFpump", "sym": "ControlAI", "reason": "vol1h 3837<40k"}
 {"t": "2026-12-15 02:56:20 WIB", "mint": "CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq", "sym": "SMY", "reason": "liq 0<20k"}
+{"t": "2026-12-15 02:57:52 WIB", "mint": "AtuLZSMn9R4q49o6mShjgiCLCbNSfnJ4B1ZLvoZdDuK", "sym": "HODL", "reason": "vol1h 8557<40k"}
+{"t": "2026-12-15 02:57:53 WIB", "mint": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh", "sym": "PSTR", "reason": "liq 19197<20k"}
+{"t": "2026-12-15 02:58:40 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 587<40k"}
+{"t": "2026-12-15 02:58:42 WIB", "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc", "sym": "PUNCH", "reason": "vol1h 7775<40k"}
+{"t": "2026-12-15 02:59:29 WIB", "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY", "sym": "CLANKER", "reason": "risk:Large Amount of LP Unlocked"}
+{"t": "2026-12-15 02:59:31 WIB", "mint": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump", "sym": "Hamunigiri", "reason": "score 0.551<0.6"}
