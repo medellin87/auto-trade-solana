@@ -16029,3 +16029,6 @@
 {"t": "2026-12-14 13:32:39 WIB", "mint": "8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth", "sym": "margin", "reason": "vol1h 482<40k"}
 {"t": "2026-12-14 13:32:40 WIB", "mint": "GSr1skeMzDN21KoAndU31uLtQBLaEoGkA3YDcMA8pump", "sym": "ELON", "reason": "vol1h 33071<40k"}
 {"t": "2026-12-14 13:32:42 WIB", "mint": "SVXioPN5kJgqffKZNUGB88e2HuGH5iuW9qoscrkpump", "sym": "PATHS", "reason": "vol1h 11<40k"}
+{"t": "2026-12-14 13:34:58 WIB", "mint": "Pur3zaoTFPH91Lh1v4CN8aprCrqkPH9G7nwipCNYJYr", "sym": "PWT", "reason": "vol1h 57<40k"}
+{"t": "2026-12-14 13:35:45 WIB", "mint": "J2NKLp3D8P5D1jVZMS4iachW2VouG3gdzB2EAKius9ma", "sym": "EI", "reason": "liq 1868<20k"}
+{"t": "2026-12-14 13:36:32 WIB", "mint": "EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump", "sym": "Charizard", "reason": "vol1h 51<40k"}
