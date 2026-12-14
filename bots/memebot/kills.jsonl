@@ -17152,3 +17152,6 @@
 {"t": "2026-12-15 03:30:53 WIB", "mint": "3JAcSCBcCHjhG7UAGXxVC1vwfCyTcU4X4Jv2GgHFupve", "sym": "P=VE", "reason": "vol1h 1082<40k"}
 {"t": "2026-12-15 03:30:55 WIB", "mint": "CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc", "sym": "BOX", "reason": "vol1h 8871<40k"}
 {"t": "2026-12-15 03:30:56 WIB", "mint": "FwGCYQEYqSWANg39q3bhbHSWNKQ4u2p499HugPPBpump", "sym": "$KEPT", "reason": "vol1h 803<40k"}
+{"t": "2026-12-15 03:31:43 WIB", "mint": "GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu", "sym": "ANN", "reason": "vol1h 27971<40k"}
+{"t": "2026-12-15 03:33:15 WIB", "mint": "7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-15 03:34:01 WIB", "mint": "HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump", "sym": "Daxter", "reason": "vol1h 1999<40k"}
