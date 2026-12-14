@@ -15813,3 +15813,7 @@
 {"t": "2026-12-14 10:59:08 WIB", "mint": "f6nHoaaSYHgcm6HPtep7xrwSyFwuEqvYJX1WG5xpump", "sym": "kitchen", "reason": "liq 0<20k"}
 {"t": "2026-12-14 10:59:09 WIB", "mint": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump", "sym": "WEIGHTS", "reason": "liq 13451<20k"}
 {"t": "2026-12-14 11:02:56 WIB", "mint": "Pur3zaoTFPH91Lh1v4CN8aprCrqkPH9G7nwipCNYJYr", "sym": "PWT", "reason": "vol1h 256<40k"}
+{"t": "2026-12-14 11:04:28 WIB", "mint": "BEchty1xzAiKynFFECgMpVU5gYrHnxJzhLb7467Apump", "sym": "XMASINU", "reason": "vol1h 243<40k"}
+{"t": "2026-12-14 11:04:29 WIB", "mint": "Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH", "sym": "LOLCAT", "reason": "vol1h 6113<40k"}
+{"t": "2026-12-14 11:04:31 WIB", "mint": "EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump", "sym": "Charizard", "reason": "vol1h 28<40k"}
+{"t": "2026-12-14 11:04:32 WIB", "mint": "3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump", "sym": "vVAULT", "reason": "vol1h 26139<40k"}
