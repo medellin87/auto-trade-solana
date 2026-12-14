@@ -16145,3 +16145,7 @@
 {"t": "2026-12-14 15:01:25 WIB", "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump", "sym": "snowball", "reason": "vol1h 3317<40k"}
 {"t": "2026-12-14 15:02:12 WIB", "mint": "8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump", "sym": "monkey", "reason": "liq 0<20k"}
 {"t": "2026-12-14 15:02:13 WIB", "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump", "sym": "\tSHLEG", "reason": "vol1h 38<40k"}
+{"t": "2026-12-14 15:03:45 WIB", "mint": "8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth", "sym": "margin", "reason": "vol1h 19<40k"}
+{"t": "2026-12-14 15:03:47 WIB", "mint": "GSr1skeMzDN21KoAndU31uLtQBLaEoGkA3YDcMA8pump", "sym": "ELON", "reason": "vol1h 0<40k"}
+{"t": "2026-12-14 15:03:48 WIB", "mint": "SVXioPN5kJgqffKZNUGB88e2HuGH5iuW9qoscrkpump", "sym": "PATHS", "reason": "vol1h 4<40k"}
+{"t": "2026-12-14 15:04:35 WIB", "mint": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump", "sym": "$Popen", "reason": "vol1h 1189<40k"}
