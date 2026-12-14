@@ -1,8 +1,3 @@
-{"t": "2026-12-15 04:18:55 WIB", "mint": "Arm4NZeGGviwMZSWwUEU1UmSVyeYMDGtkFE9CvmLpump", "sym": "DEFIB", "reason": "vol1h 5171<40k"}
-{"t": "2026-12-15 04:19:42 WIB", "mint": "61eCmRZFekFPiduA5g5w3AnDyk7uzgE8Dhmu5gbfpump", "sym": "WAR", "reason": "vol1h 418<40k"}
-{"t": "2026-12-15 04:20:28 WIB", "mint": "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump", "sym": "FREN", "reason": "vol1h 39677<40k"}
-{"t": "2026-12-15 04:20:30 WIB", "mint": "28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump", "sym": "PICO", "reason": "vol1h 0<40k"}
-{"t": "2026-12-15 04:20:31 WIB", "mint": "9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump", "sym": "entropy", "reason": "liq 16998<20k"}
 {"t": "2026-12-15 04:25:04 WIB", "mint": "7BkrR6ys9eEpW9JPetT7YyYiS58d4cZD7PhvEYGr1Q8K", "sym": "Dax", "reason": "liq 6701<20k"}
 {"t": "2026-12-15 04:25:50 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "ASAMI", "reason": "vol1h 423<40k"}
 {"t": "2026-12-15 04:25:52 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 4547<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-15 04:32:24 WIB", "mint": "FwGCYQEYqSWANg39q3bhbHSWNKQ4u2p499HugPPBpump", "sym": "$KEPT", "reason": "vol1h 812<40k"}
 {"t": "2026-12-15 04:33:11 WIB", "mint": "GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu", "sym": "ANN", "reason": "vol1h 16327<40k"}
 {"t": "2026-12-15 04:35:28 WIB", "mint": "4CPtXcZVMdwtaSLKkFsvMaQr62Bkp2nqHhG23qTqpump", "sym": "BLOX", "reason": "vol1h 0<40k"}
+{"t": "2026-12-15 04:36:15 WIB", "mint": "DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump", "sym": "WEC ", "reason": "vol1h 0<40k"}
+{"t": "2026-12-15 04:36:16 WIB", "mint": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P", "sym": "SUPERBOWL", "reason": "vol1h 8302<40k"}
+{"t": "2026-12-15 04:37:48 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 2561<40k"}
+{"t": "2026-12-15 04:37:50 WIB", "mint": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump", "sym": "SI", "reason": "liq 18634<20k"}
+{"t": "2026-12-15 04:38:36 WIB", "mint": "6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump", "sym": "PQC", "reason": "liq 15197<20k"}
