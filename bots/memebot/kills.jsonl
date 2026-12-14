@@ -16722,3 +16722,7 @@
 {"t": "2026-12-14 22:44:33 WIB", "mint": "Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe", "sym": "Steve", "reason": "liq 19962<20k"}
 {"t": "2026-12-14 22:44:35 WIB", "mint": "FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump", "sym": "Pulse", "reason": "vol1h 343<40k"}
 {"t": "2026-12-14 22:45:22 WIB", "mint": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump", "sym": "ZERGING", "reason": "liq 1641<20k"}
+{"t": "2026-12-14 22:48:24 WIB", "mint": "5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump", "sym": "q-proof", "reason": "vol1h 140<40k"}
+{"t": "2026-12-14 22:49:10 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1209<40k"}
+{"t": "2026-12-14 22:49:12 WIB", "mint": "Y8hCiF9e6KZxH3sj9MTfJKiUaFVFc1t9tphq7eUpump", "sym": "STEAMPAD", "reason": "vol1h 9667<40k"}
+{"t": "2026-12-14 22:49:13 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 2667<40k"}
