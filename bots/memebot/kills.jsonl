@@ -16892,3 +16892,9 @@
 {"t": "2026-12-15 00:44:17 WIB", "mint": "4ebw8nzFKEj45kEReyBgpTSTdjvSShjaZVcXAuBzpump", "sym": "PROPER", "reason": "vol1h 10230<40k"}
 {"t": "2026-12-15 00:44:18 WIB", "mint": "51WXicZNA67A4jTwWmac99cPEC9tfYq5bY5F9Fgwpump", "sym": "GREEN", "reason": "vol1h 29572<40k"}
 {"t": "2026-12-15 00:44:20 WIB", "mint": "99s367Se4v72Y91C6WcbSswtkASMM8wpTu71wVZMpump", "sym": "GARLIC", "reason": "vol1h 29978<40k"}
+{"t": "2026-12-15 00:45:06 WIB", "mint": "DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump", "sym": "HIGHER", "reason": "liq 1183<20k"}
+{"t": "2026-12-15 00:45:53 WIB", "mint": "28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump", "sym": "PICO", "reason": "vol1h 24<40k"}
+{"t": "2026-12-15 00:46:40 WIB", "mint": "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump", "sym": "SOLBRO", "reason": "vol1h 10<40k"}
+{"t": "2026-12-15 00:46:41 WIB", "mint": "49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg", "sym": "INCOME", "reason": "vol1h 33261<40k"}
+{"t": "2026-12-15 00:46:43 WIB", "mint": "HdHckU4MptBnCKcNrWoU8iMaXjg8h8RLWBeF2iDStide", "sym": "TIDE", "reason": "liq 5384<20k"}
+{"t": "2026-12-15 00:47:30 WIB", "mint": "7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump", "sym": "BitBalls", "reason": "top10 25.9%>25"}
