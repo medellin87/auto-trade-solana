@@ -15854,3 +15854,6 @@
 {"t": "2026-12-14 11:29:33 WIB", "mint": "D5DM5FjpmLzNtoaAaxnvBo8aNXYnGP1Y4VC6MasRETCH", "sym": "GOLD", "reason": "vol1h 26995<40k"}
 {"t": "2026-12-14 11:29:34 WIB", "mint": "f6nHoaaSYHgcm6HPtep7xrwSyFwuEqvYJX1WG5xpump", "sym": "kitchen", "reason": "liq 0<20k"}
 {"t": "2026-12-14 11:29:36 WIB", "mint": "E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump", "sym": "WEIGHTS", "reason": "liq 13455<20k"}
+{"t": "2026-12-14 11:31:08 WIB", "mint": "8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth", "sym": "margin", "reason": "vol1h 26328<40k"}
+{"t": "2026-12-14 11:31:09 WIB", "mint": "SVXioPN5kJgqffKZNUGB88e2HuGH5iuW9qoscrkpump", "sym": "PATHS", "reason": "liq 0<20k"}
+{"t": "2026-12-14 11:33:26 WIB", "mint": "Pur3zaoTFPH91Lh1v4CN8aprCrqkPH9G7nwipCNYJYr", "sym": "PWT", "reason": "vol1h 29<40k"}
