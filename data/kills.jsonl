@@ -1,8 +1,3 @@
-{"t": "2026-12-14 19:55:16 WIB", "mint": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump", "sym": "XTC", "reason": "vol1h 13057<40k"}
-{"t": "2026-12-14 19:55:18 WIB", "mint": "9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump", "sym": "PRIME", "reason": "vol1h 375<40k"}
-{"t": "2026-12-14 19:55:20 WIB", "mint": "437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump", "sym": "Solchy", "reason": "vol1h 12<40k"}
-{"t": "2026-12-14 19:56:06 WIB", "mint": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL", "sym": "KNEL", "reason": "vol1h 4386<40k"}
-{"t": "2026-12-14 19:56:08 WIB", "mint": "BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11", "sym": "BALL", "reason": "vol1h 7<40k"}
 {"t": "2026-12-14 19:57:39 WIB", "mint": "7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD", "sym": "Rex", "reason": "vol1h 24642<40k"}
 {"t": "2026-12-14 19:57:41 WIB", "mint": "7cp55Sm9kdWKGmfNuTKv5oLHrxNxtqNxd8J36xP2pump", "sym": "TTA", "reason": "vol1h 3795<40k"}
 {"t": "2026-12-14 19:59:15 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 7791<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-14 20:20:04 WIB", "mint": "6RkSJ8oAYqaMLnLBYABmzjF4DScBq51ounrrx9PESRLb", "sym": "SPECTRA", "reason": "vol1h 0<40k"}
 {"t": "2026-12-14 20:20:51 WIB", "mint": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump", "sym": "WIAP", "reason": "vol1h 20375<40k"}
 {"t": "2026-12-14 20:21:37 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 1768<40k"}
+{"t": "2026-12-14 20:23:09 WIB", "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump", "sym": "Vibed", "reason": "vol1h 6912<40k"}
+{"t": "2026-12-14 20:24:41 WIB", "mint": "CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump", "sym": "Nova", "reason": "vol1h 6820<40k"}
+{"t": "2026-12-14 20:25:28 WIB", "mint": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump", "sym": "XTC", "reason": "liq 12106<20k"}
+{"t": "2026-12-14 20:25:29 WIB", "mint": "9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump", "sym": "PRIME", "reason": "vol1h 9<40k"}
+{"t": "2026-12-14 20:25:31 WIB", "mint": "437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump", "sym": "Solchy", "reason": "vol1h 12<40k"}
