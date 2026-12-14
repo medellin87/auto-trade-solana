@@ -1,8 +1,3 @@
-{"t": "2026-12-14 23:32:02 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 6220<40k"}
-{"t": "2026-12-14 23:34:19 WIB", "mint": "28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump", "sym": "SOLANA", "reason": "vol1h 10<40k"}
-{"t": "2026-12-14 23:34:21 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 1768<40k"}
-{"t": "2026-12-14 23:35:09 WIB", "mint": "GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw", "sym": "NIXY", "reason": "vol1h 2846<40k"}
-{"t": "2026-12-14 23:35:11 WIB", "mint": "H44QVLABu1xJjfXMUvzTR5xCKwTwxERGjk1165Jfpump", "sym": "AR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-14 23:35:12 WIB", "mint": "FC773fdv7r7bppWD58tiVFheMZt2qpvQEmoVebHYpump", "sym": "WST", "reason": "vol1h 270<40k"}
 {"t": "2026-12-14 23:35:59 WIB", "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump", "sym": "TWENIGHT", "reason": "vol1h 23181<40k"}
 {"t": "2026-12-14 23:36:01 WIB", "mint": "G58usaYni9xQN7dH42MKCXzwBZ4mYSuzA3wCNMv6pump", "sym": "GOHAN", "reason": "vol1h 1447<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-14 23:46:19 WIB", "mint": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump", "sym": "ZERGING", "reason": "vol1h 31<40k"}
 {"t": "2026-12-14 23:47:50 WIB", "mint": "59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump", "sym": "CONDUIT", "reason": "vol1h 7314<40k"}
 {"t": "2026-12-14 23:47:52 WIB", "mint": "39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump", "sym": "unmet", "reason": "vol1h 15879<40k"}
+{"t": "2026-12-14 23:49:24 WIB", "mint": "FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump", "sym": "OpenGuy", "reason": "vol1h 2830<40k"}
+{"t": "2026-12-14 23:50:11 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1047<40k"}
+{"t": "2026-12-14 23:50:12 WIB", "mint": "Y8hCiF9e6KZxH3sj9MTfJKiUaFVFc1t9tphq7eUpump", "sym": "STEAMPAD", "reason": "vol1h 15366<40k"}
+{"t": "2026-12-14 23:50:14 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 3147<40k"}
+{"t": "2026-12-14 23:51:01 WIB", "mint": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH", "sym": "BDOG", "reason": "score 0.544<0.6"}
