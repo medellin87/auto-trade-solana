@@ -15481,3 +15481,7 @@
 {"t": "2026-12-14 07:08:38 WIB", "mint": "9zL51U7f4QuE5NpQVdSVMfkLfvyKtHvUTFGFKbnEpump", "sym": "PUNCHLST", "reason": "vol1h 2046<40k"}
 {"t": "2026-12-14 07:11:40 WIB", "mint": "7VuwcSS4qVaWy7XyTi7EvBQ8BMsrAprJFK3oNvuwpump", "sym": "MUTATE", "reason": "vol1h 367<40k"}
 {"t": "2026-12-14 07:13:11 WIB", "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump", "sym": "Vibed", "reason": "vol1h 28711<40k"}
+{"t": "2026-12-14 07:14:43 WIB", "mint": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump", "sym": "ASSet", "reason": "liq 1128<20k"}
+{"t": "2026-12-14 07:15:30 WIB", "mint": "4RJ8mS8JDyT85DrAPj45rqfjGqrf14Smg6du1ZrgF1RE", "sym": "FIRELOOP", "reason": "vol1h 24305<40k"}
+{"t": "2026-12-14 07:16:16 WIB", "mint": "B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump", "sym": "MAKER", "reason": "vol1h 31<40k"}
+{"t": "2026-12-14 07:16:18 WIB", "mint": "2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump", "sym": "CALLDROP", "reason": "vol1h 34<40k"}
