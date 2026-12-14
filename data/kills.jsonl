@@ -1,9 +1,3 @@
-{"t": "2026-12-15 03:47:28 WIB", "mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump", "sym": "LAST", "reason": "liq 10007<20k"}
-{"t": "2026-12-15 03:48:15 WIB", "mint": "6g8DRgKxVjEPx9B5C1WpVronQwqP7aDXYCqpTeqJpump", "sym": "CONSTRUCT", "reason": "vol1h 3491<40k"}
-{"t": "2026-12-15 03:48:16 WIB", "mint": "Arm4NZeGGviwMZSWwUEU1UmSVyeYMDGtkFE9CvmLpump", "sym": "DEFIB", "reason": "vol1h 5534<40k"}
-{"t": "2026-12-15 03:49:03 WIB", "mint": "61eCmRZFekFPiduA5g5w3AnDyk7uzgE8Dhmu5gbfpump", "sym": "WAR", "reason": "vol1h 676<40k"}
-{"t": "2026-12-15 03:49:50 WIB", "mint": "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump", "sym": "FREN", "reason": "vol1h 10560<40k"}
-{"t": "2026-12-15 03:49:51 WIB", "mint": "28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump", "sym": "PICO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-15 03:51:23 WIB", "mint": "6acEHLRsGsEG6CNGeZK4dkLqsZ57EotrKTqahANwpump", "sym": "STACKY", "reason": "vol1h 1389<40k"}
 {"t": "2026-12-15 03:54:25 WIB", "mint": "7BkrR6ys9eEpW9JPetT7YyYiS58d4cZD7PhvEYGr1Q8K", "sym": "Dax", "reason": "vol1h 34131<40k"}
 {"t": "2026-12-15 03:55:11 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 915<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-15 04:01:42 WIB", "mint": "FwGCYQEYqSWANg39q3bhbHSWNKQ4u2p499HugPPBpump", "sym": "$KEPT", "reason": "vol1h 1470<40k"}
 {"t": "2026-12-15 04:02:29 WIB", "mint": "GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu", "sym": "ANN", "reason": "liq 1417<20k"}
 {"t": "2026-12-15 04:04:46 WIB", "mint": "4CPtXcZVMdwtaSLKkFsvMaQr62Bkp2nqHhG23qTqpump", "sym": "BLOX", "reason": "vol1h 0<40k"}
+{"t": "2026-12-15 04:05:33 WIB", "mint": "DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump", "sym": "WEC ", "reason": "vol1h 8<40k"}
+{"t": "2026-12-15 04:05:34 WIB", "mint": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P", "sym": "SUPERBOWL", "reason": "vol1h 3529<40k"}
+{"t": "2026-12-15 04:07:06 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 2206<40k"}
+{"t": "2026-12-15 04:07:08 WIB", "mint": "CWaPseDdaJ81iqofdHa8Cw3BgC3esFgFqpLwBn8dpump", "sym": "ENGRAM", "reason": "vol1h 2<40k"}
+{"t": "2026-12-15 04:07:09 WIB", "mint": "ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH", "sym": "SATOSHI", "reason": "vol1h 2023<40k"}
+{"t": "2026-12-15 04:07:11 WIB", "mint": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump", "sym": "SI", "reason": "liq 19729<20k"}
