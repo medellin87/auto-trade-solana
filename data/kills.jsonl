@@ -1,10 +1,3 @@
-{"t": "2026-12-14 23:52:34 WIB", "mint": "G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump", "sym": "BUNKER", "reason": "liq 0<20k"}
-{"t": "2026-12-14 23:52:36 WIB", "mint": "CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node", "sym": "Node\u00b2 ", "reason": "liq 6212<20k"}
-{"t": "2026-12-14 23:53:23 WIB", "mint": "GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV", "sym": "SKETCHY", "reason": "vol1h 18344<40k"}
-{"t": "2026-12-14 23:53:24 WIB", "mint": "GWdyPxmcKGGHhEiK7ErC2zGSFSNgT9Xzq4PkgEzWpump", "sym": "Chiikawa", "reason": "vol1h 285<40k"}
-{"t": "2026-12-14 23:54:56 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 102<40k"}
-{"t": "2026-12-14 23:55:43 WIB", "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY", "sym": "CLANKER", "reason": "risk:Large Amount of LP Unlocked"}
-{"t": "2026-12-14 23:56:30 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 2180<40k"}
 {"t": "2026-12-14 23:56:31 WIB", "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump", "sym": "Vibed", "reason": "vol1h 10498<40k"}
 {"t": "2026-12-14 23:59:33 WIB", "mint": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL", "sym": "KNEL", "reason": "vol1h 7720<40k"}
 {"t": "2026-12-15 00:00:20 WIB", "mint": "5Zzk5smrGAsAC8t52c2tPDVanCjkne2uVd9qXAHRETCH", "sym": "ET", "reason": "vol1h 7884<40k"}
@@ -28,3 +21,10 @@
 {"t": "2026-12-15 00:11:26 WIB", "mint": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump", "sym": "$Popen", "reason": "vol1h 413<40k"}
 {"t": "2026-12-15 00:11:28 WIB", "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump", "sym": "snowball", "reason": "vol1h 11960<40k"}
 {"t": "2026-12-15 00:11:29 WIB", "mint": "DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump", "sym": "WAGMI", "reason": "vol1h 8054<40k"}
+{"t": "2026-12-15 00:13:46 WIB", "mint": "51WXicZNA67A4jTwWmac99cPEC9tfYq5bY5F9Fgwpump", "sym": "GREEN", "reason": "vol1h 29677<40k"}
+{"t": "2026-12-15 00:13:48 WIB", "mint": "99s367Se4v72Y91C6WcbSswtkASMM8wpTu71wVZMpump", "sym": "GARLIC", "reason": "liq 0<20k"}
+{"t": "2026-12-15 00:15:22 WIB", "mint": "28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump", "sym": "PICO", "reason": "vol1h 12616<40k"}
+{"t": "2026-12-15 00:16:08 WIB", "mint": "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump", "sym": "SOLBRO", "reason": "vol1h 12<40k"}
+{"t": "2026-12-15 00:16:10 WIB", "mint": "HdHckU4MptBnCKcNrWoU8iMaXjg8h8RLWBeF2iDStide", "sym": "TIDE", "reason": "vol1h 27314<40k"}
+{"t": "2026-12-15 00:16:12 WIB", "mint": "Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe", "sym": "Steve", "reason": "liq 7990<20k"}
+{"t": "2026-12-15 00:16:13 WIB", "mint": "49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg", "sym": "INCOME", "reason": "liq 0<20k"}
