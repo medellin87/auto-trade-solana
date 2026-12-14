@@ -17018,3 +17018,7 @@
 {"t": "2026-12-15 02:04:30 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 5380<40k"}
 {"t": "2026-12-15 02:04:31 WIB", "mint": "CWaPseDdaJ81iqofdHa8Cw3BgC3esFgFqpLwBn8dpump", "sym": "ENGRAM", "reason": "vol1h 13190<40k"}
 {"t": "2026-12-15 02:04:33 WIB", "mint": "ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH", "sym": "SATOSHI", "reason": "liq 0<20k"}
+{"t": "2026-12-15 02:06:05 WIB", "mint": "S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump", "sym": "Shitcoiners", "reason": "liq 1143<20k"}
+{"t": "2026-12-15 02:06:06 WIB", "mint": "2K728GJrWWXzhjRMGijLhGxpW7kL2hS8ZBVFpE7UzFAd", "sym": "fNFTs", "reason": "vol1h 31991<40k"}
+{"t": "2026-12-15 02:06:53 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 1035<40k"}
+{"t": "2026-12-15 02:07:40 WIB", "mint": "FC773fdv7r7bppWD58tiVFheMZt2qpvQEmoVebHYpump", "sym": "WST", "reason": "vol1h 68<40k"}
