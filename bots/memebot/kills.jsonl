@@ -16853,3 +16853,7 @@
 {"t": "2026-12-15 00:16:13 WIB", "mint": "49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg", "sym": "INCOME", "reason": "liq 0<20k"}
 {"t": "2026-12-15 00:18:30 WIB", "mint": "59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump", "sym": "CONDUIT", "reason": "vol1h 7475<40k"}
 {"t": "2026-12-15 00:18:32 WIB", "mint": "39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump", "sym": "unmet", "reason": "liq 0<20k"}
+{"t": "2026-12-15 00:20:04 WIB", "mint": "FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump", "sym": "OpenGuy", "reason": "vol1h 4836<40k"}
+{"t": "2026-12-15 00:20:50 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 623<40k"}
+{"t": "2026-12-15 00:20:52 WIB", "mint": "Y8hCiF9e6KZxH3sj9MTfJKiUaFVFc1t9tphq7eUpump", "sym": "STEAMPAD", "reason": "vol1h 28<40k"}
+{"t": "2026-12-15 00:20:53 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 2775<40k"}
