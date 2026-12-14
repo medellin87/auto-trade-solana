@@ -1,8 +1,3 @@
-{"t": "2026-12-14 21:25:35 WIB", "mint": "CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump", "sym": "Nova", "reason": "vol1h 4523<40k"}
-{"t": "2026-12-14 21:26:22 WIB", "mint": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump", "sym": "XTC", "reason": "liq 7976<20k"}
-{"t": "2026-12-14 21:27:09 WIB", "mint": "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL", "sym": "KNEL", "reason": "vol1h 1013<40k"}
-{"t": "2026-12-14 21:28:40 WIB", "mint": "7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD", "sym": "Rex", "reason": "vol1h 3415<40k"}
-{"t": "2026-12-14 21:28:42 WIB", "mint": "D9QQzruSJXGDgzUzkzuuRVpBnPNdHsC3EBqeMzWtMoNf", "sym": "CROC", "reason": "vol1h 19896<40k"}
 {"t": "2026-12-14 21:30:14 WIB", "mint": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump", "sym": "Inscribe", "reason": "score 0.592<0.6"}
 {"t": "2026-12-14 21:30:16 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3113<40k"}
 {"t": "2026-12-14 21:31:03 WIB", "mint": "CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump", "sym": "Blackball", "reason": "liq 0<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-14 21:43:35 WIB", "mint": "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump", "sym": "SOLBRO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-14 21:43:37 WIB", "mint": "FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump", "sym": "Pulse", "reason": "vol1h 1<40k"}
 {"t": "2026-12-14 21:43:38 WIB", "mint": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump", "sym": "MONO", "reason": "vol1h 657<40k"}
+{"t": "2026-12-14 21:47:28 WIB", "mint": "5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump", "sym": "q-proof", "reason": "vol1h 13536<40k"}
+{"t": "2026-12-14 21:48:14 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1950<40k"}
+{"t": "2026-12-14 21:48:16 WIB", "mint": "2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu", "sym": "HOBO", "reason": "vol1h 101<40k"}
+{"t": "2026-12-14 21:48:18 WIB", "mint": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH", "sym": "ORDYNALS", "reason": "LP locked 74%<90"}
+{"t": "2026-12-14 21:48:20 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 2513<40k"}
