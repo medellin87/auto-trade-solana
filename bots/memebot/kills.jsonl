@@ -18598,3 +18598,7 @@
 {"t": "2026-12-15 20:59:21 WIB", "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump", "sym": "UEI", "reason": "vol1h 6175<40k"}
 {"t": "2026-12-15 21:01:38 WIB", "mint": "51vkEsAG6rx5UYwmLGabjXF3qTQp9HViJZisMen9pump", "sym": "REPLY", "reason": "vol1h 1<40k"}
 {"t": "2026-12-15 21:01:40 WIB", "mint": "3gRdsU8Qr7xA7vbTmUybuLgS6Cc7k38GWR6DGyjapump", "sym": "LP", "reason": "liq 0<20k"}
+{"t": "2026-12-15 21:02:26 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1908<40k"}
+{"t": "2026-12-15 21:02:28 WIB", "mint": "3oSMWPG252Vv5PN942khzaFTLqDPA982bQsuFprdpump", "sym": "VCAP", "reason": "vol1h 4053<40k"}
+{"t": "2026-12-15 21:03:15 WIB", "mint": "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump", "sym": "FREN", "reason": "vol1h 2<40k"}
+{"t": "2026-12-15 21:04:01 WIB", "mint": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump", "sym": "SANTA", "reason": "vol1h 2140<40k"}
