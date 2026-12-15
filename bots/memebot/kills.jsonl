@@ -18310,3 +18310,6 @@
 {"t": "2026-12-15 16:51:25 WIB", "mint": "6kJ59aCzAjgFHjuZSxm15Ap7y4749pvjjVqRH3bnr5uE", "sym": "KMS", "reason": "vol1h 2926<40k"}
 {"t": "2026-12-15 16:52:56 WIB", "mint": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump", "sym": "LUCI", "reason": "liq 17063<20k"}
 {"t": "2026-12-15 16:55:13 WIB", "mint": "Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips", "sym": "RIPS", "reason": "vol1h 23178<40k"}
+{"t": "2026-12-15 16:56:00 WIB", "mint": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i", "sym": "claude", "reason": "vol1h 2859<40k"}
+{"t": "2026-12-15 16:56:47 WIB", "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump", "sym": "BI", "reason": "LP locked 51%<90"}
+{"t": "2026-12-15 16:57:33 WIB", "mint": "H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA", "sym": "ASTRA", "reason": "vol1h 1496<40k"}
