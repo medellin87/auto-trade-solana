@@ -1,8 +1,3 @@
-{"t": "2026-12-15 06:59:46 WIB", "mint": "oQZM44fUc32JX2Mxv9wQKc22ndu1Ak2AhZ8zF1ipump", "sym": "\u25ce", "reason": "liq 13564<20k"}
-{"t": "2026-12-15 06:59:47 WIB", "mint": "8U5EjhJV8pr8Vx9swBpD2dRmE1dnDB1jAVRMR6mqpump", "sym": "JBOWL", "reason": "vol1h 2<40k"}
-{"t": "2026-12-15 07:00:34 WIB", "mint": "BCPe7sWqEh9bT5eUiFZKWqzWLToR1cr6g7ikwjazpump", "sym": "NOAH", "reason": "vol1h 0<40k"}
-{"t": "2026-12-15 07:00:36 WIB", "mint": "GBs7gKTfqkFFRpeKSYcmDMHBF6u5hPj8EBGYojr2pump", "sym": "MILES", "reason": "vol1h 0<40k"}
-{"t": "2026-12-15 07:01:22 WIB", "mint": "6wJBzDYoe7Pxw2DaupFou4XFMUmnHAaRAzVXiy93pump", "sym": "$", "reason": "vol1h 18360<40k"}
 {"t": "2026-12-15 07:01:24 WIB", "mint": "3JQFbt8kqT93twtptwmVyjN34yg3jc3Hw4ASAJ5zpump", "sym": "ALTAR", "reason": "vol1h 29009<40k"}
 {"t": "2026-12-15 07:01:25 WIB", "mint": "9oCkeMpqiHdaJDuqeoNGvcDy4H9P1YNJEARyL2ybaiVE", "sym": "INGRAIVE", "reason": "vol1h 6108<40k"}
 {"t": "2026-12-15 07:02:57 WIB", "mint": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump", "sym": "HAMX", "reason": "score 0.54<0.6"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-15 07:17:04 WIB", "mint": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump", "sym": "WEIGHTS", "reason": "score 0.36<0.6"}
 {"t": "2026-12-15 07:18:35 WIB", "mint": "5DuZddZxPZvj3SmZvASsn4pMjmnk63UAMWokwsaTrH1h", "sym": "Hotd0g", "reason": "vol1h 0<40k"}
 {"t": "2026-12-15 07:18:37 WIB", "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump", "sym": "BI", "reason": "top10 26.8%>25"}
+{"t": "2026-12-15 07:19:24 WIB", "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump", "sym": "snowball", "reason": "vol1h 5382<40k"}
+{"t": "2026-12-15 07:19:25 WIB", "mint": "7MvjjJRL5GyLMJorYhEvyjXxbXcRzEXtpn9QL7gspump", "sym": "views", "reason": "liq 8613<20k"}
+{"t": "2026-12-15 07:20:12 WIB", "mint": "JAze8yvGsiYRtw3QfjQfwrzgozr81B2rJ56gVHwcpump", "sym": "AVENGERSCOIN", "reason": "liq 2714<20k"}
+{"t": "2026-12-15 07:21:44 WIB", "mint": "AVikxjuUBT3FDE7wAkv95iGuhx6XVfqdZY45WvMWpump", "sym": "FULCRUM", "reason": "vol1h 142<40k"}
+{"t": "2026-12-15 07:21:45 WIB", "mint": "sniffWhHCwxD4ogcGk6E1mBcysByPWKHTLFXTxbyD2y", "sym": "Sniff", "reason": "vol1h 3492<40k"}
