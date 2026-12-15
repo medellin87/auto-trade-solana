@@ -18879,3 +18879,7 @@
 {"t": "2026-12-16 00:42:17 WIB", "mint": "isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc", "sym": "ISO", "reason": "LP locked 34%<90"}
 {"t": "2026-12-16 00:43:04 WIB", "mint": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa", "sym": "ALPHA", "reason": "vol1h 749<40k"}
 {"t": "2026-12-16 00:43:50 WIB", "mint": "3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump", "sym": "PUBLIC", "reason": "vol1h 110<40k"}
+{"t": "2026-12-16 00:50:38 WIB", "mint": "AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump", "sym": "PUNT", "reason": "liq 0<20k"}
+{"t": "2026-12-16 00:52:10 WIB", "mint": "8EQ1Et4VnqWBcr62nVQfMRcwLerH1QRJZ5oRq7kipump", "sym": "44", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 00:52:11 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 3069<40k"}
+{"t": "2026-12-16 00:52:58 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 3845<40k"}
