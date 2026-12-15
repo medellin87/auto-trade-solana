@@ -18376,3 +18376,6 @@
 {"t": "2026-12-15 17:51:38 WIB", "mint": "HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump", "sym": "Pool", "reason": "vol1h 36013<40k"}
 {"t": "2026-12-15 17:51:40 WIB", "mint": "9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump", "sym": "Bluvvy", "reason": "liq 17535<20k"}
 {"t": "2026-12-15 17:53:12 WIB", "mint": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump", "sym": "LUCI", "reason": "score 0.404<0.6"}
+{"t": "2026-12-15 17:55:29 WIB", "mint": "Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips", "sym": "RIPS", "reason": "vol1h 9219<40k"}
+{"t": "2026-12-15 17:56:15 WIB", "mint": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i", "sym": "claude", "reason": "vol1h 857<40k"}
+{"t": "2026-12-15 17:57:02 WIB", "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump", "sym": "BI", "reason": "LP locked 51%<90"}
