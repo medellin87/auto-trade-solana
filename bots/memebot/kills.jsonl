@@ -17878,3 +17878,9 @@
 {"t": "2026-12-15 11:14:02 WIB", "mint": "FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump", "sym": "DOLLAR", "reason": "liq 13779<20k"}
 {"t": "2026-12-15 11:16:19 WIB", "mint": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump", "sym": "FRENS", "reason": "LP locked 50%<90"}
 {"t": "2026-12-15 11:16:20 WIB", "mint": "GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump", "sym": "ATTENTION", "reason": "vol1h 0<40k"}
+{"t": "2026-12-15 11:18:37 WIB", "mint": "HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv", "sym": "GLOW", "reason": "vol1h 9508<40k"}
+{"t": "2026-12-15 11:18:39 WIB", "mint": "3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump", "sym": "MINTMIND", "reason": "vol1h 13200<40k"}
+{"t": "2026-12-15 11:18:40 WIB", "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump", "sym": "TWENIGHT", "reason": "liq 19956<20k"}
+{"t": "2026-12-15 11:20:12 WIB", "mint": "cTTTani3yVVVUPTofCWWTDeippUjaDm6KGSY2d5pump", "sym": "mossling", "reason": "vol1h 26103<40k"}
+{"t": "2026-12-15 11:20:59 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 12765<40k"}
+{"t": "2026-12-15 11:21:00 WIB", "mint": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump", "sym": "WEIGHTS", "reason": "vol1h 34368<40k"}
