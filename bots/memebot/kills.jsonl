@@ -17843,3 +17843,6 @@
 {"t": "2026-12-15 10:52:05 WIB", "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump", "sym": "BI", "reason": "LP locked 73%<90"}
 {"t": "2026-12-15 10:52:52 WIB", "mint": "4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK", "sym": "CSC", "reason": "liq 18190<20k"}
 {"t": "2026-12-15 10:52:53 WIB", "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump", "sym": "snowball", "reason": "vol1h 11738<40k"}
+{"t": "2026-12-15 10:55:55 WIB", "mint": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe", "sym": "MEMET", "reason": "vol1h 0<40k"}
+{"t": "2026-12-15 10:56:42 WIB", "mint": "FCcEsB6JuQKyb5QRQu7auZV7B96Du7APehLeBbjzpump", "sym": "Barking", "reason": "vol1h 1907<40k"}
+{"t": "2026-12-15 10:56:43 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 5293<40k"}
