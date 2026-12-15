@@ -18343,3 +18343,5 @@
 {"t": "2026-12-15 17:23:05 WIB", "mint": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump", "sym": "LUCI", "reason": "vol1h 38958<40k"}
 {"t": "2026-12-15 17:25:22 WIB", "mint": "Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips", "sym": "RIPS", "reason": "liq 0<20k"}
 {"t": "2026-12-15 17:26:09 WIB", "mint": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i", "sym": "claude", "reason": "vol1h 2280<40k"}
+{"t": "2026-12-15 17:26:56 WIB", "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump", "sym": "BI", "reason": "LP locked 51%<90"}
+{"t": "2026-12-15 17:27:43 WIB", "mint": "H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA", "sym": "ASTRA", "reason": "vol1h 20<40k"}
