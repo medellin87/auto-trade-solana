@@ -18168,3 +18168,7 @@
 {"t": "2026-12-15 14:51:55 WIB", "mint": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump", "sym": "LUCI", "reason": "vol1h 17633<40k"}
 {"t": "2026-12-15 14:51:57 WIB", "mint": "HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv", "sym": "GLOW", "reason": "vol1h 13<40k"}
 {"t": "2026-12-15 14:51:58 WIB", "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump", "sym": "TWENIGHT", "reason": "liq 14088<20k"}
+{"t": "2026-12-15 14:53:30 WIB", "mint": "cTTTani3yVVVUPTofCWWTDeippUjaDm6KGSY2d5pump", "sym": "mossling", "reason": "vol1h 85<40k"}
+{"t": "2026-12-15 14:54:16 WIB", "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8", "sym": "Poppy", "reason": "vol1h 7748<40k"}
+{"t": "2026-12-15 14:55:03 WIB", "mint": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i", "sym": "claude", "reason": "vol1h 38953<40k"}
+{"t": "2026-12-15 14:55:52 WIB", "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump", "sym": "BI", "reason": "LP locked 51%<90"}
