@@ -17635,3 +17635,7 @@
 {"t": "2026-12-15 08:25:23 WIB", "mint": "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump", "sym": "FREN", "reason": "vol1h 5<40k"}
 {"t": "2026-12-15 08:26:09 WIB", "mint": "CjajtogUXmrDLzwrrSaxSAX2HFVR9cAGngYxDPg3pump", "sym": "AI", "reason": "vol1h 4324<40k"}
 {"t": "2026-12-15 08:26:11 WIB", "mint": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump", "sym": "PEARL", "reason": "vol1h 34277<40k"}
+{"t": "2026-12-15 08:27:43 WIB", "mint": "DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump", "sym": "Pulse", "reason": "vol1h 22581<40k"}
+{"t": "2026-12-15 08:28:29 WIB", "mint": "2DYNHMtaH1P3E2gq7LiRne1NN9Q1P5LDL38z1Wc9uYQ7", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-15 08:29:16 WIB", "mint": "7uqxWNRc6j5Ybiao9it86kzHhGfmKgDAJn2yNy2Jpump", "sym": "pppps", "reason": "liq 0<20k"}
+{"t": "2026-12-15 08:29:17 WIB", "mint": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S", "sym": "BERD", "reason": "liq 14859<20k"}
