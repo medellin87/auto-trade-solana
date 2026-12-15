@@ -1,6 +1,3 @@
-{"t": "2026-12-16 01:04:00 WIB", "mint": "2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump", "sym": "Looksmaxing", "reason": "LP locked 60%<90"}
-{"t": "2026-12-16 01:04:47 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 9137<40k"}
-{"t": "2026-12-16 01:04:48 WIB", "mint": "CVarLoobtqwyJXtZRpLP15cXJT2B9rU96rundMYxMEWN", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-16 01:04:50 WIB", "mint": "3oSMWPG252Vv5PN942khzaFTLqDPA982bQsuFprdpump", "sym": "VCAP", "reason": "vol1h 902<40k"}
 {"t": "2026-12-16 01:05:37 WIB", "mint": "jKWEfMXTr4qiahvgk269nd9TiJajgYoPyBPpEFftime", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-16 01:05:40 WIB", "mint": "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump", "sym": "FREN", "reason": "vol1h 7<40k"}
@@ -28,3 +25,6 @@
 {"t": "2026-12-16 01:22:49 WIB", "mint": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump", "sym": "BOWIE", "reason": "vol1h 6292<40k"}
 {"t": "2026-12-16 01:23:35 WIB", "mint": "7Uu5i3PvD7U82p6G6oyJHk7jT4rVXoTCtHYdBemhpump", "sym": "CRASH", "reason": "vol1h 33743<40k"}
 {"t": "2026-12-16 01:23:37 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2829<40k"}
+{"t": "2026-12-16 01:24:23 WIB", "mint": "6KDh3wLSZMg37nnU7prtKZr7Rut7WQGSf33Vp1G7pump", "sym": "ANSEM", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 01:24:25 WIB", "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc", "sym": "PUNCH", "reason": "vol1h 11352<40k"}
+{"t": "2026-12-16 01:24:27 WIB", "mint": "7AfqPzRTW4AP9Ecw8L8YbxHA1UvGQiVKVUqDwkQ3pump", "sym": "Archive ", "reason": "vol1h 9815<40k"}
