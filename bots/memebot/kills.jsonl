@@ -19433,3 +19433,7 @@
 {"t": "2026-12-16 06:42:47 WIB", "mint": "856eo2Q9FRC5Wb9GxAFpUR4SdaHiod3bP6Z6bGbopump", "sym": "SANTA", "reason": "vol1h 0<40k"}
 {"t": "2026-12-16 06:42:49 WIB", "mint": "DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump", "sym": "Albert", "reason": "LP locked 56%<90"}
 {"t": "2026-12-16 06:43:38 WIB", "mint": "Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump", "sym": "ORDBRANCH", "reason": "vol1h 2653<40k"}
+{"t": "2026-12-16 06:44:24 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 1656<40k"}
+{"t": "2026-12-16 06:45:56 WIB", "mint": "F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump", "sym": "unc", "reason": "vol1h 4446<40k"}
+{"t": "2026-12-16 06:45:57 WIB", "mint": "69PtxdxaN7DdAttdAqkXJt2goCwMnzWLdyG4FLeGpump", "sym": "OFFC", "reason": "vol1h 81<40k"}
+{"t": "2026-12-16 06:46:44 WIB", "mint": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump", "sym": "ORDISOL", "reason": "vol1h 937<40k"}
