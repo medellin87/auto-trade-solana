@@ -1,9 +1,3 @@
-{"t": "2026-12-15 11:10:57 WIB", "mint": "BUAik8v51DU5ooAn3Ybx7Wmfx511CFdcFqwXPK6Fpump", "sym": "DOMINO", "reason": "vol1h 116<40k"}
-{"t": "2026-12-15 11:13:14 WIB", "mint": "DZxkbxfPiMgzKvRFymyQn5n4z3dSiNxGMeFtNhJ1pump", "sym": "WEC ", "reason": "vol1h 0<40k"}
-{"t": "2026-12-15 11:14:00 WIB", "mint": "2qARZ7dAp31qG13EvaMXUdsNY5EWBbfPymAdp1Xkp3wM", "sym": "USEFUL", "reason": "vol1h 82<40k"}
-{"t": "2026-12-15 11:14:02 WIB", "mint": "FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump", "sym": "DOLLAR", "reason": "liq 13779<20k"}
-{"t": "2026-12-15 11:16:19 WIB", "mint": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump", "sym": "FRENS", "reason": "LP locked 50%<90"}
-{"t": "2026-12-15 11:16:20 WIB", "mint": "GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump", "sym": "ATTENTION", "reason": "vol1h 0<40k"}
 {"t": "2026-12-15 11:18:37 WIB", "mint": "HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv", "sym": "GLOW", "reason": "vol1h 9508<40k"}
 {"t": "2026-12-15 11:18:39 WIB", "mint": "3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump", "sym": "MINTMIND", "reason": "vol1h 13200<40k"}
 {"t": "2026-12-15 11:18:40 WIB", "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump", "sym": "TWENIGHT", "reason": "liq 19956<20k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-15 11:30:26 WIB", "mint": "41Ct549FgNJreLTcuBhekDE1umDXCKXJueffiftzpump", "sym": "MIND", "reason": "vol1h 13<40k"}
 {"t": "2026-12-15 11:32:43 WIB", "mint": "KYfF2uKEdamWQseoF7FnSq6u2gG2fLtdsVUnLDJpump", "sym": "SLPT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-15 11:33:30 WIB", "mint": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump", "sym": "ASAMI", "reason": "vol1h 310<40k"}
+{"t": "2026-12-15 11:34:16 WIB", "mint": "8U5EjhJV8pr8Vx9swBpD2dRmE1dnDB1jAVRMR6mqpump", "sym": "JBOWL", "reason": "vol1h 221<40k"}
+{"t": "2026-12-15 11:35:03 WIB", "mint": "6udufjQuumHVGKvwUVCTv9JizhqZH2zAANxHPhBpump", "sym": "ROBUX", "reason": "vol1h 15185<40k"}
+{"t": "2026-12-15 11:35:05 WIB", "mint": "BCPe7sWqEh9bT5eUiFZKWqzWLToR1cr6g7ikwjazpump", "sym": "NOAH", "reason": "vol1h 0<40k"}
+{"t": "2026-12-15 11:35:06 WIB", "mint": "GBs7gKTfqkFFRpeKSYcmDMHBF6u5hPj8EBGYojr2pump", "sym": "MILES", "reason": "vol1h 2<40k"}
+{"t": "2026-12-15 11:35:53 WIB", "mint": "AxU3NYmUpDtxqLS1N4YgevNP1Shecm3nKghkwX6Spump", "sym": "PROVERS", "reason": "vol1h 11842<40k"}
+{"t": "2026-12-15 11:36:39 WIB", "mint": "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw", "sym": "?", "reason": "no solana pair"}
