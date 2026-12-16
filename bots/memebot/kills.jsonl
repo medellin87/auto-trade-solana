@@ -19813,3 +19813,10 @@
 {"t": "2026-12-16 11:06:44 WIB", "mint": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump", "sym": "POPCAT", "reason": "liq 0<20k"}
 {"t": "2026-12-16 11:07:31 WIB", "mint": "4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya", "sym": "Freefall", "reason": "score 0.455<0.6"}
 {"t": "2026-12-16 11:07:32 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 4149<40k"}
+{"t": "2026-12-16 11:08:19 WIB", "mint": "HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump", "sym": "Flood", "reason": "vol1h 15077<40k"}
+{"t": "2026-12-16 11:10:36 WIB", "mint": "EBrZwiuXtEGtp4upbVf1fMjku3sk7WPAg6TASs1Cpump", "sym": "MMM", "reason": "vol1h 2<40k"}
+{"t": "2026-12-16 11:10:39 WIB", "mint": "52QJXsfHT8jjdZMjX3Sgz4BV5ZnBztSb7VYVqgSJpump", "sym": "skydive", "reason": "vol1h 16<40k"}
+{"t": "2026-12-16 11:10:41 WIB", "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump", "sym": "Matrioshka", "reason": "liq 4700<20k"}
+{"t": "2026-12-16 11:10:42 WIB", "mint": "2L3osTrWX8tbHFHLTbFFQ2esWxp1MKv8QSk7pSKDpump", "sym": "RUDOLPH", "reason": "vol1h 547<40k"}
+{"t": "2026-12-16 11:10:44 WIB", "mint": "Avnm8VUdnTct1vZF3GyWpDXv3CtjsVEuzL2TwiX3pump", "sym": "ORGANICO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 11:10:46 WIB", "mint": "CdUiCizQ1SZpWRdyexaYhDd3TvDCEKMHTADZ5osKRAis", "sym": "?", "reason": "no solana pair"}
