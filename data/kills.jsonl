@@ -1,8 +1,3 @@
-{"t": "2026-12-17 02:11:33 WIB", "mint": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump", "sym": "wifmas", "reason": "vol1h 2597<40k"}
-{"t": "2026-12-17 02:14:35 WIB", "mint": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump", "sym": "FLOKIMAS", "reason": "vol1h 1840<40k"}
-{"t": "2026-12-17 02:16:07 WIB", "mint": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump", "sym": "COWORKER", "reason": "vol1h 508<40k"}
-{"t": "2026-12-17 02:16:53 WIB", "mint": "GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump", "sym": "Solmon", "reason": "vol1h 16945<40k"}
-{"t": "2026-12-17 02:16:55 WIB", "mint": "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump", "sym": "DOOMSDAY", "reason": "LP locked 55%<90"}
 {"t": "2026-12-17 02:16:57 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 579<40k"}
 {"t": "2026-12-17 02:18:29 WIB", "mint": "Hmr6c9ACdsWpf4iBbpjtAac6oSzKzzsLppaPC4H2agen", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-17 02:18:30 WIB", "mint": "F8nC3hP7MCfw7yRdDJMv9BuGGpnmD7mxBRmpBTZzMray", "sym": "FAIRWAY", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-17 02:31:50 WIB", "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt", "sym": "NOAH", "reason": "top10 45.6%>25"}
 {"t": "2026-12-17 02:31:52 WIB", "mint": "DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump", "sym": "RUNEFI", "reason": "vol1h 19489<40k"}
 {"t": "2026-12-17 02:31:53 WIB", "mint": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump", "sym": "VIBECAT", "reason": "liq 3477<20k"}
+{"t": "2026-12-17 02:33:25 WIB", "mint": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump", "sym": "ASSTRA", "reason": "vol1h 26784<40k"}
+{"t": "2026-12-17 02:33:27 WIB", "mint": "92MY6p4MqQD28B2Ty1gEjg8zYRDgcLqCvFFAdhU6pump", "sym": "FluenC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 02:34:58 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2249<40k"}
+{"t": "2026-12-17 02:35:00 WIB", "mint": "CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump", "sym": "ZOO", "reason": "liq 3450<20k"}
+{"t": "2026-12-17 02:35:01 WIB", "mint": "Ea2fKcPFQMB2iQocARQEWqKTiaKTSzxnK4QSsyp8pump", "sym": "Spread", "reason": "vol1h 21468<40k"}
