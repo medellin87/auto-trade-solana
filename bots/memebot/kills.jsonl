@@ -15507,3 +15507,7 @@
 {"t": "2026-12-16 19:52:06 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1706<40k"}
 {"t": "2026-12-16 19:52:08 WIB", "mint": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump", "sym": "TETSUO", "reason": "vol1h 13234<40k"}
 {"t": "2026-12-16 19:52:55 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 382<40k"}
+{"t": "2026-12-16 19:55:12 WIB", "mint": "8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-16 19:55:13 WIB", "mint": "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump", "sym": "Calla", "reason": "vol1h 4222<40k"}
+{"t": "2026-12-16 19:55:15 WIB", "mint": "9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv", "sym": "FREEDOM", "reason": "vol1h 2188<40k"}
+{"t": "2026-12-16 19:56:01 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
