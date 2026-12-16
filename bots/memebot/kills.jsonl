@@ -15782,3 +15782,7 @@
 {"t": "2026-12-16 23:33:00 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1837<40k"}
 {"t": "2026-12-16 23:33:01 WIB", "mint": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump", "sym": "QUOTA", "reason": "vol1h 9493<40k"}
 {"t": "2026-12-16 23:34:33 WIB", "mint": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa", "sym": "ALPHA", "reason": "vol1h 634<40k"}
+{"t": "2026-12-16 23:35:20 WIB", "mint": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump", "sym": "EVE", "reason": "top10 26.0%>25"}
+{"t": "2026-12-16 23:36:07 WIB", "mint": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump", "sym": "WIAP", "reason": "vol1h 675<40k"}
+{"t": "2026-12-16 23:36:53 WIB", "mint": "TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka", "sym": "TROIKA", "reason": "vol1h 10167<40k"}
+{"t": "2026-12-16 23:37:40 WIB", "mint": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump", "sym": "BitBalls", "reason": "vol1h 8<40k"}
