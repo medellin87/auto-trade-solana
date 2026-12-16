@@ -16197,3 +16197,6 @@
 {"t": "2026-12-17 04:42:58 WIB", "mint": "EG1VoUdoTTnyz3B12waMZBiMiJ5YnVTzUcmZRwtAxuwJ", "sym": "STONX", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 04:42:59 WIB", "mint": "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump", "sym": "FNTG", "reason": "vol1h 2016<40k"}
 {"t": "2026-12-17 04:43:46 WIB", "mint": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump", "sym": "wifmas", "reason": "vol1h 2790<40k"}
+{"t": "2026-12-17 04:46:03 WIB", "mint": "28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump", "sym": "FROK", "reason": "liq 2928<20k"}
+{"t": "2026-12-17 04:46:04 WIB", "mint": "3qkgqwfe8QiySfXXx358CKKSftbJknmcseKvRqyGpump", "sym": "OpenNeon", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 04:46:51 WIB", "mint": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump", "sym": "FLOKIMAS", "reason": "vol1h 983<40k"}
