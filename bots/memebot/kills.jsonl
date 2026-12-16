@@ -15392,3 +15392,7 @@
 {"t": "2026-12-16 18:19:44 WIB", "mint": "LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump", "sym": "bench", "reason": "vol1h 21172<40k"}
 {"t": "2026-12-16 18:20:31 WIB", "mint": "4W1GkTQSZHNuJjGe7YCMM6Z8VuAShb86BaWsur6bpump", "sym": "Miu", "reason": "vol1h 0<40k"}
 {"t": "2026-12-16 18:21:17 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1877<40k"}
+{"t": "2026-12-16 18:22:04 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 996<40k"}
+{"t": "2026-12-16 18:24:21 WIB", "mint": "8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-16 18:24:22 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 62<40k"}
+{"t": "2026-12-16 18:24:24 WIB", "mint": "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump", "sym": "Calla", "reason": "vol1h 16953<40k"}
