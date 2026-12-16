@@ -1,7 +1,3 @@
-{"t": "2026-12-17 01:49:00 WIB", "mint": "R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump", "sym": "deg", "reason": "vol1h 10812<40k"}
-{"t": "2026-12-17 01:49:46 WIB", "mint": "DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump", "sym": "jef", "reason": "vol1h 20756<40k"}
-{"t": "2026-12-17 01:49:48 WIB", "mint": "FhkiWnxbiaapADPkcAaYNv68w8x7tLtghy7Jdqjvpump", "sym": "VLX", "reason": "vol1h 2863<40k"}
-{"t": "2026-12-17 01:50:35 WIB", "mint": "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht", "sym": "MUSK", "reason": "vol1h 7101<40k"}
 {"t": "2026-12-17 01:51:21 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 1555<40k"}
 {"t": "2026-12-17 01:51:23 WIB", "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg", "sym": "Rizzmas", "reason": "vol1h 6678<40k"}
 {"t": "2026-12-17 01:52:09 WIB", "mint": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump", "sym": "$Popen", "reason": "vol1h 0<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-17 02:10:46 WIB", "mint": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc", "sym": "DEGO", "reason": "vol1h 1557<40k"}
 {"t": "2026-12-17 02:11:33 WIB", "mint": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump", "sym": "wifmas", "reason": "vol1h 2597<40k"}
 {"t": "2026-12-17 02:14:35 WIB", "mint": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump", "sym": "FLOKIMAS", "reason": "vol1h 1840<40k"}
+{"t": "2026-12-17 02:16:07 WIB", "mint": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump", "sym": "COWORKER", "reason": "vol1h 508<40k"}
+{"t": "2026-12-17 02:16:53 WIB", "mint": "GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump", "sym": "Solmon", "reason": "vol1h 16945<40k"}
+{"t": "2026-12-17 02:16:55 WIB", "mint": "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump", "sym": "DOOMSDAY", "reason": "LP locked 55%<90"}
+{"t": "2026-12-17 02:16:57 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 579<40k"}
