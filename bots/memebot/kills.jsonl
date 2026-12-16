@@ -15250,3 +15250,8 @@
 {"t": "2026-12-16 16:23:22 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 94<40k"}
 {"t": "2026-12-16 16:23:24 WIB", "mint": "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump", "sym": "Calla", "reason": "liq 18822<20k"}
 {"t": "2026-12-16 16:24:10 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 16:24:57 WIB", "mint": "69PtxdxaN7DdAttdAqkXJt2goCwMnzWLdyG4FLeGpump", "sym": "OFFC", "reason": "vol1h 45<40k"}
+{"t": "2026-12-16 16:24:59 WIB", "mint": "HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump", "sym": "CALLA", "reason": "vol1h 28667<40k"}
+{"t": "2026-12-16 16:25:45 WIB", "mint": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump", "sym": "ORDISOL", "reason": "vol1h 17<40k"}
+{"t": "2026-12-16 16:27:17 WIB", "mint": "13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump", "sym": "Calla", "reason": "liq 2700<20k"}
+{"t": "2026-12-16 16:27:18 WIB", "mint": "8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump", "sym": "nobody", "reason": "vol1h 28849<40k"}
