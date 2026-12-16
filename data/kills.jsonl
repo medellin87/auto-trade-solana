@@ -1,8 +1,3 @@
-{"t": "2026-12-16 22:46:20 WIB", "mint": "2Y4gMcaK7M5s1DA6pMVSgao6LnGXimrVehdpSv2Spump", "sym": "EDGAR", "reason": "vol1h 18124<40k"}
-{"t": "2026-12-16 22:46:22 WIB", "mint": "DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump", "sym": "SALARY", "reason": "vol1h 2013<40k"}
-{"t": "2026-12-16 22:46:23 WIB", "mint": "BBEA3iNH5r8xA6RYdkFtCDPGs5wzJzJXd6j6N1P3y8Nx", "sym": "SHIBA", "reason": "vol1h 38889<40k"}
-{"t": "2026-12-16 22:47:10 WIB", "mint": "2WpJvRsK3RBjTSqXF48EX4cEfv7ZdzV2yEECpzKJpump", "sym": "PNUT", "reason": "liq 0<20k"}
-{"t": "2026-12-16 22:48:41 WIB", "mint": "4UinVNccfuVBmFu4WUL3BTqGu5Mk1jyoz7M1vQiApump", "sym": "SCAT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-16 22:49:28 WIB", "mint": "2Lj5dYGURzG8pLZPNTvvG97bXNMKBbap1hy1Lthp76LK", "sym": "AGENCPAD", "reason": "vol1h 14899<40k"}
 {"t": "2026-12-16 22:49:30 WIB", "mint": "GrxctPWdbgBb3ErwN1UqMXNHAjTJH3JHJaWYT33sETCH", "sym": "PUNCH", "reason": "vol1h 0<40k"}
 {"t": "2026-12-16 22:49:31 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 636<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-16 23:08:50 WIB", "mint": "DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump", "sym": "PULSE", "reason": "vol1h 0<40k"}
 {"t": "2026-12-16 23:08:52 WIB", "mint": "KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump", "sym": "COMPANY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-16 23:09:38 WIB", "mint": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump", "sym": "wifmas", "reason": "vol1h 28540<40k"}
+{"t": "2026-12-16 23:11:10 WIB", "mint": "Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump", "sym": "MOSAIC", "reason": "vol1h 19706<40k"}
+{"t": "2026-12-16 23:11:57 WIB", "mint": "9Tqg4a2sGwHnc6t6CyfpLZGbSAkP8Hu2TRZ4Y1iEpump", "sym": "LAPIS", "reason": "vol1h 8798<40k"}
+{"t": "2026-12-16 23:11:58 WIB", "mint": "oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump", "sym": "ONPAPER", "reason": "liq 16913<20k"}
+{"t": "2026-12-16 23:12:00 WIB", "mint": "BGUh8UGVX15No6JvfgqoboygtsDkUkmfu5522osqpump", "sym": "TTS", "reason": "vol1h 4175<40k"}
+{"t": "2026-12-16 23:12:46 WIB", "mint": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump", "sym": "FLOKIMAS", "reason": "vol1h 1858<40k"}
