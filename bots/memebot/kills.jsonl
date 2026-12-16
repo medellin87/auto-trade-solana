@@ -16003,3 +16003,7 @@
 {"t": "2026-12-17 02:26:28 WIB", "mint": "3bPGJoV7deu27yS7wJ78szze3PYcoKs9E7qg2rHspump", "sym": "CADET", "reason": "vol1h 10773<40k"}
 {"t": "2026-12-17 02:28:45 WIB", "mint": "9hDZ2z6N1dRwARrfh2KaFFN1ZPUgFJ6VfDReeo1Xpump", "sym": "SPEND", "reason": "liq 6549<20k"}
 {"t": "2026-12-17 02:29:31 WIB", "mint": "NLDbMmaHhhbWQuztauZYZXYHnyzxUcrDQ2du4kopump", "sym": "VAPE", "reason": "liq 1147<20k"}
+{"t": "2026-12-17 02:30:18 WIB", "mint": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump", "sym": "SANTA", "reason": "vol1h 31319<40k"}
+{"t": "2026-12-17 02:31:50 WIB", "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt", "sym": "NOAH", "reason": "top10 45.6%>25"}
+{"t": "2026-12-17 02:31:52 WIB", "mint": "DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump", "sym": "RUNEFI", "reason": "vol1h 19489<40k"}
+{"t": "2026-12-17 02:31:53 WIB", "mint": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump", "sym": "VIBECAT", "reason": "liq 3477<20k"}
