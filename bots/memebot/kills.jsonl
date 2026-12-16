@@ -16388,3 +16388,10 @@
 {"t": "2026-12-17 06:49:14 WIB", "mint": "21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump", "sym": "REVV", "reason": "liq 6238<20k"}
 {"t": "2026-12-17 06:49:16 WIB", "mint": "Hee4D6vrAfv7xr48Bw5dUSzwAjDKzJCcKajoq2KBpump", "sym": "PGC", "reason": "liq 0<20k"}
 {"t": "2026-12-17 06:50:48 WIB", "mint": "3KcbRRuX2fHKcaxtcNgP68pmCaPT7826jektpFmHpump", "sym": "INHERIT", "reason": "vol1h 21930<40k"}
+{"t": "2026-12-17 06:51:34 WIB", "mint": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump", "sym": "whale", "reason": "liq 14381<20k"}
+{"t": "2026-12-17 06:51:36 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 149<40k"}
+{"t": "2026-12-17 06:51:37 WIB", "mint": "6GynGChct1QSuqYxyXmRrbg17HaVAQv4twDNzHkMiA1h", "sym": "BNBSCRIBE", "reason": "vol1h 1<40k"}
+{"t": "2026-12-17 06:52:24 WIB", "mint": "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S", "sym": "Memeland", "reason": "vol1h 6844<40k"}
+{"t": "2026-12-17 06:53:11 WIB", "mint": "DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump", "sym": "SALARY", "reason": "vol1h 10<40k"}
+{"t": "2026-12-17 06:53:12 WIB", "mint": "pyreSUEUVX7nnkGz36w8ZXtUarJqQvhhdcL8ovfUPN7", "sym": "PYRE", "reason": "liq 0<20k"}
+{"t": "2026-12-17 06:54:00 WIB", "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump", "sym": "BROKBTC", "reason": "score 0.521<0.6"}
