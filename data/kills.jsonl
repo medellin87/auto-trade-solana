@@ -1,9 +1,3 @@
-{"t": "2026-12-16 13:47:58 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 760<40k"}
-{"t": "2026-12-16 13:48:00 WIB", "mint": "EgkHprB9WiJYFm94M7bvHWnTucZ7xFp5QooAoXyApump", "sym": "gudtek", "reason": "vol1h 0<40k"}
-{"t": "2026-12-16 13:48:01 WIB", "mint": "FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump", "sym": "COMEBACK", "reason": "vol1h 535<40k"}
-{"t": "2026-12-16 13:48:48 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 746<40k"}
-{"t": "2026-12-16 13:50:20 WIB", "mint": "Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump", "sym": "ORDBRANCH", "reason": "vol1h 3<40k"}
-{"t": "2026-12-16 13:51:07 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 575<40k"}
 {"t": "2026-12-16 13:51:53 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-16 13:52:40 WIB", "mint": "69PtxdxaN7DdAttdAqkXJt2goCwMnzWLdyG4FLeGpump", "sym": "OFFC", "reason": "vol1h 63<40k"}
 {"t": "2026-12-16 13:53:27 WIB", "mint": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump", "sym": "ORDISOL", "reason": "vol1h 513<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-16 14:09:49 WIB", "mint": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump", "sym": "POPCAT", "reason": "liq 2363<20k"}
 {"t": "2026-12-16 14:10:35 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 660<40k"}
 {"t": "2026-12-16 14:11:22 WIB", "mint": "CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump", "sym": "2AGENTS", "reason": "liq 9019<20k"}
+{"t": "2026-12-16 14:12:54 WIB", "mint": "4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump", "sym": "MOTION", "reason": "vol1h 9<40k"}
+{"t": "2026-12-16 14:13:41 WIB", "mint": "AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump", "sym": "MIMI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 14:13:42 WIB", "mint": "Avnm8VUdnTct1vZF3GyWpDXv3CtjsVEuzL2TwiX3pump", "sym": "ORGANICO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 14:13:44 WIB", "mint": "CdUiCizQ1SZpWRdyexaYhDd3TvDCEKMHTADZ5osKRAis", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-16 14:14:31 WIB", "mint": "G962TvbQfcLvh2nq46SmzTgrsdh94eauT4GQwQ5PJ9L9", "sym": "fade", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 14:15:17 WIB", "mint": "6DKNtmWiX4K75zjAM2ApkKeNXiDcPE4QGVpNdJExhRSk", "sym": "SPLINE", "reason": "vol1h 4497<40k"}
