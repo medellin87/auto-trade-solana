@@ -15890,3 +15890,7 @@
 {"t": "2026-12-17 00:57:48 WIB", "mint": "9hDZ2z6N1dRwARrfh2KaFFN1ZPUgFJ6VfDReeo1Xpump", "sym": "SPEND", "reason": "vol1h 18802<40k"}
 {"t": "2026-12-17 00:59:20 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 00:59:21 WIB", "mint": "4MoNjUbTtTHkJgKygWCPD48JsnbdShy5WqppxX8Kpump", "sym": "FEE", "reason": "vol1h 31994<40k"}
+{"t": "2026-12-17 01:02:23 WIB", "mint": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump", "sym": "ASSTRA", "reason": "liq 16210<20k"}
+{"t": "2026-12-17 01:02:25 WIB", "mint": "92MY6p4MqQD28B2Ty1gEjg8zYRDgcLqCvFFAdhU6pump", "sym": "FluenC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 01:03:11 WIB", "mint": "9MYpp915f7cRpsnKsGA46bTuy73Vu6JGbcTLoqDcpump", "sym": "TetsuoPad", "reason": "vol1h 32049<40k"}
+{"t": "2026-12-17 01:03:58 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2184<40k"}
