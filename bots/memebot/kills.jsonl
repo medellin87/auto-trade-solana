@@ -19689,3 +19689,7 @@
 {"t": "2026-12-16 09:46:34 WIB", "mint": "Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump", "sym": "ORDBRANCH", "reason": "vol1h 399<40k"}
 {"t": "2026-12-16 09:47:20 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 84<40k"}
 {"t": "2026-12-16 09:47:22 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 09:48:54 WIB", "mint": "69PtxdxaN7DdAttdAqkXJt2goCwMnzWLdyG4FLeGpump", "sym": "OFFC", "reason": "vol1h 2<40k"}
+{"t": "2026-12-16 09:48:55 WIB", "mint": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump", "sym": "MEMEVIRUS", "reason": "vol1h 3864<40k"}
+{"t": "2026-12-16 09:49:42 WIB", "mint": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump", "sym": "ORDISOL", "reason": "vol1h 68<40k"}
+{"t": "2026-12-16 09:50:28 WIB", "mint": "A5Re8TeCpomScGrzqe2LNe18HtLuhimS6DPccFpjay3K", "sym": "?", "reason": "no solana pair"}
