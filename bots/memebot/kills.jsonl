@@ -19643,3 +19643,6 @@
 {"t": "2026-12-16 09:16:02 WIB", "mint": "Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump", "sym": "ORDBRANCH", "reason": "vol1h 988<40k"}
 {"t": "2026-12-16 09:16:49 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 503<40k"}
 {"t": "2026-12-16 09:16:50 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 09:18:22 WIB", "mint": "69PtxdxaN7DdAttdAqkXJt2goCwMnzWLdyG4FLeGpump", "sym": "OFFC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 09:18:24 WIB", "mint": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump", "sym": "MEMEVIRUS", "reason": "vol1h 8226<40k"}
+{"t": "2026-12-16 09:19:10 WIB", "mint": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump", "sym": "ORDISOL", "reason": "vol1h 151<40k"}
