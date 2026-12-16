@@ -15205,3 +15205,8 @@
 {"t": "2026-12-16 15:49:36 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3467<40k"}
 {"t": "2026-12-16 15:49:37 WIB", "mint": "FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump", "sym": "COMEBACK", "reason": "vol1h 1<40k"}
 {"t": "2026-12-16 15:50:24 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 607<40k"}
+{"t": "2026-12-16 15:51:56 WIB", "mint": "Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump", "sym": "ORDBRANCH", "reason": "vol1h 20<40k"}
+{"t": "2026-12-16 15:52:42 WIB", "mint": "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump", "sym": "Calla", "reason": "liq 13851<20k"}
+{"t": "2026-12-16 15:52:44 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 102<40k"}
+{"t": "2026-12-16 15:52:45 WIB", "mint": "8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-16 15:53:32 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
