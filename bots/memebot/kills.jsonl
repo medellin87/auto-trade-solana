@@ -19556,3 +19556,6 @@
 {"t": "2026-12-16 08:14:16 WIB", "mint": "DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump", "sym": "Albert", "reason": "LP locked 56%<90"}
 {"t": "2026-12-16 08:15:03 WIB", "mint": "Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump", "sym": "ORDBRANCH", "reason": "vol1h 2488<40k"}
 {"t": "2026-12-16 08:15:50 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 1240<40k"}
+{"t": "2026-12-16 08:17:21 WIB", "mint": "69PtxdxaN7DdAttdAqkXJt2goCwMnzWLdyG4FLeGpump", "sym": "OFFC", "reason": "vol1h 174<40k"}
+{"t": "2026-12-16 08:17:23 WIB", "mint": "TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump", "sym": "MEMEVIRUS", "reason": "vol1h 25256<40k"}
+{"t": "2026-12-16 08:18:09 WIB", "mint": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump", "sym": "ORDISOL", "reason": "vol1h 521<40k"}
