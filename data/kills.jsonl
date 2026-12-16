@@ -1,8 +1,3 @@
-{"t": "2026-12-16 16:15:18 WIB", "mint": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump", "sym": "ZERO", "reason": "liq 1296<20k"}
-{"t": "2026-12-16 16:15:36 WIB", "mint": "Avnm8VUdnTct1vZF3GyWpDXv3CtjsVEuzL2TwiX3pump", "sym": "ORGANICO", "reason": "vol1h 0<40k"}
-{"t": "2026-12-16 16:15:38 WIB", "mint": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump", "sym": "ZERO", "reason": "liq 1296<20k"}
-{"t": "2026-12-16 16:17:09 WIB", "mint": "6DKNtmWiX4K75zjAM2ApkKeNXiDcPE4QGVpNdJExhRSk", "sym": "SPLINE", "reason": "vol1h 1716<40k"}
-{"t": "2026-12-16 16:17:56 WIB", "mint": "2iqU4EBXofKydgVXsKnHcUhkEkdhpe63ckwkfbnwpump", "sym": "Chuchu", "reason": "vol1h 27911<40k"}
 {"t": "2026-12-16 16:18:43 WIB", "mint": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe", "sym": "MEMET", "reason": "vol1h 98<40k"}
 {"t": "2026-12-16 16:19:29 WIB", "mint": "4W1GkTQSZHNuJjGe7YCMM6Z8VuAShb86BaWsur6bpump", "sym": "Miu", "reason": "vol1h 3786<40k"}
 {"t": "2026-12-16 16:20:16 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3275<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-16 16:35:48 WIB", "mint": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump", "sym": "FLOKIMAS", "reason": "vol1h 1809<40k"}
 {"t": "2026-12-16 16:35:50 WIB", "mint": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump", "sym": "wifmas", "reason": "vol1h 12103<40k"}
 {"t": "2026-12-16 16:36:37 WIB", "mint": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump", "sym": "SONNY", "reason": "LP locked 55%<90"}
+{"t": "2026-12-16 16:40:23 WIB", "mint": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump", "sym": "COWORKER", "reason": "vol1h 8168<40k"}
+{"t": "2026-12-16 16:40:25 WIB", "mint": "HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump", "sym": "Glance", "reason": "vol1h 79<40k"}
+{"t": "2026-12-16 16:40:27 WIB", "mint": "AQHkCgCjh9A92WNLTC94GGP4K7pEQtFPbTY1hoeQpump", "sym": "COLOSSUS", "reason": "vol1h 1047<40k"}
+{"t": "2026-12-16 16:41:13 WIB", "mint": "3QQ9sshntpLryRbSurdFcykUKfwBiMGBHTLmRMeppump", "sym": "GAMEJAM", "reason": "vol1h 158<40k"}
+{"t": "2026-12-16 16:41:15 WIB", "mint": "DRDXMPP5aufbPqXPwzj2ksRSB3FbQFYRj4RQ3ZUopump", "sym": "IPAD", "reason": "vol1h 0<40k"}
