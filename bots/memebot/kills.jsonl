@@ -15283,3 +15283,8 @@
 {"t": "2026-12-16 16:50:31 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 4160<40k"}
 {"t": "2026-12-16 16:50:33 WIB", "mint": "FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump", "sym": "COMEBACK", "reason": "vol1h 69<40k"}
 {"t": "2026-12-16 16:51:19 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 733<40k"}
+{"t": "2026-12-16 16:53:36 WIB", "mint": "8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-16 16:53:37 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 79<40k"}
+{"t": "2026-12-16 16:53:39 WIB", "mint": "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump", "sym": "Calla", "reason": "liq 11385<20k"}
+{"t": "2026-12-16 16:54:26 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 16:55:12 WIB", "mint": "HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump", "sym": "CALLA", "reason": "vol1h 16042<40k"}
