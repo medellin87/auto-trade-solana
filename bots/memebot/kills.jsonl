@@ -15964,3 +15964,6 @@
 {"t": "2026-12-17 01:57:34 WIB", "mint": "6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump", "sym": "MIMI", "reason": "vol1h 6<40k"}
 {"t": "2026-12-17 01:58:21 WIB", "mint": "9hDZ2z6N1dRwARrfh2KaFFN1ZPUgFJ6VfDReeo1Xpump", "sym": "SPEND", "reason": "liq 5354<20k"}
 {"t": "2026-12-17 01:59:08 WIB", "mint": "NLDbMmaHhhbWQuztauZYZXYHnyzxUcrDQ2du4kopump", "sym": "VAPE", "reason": "liq 1162<20k"}
+{"t": "2026-12-17 01:59:55 WIB", "mint": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump", "sym": "SANTA", "reason": "score 0.442<0.6"}
+{"t": "2026-12-17 02:01:26 WIB", "mint": "DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump", "sym": "RUNEFI", "reason": "vol1h 11258<40k"}
+{"t": "2026-12-17 02:01:28 WIB", "mint": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump", "sym": "VIBECAT", "reason": "liq 6291<20k"}
