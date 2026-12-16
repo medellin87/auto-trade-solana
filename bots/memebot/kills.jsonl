@@ -16200,3 +16200,6 @@
 {"t": "2026-12-17 04:46:03 WIB", "mint": "28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump", "sym": "FROK", "reason": "liq 2928<20k"}
 {"t": "2026-12-17 04:46:04 WIB", "mint": "3qkgqwfe8QiySfXXx358CKKSftbJknmcseKvRqyGpump", "sym": "OpenNeon", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 04:46:51 WIB", "mint": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump", "sym": "FLOKIMAS", "reason": "vol1h 983<40k"}
+{"t": "2026-12-17 04:49:08 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 783<40k"}
+{"t": "2026-12-17 04:49:55 WIB", "mint": "G36AZ9Kve9tFsVdyRAf3uCsSgMSc26Gw5xND6EWipump", "sym": "SLM", "reason": "liq 0<20k"}
+{"t": "2026-12-17 04:50:41 WIB", "mint": "DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump", "sym": "SALARY", "reason": "vol1h 15<40k"}
