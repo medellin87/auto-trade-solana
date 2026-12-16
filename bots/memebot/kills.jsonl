@@ -15696,3 +15696,7 @@
 {"t": "2026-12-16 22:25:20 WIB", "mint": "w2QNyVuSZP9MMJUeWc3zYpU8wcpck33vmQohqSJpump", "sym": "Favela", "reason": "vol1h 16763<40k"}
 {"t": "2026-12-16 22:25:22 WIB", "mint": "7mcAx4zqaMSF4h9tpREHwKWFHzPaHb5WtaUsWsyRbnum", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-16 22:26:54 WIB", "mint": "BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump", "sym": "TITS", "reason": "liq 1196<20k"}
+{"t": "2026-12-16 22:27:40 WIB", "mint": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH", "sym": "ECHO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-16 22:27:42 WIB", "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump", "sym": "BROK", "reason": "score 0.499<0.6"}
+{"t": "2026-12-16 22:28:29 WIB", "mint": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump", "sym": "AGENQ", "reason": "vol1h 4991<40k"}
+{"t": "2026-12-16 22:29:16 WIB", "mint": "2bqMXfHL7c5CQoJuZMZ8J3m64mqiHF7C8wb2SuDnpump", "sym": "OBELISK", "reason": "vol1h 7907<40k"}
