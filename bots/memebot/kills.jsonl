@@ -17087,3 +17087,7 @@
 {"t": "2026-12-17 14:16:49 WIB", "mint": "4VAxyBuMc249pNpuUL1JnpSzmP1mKzDw3LV3CXtvCALL", "sym": "XCALL", "reason": "vol1h 4<40k"}
 {"t": "2026-12-17 14:17:35 WIB", "mint": "5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3", "sym": "LEANR", "reason": "vol1h 8286<40k"}
 {"t": "2026-12-17 14:17:37 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-17 14:19:54 WIB", "mint": "8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump", "sym": "WEALTH", "reason": "vol1h 5<40k"}
+{"t": "2026-12-17 14:19:56 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 235<40k"}
+{"t": "2026-12-17 14:20:43 WIB", "mint": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump", "sym": "Pixel", "reason": "liq 4959<20k"}
+{"t": "2026-12-17 14:20:44 WIB", "mint": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM", "sym": "swarmed", "reason": "vol1h 34568<40k"}
