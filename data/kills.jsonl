@@ -1,10 +1,3 @@
-{"t": "2026-12-17 13:54:07 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 88<40k"}
-{"t": "2026-12-17 13:54:54 WIB", "mint": "hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-17 13:55:41 WIB", "mint": "28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump", "sym": "FROK", "reason": "vol1h 3<40k"}
-{"t": "2026-12-17 13:55:42 WIB", "mint": "4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp", "sym": "401Krypto", "reason": "vol1h 1074<40k"}
-{"t": "2026-12-17 13:56:29 WIB", "mint": "GsiToZ7wcmBdB3FeTcsAstcaw6gq7dTGQQbBqsbCa5rX", "sym": "Epstein", "reason": "vol1h 78<40k"}
-{"t": "2026-12-17 13:57:15 WIB", "mint": "EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump", "sym": "HODL", "reason": "liq 3768<20k"}
-{"t": "2026-12-17 13:57:17 WIB", "mint": "3hULMZUpb7uo9xbkTht3u8G9zTasfAg4R4SGoaXJpump", "sym": "Pablo", "reason": "vol1h 107<40k"}
 {"t": "2026-12-17 13:57:19 WIB", "mint": "CG2NCK6mwDC8qukWthGG39PGecSPu3eS718aYoo3pump", "sym": "Token", "reason": "vol1h 4<40k"}
 {"t": "2026-12-17 13:58:50 WIB", "mint": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR", "sym": "CRIME", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 13:58:52 WIB", "mint": "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump", "sym": "MCU", "reason": "vol1h 13720<40k"}
@@ -28,3 +21,10 @@
 {"t": "2026-12-17 14:10:37 WIB", "mint": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump", "sym": "FUMI", "reason": "vol1h 3648<40k"}
 {"t": "2026-12-17 14:11:24 WIB", "mint": "95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump", "sym": "Achimas", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 14:12:55 WIB", "mint": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump", "sym": "ROUTR", "reason": "vol1h 542<40k"}
+{"t": "2026-12-17 14:15:12 WIB", "mint": "7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump", "sym": "SHITCOIN", "reason": "vol1h 14<40k"}
+{"t": "2026-12-17 14:15:59 WIB", "mint": "9nVhsvB83dA59bnnSEztNF2X5o92a6zw16CMKBuXpump", "sym": "spdo", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 14:16:46 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 41<40k"}
+{"t": "2026-12-17 14:16:47 WIB", "mint": "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump", "sym": "??", "reason": "vol1h 40<40k"}
+{"t": "2026-12-17 14:16:49 WIB", "mint": "4VAxyBuMc249pNpuUL1JnpSzmP1mKzDw3LV3CXtvCALL", "sym": "XCALL", "reason": "vol1h 4<40k"}
+{"t": "2026-12-17 14:17:35 WIB", "mint": "5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3", "sym": "LEANR", "reason": "vol1h 8286<40k"}
+{"t": "2026-12-17 14:17:37 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
