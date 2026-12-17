@@ -17840,3 +17840,6 @@
 {"t": "2026-12-17 23:21:18 WIB", "mint": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump", "sym": "trust", "reason": "vol1h 358<40k"}
 {"t": "2026-12-17 23:21:20 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 170<40k"}
 {"t": "2026-12-17 23:23:37 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 927<40k"}
+{"t": "2026-12-17 23:25:08 WIB", "mint": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump", "sym": "HOS", "reason": "liq 10592<20k"}
+{"t": "2026-12-17 23:25:10 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "vol1h 30192<40k"}
+{"t": "2026-12-17 23:25:12 WIB", "mint": "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx", "sym": "404", "reason": "liq 14843<20k"}
