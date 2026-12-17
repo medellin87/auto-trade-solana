@@ -1,8 +1,3 @@
-{"t": "2026-12-17 11:20:41 WIB", "mint": "Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump", "sym": "FLEX", "reason": "vol1h 53<40k"}
-{"t": "2026-12-17 11:21:27 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 93<40k"}
-{"t": "2026-12-17 11:22:59 WIB", "mint": "28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump", "sym": "FROK", "reason": "vol1h 54<40k"}
-{"t": "2026-12-17 11:23:46 WIB", "mint": "GsiToZ7wcmBdB3FeTcsAstcaw6gq7dTGQQbBqsbCa5rX", "sym": "Epstein", "reason": "vol1h 110<40k"}
-{"t": "2026-12-17 11:24:32 WIB", "mint": "3hULMZUpb7uo9xbkTht3u8G9zTasfAg4R4SGoaXJpump", "sym": "Pablo", "reason": "vol1h 1428<40k"}
 {"t": "2026-12-17 11:24:34 WIB", "mint": "CG2NCK6mwDC8qukWthGG39PGecSPu3eS718aYoo3pump", "sym": "Token", "reason": "vol1h 24108<40k"}
 {"t": "2026-12-17 11:26:06 WIB", "mint": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR", "sym": "CRIME", "reason": "vol1h 35<40k"}
 {"t": "2026-12-17 11:28:23 WIB", "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump", "sym": "BROKBTC", "reason": "score 0.546<0.6"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-17 11:40:13 WIB", "mint": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump", "sym": "ROUTR", "reason": "vol1h 11853<40k"}
 {"t": "2026-12-17 11:43:15 WIB", "mint": "9nVhsvB83dA59bnnSEztNF2X5o92a6zw16CMKBuXpump", "sym": "spdo", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 11:43:17 WIB", "mint": "JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib", "sym": "gib", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 11:44:03 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2650<40k"}
+{"t": "2026-12-17 11:44:05 WIB", "mint": "DGuAwh8dMmHJqqe7nu3BgsyztxUbXmwUCJApiwvNpump", "sym": "gib", "reason": "vol1h 31<40k"}
+{"t": "2026-12-17 11:44:06 WIB", "mint": "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump", "sym": "??", "reason": "vol1h 2<40k"}
+{"t": "2026-12-17 11:44:08 WIB", "mint": "4VAxyBuMc249pNpuUL1JnpSzmP1mKzDw3LV3CXtvCALL", "sym": "XCALL", "reason": "vol1h 27601<40k"}
+{"t": "2026-12-17 11:44:55 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
