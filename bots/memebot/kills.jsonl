@@ -17441,3 +17441,7 @@
 {"t": "2026-12-17 18:21:10 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
 {"t": "2026-12-17 18:22:42 WIB", "mint": "5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump", "sym": "SI", "reason": "liq 12522<20k"}
 {"t": "2026-12-17 18:23:28 WIB", "mint": "2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump", "sym": "Binu", "reason": "liq 14030<20k"}
+{"t": "2026-12-17 18:24:15 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 58<40k"}
+{"t": "2026-12-17 18:25:01 WIB", "mint": "DZfTHhfMFRxMjiwUGdsBQaxvpZs8RVNyPaEKpvRSbhpQ", "sym": "VETO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 18:25:03 WIB", "mint": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa", "sym": "ALPHA", "reason": "vol1h 6567<40k"}
+{"t": "2026-12-17 18:26:35 WIB", "mint": "GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump", "sym": "FORTMAS", "reason": "vol1h 1<40k"}
