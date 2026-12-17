@@ -16443,3 +16443,13 @@
 {"t": "2026-12-17 07:21:30 WIB", "mint": "3KcbRRuX2fHKcaxtcNgP68pmCaPT7826jektpFmHpump", "sym": "INHERIT", "reason": "vol1h 630<40k"}
 {"t": "2026-12-17 07:21:31 WIB", "mint": "Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump", "sym": "lil", "reason": "liq 0<20k"}
 {"t": "2026-12-17 07:21:33 WIB", "mint": "8vMy7bipmhofGqmsWK7jXeHqnbzW6ozMkchGE53Rpump", "sym": "bonsai", "reason": "vol1h 20981<40k"}
+{"t": "2026-12-17 07:22:20 WIB", "mint": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR", "sym": "CRIME", "reason": "vol1h 260<40k"}
+{"t": "2026-12-17 07:22:21 WIB", "mint": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump", "sym": "whale", "reason": "liq 16537<20k"}
+{"t": "2026-12-17 07:22:23 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 66<40k"}
+{"t": "2026-12-17 07:22:24 WIB", "mint": "6GynGChct1QSuqYxyXmRrbg17HaVAQv4twDNzHkMiA1h", "sym": "BNBSCRIBE", "reason": "vol1h 2<40k"}
+{"t": "2026-12-17 07:22:26 WIB", "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump", "sym": "AgenTWO", "reason": "top10 51.4%>25"}
+{"t": "2026-12-17 07:23:13 WIB", "mint": "3oXXG23sHvTmZzR9ufDEKjJL3dtvDEomovZvjhcPZ9is", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-17 07:23:14 WIB", "mint": "DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump", "sym": "SALARY", "reason": "vol1h 29<40k"}
+{"t": "2026-12-17 07:23:16 WIB", "mint": "pyreSUEUVX7nnkGz36w8ZXtUarJqQvhhdcL8ovfUPN7", "sym": "PYRE", "reason": "vol1h 10188<40k"}
+{"t": "2026-12-17 07:24:03 WIB", "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump", "sym": "BROKBTC", "reason": "score 0.5<0.6"}
+{"t": "2026-12-17 07:24:50 WIB", "mint": "FhkiWnxbiaapADPkcAaYNv68w8x7tLtghy7Jdqjvpump", "sym": "VLX", "reason": "vol1h 0<40k"}
