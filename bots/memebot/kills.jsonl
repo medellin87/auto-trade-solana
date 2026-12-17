@@ -18052,3 +18052,6 @@
 {"t": "2026-12-18 01:54:17 WIB", "mint": "3JWnWzYgBUWpRUTnysACYE89dyqoD4rMNsAm7QESETCH", "sym": "E404", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-18 01:54:18 WIB", "mint": "6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump", "sym": "SI-02", "reason": "liq 19118<20k"}
 {"t": "2026-12-18 01:54:20 WIB", "mint": "nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia", "sym": "Dog", "reason": "liq 10492<20k"}
+{"t": "2026-12-18 01:55:52 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 259<40k"}
+{"t": "2026-12-18 01:57:24 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-18 01:58:11 WIB", "mint": "33JBtLagJc1TuKuQo6kn9PsGuDrxEJwjNmC2X16apump", "sym": "POPDOG", "reason": "vol1h 14384<40k"}

@@ -1,6 +1,3 @@
-{"t": "2026-12-18 01:37:46 WIB", "mint": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump", "sym": "ETCH", "reason": "vol1h 37559<40k"}
-{"t": "2026-12-18 01:39:18 WIB", "mint": "Gu1CMryCDwkACFnUFYjaCR9QtjvRSURDEPRak2q9pump", "sym": "PLOG", "reason": "vol1h 203<40k"}
-{"t": "2026-12-18 01:40:05 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 5120<40k"}
 {"t": "2026-12-18 01:40:51 WIB", "mint": "F7WHfqi9EnUkT6YVrKRyoGTwv7CMJaZbH7GzMqgipump", "sym": "Totem", "reason": "vol1h 89<40k"}
 {"t": "2026-12-18 01:40:53 WIB", "mint": "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump", "sym": "GIFTY", "reason": "liq 19316<20k"}
 {"t": "2026-12-18 01:40:54 WIB", "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump", "sym": "BROKBTC", "reason": "vol1h 0<40k"}
@@ -28,3 +25,6 @@
 {"t": "2026-12-18 01:54:17 WIB", "mint": "3JWnWzYgBUWpRUTnysACYE89dyqoD4rMNsAm7QESETCH", "sym": "E404", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-18 01:54:18 WIB", "mint": "6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump", "sym": "SI-02", "reason": "liq 19118<20k"}
 {"t": "2026-12-18 01:54:20 WIB", "mint": "nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia", "sym": "Dog", "reason": "liq 10492<20k"}
+{"t": "2026-12-18 01:55:52 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 259<40k"}
+{"t": "2026-12-18 01:57:24 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-18 01:58:11 WIB", "mint": "33JBtLagJc1TuKuQo6kn9PsGuDrxEJwjNmC2X16apump", "sym": "POPDOG", "reason": "vol1h 14384<40k"}
