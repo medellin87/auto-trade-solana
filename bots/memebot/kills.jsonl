@@ -16492,3 +16492,8 @@
 {"t": "2026-12-17 07:48:20 WIB", "mint": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump", "sym": "OUTBID", "reason": "liq 1276<20k"}
 {"t": "2026-12-17 07:48:22 WIB", "mint": "97CmEePZLCt2zYoFRCTFrg2p24GBNFuipqqBo1uVn9qQ", "sym": "BOBO", "reason": "liq 2217<20k"}
 {"t": "2026-12-17 07:49:08 WIB", "mint": "28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump", "sym": "FROK", "reason": "vol1h 360<40k"}
+{"t": "2026-12-17 07:49:55 WIB", "mint": "kZjgqzWBACBpNgPgVSKe5cBSDEG4ix9yvugXRgtpump", "sym": "pretend", "reason": "liq 0<20k"}
+{"t": "2026-12-17 07:49:56 WIB", "mint": "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump", "sym": "FLOKIMAS", "reason": "vol1h 407<40k"}
+{"t": "2026-12-17 07:49:58 WIB", "mint": "Hee4D6vrAfv7xr48Bw5dUSzwAjDKzJCcKajoq2KBpump", "sym": "PGC", "reason": "vol1h 13008<40k"}
+{"t": "2026-12-17 07:52:15 WIB", "mint": "Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump", "sym": "lil", "reason": "liq 3656<20k"}
+{"t": "2026-12-17 07:52:16 WIB", "mint": "8vMy7bipmhofGqmsWK7jXeHqnbzW6ozMkchGE53Rpump", "sym": "bonsai", "reason": "vol1h 30024<40k"}
