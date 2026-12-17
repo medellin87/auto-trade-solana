@@ -1,8 +1,3 @@
-{"t": "2026-12-18 01:59:00 WIB", "mint": "78XtwxfPoyJv3wEHbqJ2YXiVhCLSTVct98kwc7ELpump", "sym": "PERPETCHY", "reason": "vol1h 6180<40k"}
-{"t": "2026-12-18 02:00:32 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 1185<40k"}
-{"t": "2026-12-18 02:03:34 WIB", "mint": "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump", "sym": "DMM", "reason": "liq 5390<20k"}
-{"t": "2026-12-18 02:03:36 WIB", "mint": "GrxctPWdbgBb3ErwN1UqMXNHAjTJH3JHJaWYT33sETCH", "sym": "PUNCH", "reason": "vol1h 0<40k"}
-{"t": "2026-12-18 02:04:22 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 25<40k"}
 {"t": "2026-12-18 02:05:09 WIB", "mint": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump", "sym": "PINA", "reason": "vol1h 12992<40k"}
 {"t": "2026-12-18 02:05:56 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 4798<40k"}
 {"t": "2026-12-18 02:08:13 WIB", "mint": "8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp", "sym": "SSPS", "reason": "liq 5822<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-18 02:19:16 WIB", "mint": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump", "sym": "Binu", "reason": "vol1h 631<40k"}
 {"t": "2026-12-18 02:19:18 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 58<40k"}
 {"t": "2026-12-18 02:19:19 WIB", "mint": "qVQCPViyG5gZaGw7j7XYQiEL29rQH9Ye4Z6hQ1Coded", "sym": "CODED", "reason": "vol1h 29688<40k"}
+{"t": "2026-12-18 02:20:06 WIB", "mint": "CXDJGBkqVfvEvMJ4fZLJMmjmLKwNEG8ruXpURH9Qbonk", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-18 02:20:07 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 1081<40k"}
+{"t": "2026-12-18 02:21:39 WIB", "mint": "EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg", "sym": "SI", "reason": "vol1h 1016<40k"}
+{"t": "2026-12-18 02:22:26 WIB", "mint": "HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM", "sym": "HITLER", "reason": "vol1h 56<40k"}
+{"t": "2026-12-18 02:22:28 WIB", "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump", "sym": "BITCAT", "reason": "vol1h 11254<40k"}
