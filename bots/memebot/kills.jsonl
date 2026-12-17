@@ -18157,3 +18157,7 @@
 {"t": "2026-12-18 03:00:16 WIB", "mint": "78XtwxfPoyJv3wEHbqJ2YXiVhCLSTVct98kwc7ELpump", "sym": "PERPETCHY", "reason": "vol1h 6523<40k"}
 {"t": "2026-12-18 03:00:18 WIB", "mint": "4h1iVT9XwcprofPabBCH39JcyanKxZ3PYByifnDfpump", "sym": "Claude", "reason": "vol1h 0<40k"}
 {"t": "2026-12-18 03:01:50 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 72<40k"}
+{"t": "2026-12-18 03:04:52 WIB", "mint": "GrxctPWdbgBb3ErwN1UqMXNHAjTJH3JHJaWYT33sETCH", "sym": "PUNCH", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 03:05:39 WIB", "mint": "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump", "sym": "XMAS", "reason": "risk:Low Liquidity"}
+{"t": "2026-12-18 03:05:40 WIB", "mint": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump", "sym": "NEMOCHONK", "reason": "liq 15266<20k"}
+{"t": "2026-12-18 03:05:42 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 51<40k"}
