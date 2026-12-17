@@ -18405,3 +18405,8 @@
 {"t": "2026-12-18 05:50:03 WIB", "mint": "E9cq6HtRtXZyeDMJUjauE8LzF7HkUUrwmytgFLvXpump", "sym": "Dealt", "reason": "vol1h 23009<40k"}
 {"t": "2026-12-18 05:51:35 WIB", "mint": "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch", "sym": "MDX", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-18 05:51:37 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "liq 0<20k"}
+{"t": "2026-12-18 05:52:23 WIB", "mint": "6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump", "sym": "katakana", "reason": "liq 14675<20k"}
+{"t": "2026-12-18 05:53:10 WIB", "mint": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump", "sym": "Binu", "reason": "vol1h 62<40k"}
+{"t": "2026-12-18 05:53:12 WIB", "mint": "qVQCPViyG5gZaGw7j7XYQiEL29rQH9Ye4Z6hQ1Coded", "sym": "CODED", "reason": "vol1h 1<40k"}
+{"t": "2026-12-18 05:53:58 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 2324<40k"}
+{"t": "2026-12-18 05:54:00 WIB", "mint": "Cek7J1DcQHE5DYy1Q8VH8yVinoqS8BG3Tz2eL2mCNoCT", "sym": "?", "reason": "no solana pair"}
