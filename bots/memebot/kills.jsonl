@@ -18420,3 +18420,6 @@
 {"t": "2026-12-18 05:58:43 WIB", "mint": "9RmDy6PUNQpVW8rUL4GmiedUn47VjsXxPksQ3stDpump", "sym": "X", "reason": "vol1h 7475<40k"}
 {"t": "2026-12-18 05:59:30 WIB", "mint": "EwP57T2zSLxDbrEStcw4EieKGvzvHyv7LZT8crgVbonk", "sym": "Crime", "reason": "vol1h 7413<40k"}
 {"t": "2026-12-18 06:00:16 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 18<40k"}
+{"t": "2026-12-18 06:01:03 WIB", "mint": "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump", "sym": "EARTH", "reason": "liq 13445<20k"}
+{"t": "2026-12-18 06:01:50 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "liq 2563<20k"}
+{"t": "2026-12-18 06:03:21 WIB", "mint": "UTeNEHXhncRaZJ1kkrD92UZYAekEiTx1twSRKWiecpu", "sym": "?", "reason": "no solana pair"}
