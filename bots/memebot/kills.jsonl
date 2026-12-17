@@ -18020,3 +18020,7 @@
 {"t": "2026-12-18 01:33:53 WIB", "mint": "EDrbsPFbkrwCizdh4KpdTA9LQzGmbw9GEdkGqzBsqj2Q", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-18 01:33:54 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 0<40k"}
 {"t": "2026-12-18 01:34:41 WIB", "mint": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump", "sym": "PINA", "reason": "vol1h 15995<40k"}
+{"t": "2026-12-18 01:37:43 WIB", "mint": "8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp", "sym": "SSPS", "reason": "liq 14771<20k"}
+{"t": "2026-12-18 01:37:45 WIB", "mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump", "sym": "LAST", "reason": "vol1h 1132<40k"}
+{"t": "2026-12-18 01:37:46 WIB", "mint": "jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump", "sym": "ETCH", "reason": "vol1h 37559<40k"}
+{"t": "2026-12-18 01:39:18 WIB", "mint": "Gu1CMryCDwkACFnUFYjaCR9QtjvRSURDEPRak2q9pump", "sym": "PLOG", "reason": "vol1h 203<40k"}
