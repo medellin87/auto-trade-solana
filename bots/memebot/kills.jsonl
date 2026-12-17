@@ -17393,3 +17393,7 @@
 {"t": "2026-12-17 17:46:50 WIB", "mint": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump", "sym": "trust", "reason": "vol1h 193<40k"}
 {"t": "2026-12-17 17:48:22 WIB", "mint": "Compute7xd77TZvHXi5x5LWG2HUU88B4F7qZu2YVcX1U", "sym": "CFA", "reason": "vol1h 91<40k"}
 {"t": "2026-12-17 17:49:08 WIB", "mint": "9nVhsvB83dA59bnnSEztNF2X5o92a6zw16CMKBuXpump", "sym": "spdo", "reason": "vol1h 1<40k"}
+{"t": "2026-12-17 17:49:55 WIB", "mint": "28x2WyU7vG6UZJC58dT9qFNaLBLUqr2witNnuoEDpump", "sym": "oskkpu", "reason": "vol1h 11834<40k"}
+{"t": "2026-12-17 17:49:57 WIB", "mint": "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump", "sym": "??", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 17:50:44 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-17 17:52:16 WIB", "mint": "5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump", "sym": "SI", "reason": "score 0.464<0.6"}
