@@ -1,7 +1,3 @@
-{"t": "2026-12-18 05:43:54 WIB", "mint": "8pJ9M9GxN7XBvH3QjLfogUcN4EPY9wK4upCpBxhQpump", "sym": "OPENSEA", "reason": "vol1h 9557<40k"}
-{"t": "2026-12-18 05:44:41 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 6376<40k"}
-{"t": "2026-12-18 05:44:43 WIB", "mint": "7kG9KWWQm4ZJ9LGEyTcmWh5sQRAPqMfDoDCqbNnKpump", "sym": "NETTY", "reason": "vol1h 27160<40k"}
-{"t": "2026-12-18 05:47:45 WIB", "mint": "DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump", "sym": "BELIEF", "reason": "liq 7488<20k"}
 {"t": "2026-12-18 05:48:31 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 44<40k"}
 {"t": "2026-12-18 05:50:03 WIB", "mint": "E9cq6HtRtXZyeDMJUjauE8LzF7HkUUrwmytgFLvXpump", "sym": "Dealt", "reason": "vol1h 23009<40k"}
 {"t": "2026-12-18 05:51:35 WIB", "mint": "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch", "sym": "MDX", "reason": "risk:Low Liquidity"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-18 06:04:10 WIB", "mint": "4rS8TV8wNz6enktAkgXRXRrwgFCr4MHYxNcUdTwapump", "sym": "NULL403", "reason": "vol1h 6792<40k"}
 {"t": "2026-12-18 06:04:56 WIB", "mint": "8DAVB2Te8A23Pdf8YitdReLuVnsxufuz8ZVRYG7Upump", "sym": "cipherpq", "reason": "vol1h 2<40k"}
 {"t": "2026-12-18 06:06:28 WIB", "mint": "FtfLkdCLxKSUwKtJFw22DwvY8yfkJWbqxMQ51YLCpump", "sym": "SBLXI", "reason": "vol1h 17797<40k"}
+{"t": "2026-12-18 06:08:00 WIB", "mint": "GrxctPWdbgBb3ErwN1UqMXNHAjTJH3JHJaWYT33sETCH", "sym": "PUNCH", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 06:08:01 WIB", "mint": "4oH4y5sBJZ5gNcryMsQhmz9f4o23r6ktmN97LE8wpump", "sym": "MARO", "reason": "vol1h 1704<40k"}
+{"t": "2026-12-18 06:08:48 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 803<40k"}
+{"t": "2026-12-18 06:09:35 WIB", "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR", "sym": "ODALL", "reason": "vol1h 32350<40k"}
