@@ -1,8 +1,3 @@
-{"t": "2026-12-18 01:10:29 WIB", "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump", "sym": "BROKBTC", "reason": "vol1h 0<40k"}
-{"t": "2026-12-18 01:11:15 WIB", "mint": "FMUKygLpTw7ed66veEseML84CJEErP8CpmK4WxiwB8n5", "sym": "Bills", "reason": "vol1h 0<40k"}
-{"t": "2026-12-18 01:11:17 WIB", "mint": "5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump", "sym": "XMASPEPE", "reason": "vol1h 194<40k"}
-{"t": "2026-12-18 01:12:04 WIB", "mint": "uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump", "sym": "DEVILCAT", "reason": "vol1h 10431<40k"}
-{"t": "2026-12-18 01:13:35 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 38<40k"}
 {"t": "2026-12-18 01:14:22 WIB", "mint": "EpCXrnYMf76RtwrEBQxZtrArKKQVTVyX4HyNkwnFpump", "sym": "HADAR", "reason": "vol1h 18574<40k"}
 {"t": "2026-12-18 01:14:24 WIB", "mint": "5ibK65294xJww65izpeB1oVFVaHfoqMMhXSXaMmepump", "sym": "SUPERBOWL", "reason": "liq 0<20k"}
 {"t": "2026-12-18 01:15:11 WIB", "mint": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump", "sym": "XMAS", "reason": "risk:Low Liquidity"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-18 01:33:00 WIB", "mint": "Z9wtF3JzXSJeG4X6JtkqAe4i8ZBW8KLr7H4hU5mh568", "sym": "EMBEDIT", "reason": "vol1h 9526<40k"}
 {"t": "2026-12-18 01:33:01 WIB", "mint": "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump", "sym": "DMM", "reason": "liq 15648<20k"}
 {"t": "2026-12-18 01:33:03 WIB", "mint": "GrxctPWdbgBb3ErwN1UqMXNHAjTJH3JHJaWYT33sETCH", "sym": "PUNCH", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 01:33:50 WIB", "mint": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH", "sym": "SATOSHI", "reason": "vol1h 22125<40k"}
+{"t": "2026-12-18 01:33:51 WIB", "mint": "5cSS85E5udN4RpmN8vV8u4JFwDFpLotqCzcVJDX5rJuJ", "sym": "walter", "reason": "vol1h 308<40k"}
+{"t": "2026-12-18 01:33:53 WIB", "mint": "EDrbsPFbkrwCizdh4KpdTA9LQzGmbw9GEdkGqzBsqj2Q", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-18 01:33:54 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 01:34:41 WIB", "mint": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump", "sym": "PINA", "reason": "vol1h 15995<40k"}
