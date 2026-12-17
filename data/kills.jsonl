@@ -1,6 +1,3 @@
-{"t": "2026-12-18 05:11:06 WIB", "mint": "AwYnTCm3JDBscYjJUfRo8CXAAMwmqLmEYmJaT4aQpump", "sym": "MAX", "reason": "vol1h 1126<40k"}
-{"t": "2026-12-18 05:11:53 WIB", "mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump", "sym": "LAST", "reason": "vol1h 3416<40k"}
-{"t": "2026-12-18 05:12:39 WIB", "mint": "BufhqojMq3yDCyDny8Ag3LNUViE3JstEWZsZUqx1pump", "sym": "G\u014cNG", "reason": "vol1h 10660<40k"}
 {"t": "2026-12-18 05:14:11 WIB", "mint": "2XqwB3aRq5TRjresmz44fLHw3J17x2Tnf2XKMLcc8rpk", "sym": "SABRINA", "reason": "vol1h 2571<40k"}
 {"t": "2026-12-18 05:14:13 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 8496<40k"}
 {"t": "2026-12-18 05:14:14 WIB", "mint": "7kG9KWWQm4ZJ9LGEyTcmWh5sQRAPqMfDoDCqbNnKpump", "sym": "NETTY", "reason": "vol1h 18217<40k"}
@@ -28,3 +25,6 @@
 {"t": "2026-12-18 05:29:06 WIB", "mint": "3eNFrFUBxmK54TsX1f13j4PE5wpRvfAqr79g3ZvNpump", "sym": "CANCER", "reason": "vol1h 0<40k"}
 {"t": "2026-12-18 05:29:07 WIB", "mint": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump", "sym": "P27", "reason": "vol1h 11290<40k"}
 {"t": "2026-12-18 05:29:54 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 10<40k"}
+{"t": "2026-12-18 05:30:41 WIB", "mint": "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump", "sym": "EARTH", "reason": "liq 9162<20k"}
+{"t": "2026-12-18 05:31:28 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-18 05:32:59 WIB", "mint": "UTeNEHXhncRaZJ1kkrD92UZYAekEiTx1twSRKWiecpu", "sym": "?", "reason": "no solana pair"}

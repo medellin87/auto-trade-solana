@@ -18380,3 +18380,6 @@
 {"t": "2026-12-18 05:29:06 WIB", "mint": "3eNFrFUBxmK54TsX1f13j4PE5wpRvfAqr79g3ZvNpump", "sym": "CANCER", "reason": "vol1h 0<40k"}
 {"t": "2026-12-18 05:29:07 WIB", "mint": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump", "sym": "P27", "reason": "vol1h 11290<40k"}
 {"t": "2026-12-18 05:29:54 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 10<40k"}
+{"t": "2026-12-18 05:30:41 WIB", "mint": "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump", "sym": "EARTH", "reason": "liq 9162<20k"}
+{"t": "2026-12-18 05:31:28 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-18 05:32:59 WIB", "mint": "UTeNEHXhncRaZJ1kkrD92UZYAekEiTx1twSRKWiecpu", "sym": "?", "reason": "no solana pair"}
