@@ -17798,3 +17798,7 @@
 {"t": "2026-12-17 22:50:52 WIB", "mint": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump", "sym": "trust", "reason": "vol1h 433<40k"}
 {"t": "2026-12-17 22:50:54 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 290<40k"}
 {"t": "2026-12-17 22:53:11 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 230<40k"}
+{"t": "2026-12-17 22:54:43 WIB", "mint": "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump", "sym": "HOS", "reason": "liq 11542<20k"}
+{"t": "2026-12-17 22:54:44 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-17 22:54:46 WIB", "mint": "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx", "sym": "404", "reason": "liq 18593<20k"}
+{"t": "2026-12-17 22:54:48 WIB", "mint": "C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump", "sym": "BLOCK", "reason": "vol1h 4087<40k"}
