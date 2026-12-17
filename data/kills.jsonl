@@ -1,9 +1,3 @@
-{"t": "2026-12-18 00:09:39 WIB", "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump", "sym": "BROKBTC", "reason": "vol1h 0<40k"}
-{"t": "2026-12-18 00:10:27 WIB", "mint": "8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump", "sym": "George", "reason": "risk:Low Liquidity"}
-{"t": "2026-12-18 00:10:28 WIB", "mint": "FMUKygLpTw7ed66veEseML84CJEErP8CpmK4WxiwB8n5", "sym": "Bills", "reason": "vol1h 0<40k"}
-{"t": "2026-12-18 00:10:30 WIB", "mint": "5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump", "sym": "XMASPEPE", "reason": "vol1h 20772<40k"}
-{"t": "2026-12-18 00:12:47 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 1<40k"}
-{"t": "2026-12-18 00:14:18 WIB", "mint": "H8yLngPFEQA8sUs6C7KvZXpjfVd5LvgBv24z9xfWpump", "sym": "TAMA", "reason": "liq 2278<20k"}
 {"t": "2026-12-18 00:14:20 WIB", "mint": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump", "sym": "GrinchInu", "reason": "vol1h 395<40k"}
 {"t": "2026-12-18 00:16:37 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 986<40k"}
 {"t": "2026-12-18 00:17:23 WIB", "mint": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump", "sym": "Binu", "reason": "vol1h 1703<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-18 00:32:11 WIB", "mint": "Z9wtF3JzXSJeG4X6JtkqAe4i8ZBW8KLr7H4hU5mh568", "sym": "EMBEDIT", "reason": "vol1h 30043<40k"}
 {"t": "2026-12-18 00:32:13 WIB", "mint": "3bLtUFFqDmNiXnNzA6S62L1mMGkN1cShiY378soppump", "sym": "TOKENS", "reason": "vol1h 211<40k"}
 {"t": "2026-12-18 00:32:14 WIB", "mint": "GrxctPWdbgBb3ErwN1UqMXNHAjTJH3JHJaWYT33sETCH", "sym": "PUNCH", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 00:33:01 WIB", "mint": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH", "sym": "SATOSHI", "reason": "vol1h 22949<40k"}
+{"t": "2026-12-18 00:33:02 WIB", "mint": "GLvPKtdpomqJZWVuzEXWTnDMa1V894QY5zrBS8TVpump", "sym": "Cheeks", "reason": "vol1h 2608<40k"}
+{"t": "2026-12-18 00:33:04 WIB", "mint": "5cSS85E5udN4RpmN8vV8u4JFwDFpLotqCzcVJDX5rJuJ", "sym": "walter", "reason": "vol1h 7655<40k"}
+{"t": "2026-12-18 00:33:05 WIB", "mint": "EDrbsPFbkrwCizdh4KpdTA9LQzGmbw9GEdkGqzBsqj2Q", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-18 00:33:07 WIB", "mint": "H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump", "sym": "George", "reason": "liq 3819<20k"}
+{"t": "2026-12-18 00:33:09 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 1<40k"}
