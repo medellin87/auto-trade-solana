@@ -18150,3 +18150,7 @@
 {"t": "2026-12-18 02:55:34 WIB", "mint": "nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia", "sym": "Dog", "reason": "vol1h 7271<40k"}
 {"t": "2026-12-18 02:55:36 WIB", "mint": "3JWnWzYgBUWpRUTnysACYE89dyqoD4rMNsAm7QESETCH", "sym": "E404", "reason": "liq 2498<20k"}
 {"t": "2026-12-18 02:55:38 WIB", "mint": "6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump", "sym": "SI-02", "reason": "liq 1221<20k"}
+{"t": "2026-12-18 02:57:09 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 105<40k"}
+{"t": "2026-12-18 02:58:41 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-18 02:59:28 WIB", "mint": "BiL5Y5wK3UWag893a4CThkezPrXhDPaY3XbPoqc8hHCF", "sym": "LUNCH", "reason": "vol1h 24744<40k"}
+{"t": "2026-12-18 02:59:30 WIB", "mint": "33JBtLagJc1TuKuQo6kn9PsGuDrxEJwjNmC2X16apump", "sym": "POPDOG", "reason": "vol1h 2498<40k"}
