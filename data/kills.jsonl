@@ -1,8 +1,3 @@
-{"t": "2026-12-17 15:23:43 WIB", "mint": "GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump", "sym": "FORTMAS", "reason": "vol1h 38971<40k"}
-{"t": "2026-12-17 15:25:15 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 2<40k"}
-{"t": "2026-12-17 15:25:16 WIB", "mint": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump", "sym": "AI", "reason": "vol1h 0<40k"}
-{"t": "2026-12-17 15:26:03 WIB", "mint": "hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-17 15:26:50 WIB", "mint": "GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump", "sym": "1nu", "reason": "liq 10792<20k"}
 {"t": "2026-12-17 15:26:51 WIB", "mint": "4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp", "sym": "401Krypto", "reason": "vol1h 447<40k"}
 {"t": "2026-12-17 15:27:38 WIB", "mint": "GsiToZ7wcmBdB3FeTcsAstcaw6gq7dTGQQbBqsbCa5rX", "sym": "Epstein", "reason": "vol1h 46<40k"}
 {"t": "2026-12-17 15:28:24 WIB", "mint": "CG2NCK6mwDC8qukWthGG39PGecSPu3eS718aYoo3pump", "sym": "Token", "reason": "vol1h 1<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-17 15:44:43 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 564<40k"}
 {"t": "2026-12-17 15:44:44 WIB", "mint": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump", "sym": "trust", "reason": "vol1h 820<40k"}
 {"t": "2026-12-17 15:46:16 WIB", "mint": "7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump", "sym": "SHITCOIN", "reason": "vol1h 18<40k"}
+{"t": "2026-12-17 15:47:02 WIB", "mint": "9nVhsvB83dA59bnnSEztNF2X5o92a6zw16CMKBuXpump", "sym": "spdo", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 15:47:49 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 271<40k"}
+{"t": "2026-12-17 15:47:51 WIB", "mint": "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump", "sym": "??", "reason": "vol1h 21<40k"}
+{"t": "2026-12-17 15:48:38 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-17 15:48:39 WIB", "mint": "5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3", "sym": "LEANR", "reason": "vol1h 1053<40k"}
