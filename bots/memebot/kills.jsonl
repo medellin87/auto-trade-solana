@@ -18212,3 +18212,6 @@
 {"t": "2026-12-18 03:36:20 WIB", "mint": "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump", "sym": "XMAS", "reason": "liq 16910<20k"}
 {"t": "2026-12-18 03:36:21 WIB", "mint": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump", "sym": "NEMOCHONK", "reason": "liq 10009<20k"}
 {"t": "2026-12-18 03:36:23 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 46<40k"}
+{"t": "2026-12-18 03:37:55 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 1691<40k"}
+{"t": "2026-12-18 03:38:41 WIB", "mint": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump", "sym": "WIAP", "reason": "vol1h 1488<40k"}
+{"t": "2026-12-18 03:38:43 WIB", "mint": "AtzmPjrmpCW8fedgMJsQ9F7ft6nkp1zDGDGEzVqzpump", "sym": "bob", "reason": "vol1h 8684<40k"}
