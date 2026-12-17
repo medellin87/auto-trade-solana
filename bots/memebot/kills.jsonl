@@ -17130,3 +17130,6 @@
 {"t": "2026-12-17 14:47:15 WIB", "mint": "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump", "sym": "??", "reason": "vol1h 25<40k"}
 {"t": "2026-12-17 14:48:02 WIB", "mint": "5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3", "sym": "LEANR", "reason": "vol1h 6919<40k"}
 {"t": "2026-12-17 14:48:04 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
+{"t": "2026-12-17 14:50:21 WIB", "mint": "8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump", "sym": "WEALTH", "reason": "vol1h 12<40k"}
+{"t": "2026-12-17 14:51:07 WIB", "mint": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump", "sym": "Pixel", "reason": "liq 1933<20k"}
+{"t": "2026-12-17 14:51:09 WIB", "mint": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM", "sym": "swarmed", "reason": "liq 6946<20k"}
