@@ -18255,3 +18255,6 @@
 {"t": "2026-12-18 04:06:49 WIB", "mint": "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump", "sym": "XMAS", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-18 04:06:50 WIB", "mint": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump", "sym": "NEMOCHONK", "reason": "vol1h 30001<40k"}
 {"t": "2026-12-18 04:06:52 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 28<40k"}
+{"t": "2026-12-18 04:08:24 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 1480<40k"}
+{"t": "2026-12-18 04:09:10 WIB", "mint": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump", "sym": "WIAP", "reason": "vol1h 1103<40k"}
+{"t": "2026-12-18 04:09:12 WIB", "mint": "AtzmPjrmpCW8fedgMJsQ9F7ft6nkp1zDGDGEzVqzpump", "sym": "bob", "reason": "vol1h 31732<40k"}
