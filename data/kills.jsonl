@@ -1,8 +1,3 @@
-{"t": "2026-12-17 08:23:07 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 82<40k"}
-{"t": "2026-12-17 08:24:40 WIB", "mint": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump", "sym": "PQC", "reason": "vol1h 20268<40k"}
-{"t": "2026-12-17 08:24:42 WIB", "mint": "3oXXG23sHvTmZzR9ufDEKjJL3dtvDEomovZvjhcPZ9is", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-17 08:25:29 WIB", "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump", "sym": "BROKBTC", "reason": "score 0.501<0.6"}
-{"t": "2026-12-17 08:26:16 WIB", "mint": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump", "sym": "Joyride", "reason": "liq 11116<20k"}
 {"t": "2026-12-17 08:26:17 WIB", "mint": "FhkiWnxbiaapADPkcAaYNv68w8x7tLtghy7Jdqjvpump", "sym": "VLX", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 08:27:04 WIB", "mint": "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht", "sym": "MUSK", "reason": "vol1h 298<40k"}
 {"t": "2026-12-17 08:27:50 WIB", "mint": "EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS", "sym": "DEAL", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-17 08:44:09 WIB", "mint": "8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump", "sym": "WEALTH", "reason": "vol1h 100<40k"}
 {"t": "2026-12-17 08:44:11 WIB", "mint": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump", "sym": "WIAP", "reason": "vol1h 92<40k"}
 {"t": "2026-12-17 08:44:12 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 253<40k"}
+{"t": "2026-12-17 08:44:59 WIB", "mint": "3hQPAm8iLkzLWHYCjaB6DGuTPysvnciDMU3WHKhXpump", "sym": "FoundR", "reason": "vol1h 228<40k"}
+{"t": "2026-12-17 08:45:00 WIB", "mint": "3kHVF4ZXNn1yz652wFUQVC3DneEEPRKkSFLdJdSjjaL8", "sym": "HNY67", "reason": "vol1h 9922<40k"}
+{"t": "2026-12-17 08:45:47 WIB", "mint": "DZfTHhfMFRxMjiwUGdsBQaxvpZs8RVNyPaEKpvRSbhpQ", "sym": "VETO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-17 08:45:49 WIB", "mint": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump", "sym": "BitBalls", "reason": "vol1h 19<40k"}
+{"t": "2026-12-17 08:47:20 WIB", "mint": "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump", "sym": "FNTG", "reason": "vol1h 4720<40k"}
