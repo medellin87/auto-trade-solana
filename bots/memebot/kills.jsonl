@@ -16555,3 +16555,8 @@
 {"t": "2026-12-17 08:23:04 WIB", "mint": "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR", "sym": "CRIME", "reason": "vol1h 1523<40k"}
 {"t": "2026-12-17 08:23:05 WIB", "mint": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump", "sym": "whale", "reason": "liq 16601<20k"}
 {"t": "2026-12-17 08:23:07 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 82<40k"}
+{"t": "2026-12-17 08:24:40 WIB", "mint": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump", "sym": "PQC", "reason": "vol1h 20268<40k"}
+{"t": "2026-12-17 08:24:42 WIB", "mint": "3oXXG23sHvTmZzR9ufDEKjJL3dtvDEomovZvjhcPZ9is", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-17 08:25:29 WIB", "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump", "sym": "BROKBTC", "reason": "score 0.501<0.6"}
+{"t": "2026-12-17 08:26:16 WIB", "mint": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump", "sym": "Joyride", "reason": "liq 11116<20k"}
+{"t": "2026-12-17 08:26:17 WIB", "mint": "FhkiWnxbiaapADPkcAaYNv68w8x7tLtghy7Jdqjvpump", "sym": "VLX", "reason": "vol1h 0<40k"}
