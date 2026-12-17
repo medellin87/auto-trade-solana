@@ -1,7 +1,3 @@
-{"t": "2026-12-18 03:58:14 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 325<40k"}
-{"t": "2026-12-18 03:59:46 WIB", "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump", "sym": "ASSTRA", "reason": "LP locked 59%<90"}
-{"t": "2026-12-18 04:00:33 WIB", "mint": "BiL5Y5wK3UWag893a4CThkezPrXhDPaY3XbPoqc8hHCF", "sym": "LUNCH", "reason": "vol1h 5097<40k"}
-{"t": "2026-12-18 04:00:34 WIB", "mint": "E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump", "sym": "SHROOM", "reason": "vol1h 0<40k"}
 {"t": "2026-12-18 04:01:21 WIB", "mint": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump", "sym": "TOYS", "reason": "top10 34.5%>25"}
 {"t": "2026-12-18 04:01:23 WIB", "mint": "4h1iVT9XwcprofPabBCH39JcyanKxZ3PYByifnDfpump", "sym": "Claude", "reason": "vol1h 0<40k"}
 {"t": "2026-12-18 04:01:25 WIB", "mint": "6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump", "sym": "AssCoin", "reason": "risk:Low Liquidity"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-18 04:17:00 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-18 04:17:47 WIB", "mint": "6yQ8NDLdX7rgeVWakBngvwnmSNM7oFqkebSUfqsaBp3", "sym": "FAKE", "reason": "vol1h 13772<40k"}
 {"t": "2026-12-18 04:17:49 WIB", "mint": "J85bCN8vAWk3Q72oqi9KCGuBaLxN5gWgPFc15WHUkghF", "sym": "Ouro", "reason": "vol1h 28927<40k"}
+{"t": "2026-12-18 04:20:51 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1179<40k"}
+{"t": "2026-12-18 04:21:37 WIB", "mint": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump", "sym": "Binu", "reason": "vol1h 678<40k"}
+{"t": "2026-12-18 04:21:39 WIB", "mint": "qVQCPViyG5gZaGw7j7XYQiEL29rQH9Ye4Z6hQ1Coded", "sym": "CODED", "reason": "vol1h 1633<40k"}
+{"t": "2026-12-18 04:22:26 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 5344<40k"}
