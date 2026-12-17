@@ -1,8 +1,3 @@
-{"t": "2026-12-17 18:36:00 WIB", "mint": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3", "sym": "WEE", "reason": "vol1h 269<40k"}
-{"t": "2026-12-17 18:36:46 WIB", "mint": "2PNr993vUgAS81kK8SNbfUu4T4QXobsfhyq5kje6pump", "sym": "MEGA", "reason": "vol1h 1<40k"}
-{"t": "2026-12-17 18:36:48 WIB", "mint": "m4kTtLdsUL3PNzFMChkggtAUWMpEcQvekUfns53sund", "sym": "SUNDIAL", "reason": "vol1h 508<40k"}
-{"t": "2026-12-17 18:38:19 WIB", "mint": "6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD", "sym": "ZCAT", "reason": "vol1h 10039<40k"}
-{"t": "2026-12-17 18:39:06 WIB", "mint": "DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump", "sym": "Tutu", "reason": "vol1h 46<40k"}
 {"t": "2026-12-17 18:39:53 WIB", "mint": "Gmfb6E3sXp2eXK214h1xR2maqS3WNM5hfAeDUxXXoho3", "sym": "Mianmian", "reason": "liq 0<20k"}
 {"t": "2026-12-17 18:39:54 WIB", "mint": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump", "sym": "GrinchInu", "reason": "vol1h 5277<40k"}
 {"t": "2026-12-17 18:40:41 WIB", "mint": "ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump", "sym": "ON1", "reason": "vol1h 37678<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-17 18:55:29 WIB", "mint": "DZfTHhfMFRxMjiwUGdsBQaxvpZs8RVNyPaEKpvRSbhpQ", "sym": "VETO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 18:55:30 WIB", "mint": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa", "sym": "ALPHA", "reason": "vol1h 6993<40k"}
 {"t": "2026-12-17 18:55:32 WIB", "mint": "3aq4E5ear5MYjc2Z1sD7Bt8t3A7fKtSBiMLaR7XgTKoL", "sym": "KOLWHEEL", "reason": "liq 0<20k"}
+{"t": "2026-12-17 18:58:34 WIB", "mint": "9SZCfAn9Y7FxFSVZdANFeGrGhrJDAD7fHsE9rxmupump", "sym": "CHAPPY", "reason": "liq 0<20k"}
+{"t": "2026-12-17 18:58:35 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 4<40k"}
+{"t": "2026-12-17 18:58:37 WIB", "mint": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump", "sym": "AI", "reason": "score 0.37<0.6"}
+{"t": "2026-12-17 18:58:39 WIB", "mint": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump", "sym": "AI", "reason": "vol1h 1<40k"}
+{"t": "2026-12-17 18:59:26 WIB", "mint": "5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump", "sym": "DUPLEX", "reason": "vol1h 7245<40k"}

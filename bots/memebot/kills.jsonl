@@ -17489,3 +17489,8 @@
 {"t": "2026-12-17 18:55:29 WIB", "mint": "DZfTHhfMFRxMjiwUGdsBQaxvpZs8RVNyPaEKpvRSbhpQ", "sym": "VETO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-17 18:55:30 WIB", "mint": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa", "sym": "ALPHA", "reason": "vol1h 6993<40k"}
 {"t": "2026-12-17 18:55:32 WIB", "mint": "3aq4E5ear5MYjc2Z1sD7Bt8t3A7fKtSBiMLaR7XgTKoL", "sym": "KOLWHEEL", "reason": "liq 0<20k"}
+{"t": "2026-12-17 18:58:34 WIB", "mint": "9SZCfAn9Y7FxFSVZdANFeGrGhrJDAD7fHsE9rxmupump", "sym": "CHAPPY", "reason": "liq 0<20k"}
+{"t": "2026-12-17 18:58:35 WIB", "mint": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump", "sym": "WIN", "reason": "vol1h 4<40k"}
+{"t": "2026-12-17 18:58:37 WIB", "mint": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump", "sym": "AI", "reason": "score 0.37<0.6"}
+{"t": "2026-12-17 18:58:39 WIB", "mint": "2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump", "sym": "AI", "reason": "vol1h 1<40k"}
+{"t": "2026-12-17 18:59:26 WIB", "mint": "5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump", "sym": "DUPLEX", "reason": "vol1h 7245<40k"}
