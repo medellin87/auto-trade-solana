@@ -15320,3 +15320,7 @@
 {"t": "2026-12-19 05:14:48 WIB", "mint": "6QXxGJy7Bo3JdZAAjz7Hsv85wV57T9nuFVycu5mApump", "sym": "QEEP", "reason": "vol1h 9280<40k"}
 {"t": "2026-12-19 05:14:50 WIB", "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump", "sym": "Polsia", "reason": "vol1h 1092<40k"}
 {"t": "2026-12-19 05:14:52 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "LP locked 75%<90"}
+{"t": "2026-12-19 05:15:38 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 1307<40k"}
+{"t": "2026-12-19 05:15:40 WIB", "mint": "3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump", "sym": "nima", "reason": "vol1h 9581<40k"}
+{"t": "2026-12-19 05:16:26 WIB", "mint": "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS", "sym": "AGNTS", "reason": "liq 0<20k"}
+{"t": "2026-12-19 05:17:13 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 5538<40k"}
