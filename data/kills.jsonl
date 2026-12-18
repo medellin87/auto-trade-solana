@@ -1,9 +1,3 @@
-{"t": "2026-12-19 05:07:00 WIB", "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump", "sym": "TRD", "reason": "liq 14580<20k"}
-{"t": "2026-12-19 05:07:02 WIB", "mint": "3Ndk2KfcFVtmzsyUNWyHM3T263aEyidYPectdWmantis", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-19 05:08:34 WIB", "mint": "4AAgaZoYQd8Axdv93s1dXZ9qapbX6MANo9aS5pXmoney", "sym": "MONEYBALL", "reason": "vol1h 17209<40k"}
-{"t": "2026-12-19 05:10:07 WIB", "mint": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump", "sym": "CHEPE", "reason": "vol1h 25824<40k"}
-{"t": "2026-12-19 05:10:54 WIB", "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump", "sym": "ATTENTION", "reason": "liq 18838<20k"}
-{"t": "2026-12-19 05:10:55 WIB", "mint": "9LNaZvFEpuP1VkqQvoTWNMCrr9dXRvjQyXbXXsyUMbra", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-19 05:10:57 WIB", "mint": "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump", "sym": "TOKEN", "reason": "vol1h 456<40k"}
 {"t": "2026-12-19 05:11:43 WIB", "mint": "4AcRxg8VgqGUMdetAPufUMX47DGpmh2Tub2gcvFrUssd", "sym": "Pickles", "reason": "vol1h 3549<40k"}
 {"t": "2026-12-19 05:13:15 WIB", "mint": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa", "sym": "DAUNTLESS", "reason": "vol1h 2033<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-19 05:26:30 WIB", "mint": "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump", "sym": "SLOP", "reason": "liq 1514<20k"}
 {"t": "2026-12-19 05:26:32 WIB", "mint": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump", "sym": "ARCH", "reason": "vol1h 26158<40k"}
 {"t": "2026-12-19 05:26:33 WIB", "mint": "292CQQFngD5oPwZJmeZdH54REzXfZntb3QvErUVVpump", "sym": "YUMI", "reason": "vol1h 19805<40k"}
+{"t": "2026-12-19 05:28:05 WIB", "mint": "8PCTSGmyNRXJbtckaxSkge4j6MTXawXnb9kmhV3s2dBK", "sym": "ONIP", "reason": "vol1h 27<40k"}
+{"t": "2026-12-19 05:28:07 WIB", "mint": "8YG19MfVSuiUVSV2QCieG6X5qrixEC2FHL5gNosbpump", "sym": "clonex", "reason": "vol1h 1175<40k"}
+{"t": "2026-12-19 05:28:53 WIB", "mint": "7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump", "sym": "THUMB", "reason": "vol1h 716<40k"}
+{"t": "2026-12-19 05:28:55 WIB", "mint": "7DYrxSS1QRshHn2eeHDFDA9muMU91dhxCZon8xtVpump", "sym": "AI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-19 05:30:26 WIB", "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM", "sym": "iSWARM", "reason": "vol1h 19414<40k"}
+{"t": "2026-12-19 05:30:28 WIB", "mint": "6m9sha8CTgsgFjkxQ7ZofJw3YQVAxGk4AJ4JrbBUpump", "sym": "\u60ca\u9e3f\u5ba2", "reason": "vol1h 2573<40k"}
