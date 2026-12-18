@@ -1,8 +1,3 @@
-{"t": "2026-12-19 04:27:44 WIB", "mint": "7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump", "sym": "THUMB", "reason": "vol1h 1296<40k"}
-{"t": "2026-12-19 04:27:46 WIB", "mint": "7DYrxSS1QRshHn2eeHDFDA9muMU91dhxCZon8xtVpump", "sym": "AI", "reason": "vol1h 0<40k"}
-{"t": "2026-12-19 04:28:33 WIB", "mint": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump", "sym": "PQCA", "reason": "LP locked 52%<90"}
-{"t": "2026-12-19 04:29:19 WIB", "mint": "Gzx9GbAyNqVyV2V8zeUGXUrr4h9y8rQ7hpoqu5R7pump", "sym": "LOOP", "reason": "vol1h 6675<40k"}
-{"t": "2026-12-19 04:29:21 WIB", "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM", "sym": "iSWARM", "reason": "liq 8532<20k"}
 {"t": "2026-12-19 04:29:22 WIB", "mint": "6m9sha8CTgsgFjkxQ7ZofJw3YQVAxGk4AJ4JrbBUpump", "sym": "\u60ca\u9e3f\u5ba2", "reason": "vol1h 12115<40k"}
 {"t": "2026-12-19 04:30:09 WIB", "mint": "AMbbT5TviS6cpjGtMuKkRcmLat5oJUeZkPdjNxTApump", "sym": "CHERNOBYL", "reason": "vol1h 3290<40k"}
 {"t": "2026-12-19 04:30:55 WIB", "mint": "5RhYc3eCeuXcoJauq2ugnvNkkYjxyAx8Ams9no9rpump", "sym": "NEEL", "reason": "vol1h 9547<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-19 04:44:14 WIB", "mint": "6QXxGJy7Bo3JdZAAjz7Hsv85wV57T9nuFVycu5mApump", "sym": "QEEP", "reason": "vol1h 22042<40k"}
 {"t": "2026-12-19 04:44:15 WIB", "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump", "sym": "Polsia", "reason": "vol1h 1337<40k"}
 {"t": "2026-12-19 04:44:17 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "LP locked 75%<90"}
+{"t": "2026-12-19 04:45:04 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 1794<40k"}
+{"t": "2026-12-19 04:45:05 WIB", "mint": "3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump", "sym": "nima", "reason": "liq 5566<20k"}
+{"t": "2026-12-19 04:45:07 WIB", "mint": "EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump", "sym": "HIGHER", "reason": "score 0.428<0.6"}
+{"t": "2026-12-19 04:45:54 WIB", "mint": "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS", "sym": "AGNTS", "reason": "vol1h 23876<40k"}
+{"t": "2026-12-19 04:46:40 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 9730<40k"}
