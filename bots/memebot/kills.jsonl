@@ -19069,3 +19069,7 @@
 {"t": "2026-12-18 13:41:07 WIB", "mint": "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump", "sym": "NETWORK", "reason": "liq 10515<20k"}
 {"t": "2026-12-18 13:41:09 WIB", "mint": "Eo2ch7ouxzMomvtXaZwkRutq5x4PwzNREPiChQLgpump", "sym": "GME", "reason": "vol1h 6<40k"}
 {"t": "2026-12-18 13:41:10 WIB", "mint": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump", "sym": "DOOM", "reason": "vol1h 440<40k"}
+{"t": "2026-12-18 13:45:44 WIB", "mint": "6d6eQuyQoP1rZu1HPxcKF9BoQBaHZR9oqE1Ky97tpump", "sym": "LOVEBENCH", "reason": "vol1h 2<40k"}
+{"t": "2026-12-18 13:45:46 WIB", "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR", "sym": "ODALL", "reason": "vol1h 1884<40k"}
+{"t": "2026-12-18 13:45:47 WIB", "mint": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump", "sym": "Ah-Dai", "reason": "liq 13449<20k"}
+{"t": "2026-12-18 13:46:34 WIB", "mint": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump", "sym": "2027", "reason": "vol1h 356<40k"}
