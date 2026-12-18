@@ -19705,3 +19705,7 @@
 {"t": "2026-12-18 22:05:04 WIB", "mint": "GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS", "sym": "Cheegyu", "reason": "liq 0<20k"}
 {"t": "2026-12-18 22:05:50 WIB", "mint": "EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu", "sym": "ORBITAS", "reason": "vol1h 1364<40k"}
 {"t": "2026-12-18 22:06:37 WIB", "mint": "2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH", "sym": "PEERSWAP", "reason": "vol1h 20862<40k"}
+{"t": "2026-12-18 22:08:09 WIB", "mint": "2bvFCU5tejGzpLSrSZBgKgmJZ5AGC3FnhJj4rZHsejot", "sym": "COPE", "reason": "vol1h 354<40k"}
+{"t": "2026-12-18 22:08:10 WIB", "mint": "DFu6wRUBsZAvWgaAo3C76zJUuLbz1L7mpkW3ix2Ppump", "sym": "AI", "reason": "vol1h 2461<40k"}
+{"t": "2026-12-18 22:08:12 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 502<40k"}
+{"t": "2026-12-18 22:08:58 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "liq 8098<20k"}
