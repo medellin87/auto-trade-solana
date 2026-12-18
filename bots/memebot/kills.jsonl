@@ -18756,3 +18756,12 @@
 {"t": "2026-12-18 09:51:17 WIB", "mint": "HVQoDAEZhPhMSJ9aWSoFKPoJDK7YHCb5jVBAMCdXedge", "sym": "EDGEPAD", "reason": "vol1h 1<40k"}
 {"t": "2026-12-18 09:52:04 WIB", "mint": "v1zLmLe8qvjhHpBButDSJ1qUj7W54MMYEfPrRNrpump", "sym": "401k", "reason": "vol1h 115<40k"}
 {"t": "2026-12-18 09:54:21 WIB", "mint": "6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump", "sym": "e/opt", "reason": "liq 1333<20k"}
+{"t": "2026-12-18 09:55:07 WIB", "mint": "49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump", "sym": "EDGE", "reason": "vol1h 26132<40k"}
+{"t": "2026-12-18 09:55:09 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 26467<40k"}
+{"t": "2026-12-18 09:55:56 WIB", "mint": "Dm7nYqnxwSMK2GEUoR6zjbejwRFiL75cx7iKjpA7tqn3", "sym": "raul", "reason": "vol1h 1373<40k"}
+{"t": "2026-12-18 09:55:57 WIB", "mint": "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump", "sym": "BTC", "reason": "risk:Low Liquidity"}
+{"t": "2026-12-18 09:55:59 WIB", "mint": "BLCHGGVJGrnn8PG3C2tkyT2mhv9ycZVYRcY5aKESXfsr", "sym": "HAMI", "reason": "liq 0<20k"}
+{"t": "2026-12-18 09:56:45 WIB", "mint": "6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4", "sym": "GOLD", "reason": "vol1h 556<40k"}
+{"t": "2026-12-18 09:56:47 WIB", "mint": "qVQCPViyG5gZaGw7j7XYQiEL29rQH9Ye4Z6hQ1Coded", "sym": "CODED", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 09:57:34 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 334<40k"}
+{"t": "2026-12-18 09:57:35 WIB", "mint": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump", "sym": "CHADMAS", "reason": "vol1h 65<40k"}
