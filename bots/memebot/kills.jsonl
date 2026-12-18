@@ -19218,3 +19218,6 @@
 {"t": "2026-12-18 15:44:46 WIB", "mint": "6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump", "sym": "ASTRA", "reason": "liq 0<20k"}
 {"t": "2026-12-18 15:47:03 WIB", "mint": "AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump", "sym": "qChat", "reason": "vol1h 7027<40k"}
 {"t": "2026-12-18 15:47:04 WIB", "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR", "sym": "ODALL", "reason": "vol1h 2181<40k"}
+{"t": "2026-12-18 15:50:06 WIB", "mint": "8AFKncSUjSJhYbLV3U7NrU27DhJN9urQgusYF7cjpump", "sym": "Pulse", "reason": "vol1h 213<40k"}
+{"t": "2026-12-18 15:50:08 WIB", "mint": "FTNkakEeBorWKvn4BsNYqKryPwCg8xNTGm7GG2cQpump", "sym": "GIRLXIOM", "reason": "vol1h 415<40k"}
+{"t": "2026-12-18 15:50:10 WIB", "mint": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump", "sym": "e/opt", "reason": "LP locked 70%<90"}
