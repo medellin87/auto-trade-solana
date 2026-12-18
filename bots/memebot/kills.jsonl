@@ -18560,3 +18560,7 @@
 {"t": "2026-12-18 07:42:21 WIB", "mint": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump", "sym": "WIAP", "reason": "vol1h 242<40k"}
 {"t": "2026-12-18 07:43:08 WIB", "mint": "AwYnTCm3JDBscYjJUfRo8CXAAMwmqLmEYmJaT4aQpump", "sym": "MAX", "reason": "vol1h 1996<40k"}
 {"t": "2026-12-18 07:43:54 WIB", "mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump", "sym": "LAST", "reason": "vol1h 522<40k"}
+{"t": "2026-12-18 07:45:26 WIB", "mint": "8pJ9M9GxN7XBvH3QjLfogUcN4EPY9wK4upCpBxhQpump", "sym": "OPENSEA", "reason": "vol1h 1<40k"}
+{"t": "2026-12-18 07:46:13 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 8477<40k"}
+{"t": "2026-12-18 07:46:15 WIB", "mint": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump", "sym": "Ollie", "reason": "risk:Low Liquidity"}
+{"t": "2026-12-18 07:46:16 WIB", "mint": "7kG9KWWQm4ZJ9LGEyTcmWh5sQRAPqMfDoDCqbNnKpump", "sym": "NETTY", "reason": "vol1h 11<40k"}
