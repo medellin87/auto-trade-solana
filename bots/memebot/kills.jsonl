@@ -18835,3 +18835,5 @@
 {"t": "2026-12-18 10:36:55 WIB", "mint": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump", "sym": "Santadia", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-18 10:38:27 WIB", "mint": "441puudpJjRmdBNPDFEtMSYcQsa7XgDCmfEHwVcZpump", "sym": "PARW", "reason": "liq 10852<20k"}
 {"t": "2026-12-18 10:39:14 WIB", "mint": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump", "sym": "DOOM", "reason": "vol1h 4215<40k"}
+{"t": "2026-12-18 10:41:30 WIB", "mint": "8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump", "sym": "COLOSSE", "reason": "vol1h 28995<40k"}
+{"t": "2026-12-18 10:42:17 WIB", "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump", "sym": "ARUNIKA", "reason": "risk:Low Liquidity"}
