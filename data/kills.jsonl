@@ -1,10 +1,3 @@
-{"t": "2026-12-19 03:54:01 WIB", "mint": "87JRkjMGWFsNTKhdtGz6mVQrq6GnHXoWTWaPBrgZaWb3", "sym": "CLAWDS", "reason": "vol1h 0<40k"}
-{"t": "2026-12-19 03:54:02 WIB", "mint": "7SkTNnQh9h2BrbcCh5iXU1wdeGDQnXahqY98GC9npump", "sym": "Otig", "reason": "vol1h 4990<40k"}
-{"t": "2026-12-19 03:55:34 WIB", "mint": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump", "sym": "GIANT", "reason": "vol1h 0<40k"}
-{"t": "2026-12-19 03:56:20 WIB", "mint": "8PCTSGmyNRXJbtckaxSkge4j6MTXawXnb9kmhV3s2dBK", "sym": "ONIP", "reason": "vol1h 0<40k"}
-{"t": "2026-12-19 03:57:07 WIB", "mint": "7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump", "sym": "THUMB", "reason": "vol1h 2809<40k"}
-{"t": "2026-12-19 03:57:54 WIB", "mint": "2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump", "sym": "PQCA", "reason": "LP locked 52%<90"}
-{"t": "2026-12-19 03:58:40 WIB", "mint": "Gzx9GbAyNqVyV2V8zeUGXUrr4h9y8rQ7hpoqu5R7pump", "sym": "LOOP", "reason": "vol1h 25604<40k"}
 {"t": "2026-12-19 03:58:42 WIB", "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM", "sym": "iSWARM", "reason": "liq 8009<20k"}
 {"t": "2026-12-19 03:59:28 WIB", "mint": "AMbbT5TviS6cpjGtMuKkRcmLat5oJUeZkPdjNxTApump", "sym": "CHERNOBYL", "reason": "liq 0<20k"}
 {"t": "2026-12-19 04:00:15 WIB", "mint": "5RhYc3eCeuXcoJauq2ugnvNkkYjxyAx8Ams9no9rpump", "sym": "NEEL", "reason": "vol1h 29328<40k"}
@@ -28,3 +21,10 @@
 {"t": "2026-12-19 04:09:45 WIB", "mint": "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump", "sym": "TIME", "reason": "vol1h 25348<40k"}
 {"t": "2026-12-19 04:09:46 WIB", "mint": "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump", "sym": "TOKEN", "reason": "vol1h 530<40k"}
 {"t": "2026-12-19 04:10:33 WIB", "mint": "4AcRxg8VgqGUMdetAPufUMX47DGpmh2Tub2gcvFrUssd", "sym": "Pickles", "reason": "vol1h 3074<40k"}
+{"t": "2026-12-19 04:12:05 WIB", "mint": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa", "sym": "DAUNTLESS", "reason": "vol1h 2530<40k"}
+{"t": "2026-12-19 04:12:51 WIB", "mint": "DmaD38mW6a341A8xHaukDFQVoiqNd8jht7xocL8Qpump", "sym": "ERIN", "reason": "vol1h 27828<40k"}
+{"t": "2026-12-19 04:13:38 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1980<40k"}
+{"t": "2026-12-19 04:13:39 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 90<40k"}
+{"t": "2026-12-19 04:13:41 WIB", "mint": "6QXxGJy7Bo3JdZAAjz7Hsv85wV57T9nuFVycu5mApump", "sym": "QEEP", "reason": "vol1h 9056<40k"}
+{"t": "2026-12-19 04:13:42 WIB", "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump", "sym": "Polsia", "reason": "vol1h 1435<40k"}
+{"t": "2026-12-19 04:13:44 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "LP locked 75%<90"}
