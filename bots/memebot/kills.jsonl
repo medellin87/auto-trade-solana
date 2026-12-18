@@ -18715,3 +18715,11 @@
 {"t": "2026-12-18 09:25:26 WIB", "mint": "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump", "sym": "BTC", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-18 09:26:12 WIB", "mint": "6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4", "sym": "GOLD", "reason": "vol1h 1497<40k"}
 {"t": "2026-12-18 09:26:14 WIB", "mint": "qVQCPViyG5gZaGw7j7XYQiEL29rQH9Ye4Z6hQ1Coded", "sym": "CODED", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 09:27:01 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 43<40k"}
+{"t": "2026-12-18 09:27:02 WIB", "mint": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump", "sym": "CHADMAS", "reason": "liq 1159<20k"}
+{"t": "2026-12-18 09:27:04 WIB", "mint": "EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu", "sym": "ORBITAS", "reason": "vol1h 30075<40k"}
+{"t": "2026-12-18 09:27:50 WIB", "mint": "DeThnLgX35nhHfAQCpTH51kpypZuWP6cA56gSUzWpump", "sym": "Parody", "reason": "vol1h 10280<40k"}
+{"t": "2026-12-18 09:28:37 WIB", "mint": "CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump", "sym": "Worgl", "reason": "vol1h 37990<40k"}
+{"t": "2026-12-18 09:29:24 WIB", "mint": "A89QgfwY1feHL9qe47p6Nx14UcEpfoo4ofjDsERupump", "sym": "numen", "reason": "vol1h 24954<40k"}
+{"t": "2026-12-18 09:29:25 WIB", "mint": "HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM", "sym": "HITLER", "reason": "vol1h 124<40k"}
+{"t": "2026-12-18 09:29:27 WIB", "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump", "sym": "BITCAT", "reason": "vol1h 4042<40k"}
