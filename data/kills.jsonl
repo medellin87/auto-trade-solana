@@ -1,8 +1,3 @@
-{"t": "2026-12-19 05:24:56 WIB", "mint": "GQzreUZhrRx49zHoKVir8A5ABdLKFZSumkddEdjupump", "sym": "CELLWORK", "reason": "vol1h 733<40k"}
-{"t": "2026-12-19 05:24:57 WIB", "mint": "EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu", "sym": "ORBITAS", "reason": "vol1h 789<40k"}
-{"t": "2026-12-19 05:25:44 WIB", "mint": "7SkTNnQh9h2BrbcCh5iXU1wdeGDQnXahqY98GC9npump", "sym": "Otig", "reason": "vol1h 6126<40k"}
-{"t": "2026-12-19 05:26:30 WIB", "mint": "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump", "sym": "SLOP", "reason": "liq 1514<20k"}
-{"t": "2026-12-19 05:26:32 WIB", "mint": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump", "sym": "ARCH", "reason": "vol1h 26158<40k"}
 {"t": "2026-12-19 05:26:33 WIB", "mint": "292CQQFngD5oPwZJmeZdH54REzXfZntb3QvErUVVpump", "sym": "YUMI", "reason": "vol1h 19805<40k"}
 {"t": "2026-12-19 05:28:05 WIB", "mint": "8PCTSGmyNRXJbtckaxSkge4j6MTXawXnb9kmhV3s2dBK", "sym": "ONIP", "reason": "vol1h 27<40k"}
 {"t": "2026-12-19 05:28:07 WIB", "mint": "8YG19MfVSuiUVSV2QCieG6X5qrixEC2FHL5gNosbpump", "sym": "clonex", "reason": "vol1h 1175<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-19 05:41:27 WIB", "mint": "9LNaZvFEpuP1VkqQvoTWNMCrr9dXRvjQyXbXXsyUMbra", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-19 05:41:29 WIB", "mint": "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump", "sym": "TOKEN", "reason": "vol1h 159<40k"}
 {"t": "2026-12-19 05:42:15 WIB", "mint": "4AcRxg8VgqGUMdetAPufUMX47DGpmh2Tub2gcvFrUssd", "sym": "Pickles", "reason": "vol1h 5509<40k"}
+{"t": "2026-12-19 05:43:47 WIB", "mint": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa", "sym": "DAUNTLESS", "reason": "vol1h 1112<40k"}
+{"t": "2026-12-19 05:45:18 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 1<40k"}
+{"t": "2026-12-19 05:45:20 WIB", "mint": "6QXxGJy7Bo3JdZAAjz7Hsv85wV57T9nuFVycu5mApump", "sym": "QEEP", "reason": "vol1h 58<40k"}
+{"t": "2026-12-19 05:45:21 WIB", "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump", "sym": "Polsia", "reason": "vol1h 731<40k"}
+{"t": "2026-12-19 05:45:23 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "LP locked 75%<90"}
