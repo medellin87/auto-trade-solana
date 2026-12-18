@@ -1,8 +1,3 @@
-{"t": "2026-12-18 20:02:18 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 3072<40k"}
-{"t": "2026-12-18 20:04:35 WIB", "mint": "EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu", "sym": "ORBITAS", "reason": "vol1h 151<40k"}
-{"t": "2026-12-18 20:04:37 WIB", "mint": "4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump", "sym": "ragebait", "reason": "vol1h 14325<40k"}
-{"t": "2026-12-18 20:05:23 WIB", "mint": "2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH", "sym": "PEERSWAP", "reason": "vol1h 19013<40k"}
-{"t": "2026-12-18 20:06:55 WIB", "mint": "2bvFCU5tejGzpLSrSZBgKgmJZ5AGC3FnhJj4rZHsejot", "sym": "COPE", "reason": "vol1h 953<40k"}
 {"t": "2026-12-18 20:06:57 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1436<40k"}
 {"t": "2026-12-18 20:10:44 WIB", "mint": "3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump", "sym": "BALL", "reason": "liq 13193<20k"}
 {"t": "2026-12-18 20:10:45 WIB", "mint": "HQPUz9vdcQck1Q9Ggu4zQWRZt2WhpcHa9yccjfgXg6LG", "sym": "PAQT", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-18 20:25:33 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 852<40k"}
 {"t": "2026-12-18 20:25:35 WIB", "mint": "DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump", "sym": "gitworth", "reason": "vol1h 5025<40k"}
 {"t": "2026-12-18 20:26:21 WIB", "mint": "CzjfqbWQ8bv3ZdhehavuLPPdkmS9SGKFdSSuesgX1Tea", "sym": "Ponta", "reason": "liq 3546<20k"}
+{"t": "2026-12-18 20:26:23 WIB", "mint": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump", "sym": "Candle", "reason": "vol1h 15326<40k"}
+{"t": "2026-12-18 20:26:25 WIB", "mint": "DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump", "sym": "SAN", "reason": "vol1h 14<40k"}
+{"t": "2026-12-18 20:27:11 WIB", "mint": "A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump", "sym": "RELAY", "reason": "vol1h 17912<40k"}
+{"t": "2026-12-18 20:28:43 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 2<40k"}
+{"t": "2026-12-18 20:28:44 WIB", "mint": "HWDiTDLXDZHSG5qns2zsVPZGb9jrGSomUAsh9cbzpump", "sym": "SPIRAL", "reason": "vol1h 34744<40k"}
