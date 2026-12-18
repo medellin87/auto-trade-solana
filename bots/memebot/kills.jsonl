@@ -15157,3 +15157,6 @@
 {"t": "2026-12-19 03:33:40 WIB", "mint": "FoLiouEEwAbCRfjTwmVMCYD5Q6cpVHeGfh2gLZXMmeta", "sym": "FOLIO", "reason": "vol1h 160<40k"}
 {"t": "2026-12-19 03:33:42 WIB", "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump", "sym": "JIMMY", "reason": "vol1h 25322<40k"}
 {"t": "2026-12-19 03:33:43 WIB", "mint": "J9cTn8jbHaQBTSYQUqE5fUTooqA4neivMXQzeWYtpump", "sym": "SEAL", "reason": "vol1h 21976<40k"}
+{"t": "2026-12-19 03:34:30 WIB", "mint": "5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-19 03:34:31 WIB", "mint": "EHVvZCYeud4GgHhG7Pw2qS8yZWFstFYLrD2JeLkQpump", "sym": "UP", "reason": "liq 18676<20k"}
+{"t": "2026-12-19 03:34:33 WIB", "mint": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump", "sym": "RTM", "reason": "vol1h 73<40k"}
