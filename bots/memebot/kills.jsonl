@@ -15310,3 +15310,8 @@
 {"t": "2026-12-19 05:07:00 WIB", "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump", "sym": "TRD", "reason": "liq 14580<20k"}
 {"t": "2026-12-19 05:07:02 WIB", "mint": "3Ndk2KfcFVtmzsyUNWyHM3T263aEyidYPectdWmantis", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-19 05:08:34 WIB", "mint": "4AAgaZoYQd8Axdv93s1dXZ9qapbX6MANo9aS5pXmoney", "sym": "MONEYBALL", "reason": "vol1h 17209<40k"}
+{"t": "2026-12-19 05:10:07 WIB", "mint": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump", "sym": "CHEPE", "reason": "vol1h 25824<40k"}
+{"t": "2026-12-19 05:10:54 WIB", "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump", "sym": "ATTENTION", "reason": "liq 18838<20k"}
+{"t": "2026-12-19 05:10:55 WIB", "mint": "9LNaZvFEpuP1VkqQvoTWNMCrr9dXRvjQyXbXXsyUMbra", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-19 05:10:57 WIB", "mint": "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump", "sym": "TOKEN", "reason": "vol1h 456<40k"}
+{"t": "2026-12-19 05:11:43 WIB", "mint": "4AcRxg8VgqGUMdetAPufUMX47DGpmh2Tub2gcvFrUssd", "sym": "Pickles", "reason": "vol1h 3549<40k"}
