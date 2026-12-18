@@ -18935,3 +18935,7 @@
 {"t": "2026-12-18 11:59:11 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 178<40k"}
 {"t": "2026-12-18 11:59:13 WIB", "mint": "EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu", "sym": "ORBITAS", "reason": "vol1h 4629<40k"}
 {"t": "2026-12-18 11:59:59 WIB", "mint": "738WwDBG3ijoUaEDksy3h2yMtWRS3zs7KA2uv6H9pump", "sym": "IMG", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 12:00:01 WIB", "mint": "41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump", "sym": "Zerocoin", "reason": "liq 13754<20k"}
+{"t": "2026-12-18 12:01:33 WIB", "mint": "HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM", "sym": "HITLER", "reason": "vol1h 0<40k"}
+{"t": "2026-12-18 12:01:34 WIB", "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump", "sym": "BITCAT", "reason": "vol1h 8307<40k"}
+{"t": "2026-12-18 12:02:21 WIB", "mint": "BN7q2bKqRWKyevhDT2wCBxMxPsLj5ZDUaptUkhkDEGEN", "sym": "DMM", "reason": "vol1h 4<40k"}
