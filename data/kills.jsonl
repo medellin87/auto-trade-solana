@@ -1,6 +1,3 @@
-{"t": "2026-12-18 10:00:46 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 586<40k"}
-{"t": "2026-12-18 10:01:33 WIB", "mint": "9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump", "sym": "HOLDMAS", "reason": "vol1h 1556<40k"}
-{"t": "2026-12-18 10:02:19 WIB", "mint": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump", "sym": "ABTC", "reason": "liq 1152<20k"}
 {"t": "2026-12-18 10:02:21 WIB", "mint": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump", "sym": "Permanent", "reason": "liq 6969<20k"}
 {"t": "2026-12-18 10:03:08 WIB", "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump", "sym": "Polsia", "reason": "liq 5673<20k"}
 {"t": "2026-12-18 10:03:09 WIB", "mint": "7Q54fKGZ7p95Ny5vRs8GzjNGRav8jJNDTivqYZbYpump", "sym": "SENTIEL", "reason": "liq 0<20k"}
@@ -28,3 +25,6 @@
 {"t": "2026-12-18 10:18:45 WIB", "mint": "AY3mwfbd1YtAhPDEPePErH1acm9QXiMbx6J3SS2Vpump", "sym": "FruitBasket", "reason": "vol1h 31925<40k"}
 {"t": "2026-12-18 10:18:47 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 33808<40k"}
 {"t": "2026-12-18 10:21:49 WIB", "mint": "zCVMnMVnqWgP4W7X9sK3mZaqX2QxXvi87tdoqugpump", "sym": "REDHULK", "reason": "vol1h 5<40k"}
+{"t": "2026-12-18 10:22:35 WIB", "mint": "v1zLmLe8qvjhHpBButDSJ1qUj7W54MMYEfPrRNrpump", "sym": "401k", "reason": "vol1h 72<40k"}
+{"t": "2026-12-18 10:24:52 WIB", "mint": "BX3KMbV5PpTtwpmQKMnKUPXxe37QVdnZLNZD4w96pump", "sym": "Pasky", "reason": "vol1h 1537<40k"}
+{"t": "2026-12-18 10:24:54 WIB", "mint": "5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K", "sym": "SINGULARITY", "reason": "liq 12774<20k"}
