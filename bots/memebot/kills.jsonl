@@ -18875,3 +18875,5 @@
 {"t": "2026-12-18 11:08:02 WIB", "mint": "AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump", "sym": "LOVEBENCH", "reason": "liq 0<20k"}
 {"t": "2026-12-18 11:08:48 WIB", "mint": "441puudpJjRmdBNPDFEtMSYcQsa7XgDCmfEHwVcZpump", "sym": "PARW", "reason": "liq 10316<20k"}
 {"t": "2026-12-18 11:09:35 WIB", "mint": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump", "sym": "DOOM", "reason": "vol1h 4594<40k"}
+{"t": "2026-12-18 11:11:52 WIB", "mint": "8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump", "sym": "COLOSSE", "reason": "vol1h 413<40k"}
+{"t": "2026-12-18 11:12:39 WIB", "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump", "sym": "ARUNIKA", "reason": "risk:Low Liquidity"}
