@@ -19696,3 +19696,7 @@
 {"t": "2026-12-18 21:57:18 WIB", "mint": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump", "sym": "Candle", "reason": "vol1h 531<40k"}
 {"t": "2026-12-18 21:57:20 WIB", "mint": "DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump", "sym": "SAN", "reason": "vol1h 171<40k"}
 {"t": "2026-12-18 21:58:07 WIB", "mint": "A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump", "sym": "RELAY", "reason": "vol1h 8283<40k"}
+{"t": "2026-12-18 21:59:38 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 152<40k"}
+{"t": "2026-12-18 21:59:40 WIB", "mint": "HWDiTDLXDZHSG5qns2zsVPZGb9jrGSomUAsh9cbzpump", "sym": "SPIRAL", "reason": "vol1h 5<40k"}
+{"t": "2026-12-18 21:59:42 WIB", "mint": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump", "sym": "RTM", "reason": "liq 14095<20k"}
+{"t": "2026-12-18 22:00:28 WIB", "mint": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump", "sym": "SLUSH", "reason": "vol1h 15411<40k"}
