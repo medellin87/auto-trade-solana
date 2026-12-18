@@ -18872,3 +18872,6 @@
 {"t": "2026-12-18 11:07:11 WIB", "mint": "77HtTVbUhR3PsH38EXG7U1ZZjAYFuph8k6z3BBBspump", "sym": "Daniel", "reason": "vol1h 30125<40k"}
 {"t": "2026-12-18 11:07:13 WIB", "mint": "4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump", "sym": "DOOMSDAY", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-18 11:07:15 WIB", "mint": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump", "sym": "Santadia", "reason": "risk:Low Liquidity"}
+{"t": "2026-12-18 11:08:02 WIB", "mint": "AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump", "sym": "LOVEBENCH", "reason": "liq 0<20k"}
+{"t": "2026-12-18 11:08:48 WIB", "mint": "441puudpJjRmdBNPDFEtMSYcQsa7XgDCmfEHwVcZpump", "sym": "PARW", "reason": "liq 10316<20k"}
+{"t": "2026-12-18 11:09:35 WIB", "mint": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump", "sym": "DOOM", "reason": "vol1h 4594<40k"}
