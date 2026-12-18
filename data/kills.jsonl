@@ -1,6 +1,3 @@
-{"t": "2026-12-18 11:31:12 WIB", "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump", "sym": "BITCAT", "reason": "vol1h 7890<40k"}
-{"t": "2026-12-18 11:31:58 WIB", "mint": "BN7q2bKqRWKyevhDT2wCBxMxPsLj5ZDUaptUkhkDEGEN", "sym": "DMM", "reason": "vol1h 4<40k"}
-{"t": "2026-12-18 11:32:45 WIB", "mint": "9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump", "sym": "HOLDMAS", "reason": "vol1h 3050<40k"}
 {"t": "2026-12-18 11:33:32 WIB", "mint": "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump", "sym": "ABTC", "reason": "vol1h 31<40k"}
 {"t": "2026-12-18 11:34:18 WIB", "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump", "sym": "Polsia", "reason": "vol1h 6634<40k"}
 {"t": "2026-12-18 11:34:20 WIB", "mint": "7Q54fKGZ7p95Ny5vRs8GzjNGRav8jJNDTivqYZbYpump", "sym": "SENTIEL", "reason": "vol1h 8773<40k"}
@@ -28,3 +25,6 @@
 {"t": "2026-12-18 11:49:56 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 7404<40k"}
 {"t": "2026-12-18 11:49:58 WIB", "mint": "2fvQpNNnSiXNQnuASrfELbeJsjVtScTXJu4ng1GWpump", "sym": "HAPPYRAT", "reason": "vol1h 690<40k"}
 {"t": "2026-12-18 11:53:00 WIB", "mint": "zCVMnMVnqWgP4W7X9sK3mZaqX2QxXvi87tdoqugpump", "sym": "REDHULK", "reason": "vol1h 83<40k"}
+{"t": "2026-12-18 11:56:01 WIB", "mint": "BX3KMbV5PpTtwpmQKMnKUPXxe37QVdnZLNZD4w96pump", "sym": "Pasky", "reason": "vol1h 1870<40k"}
+{"t": "2026-12-18 11:56:03 WIB", "mint": "5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K", "sym": "SINGULARITY", "reason": "risk:Low Liquidity"}
+{"t": "2026-12-18 11:56:50 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 3622<40k"}
