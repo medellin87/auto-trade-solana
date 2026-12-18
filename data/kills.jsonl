@@ -1,7 +1,3 @@
-{"t": "2026-12-19 03:50:47 WIB", "mint": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump", "sym": "KURO", "reason": "vol1h 2145<40k"}
-{"t": "2026-12-19 03:50:48 WIB", "mint": "8Tur3G1J6Quv1vaLEM2uWkwJEGNTxGDrvouVphB8pump", "sym": "Bagwork", "reason": "vol1h 2<40k"}
-{"t": "2026-12-19 03:51:35 WIB", "mint": "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump", "sym": "20267", "reason": "liq 13457<20k"}
-{"t": "2026-12-19 03:51:36 WIB", "mint": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump", "sym": "Retail", "reason": "liq 16019<20k"}
 {"t": "2026-12-19 03:52:23 WIB", "mint": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid", "sym": "DSP", "reason": "vol1h 450<40k"}
 {"t": "2026-12-19 03:52:24 WIB", "mint": "8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump", "sym": "SILAS", "reason": "liq 0<20k"}
 {"t": "2026-12-19 03:53:11 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 8992<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-19 04:03:29 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 206<40k"}
 {"t": "2026-12-19 04:04:16 WIB", "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump", "sym": "JIMMY", "reason": "vol1h 17529<40k"}
 {"t": "2026-12-19 04:04:17 WIB", "mint": "J9cTn8jbHaQBTSYQUqE5fUTooqA4neivMXQzeWYtpump", "sym": "SEAL", "reason": "vol1h 19533<40k"}
+{"t": "2026-12-19 04:05:04 WIB", "mint": "5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-19 04:05:05 WIB", "mint": "EHVvZCYeud4GgHhG7Pw2qS8yZWFstFYLrD2JeLkQpump", "sym": "UP", "reason": "liq 1140<20k"}
+{"t": "2026-12-19 04:05:07 WIB", "mint": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump", "sym": "RTM", "reason": "vol1h 36<40k"}
+{"t": "2026-12-19 04:07:23 WIB", "mint": "4AAgaZoYQd8Axdv93s1dXZ9qapbX6MANo9aS5pXmoney", "sym": "MONEYBALL", "reason": "vol1h 23750<40k"}
