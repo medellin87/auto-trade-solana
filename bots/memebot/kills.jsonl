@@ -16398,3 +16398,6 @@
 {"t": "2026-12-19 17:06:11 WIB", "mint": "7rBgRwajyC9ZCKLu9Nr1jenY2Kz46dSmmaJAvuV2pump", "sym": "Collective", "reason": "liq 2098<20k"}
 {"t": "2026-12-19 17:07:42 WIB", "mint": "DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump", "sym": "WCR", "reason": "vol1h 3<40k"}
 {"t": "2026-12-19 17:09:59 WIB", "mint": "FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H", "sym": "COMPUTE", "reason": "vol1h 25703<40k"}
+{"t": "2026-12-19 17:11:31 WIB", "mint": "3nyaSC7mpaDXVaNfUkrAGQuRuMu2PXZt3ebGwbwCBAGS", "sym": "PUMP", "reason": "vol1h 2504<40k"}
+{"t": "2026-12-19 17:12:18 WIB", "mint": "FFDqKkCEACkzRNHSj9TEQHzzJnbJSs2hiYuGoC3HeJtU", "sym": "RATTLE", "reason": "vol1h 16537<40k"}
+{"t": "2026-12-19 17:12:19 WIB", "mint": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump", "sym": "RATTLESNAKE", "reason": "vol1h 7536<40k"}
