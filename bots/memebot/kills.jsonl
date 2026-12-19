@@ -16840,3 +16840,6 @@
 {"t": "2026-12-19 22:54:24 WIB", "mint": "77KPz9WxjZgKhLsaksnhAZ7xvXD65mmzZ5gvmrH1pump", "sym": "MERS-CoV", "reason": "vol1h 1532<40k"}
 {"t": "2026-12-19 22:55:11 WIB", "mint": "293AHhgKS3VXMsdgk1iWY9uUWzpXvu8UEoFg3JSrpump", "sym": "mao", "reason": "liq 0<20k"}
 {"t": "2026-12-19 22:57:28 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "score 0.573<0.6"}
+{"t": "2026-12-19 22:59:00 WIB", "mint": "8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump", "sym": "HOLD", "reason": "liq 0<20k"}
+{"t": "2026-12-19 23:00:32 WIB", "mint": "F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump", "sym": "WAVE", "reason": "LP locked 56%<90"}
+{"t": "2026-12-19 23:00:33 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "vol1h 347<40k"}
