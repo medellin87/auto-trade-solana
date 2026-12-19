@@ -16315,3 +16315,6 @@
 {"t": "2026-12-19 16:06:50 WIB", "mint": "DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump", "sym": "WCR", "reason": "vol1h 12000<40k"}
 {"t": "2026-12-19 16:06:51 WIB", "mint": "EDtW3GMPsxCFy5XDXACRhdsrH357y4QrpecxWtYtETCH", "sym": "DAVINCI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-19 16:09:08 WIB", "mint": "FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H", "sym": "COMPUTE", "reason": "liq 0<20k"}
+{"t": "2026-12-19 16:10:40 WIB", "mint": "3nyaSC7mpaDXVaNfUkrAGQuRuMu2PXZt3ebGwbwCBAGS", "sym": "PUMP", "reason": "vol1h 6318<40k"}
+{"t": "2026-12-19 16:11:26 WIB", "mint": "FFDqKkCEACkzRNHSj9TEQHzzJnbJSs2hiYuGoC3HeJtU", "sym": "RATTLE", "reason": "liq 0<20k"}
+{"t": "2026-12-19 16:11:28 WIB", "mint": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump", "sym": "RATTLESNAKE", "reason": "vol1h 22924<40k"}
