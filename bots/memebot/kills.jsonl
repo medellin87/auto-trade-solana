@@ -16951,3 +16951,8 @@
 {"t": "2026-12-20 00:31:26 WIB", "mint": "F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump", "sym": "WAVE", "reason": "vol1h 24<40k"}
 {"t": "2026-12-20 00:31:27 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "vol1h 5<40k"}
 {"t": "2026-12-20 00:32:59 WIB", "mint": "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump", "sym": "ANY", "reason": "liq 7964<20k"}
+{"t": "2026-12-20 00:33:46 WIB", "mint": "AX4Pc6QPeEwJcgM12SBBG7D3SWbr91MkB5kXQM2yFMuP", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-20 00:33:47 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 1710<40k"}
+{"t": "2026-12-20 00:35:19 WIB", "mint": "FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump", "sym": "HUG", "reason": "liq 14697<20k"}
+{"t": "2026-12-20 00:36:05 WIB", "mint": "5Qr4jWiPmRCAUNUi68rrWrLtJVV4UMXXx4EgTAcKrEfi", "sym": "e/tism", "reason": "vol1h 12333<40k"}
+{"t": "2026-12-20 00:36:07 WIB", "mint": "CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump", "sym": "TAYA", "reason": "vol1h 38<40k"}
