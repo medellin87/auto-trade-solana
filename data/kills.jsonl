@@ -1,9 +1,3 @@
-{"t": "2026-12-20 02:58:23 WIB", "mint": "g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump", "sym": "UNEMPLOYED", "reason": "vol1h 52<40k"}
-{"t": "2026-12-20 02:59:09 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 3803<40k"}
-{"t": "2026-12-20 02:59:56 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 11690<40k"}
-{"t": "2026-12-20 03:00:42 WIB", "mint": "GfD4fSTrtEnE4A3TExk3yH1j2AJLWPML8pdBvWaspump", "sym": "DAWAE", "reason": "vol1h 13363<40k"}
-{"t": "2026-12-20 03:02:16 WIB", "mint": "293PH4RTEskFVhvaBessrf66a4g4DkQ73eMtKVTapump", "sym": "SOLARIS", "reason": "vol1h 0<40k"}
-{"t": "2026-12-20 03:03:03 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "vol1h 84<40k"}
 {"t": "2026-12-20 03:04:35 WIB", "mint": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump", "sym": "Donut", "reason": "vol1h 21401<40k"}
 {"t": "2026-12-20 03:05:21 WIB", "mint": "AX4Pc6QPeEwJcgM12SBBG7D3SWbr91MkB5kXQM2yFMuP", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-20 03:05:23 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 628<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-20 03:20:54 WIB", "mint": "6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump", "sym": "VYCKA", "reason": "vol1h 344<40k"}
 {"t": "2026-12-20 03:20:55 WIB", "mint": "EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump", "sym": "CHIPS", "reason": "vol1h 10080<40k"}
 {"t": "2026-12-20 03:20:57 WIB", "mint": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump", "sym": "KURO", "reason": "vol1h 1016<40k"}
+{"t": "2026-12-20 03:21:43 WIB", "mint": "9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump", "sym": "RUCKUS", "reason": "vol1h 22584<40k"}
+{"t": "2026-12-20 03:21:45 WIB", "mint": "HJBYhpWYxmSQHQjySRvZFDwpN98F9RQPn9tdBQmmpump", "sym": "SANTARALLY", "reason": "vol1h 18861<40k"}
+{"t": "2026-12-20 03:22:31 WIB", "mint": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump", "sym": "SANTAMUS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-20 03:22:33 WIB", "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump", "sym": "Santa", "reason": "score 0.244<0.6"}
+{"t": "2026-12-20 03:22:37 WIB", "mint": "Bh153bF55f9jnd7bQmpteqypJY22jvcEMw8bWTsHpump", "sym": "RTM", "reason": "vol1h 0<40k"}
+{"t": "2026-12-20 03:23:23 WIB", "mint": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump", "sym": "SANTARALLY", "reason": "vol1h 0<40k"}
