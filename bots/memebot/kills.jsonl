@@ -16918,3 +16918,7 @@
 {"t": "2026-12-20 00:02:45 WIB", "mint": "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump", "sym": "ANY", "reason": "liq 12303<20k"}
 {"t": "2026-12-20 00:03:31 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 2433<40k"}
 {"t": "2026-12-20 00:03:33 WIB", "mint": "AX4Pc6QPeEwJcgM12SBBG7D3SWbr91MkB5kXQM2yFMuP", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-20 00:05:51 WIB", "mint": "5Qr4jWiPmRCAUNUi68rrWrLtJVV4UMXXx4EgTAcKrEfi", "sym": "e/tism", "reason": "vol1h 7936<40k"}
+{"t": "2026-12-20 00:05:53 WIB", "mint": "CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump", "sym": "TAYA", "reason": "vol1h 187<40k"}
+{"t": "2026-12-20 00:07:25 WIB", "mint": "6aVcJscMcn9sPpqzSxJf52grcq9hd3bFtzsMzmUFpump", "sym": "catmas", "reason": "vol1h 29179<40k"}
+{"t": "2026-12-20 00:08:11 WIB", "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump", "sym": "Achi", "reason": "vol1h 2400<40k"}
