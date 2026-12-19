@@ -16915,3 +16915,6 @@
 {"t": "2026-12-19 23:59:40 WIB", "mint": "8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump", "sym": "HOLD", "reason": "vol1h 56<40k"}
 {"t": "2026-12-20 00:01:11 WIB", "mint": "F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump", "sym": "WAVE", "reason": "vol1h 32921<40k"}
 {"t": "2026-12-20 00:01:13 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "vol1h 16<40k"}
+{"t": "2026-12-20 00:02:45 WIB", "mint": "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump", "sym": "ANY", "reason": "liq 12303<20k"}
+{"t": "2026-12-20 00:03:31 WIB", "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump", "sym": "ROBMAS", "reason": "vol1h 2433<40k"}
+{"t": "2026-12-20 00:03:33 WIB", "mint": "AX4Pc6QPeEwJcgM12SBBG7D3SWbr91MkB5kXQM2yFMuP", "sym": "?", "reason": "no solana pair"}
