@@ -17018,3 +17018,6 @@
 {"t": "2026-12-20 01:27:19 WIB", "mint": "g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump", "sym": "UNEMPLOYED", "reason": "liq 1826<20k"}
 {"t": "2026-12-20 01:27:21 WIB", "mint": "7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump", "sym": "FIX6900", "reason": "vol1h 3331<40k"}
 {"t": "2026-12-20 01:28:08 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 6936<40k"}
+{"t": "2026-12-20 01:28:54 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 29256<40k"}
+{"t": "2026-12-20 01:30:26 WIB", "mint": "8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump", "sym": "HOLD", "reason": "vol1h 22<40k"}
+{"t": "2026-12-20 01:31:13 WIB", "mint": "293PH4RTEskFVhvaBessrf66a4g4DkQ73eMtKVTapump", "sym": "SOLARIS", "reason": "vol1h 13207<40k"}
