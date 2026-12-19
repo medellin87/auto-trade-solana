@@ -15915,3 +15915,6 @@
 {"t": "2026-12-19 11:34:47 WIB", "mint": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump", "sym": "tip", "reason": "score 0.471<0.6"}
 {"t": "2026-12-19 11:34:49 WIB", "mint": "HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump", "sym": "SC", "reason": "liq 14007<20k"}
 {"t": "2026-12-19 11:35:35 WIB", "mint": "7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump", "sym": "THUMB", "reason": "vol1h 786<40k"}
+{"t": "2026-12-19 11:37:52 WIB", "mint": "8EUm4fBSfqLkEvYC1cMtqUe5jRNiCSJWzcyMwVMjpump", "sym": "ETH", "reason": "vol1h 9<40k"}
+{"t": "2026-12-19 11:39:24 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 1141<40k"}
+{"t": "2026-12-19 11:39:26 WIB", "mint": "5hSy1LvyZc71KKrWw7rQYC7xjaVEX84oi1Nb8q7Fpump", "sym": "BABYPEPE", "reason": "vol1h 0<40k"}
