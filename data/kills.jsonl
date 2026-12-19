@@ -1,9 +1,3 @@
-{"t": "2026-12-20 05:32:04 WIB", "mint": "4dG6nXqcKymN2RmJkB8ZgmZGuFEAWyei4ugPetqspump", "sym": "SATL", "reason": "liq 0<20k"}
-{"t": "2026-12-20 05:33:36 WIB", "mint": "F5eDhfbodUyMS4UCfmnpjNQwte3sPLzZH5XXpwGnXX4e", "sym": "LAIRED", "reason": "vol1h 19582<40k"}
-{"t": "2026-12-20 05:34:22 WIB", "mint": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump", "sym": "CA", "reason": "liq 18228<20k"}
-{"t": "2026-12-20 05:35:09 WIB", "mint": "3wjzgJ8RufK2LEp7hCxKtWmZAnDBdQZinkTHVS3QfJEb", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-20 05:36:40 WIB", "mint": "BateFy849eF3hgKUVrep6cFga7Gk69xTnPD6rnJzpump", "sym": "PROOF", "reason": "vol1h 16749<40k"}
-{"t": "2026-12-20 05:36:42 WIB", "mint": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump", "sym": "Donut", "reason": "vol1h 10837<40k"}
 {"t": "2026-12-20 05:37:29 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 2201<40k"}
 {"t": "2026-12-20 05:37:30 WIB", "mint": "8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump", "sym": "goldcoin", "reason": "liq 5333<20k"}
 {"t": "2026-12-20 05:39:04 WIB", "mint": "8PiwTcVadReBStse5CFcacK9Z9eRDo9AYRZ3JfhcKW9y", "sym": "DECLAUDE", "reason": "liq 5268<20k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-20 05:50:38 WIB", "mint": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump", "sym": "OSTR", "reason": "top10 31.0%>25"}
 {"t": "2026-12-20 05:51:25 WIB", "mint": "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump", "sym": "GROOM", "reason": "vol1h 21178<40k"}
 {"t": "2026-12-20 05:51:27 WIB", "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump", "sym": "JIMMY", "reason": "vol1h 864<40k"}
+{"t": "2026-12-20 05:52:13 WIB", "mint": "8DXqVUopcdviLvujTcpwEqkKzB43Arp6E1axzsEE5Btq", "sym": "moin", "reason": "vol1h 2336<40k"}
+{"t": "2026-12-20 05:53:00 WIB", "mint": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump", "sym": "KURO", "reason": "vol1h 216<40k"}
+{"t": "2026-12-20 05:54:32 WIB", "mint": "EH49WUDKum9mRtDu2XXaEvs5uvgfAwtxJjH3B9HVpump", "sym": "COMPUTE", "reason": "liq 1886<20k"}
+{"t": "2026-12-20 05:54:33 WIB", "mint": "HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime", "sym": "2he", "reason": "vol1h 15503<40k"}
+{"t": "2026-12-20 05:54:35 WIB", "mint": "A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump", "sym": "SANTADOGE", "reason": "liq 17265<20k"}
+{"t": "2026-12-20 05:54:36 WIB", "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump", "sym": "Santa", "reason": "vol1h 20434<40k"}
