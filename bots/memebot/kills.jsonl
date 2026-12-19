@@ -16735,3 +16735,6 @@
 {"t": "2026-12-19 21:22:09 WIB", "mint": "6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump", "sym": "WAVE", "reason": "vol1h 0<40k"}
 {"t": "2026-12-19 21:22:10 WIB", "mint": "3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump", "sym": "Grotlings", "reason": "vol1h 6708<40k"}
 {"t": "2026-12-19 21:25:12 WIB", "mint": "HzSh48EnZp96dZs1BCEvZeULuMG4wsiLyGQNHhkHhrqn", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-19 21:26:46 WIB", "mint": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8", "sym": "INUTILITY", "reason": "score 0.361<0.6"}
+{"t": "2026-12-19 21:26:48 WIB", "mint": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump", "sym": "BAWK", "reason": "vol1h 32974<40k"}
+{"t": "2026-12-19 21:28:20 WIB", "mint": "8yr5GZSwEhmPBCRxPig6gkN5w3EoqGf9TdwWTA7UAauc", "sym": "SPEED", "reason": "vol1h 0<40k"}
