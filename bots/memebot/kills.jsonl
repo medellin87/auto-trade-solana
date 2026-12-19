@@ -15504,3 +15504,9 @@
 {"t": "2026-12-19 07:12:42 WIB", "mint": "9LNaZvFEpuP1VkqQvoTWNMCrr9dXRvjQyXbXXsyUMbra", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-19 07:13:31 WIB", "mint": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump", "sym": "T100", "reason": "vol1h 20616<40k"}
 {"t": "2026-12-19 07:15:02 WIB", "mint": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa", "sym": "DAUNTLESS", "reason": "vol1h 572<40k"}
+{"t": "2026-12-19 07:16:34 WIB", "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump", "sym": "CLANKER", "reason": "LP locked 52%<90"}
+{"t": "2026-12-19 07:16:36 WIB", "mint": "55Mo7ykr1TzkFtouE6pXW51qdqgx5A4aHy4GjXDipump", "sym": "AMC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-19 07:16:38 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 3<40k"}
+{"t": "2026-12-19 07:16:39 WIB", "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump", "sym": "Polsia", "reason": "vol1h 395<40k"}
+{"t": "2026-12-19 07:17:26 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 593<40k"}
+{"t": "2026-12-19 07:18:12 WIB", "mint": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa", "sym": "ALPHA", "reason": "vol1h 635<40k"}
