@@ -18997,3 +18997,10 @@
 {"t": "2026-12-21 02:01:10 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 5102<40k"}
 {"t": "2026-12-21 02:01:12 WIB", "mint": "F6iJSYaeYippjcAo1FMBJin64TDSgenMxy2CKvJhpump", "sym": "Simulations", "reason": "vol1h 17456<40k"}
 {"t": "2026-12-21 02:01:59 WIB", "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump", "sym": "NOSAAS", "reason": "vol1h 389<40k"}
+{"t": "2026-12-21 02:02:45 WIB", "mint": "AT3q6pFeY3isoJKB3FJNu2gibj1t9VgNUPiQFbsFpump", "sym": "MISANTHROPIC", "reason": "vol1h 29524<40k"}
+{"t": "2026-12-21 02:03:32 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 0<40k"}
+{"t": "2026-12-21 02:03:33 WIB", "mint": "5daYhGE25BxjSxWqHhvhUWDLKKEzLJbWht8mxndETCH", "sym": "BLOCKFLY", "reason": "vol1h 13874<40k"}
+{"t": "2026-12-21 02:03:35 WIB", "mint": "8MohwPY3hm8SJfQGi4KuDfKTMeisGhcGiTa7yEFabray", "sym": "ALNOOR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-21 02:04:22 WIB", "mint": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH", "sym": "RUNES", "reason": "score 0.55<0.6"}
+{"t": "2026-12-21 02:04:24 WIB", "mint": "DUiF73v4VftA5XBoBeo6Ehe6kDkfoKqxavBvNtf3ETCH", "sym": "SATOSHI", "reason": "liq 0<20k"}
+{"t": "2026-12-21 02:04:25 WIB", "mint": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1", "sym": "3301", "reason": "vol1h 331<40k"}
