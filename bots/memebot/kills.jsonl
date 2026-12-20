@@ -18859,3 +18859,11 @@
 {"t": "2026-12-21 00:29:42 WIB", "mint": "DUMMkDYVfAfnfoYgepwwJFoVEVKRUpEUDyESdmAJpump", "sym": "RYX", "reason": "vol1h 5866<40k"}
 {"t": "2026-12-21 00:29:43 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 780<40k"}
 {"t": "2026-12-21 00:29:45 WIB", "mint": "Ge7WkwHMM7mJZeaPXdeBWQ2wq7MmHHGNJYqAxNZZpump", "sym": "m\u00e8o", "reason": "vol1h 0<40k"}
+{"t": "2026-12-21 00:30:32 WIB", "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump", "sym": "NOSAAS", "reason": "vol1h 827<40k"}
+{"t": "2026-12-21 00:31:18 WIB", "mint": "2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump", "sym": "SOLA", "reason": "vol1h 9276<40k"}
+{"t": "2026-12-21 00:32:05 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 157<40k"}
+{"t": "2026-12-21 00:32:06 WIB", "mint": "z8fKqttqXBz1McQQGiVBThKyjahiEhmMqGekKpMor1x", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-21 00:32:08 WIB", "mint": "8MohwPY3hm8SJfQGi4KuDfKTMeisGhcGiTa7yEFabray", "sym": "ALNOOR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-21 00:32:55 WIB", "mint": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH", "sym": "RUNES", "reason": "liq 18883<20k"}
+{"t": "2026-12-21 00:32:56 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-21 00:32:58 WIB", "mint": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1", "sym": "3301", "reason": "vol1h 241<40k"}
