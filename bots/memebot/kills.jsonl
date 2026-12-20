@@ -19143,3 +19143,6 @@
 {"t": "2026-12-21 03:40:26 WIB", "mint": "7aPiTmE9LkguG3vW1Y9fRaKeYYaAdvyPFiRLcgbepump", "sym": "BTC", "reason": "vol1h 0<40k"}
 {"t": "2026-12-21 03:41:13 WIB", "mint": "3uycZ8qbqEu2zwFZHydhf2VuiN6KNzWkKnPmS3sEETCH", "sym": "BCAT", "reason": "vol1h 0<40k"}
 {"t": "2026-12-21 03:42:44 WIB", "mint": "CrKQa71suESLYcd3A4QjkwyM1eiT3uN9XVMHuKTVpump", "sym": "DOUGH ", "reason": "vol1h 2981<40k"}
+{"t": "2026-12-21 03:43:31 WIB", "mint": "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn", "sym": "DOGEMAS", "reason": "vol1h 14545<40k"}
+{"t": "2026-12-21 03:43:33 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 5490<40k"}
+{"t": "2026-12-21 03:45:06 WIB", "mint": "ECePE3wp2fovRonCBc98SKNeNFzjXeAZiECJfcMUETCH", "sym": "ESTR", "reason": "liq 15533<20k"}
