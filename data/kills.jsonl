@@ -1,9 +1,3 @@
-{"t": "2026-12-20 21:55:09 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1206<40k"}
-{"t": "2026-12-20 21:55:10 WIB", "mint": "GmccRz2ziSpb1tYyPysMyb7c3LYdAhijoKurpmcypump", "sym": "BRC", "reason": "vol1h 5569<40k"}
-{"t": "2026-12-20 21:55:57 WIB", "mint": "EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump", "sym": "ZENITH", "reason": "vol1h 1354<40k"}
-{"t": "2026-12-20 21:55:59 WIB", "mint": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump", "sym": "Rotabo", "reason": "vol1h 117<40k"}
-{"t": "2026-12-20 21:56:45 WIB", "mint": "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump", "sym": "FASTERMP", "reason": "vol1h 1162<40k"}
-{"t": "2026-12-20 21:56:47 WIB", "mint": "3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump", "sym": "Billion", "reason": "vol1h 1515<40k"}
 {"t": "2026-12-20 21:57:33 WIB", "mint": "CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump", "sym": "DOR", "reason": "vol1h 130<40k"}
 {"t": "2026-12-20 21:58:20 WIB", "mint": "Ge7WkwHMM7mJZeaPXdeBWQ2wq7MmHHGNJYqAxNZZpump", "sym": "m\u00e8o", "reason": "liq 1345<20k"}
 {"t": "2026-12-20 21:58:21 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 418<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-20 22:14:37 WIB", "mint": "j9mzYU58xFCyqLQKbjMBghpg9E66HKEbC92e9SV3A2i", "sym": "BTCs", "reason": "vol1h 310<40k"}
 {"t": "2026-12-20 22:16:09 WIB", "mint": "GDf6y6bGu229SYyC5jn88LDXfaxtEYvLHmyv8F5Hpump", "sym": "LP", "reason": "vol1h 325<40k"}
 {"t": "2026-12-20 22:16:55 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 3343<40k"}
+{"t": "2026-12-20 22:19:12 WIB", "mint": "A3fCTeJwa8o6b5F9yKBV7TMBUj1jSS9FcsW8VfVmpump", "sym": "STRKPAD", "reason": "vol1h 38517<40k"}
+{"t": "2026-12-20 22:19:58 WIB", "mint": "3RVvWcJHm7pwbfXgBFn8rM5ac268XEUcZc9TCReHEFTS", "sym": "CoalInu", "reason": "vol1h 48<40k"}
+{"t": "2026-12-20 22:20:00 WIB", "mint": "HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump", "sym": "\u7dcf", "reason": "vol1h 9888<40k"}
+{"t": "2026-12-20 22:20:47 WIB", "mint": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump", "sym": "Planwise", "reason": "vol1h 2155<40k"}
+{"t": "2026-12-20 22:20:48 WIB", "mint": "EPB5QJbJUiGUjRfg5igaSRbwTGmf8AFek16xuyhBpump", "sym": "UNSUB", "reason": "vol1h 24<40k"}
+{"t": "2026-12-20 22:20:50 WIB", "mint": "BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump", "sym": "BOB", "reason": "vol1h 7782<40k"}
