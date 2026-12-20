@@ -17473,3 +17473,7 @@
 {"t": "2026-12-20 07:03:10 WIB", "mint": "AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump", "sym": "rovers", "reason": "vol1h 27182<40k"}
 {"t": "2026-12-20 07:03:11 WIB", "mint": "4dG6nXqcKymN2RmJkB8ZgmZGuFEAWyei4ugPetqspump", "sym": "SATL", "reason": "vol1h 15172<40k"}
 {"t": "2026-12-20 07:04:00 WIB", "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump", "sym": "Santa", "reason": "vol1h 14312<40k"}
+{"t": "2026-12-20 07:05:32 WIB", "mint": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump", "sym": "CA", "reason": "score 0.57<0.6"}
+{"t": "2026-12-20 07:06:19 WIB", "mint": "3wjzgJ8RufK2LEp7hCxKtWmZAnDBdQZinkTHVS3QfJEb", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-20 07:07:50 WIB", "mint": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump", "sym": "Donut", "reason": "vol1h 6906<40k"}
+{"t": "2026-12-20 07:07:52 WIB", "mint": "BateFy849eF3hgKUVrep6cFga7Gk69xTnPD6rnJzpump", "sym": "PROOF", "reason": "vol1h 11875<40k"}
