@@ -18737,3 +18737,11 @@
 {"t": "2026-12-20 22:57:04 WIB", "mint": "3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump", "sym": "Billion", "reason": "vol1h 2505<40k"}
 {"t": "2026-12-20 22:57:06 WIB", "mint": "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump", "sym": "FASTERMP", "reason": "vol1h 7596<40k"}
 {"t": "2026-12-20 22:57:52 WIB", "mint": "CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump", "sym": "DOR", "reason": "vol1h 21<40k"}
+{"t": "2026-12-20 22:58:39 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 537<40k"}
+{"t": "2026-12-20 22:58:41 WIB", "mint": "Ge7WkwHMM7mJZeaPXdeBWQ2wq7MmHHGNJYqAxNZZpump", "sym": "m\u00e8o", "reason": "vol1h 79<40k"}
+{"t": "2026-12-20 22:59:27 WIB", "mint": "CdEysDSpDTjyQ2MLQF5BeJSXTUhnTkAs8divoNifpump", "sym": "MACHINA", "reason": "vol1h 1163<40k"}
+{"t": "2026-12-20 22:59:29 WIB", "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump", "sym": "NOSAAS", "reason": "vol1h 2675<40k"}
+{"t": "2026-12-20 23:00:15 WIB", "mint": "2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump", "sym": "SOLA", "reason": "vol1h 9738<40k"}
+{"t": "2026-12-20 23:01:02 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 159<40k"}
+{"t": "2026-12-20 23:01:03 WIB", "mint": "z8fKqttqXBz1McQQGiVBThKyjahiEhmMqGekKpMor1x", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-20 23:01:05 WIB", "mint": "8MohwPY3hm8SJfQGi4KuDfKTMeisGhcGiTa7yEFabray", "sym": "ALNOOR", "reason": "vol1h 11<40k"}
