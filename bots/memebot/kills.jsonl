@@ -19249,3 +19249,7 @@
 {"t": "2026-12-21 05:04:05 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 686<40k"}
 {"t": "2026-12-21 05:04:52 WIB", "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump", "sym": "NOSAAS", "reason": "vol1h 810<40k"}
 {"t": "2026-12-21 05:05:38 WIB", "mint": "29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump", "sym": "FWOGBOY", "reason": "vol1h 21999<40k"}
+{"t": "2026-12-21 05:06:25 WIB", "mint": "BULLENxRbvuwjo4DLBKBbh23cNQ4ZbpDeQKuoVXL7exN", "sym": "BULLEN", "reason": "vol1h 68<40k"}
+{"t": "2026-12-21 05:06:26 WIB", "mint": "EZschmjVqCQyTebez9Zd9WPuUL2szbf3jHvunKmJpump", "sym": "ROBINC", "reason": "vol1h 16266<40k"}
+{"t": "2026-12-21 05:07:13 WIB", "mint": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH", "sym": "RUNES", "reason": "vol1h 39486<40k"}
+{"t": "2026-12-21 05:08:00 WIB", "mint": "EvA8LNyq8v2uv7uH3phrdorQSJPQoBJWiGXEKX5qETCH", "sym": "ATOMS", "reason": "vol1h 22068<40k"}
