@@ -18330,3 +18330,6 @@
 {"t": "2026-12-20 17:32:18 WIB", "mint": "BnENaLw9GNQJHr1MMUYR4DhVsAxMLMnEc8HnfiYGpump", "sym": "SANTARALLY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-20 17:33:04 WIB", "mint": "C7uw1HZVav2jcTURtzH7twpKCZ1jA2nkkChmCazvpump", "sym": "COPYCAT", "reason": "liq 0<20k"}
 {"t": "2026-12-20 17:33:06 WIB", "mint": "4uPvCTPF2pG94iyyufDQ9MQ2434D9jssrap891vJTsub", "sym": "sub", "reason": "vol1h 30309<40k"}
+{"t": "2026-12-20 17:34:37 WIB", "mint": "5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump", "sym": "DECLAUDE", "reason": "vol1h 12<40k"}
+{"t": "2026-12-20 17:34:39 WIB", "mint": "8Wg3pAZYfqmtDLsNheQFe2bXHj6Qmdzprt7RGTQPpump", "sym": "BANT", "reason": "liq 1245<20k"}
+{"t": "2026-12-20 17:35:26 WIB", "mint": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu", "sym": "OFFICENOUN", "reason": "vol1h 17737<40k"}
