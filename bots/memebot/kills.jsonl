@@ -18913,3 +18913,9 @@
 {"t": "2026-12-21 01:03:24 WIB", "mint": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH", "sym": "RUNES", "reason": "liq 18402<20k"}
 {"t": "2026-12-21 01:03:26 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-21 01:03:27 WIB", "mint": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1", "sym": "3301", "reason": "vol1h 126<40k"}
+{"t": "2026-12-21 01:04:14 WIB", "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump", "sym": "SLOP", "reason": "liq 0<20k"}
+{"t": "2026-12-21 01:05:45 WIB", "mint": "6udKoj1QnzZSffG7GD1VZGmuPMuNvKGKCm1d4gL3Sfaa", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-21 01:06:32 WIB", "mint": "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn", "sym": "\u306b\u304f\u307e\u308b", "reason": "vol1h 740<40k"}
+{"t": "2026-12-21 01:06:34 WIB", "mint": "BAWtPLwWDxxivjWknDmrXJAXKhJeec4MJDWrr9sfpump", "sym": "AI-02", "reason": "vol1h 1217<40k"}
+{"t": "2026-12-21 01:06:35 WIB", "mint": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump", "sym": "GIWAdex", "reason": "vol1h 63<40k"}
+{"t": "2026-12-21 01:06:37 WIB", "mint": "5KcLKcnHmaw53eU1yuCLLCGbFCVhrfcbiXkUkjGPpump", "sym": "STABLES", "reason": "vol1h 9563<40k"}
