@@ -17463,3 +17463,7 @@
 {"t": "2026-12-20 06:55:24 WIB", "mint": "A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump", "sym": "SANTADOGE", "reason": "liq 1308<20k"}
 {"t": "2026-12-20 06:56:10 WIB", "mint": "AGUtUcsB31B7kiGrrzckMCaa96KJY2cnWK9gRk39pump", "sym": "KISS", "reason": "vol1h 4563<40k"}
 {"t": "2026-12-20 06:57:42 WIB", "mint": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump", "sym": "WASTED", "reason": "vol1h 338<40k"}
+{"t": "2026-12-20 06:59:59 WIB", "mint": "293YDhaTfzimbWxmYsM9ev2rLEURLi6NZK4fh5cRpump", "sym": "bl0b", "reason": "vol1h 2<40k"}
+{"t": "2026-12-20 07:00:45 WIB", "mint": "9pE3gxXLQFBNGsUgQHg655kteRewRDzUkSh8ZzNkpump", "sym": "Tuzki", "reason": "liq 5277<20k"}
+{"t": "2026-12-20 07:00:47 WIB", "mint": "BuBCt27MhC4LjF5Xdzp3juvfu6Qa3tVAxpSz8vEYCoiL", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-20 07:01:34 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 175<40k"}
