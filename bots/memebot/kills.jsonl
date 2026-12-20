@@ -19229,3 +19229,7 @@
 {"t": "2026-12-21 04:46:15 WIB", "mint": "ECePE3wp2fovRonCBc98SKNeNFzjXeAZiECJfcMUETCH", "sym": "ESTR", "reason": "vol1h 32055<40k"}
 {"t": "2026-12-21 04:47:47 WIB", "mint": "9BxTtBGuk1Epk4BWXUHTi6F7eBXBBYt9NGxgmf2qDATA", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-21 04:47:48 WIB", "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump", "sym": "NYAN", "reason": "vol1h 6549<40k"}
+{"t": "2026-12-21 04:52:20 WIB", "mint": "BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump", "sym": "canvas", "reason": "liq 0<20k"}
+{"t": "2026-12-21 04:52:22 WIB", "mint": "5aqY6Cmst33c3xKENnzp1BLMTtk98iu7sh8YAXPapump", "sym": "ROBINC", "reason": "vol1h 6419<40k"}
+{"t": "2026-12-21 04:52:23 WIB", "mint": "EAaje3gs8tPkVPDjGkYuoo2QZ6VN3geYfRDKq74qpump", "sym": "BISCOTTI", "reason": "vol1h 26167<40k"}
+{"t": "2026-12-21 04:53:10 WIB", "mint": "3Hiu7EYU9wHhiH9L2FZW2qTE1KQC4RYZAqYqo3YGETCH", "sym": "BITCOIN", "reason": "vol1h 17567<40k"}
