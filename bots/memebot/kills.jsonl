@@ -19206,3 +19206,8 @@
 {"t": "2026-12-21 04:32:07 WIB", "mint": "3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump", "sym": "Billion", "reason": "vol1h 591<40k"}
 {"t": "2026-12-21 04:32:08 WIB", "mint": "F37gwsupFjjnf5WcAJ4gwSLF7d1Qt98GqnpraiSum1SH", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-21 04:32:10 WIB", "mint": "hAVc41E6519wT2i9sbhjGQMjjviHA2smDxGjrF6pump", "sym": "DOGEMAS", "reason": "vol1h 1114<40k"}
+{"t": "2026-12-21 04:32:56 WIB", "mint": "FKAeAPwyao6DquYz3QLNYkWEfPRac7b13CwPnjC8pump", "sym": "MeiMei", "reason": "liq 0<20k"}
+{"t": "2026-12-21 04:33:43 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 2484<40k"}
+{"t": "2026-12-21 04:34:30 WIB", "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump", "sym": "NOSAAS", "reason": "vol1h 958<40k"}
+{"t": "2026-12-21 04:35:16 WIB", "mint": "29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump", "sym": "FWOGBOY", "reason": "vol1h 34960<40k"}
+{"t": "2026-12-21 04:35:18 WIB", "mint": "9eiXpuW3pmUW581RpqYf2UnNGmpf3CqqZVtQoYn9pump", "sym": "SLOP", "reason": "vol1h 5<40k"}
