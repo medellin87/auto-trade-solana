@@ -18592,3 +18592,8 @@
 {"t": "2026-12-20 21:00:57 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-20 21:01:43 WIB", "mint": "Hka8DdnpVF4gq2PqgCWhs2k7rGZbxSQifKbQWmoQpump", "sym": "SIMPLEX", "reason": "liq 0<20k"}
 {"t": "2026-12-20 21:01:45 WIB", "mint": "9LyFrnsTJCF9byFNbmsd8sDDdfXMkbehBs3KimxpRUNE", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-20 21:03:16 WIB", "mint": "36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump", "sym": "Wochi", "reason": "vol1h 10<40k"}
+{"t": "2026-12-20 21:03:18 WIB", "mint": "G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump", "sym": "CAT", "reason": "vol1h 5<40k"}
+{"t": "2026-12-20 21:04:04 WIB", "mint": "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn", "sym": "\u306b\u304f\u307e\u308b", "reason": "vol1h 1498<40k"}
+{"t": "2026-12-20 21:04:06 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 0<40k"}
+{"t": "2026-12-20 21:04:53 WIB", "mint": "D5gJBnUi6fWXGbftaykY8bBvo5KgUttKWSoZ7KtHZv4v", "sym": "ERB", "reason": "vol1h 5318<40k"}
