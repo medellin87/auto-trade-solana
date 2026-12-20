@@ -17630,3 +17630,6 @@
 {"t": "2026-12-20 09:04:00 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 2191<40k"}
 {"t": "2026-12-20 09:04:01 WIB", "mint": "F7eRWkWd3oz1gsRNebynNsqY6917FrQe8kLNAdn9pump", "sym": "Thor", "reason": "vol1h 4886<40k"}
 {"t": "2026-12-20 09:04:03 WIB", "mint": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump", "sym": "e/opt", "reason": "vol1h 24680<40k"}
+{"t": "2026-12-20 09:04:50 WIB", "mint": "42fEcC8RE3XeZTsm7LNxcqeNiaSffRbQfRt26FQ1pump", "sym": "OS", "reason": "score 0.33<0.6"}
+{"t": "2026-12-20 09:05:36 WIB", "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump", "sym": "Santa", "reason": "vol1h 7987<40k"}
+{"t": "2026-12-20 09:06:23 WIB", "mint": "FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump", "sym": "LIPREADER", "reason": "liq 7009<20k"}
