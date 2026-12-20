@@ -1,8 +1,3 @@
-{"t": "2026-12-21 01:58:06 WIB", "mint": "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump", "sym": "MEDITATION", "reason": "vol1h 0<40k"}
-{"t": "2026-12-21 01:59:37 WIB", "mint": "FSdva1ou9MgTwqhsH2X3NwMgukb7xqiJYdRRsJM4pump", "sym": "MISANTHROPIC", "reason": "vol1h 6139<40k"}
-{"t": "2026-12-21 01:59:39 WIB", "mint": "3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump", "sym": "Billion", "reason": "vol1h 321<40k"}
-{"t": "2026-12-21 02:01:10 WIB", "mint": "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump", "sym": "settle", "reason": "vol1h 5102<40k"}
-{"t": "2026-12-21 02:01:12 WIB", "mint": "F6iJSYaeYippjcAo1FMBJin64TDSgenMxy2CKvJhpump", "sym": "Simulations", "reason": "vol1h 17456<40k"}
 {"t": "2026-12-21 02:01:59 WIB", "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump", "sym": "NOSAAS", "reason": "vol1h 389<40k"}
 {"t": "2026-12-21 02:02:45 WIB", "mint": "AT3q6pFeY3isoJKB3FJNu2gibj1t9VgNUPiQFbsFpump", "sym": "MISANTHROPIC", "reason": "vol1h 29524<40k"}
 {"t": "2026-12-21 02:03:32 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-21 02:15:19 WIB", "mint": "F99gXhFAbcC8qHZZgn6wE2sTnFRtaccoAGxQvYEwpump", "sym": "NEURA", "reason": "vol1h 27955<40k"}
 {"t": "2026-12-21 02:15:21 WIB", "mint": "6WQwF9Yp1qHitTJf3q3qCiMhnEhd5fChyQCq7yftpump", "sym": "AUTONOMOUS", "reason": "liq 11072<20k"}
 {"t": "2026-12-21 02:16:53 WIB", "mint": "EzVKpKetvzqBvZoEMhvuu6SwRK5FrrS7czNwv6dYYo4Q", "sym": "RATBRAIN", "reason": "vol1h 35632<40k"}
+{"t": "2026-12-21 02:18:24 WIB", "mint": "A7WiAdnRVpDjLRSZXx4g49SudpzveYNew6worCxppump", "sym": "FLATULENCE", "reason": "vol1h 22776<40k"}
+{"t": "2026-12-21 02:19:11 WIB", "mint": "8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump", "sym": "Flywheel", "reason": "liq 2158<20k"}
+{"t": "2026-12-21 02:19:13 WIB", "mint": "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U", "sym": "CLARUS", "reason": "vol1h 22865<40k"}
+{"t": "2026-12-21 02:19:14 WIB", "mint": "BiXzMHe6icyFkmuKh8KJ3srJ3ePK7r3vTG2QJon5pump", "sym": "MW", "reason": "vol1h 8523<40k"}
+{"t": "2026-12-21 02:20:01 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 11027<40k"}
