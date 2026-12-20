@@ -1,9 +1,3 @@
-{"t": "2026-12-20 21:28:04 WIB", "mint": "Ge7WkwHMM7mJZeaPXdeBWQ2wq7MmHHGNJYqAxNZZpump", "sym": "m\u00e8o", "reason": "liq 16432<20k"}
-{"t": "2026-12-20 21:28:51 WIB", "mint": "CdEysDSpDTjyQ2MLQF5BeJSXTUhnTkAs8divoNifpump", "sym": "MACHINA", "reason": "vol1h 33357<40k"}
-{"t": "2026-12-20 21:30:22 WIB", "mint": "8MohwPY3hm8SJfQGi4KuDfKTMeisGhcGiTa7yEFabray", "sym": "ALNOOR", "reason": "vol1h 0<40k"}
-{"t": "2026-12-20 21:30:24 WIB", "mint": "ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY", "sym": "HPAY", "reason": "vol1h 346<40k"}
-{"t": "2026-12-20 21:31:11 WIB", "mint": "E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump", "sym": "TSLA1000", "reason": "vol1h 1415<40k"}
-{"t": "2026-12-20 21:31:12 WIB", "mint": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1", "sym": "3301", "reason": "vol1h 2376<40k"}
 {"t": "2026-12-20 21:31:14 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-20 21:32:00 WIB", "mint": "Hka8DdnpVF4gq2PqgCWhs2k7rGZbxSQifKbQWmoQpump", "sym": "SIMPLEX", "reason": "vol1h 20450<40k"}
 {"t": "2026-12-20 21:32:02 WIB", "mint": "9LyFrnsTJCF9byFNbmsd8sDDdfXMkbehBs3KimxpRUNE", "sym": "?", "reason": "no solana pair"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-20 21:50:34 WIB", "mint": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump", "sym": "Planwise", "reason": "vol1h 1869<40k"}
 {"t": "2026-12-20 21:50:35 WIB", "mint": "EPB5QJbJUiGUjRfg5igaSRbwTGmf8AFek16xuyhBpump", "sym": "UNSUB", "reason": "vol1h 121<40k"}
 {"t": "2026-12-20 21:50:37 WIB", "mint": "BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump", "sym": "BOB", "reason": "vol1h 18642<40k"}
+{"t": "2026-12-20 21:55:09 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1206<40k"}
+{"t": "2026-12-20 21:55:10 WIB", "mint": "GmccRz2ziSpb1tYyPysMyb7c3LYdAhijoKurpmcypump", "sym": "BRC", "reason": "vol1h 5569<40k"}
+{"t": "2026-12-20 21:55:57 WIB", "mint": "EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump", "sym": "ZENITH", "reason": "vol1h 1354<40k"}
+{"t": "2026-12-20 21:55:59 WIB", "mint": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump", "sym": "Rotabo", "reason": "vol1h 117<40k"}
+{"t": "2026-12-20 21:56:45 WIB", "mint": "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump", "sym": "FASTERMP", "reason": "vol1h 1162<40k"}
+{"t": "2026-12-20 21:56:47 WIB", "mint": "3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump", "sym": "Billion", "reason": "vol1h 1515<40k"}
