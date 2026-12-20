@@ -17998,3 +17998,5 @@
 {"t": "2026-12-20 13:29:00 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 1<40k"}
 {"t": "2026-12-20 13:30:32 WIB", "mint": "EFSRqo8rRqCiHe7RiJ6q4WxrznD6TGuDETwbH9Kppump", "sym": "RUNEROUTE", "reason": "vol1h 180<40k"}
 {"t": "2026-12-20 13:31:19 WIB", "mint": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH", "sym": "LOLCOIN", "reason": "liq 18742<20k"}
+{"t": "2026-12-20 13:32:05 WIB", "mint": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump", "sym": "NOSAAS", "reason": "liq 7204<20k"}
+{"t": "2026-12-20 13:32:52 WIB", "mint": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump", "sym": "WASTED", "reason": "vol1h 328<40k"}
