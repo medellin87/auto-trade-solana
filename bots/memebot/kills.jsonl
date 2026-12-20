@@ -17516,3 +17516,6 @@
 {"t": "2026-12-20 07:33:43 WIB", "mint": "4dG6nXqcKymN2RmJkB8ZgmZGuFEAWyei4ugPetqspump", "sym": "SATL", "reason": "vol1h 894<40k"}
 {"t": "2026-12-20 07:34:31 WIB", "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump", "sym": "Santa", "reason": "vol1h 14515<40k"}
 {"t": "2026-12-20 07:35:18 WIB", "mint": "FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump", "sym": "LIPREADER", "reason": "liq 14434<20k"}
+{"t": "2026-12-20 07:36:05 WIB", "mint": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump", "sym": "CA", "reason": "score 0.408<0.6"}
+{"t": "2026-12-20 07:36:51 WIB", "mint": "3wjzgJ8RufK2LEp7hCxKtWmZAnDBdQZinkTHVS3QfJEb", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-20 07:38:23 WIB", "mint": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump", "sym": "Donut", "reason": "vol1h 9761<40k"}
