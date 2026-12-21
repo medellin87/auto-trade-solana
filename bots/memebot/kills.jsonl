@@ -16009,3 +16009,7 @@
 {"t": "2026-12-22 02:59:53 WIB", "mint": "Z5RWwEvUuc4aopx4zqWEeTw6jQQC9sqqK2miToriRBT", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-22 03:02:10 WIB", "mint": "A6bx3MwY6VXYDShofgAwnupdbXkpMfyXNhzg7aSHpump", "sym": "LORE", "reason": "vol1h 1256<40k"}
 {"t": "2026-12-22 03:02:11 WIB", "mint": "HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup", "sym": "UP", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 03:02:58 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 03:02:59 WIB", "mint": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump", "sym": "testicle", "reason": "vol1h 25443<40k"}
+{"t": "2026-12-22 03:04:31 WIB", "mint": "DjpztkH1iwZzDyV6XV43evLY8qNmVjmACWpr8kJkpump", "sym": "PUMPC", "reason": "liq 1168<20k"}
+{"t": "2026-12-22 03:04:33 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 11354<40k"}
