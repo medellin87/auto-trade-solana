@@ -15853,3 +15853,13 @@
 {"t": "2026-12-22 01:11:48 WIB", "mint": "Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump", "sym": "Yin", "reason": "liq 0<20k"}
 {"t": "2026-12-22 01:11:50 WIB", "mint": "4WQ8AKxJpXTtCPB3doPtFSEyx5K22GAyF7wxyTkdpump", "sym": "tfb", "reason": "vol1h 315<40k"}
 {"t": "2026-12-22 01:12:36 WIB", "mint": "J6uRRgK7gXFqjjWR5Dy8LzCbxHP7t6Stew9Qj5uM1Ruc", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-22 01:14:54 WIB", "mint": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump", "sym": "SPEPE", "reason": "score 0.454<0.6"}
+{"t": "2026-12-22 01:14:55 WIB", "mint": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump", "sym": "Planwise", "reason": "vol1h 351<40k"}
+{"t": "2026-12-22 01:15:42 WIB", "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump", "sym": "Bears", "reason": "liq 17345<20k"}
+{"t": "2026-12-22 01:15:44 WIB", "mint": "Du1XDGjJYx2dqCG51AMspVHSvzEsMBHvaV4X3fPxpump", "sym": "AXLO", "reason": "vol1h 1614<40k"}
+{"t": "2026-12-22 01:15:45 WIB", "mint": "79FwevsN9eMt7mPAGrcuUD6hA1ofR4q3MZqnf7cEETCH", "sym": "FORUM", "reason": "liq 13896<20k"}
+{"t": "2026-12-22 01:15:47 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 3824<40k"}
+{"t": "2026-12-22 01:16:34 WIB", "mint": "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump", "sym": "SHIBMAS", "reason": "vol1h 6620<40k"}
+{"t": "2026-12-22 01:16:35 WIB", "mint": "CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump", "sym": "FATBIRD", "reason": "vol1h 1378<40k"}
+{"t": "2026-12-22 01:16:37 WIB", "mint": "B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump", "sym": "SANTACHEESE", "reason": "top10 45.8%>25"}
+{"t": "2026-12-22 01:17:24 WIB", "mint": "SNAREaDeVWEF91jmwFnXSeALZNxW3vYqmsjFnR9QjAs", "sym": "SNARE", "reason": "vol1h 0<40k"}
