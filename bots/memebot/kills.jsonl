@@ -15850,3 +15850,6 @@
 {"t": "2026-12-22 01:07:58 WIB", "mint": "EY1THnGjorPAf8pZRZKWoZff9sV7hhkWX9dcazsYpump", "sym": "auracat", "reason": "vol1h 2415<40k"}
 {"t": "2026-12-22 01:11:00 WIB", "mint": "2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump", "sym": "Library", "reason": "vol1h 33036<40k"}
 {"t": "2026-12-22 01:11:02 WIB", "mint": "ASJmRxJ7aGzxPHqiUCLWVR8CUTPwTrV8ukXza4Dkpump", "sym": "bart", "reason": "liq 3274<20k"}
+{"t": "2026-12-22 01:11:48 WIB", "mint": "Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump", "sym": "Yin", "reason": "liq 0<20k"}
+{"t": "2026-12-22 01:11:50 WIB", "mint": "4WQ8AKxJpXTtCPB3doPtFSEyx5K22GAyF7wxyTkdpump", "sym": "tfb", "reason": "vol1h 315<40k"}
+{"t": "2026-12-22 01:12:36 WIB", "mint": "J6uRRgK7gXFqjjWR5Dy8LzCbxHP7t6Stew9Qj5uM1Ruc", "sym": "?", "reason": "no solana pair"}
