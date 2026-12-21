@@ -1,8 +1,3 @@
-{"t": "2026-12-22 03:51:21 WIB", "mint": "7MRT2uAA9KmsmXLrnmWTTXfnn6GuG5EfL2zGfxeEUdjV", "sym": "igloo", "reason": "vol1h 25929<40k"}
-{"t": "2026-12-22 03:51:23 WIB", "mint": "FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump", "sym": "CATEMAS", "reason": "liq 19922<20k"}
-{"t": "2026-12-22 03:53:40 WIB", "mint": "295BT92Rigercw9FLGFfxGyun6srx3p66x9M5oEBpump", "sym": "clog", "reason": "vol1h 4<40k"}
-{"t": "2026-12-22 03:54:26 WIB", "mint": "DBDSsNJLxP6eUY1fVnRVrGwhtMiroyXEQh2FaW8bhide", "sym": "BOLIDE", "reason": "vol1h 15425<40k"}
-{"t": "2026-12-22 03:54:28 WIB", "mint": "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z", "sym": "ORBITAS", "reason": "vol1h 1018<40k"}
 {"t": "2026-12-22 03:55:14 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 2507<40k"}
 {"t": "2026-12-22 03:55:16 WIB", "mint": "ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump", "sym": "MAS", "reason": "liq 11960<20k"}
 {"t": "2026-12-22 03:55:18 WIB", "mint": "GrCXKM1mHyoHa7JyuoV2T5AvpzWNjDKgBDAwGkXdpump", "sym": "AMNESIA", "reason": "liq 0<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-22 04:13:11 WIB", "mint": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM", "sym": "Solami", "reason": "vol1h 1446<40k"}
 {"t": "2026-12-22 04:13:12 WIB", "mint": "ENfhE81ANRYJiSQmpy3Uk9wiN3aHsVWsAW9Ypg2dpump", "sym": "AGENTBAY", "reason": "vol1h 2504<40k"}
 {"t": "2026-12-22 04:13:14 WIB", "mint": "HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump", "sym": "BTCC", "reason": "liq 1679<20k"}
+{"t": "2026-12-22 04:14:00 WIB", "mint": "ACTP91Zp8jw2rpA9SPnPSdQfpHd6oTZo4pCf5T8Kpump", "sym": "SHROUD", "reason": "vol1h 62<40k"}
+{"t": "2026-12-22 04:14:02 WIB", "mint": "2PbKrx19EaGAE9pBrwA5eFFc64W3q4EbNJWRpiCNpump", "sym": "HARRIS", "reason": "vol1h 267<40k"}
+{"t": "2026-12-22 04:14:49 WIB", "mint": "4WQ8AKxJpXTtCPB3doPtFSEyx5K22GAyF7wxyTkdpump", "sym": "tfb", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 04:14:50 WIB", "mint": "2z4xS54SusXQ6rC1uQoXeWMFEivKG93DC6oBUH9fpump", "sym": "PEPEC", "reason": "liq 19875<20k"}
+{"t": "2026-12-22 04:15:37 WIB", "mint": "B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump", "sym": "LAMPOS", "reason": "top10 43.8%>25"}
