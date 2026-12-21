@@ -16324,3 +16324,11 @@
 {"t": "2026-12-22 06:16:48 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "score 0.37<0.6"}
 {"t": "2026-12-22 06:16:50 WIB", "mint": "3CmbmKWtMbk1VZcU3enht1VB5qvT2GtTiJW9LenGNoVA", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-22 06:17:36 WIB", "mint": "4WQ8AKxJpXTtCPB3doPtFSEyx5K22GAyF7wxyTkdpump", "sym": "tfb", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 06:19:08 WIB", "mint": "4Pu2eN9Tqx93rs9sMrnKU9nWSkFBuF7aZuG4sYsypump", "sym": "BTC", "reason": "vol1h 166<40k"}
+{"t": "2026-12-22 06:19:55 WIB", "mint": "4DZXzvtWiSEeBSEWBzmp1v7DR6vZhVCJd8Y8d6rcpump", "sym": "YOBRO", "reason": "vol1h 305<40k"}
+{"t": "2026-12-22 06:20:41 WIB", "mint": "AfterL9UDAJLxsZf343zSQnQsL9B4Ld9reMdqwHDHwvR", "sym": "after", "reason": "vol1h 8133<40k"}
+{"t": "2026-12-22 06:20:43 WIB", "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump", "sym": "MISANTHROPIC", "reason": "LP locked 51%<90"}
+{"t": "2026-12-22 06:20:45 WIB", "mint": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump", "sym": "Planwise", "reason": "vol1h 40<40k"}
+{"t": "2026-12-22 06:21:32 WIB", "mint": "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump", "sym": "SHIBMAS", "reason": "vol1h 3403<40k"}
+{"t": "2026-12-22 06:21:33 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 7250<40k"}
+{"t": "2026-12-22 06:21:35 WIB", "mint": "CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump", "sym": "FATBIRD", "reason": "vol1h 740<40k"}
