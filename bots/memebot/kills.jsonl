@@ -16137,3 +16137,7 @@
 {"t": "2026-12-22 04:21:10 WIB", "mint": "G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc", "sym": "PUMPC", "reason": "liq 10635<20k"}
 {"t": "2026-12-22 04:21:12 WIB", "mint": "Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump", "sym": "PUMPC", "reason": "liq 1125<20k"}
 {"t": "2026-12-22 04:21:59 WIB", "mint": "FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump", "sym": "CATEMAS", "reason": "liq 18041<20k"}
+{"t": "2026-12-22 04:23:30 WIB", "mint": "AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump", "sym": "Pipenv", "reason": "vol1h 37871<40k"}
+{"t": "2026-12-22 04:24:17 WIB", "mint": "295BT92Rigercw9FLGFfxGyun6srx3p66x9M5oEBpump", "sym": "clog", "reason": "vol1h 4<40k"}
+{"t": "2026-12-22 04:25:04 WIB", "mint": "DBDSsNJLxP6eUY1fVnRVrGwhtMiroyXEQh2FaW8bhide", "sym": "BOLIDE", "reason": "vol1h 21356<40k"}
+{"t": "2026-12-22 04:25:05 WIB", "mint": "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z", "sym": "ORBITAS", "reason": "vol1h 1336<40k"}
