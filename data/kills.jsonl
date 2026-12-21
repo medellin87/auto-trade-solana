@@ -1,8 +1,3 @@
-{"t": "2026-12-22 04:19:35 WIB", "mint": "CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump", "sym": "FATBIRD", "reason": "vol1h 831<40k"}
-{"t": "2026-12-22 04:20:22 WIB", "mint": "EwtwBZDRwEVgXw9cYGPZDj4sEY1Sfi5ZCAQhovTWpump", "sym": "PUMPC", "reason": "LP locked 56%<90"}
-{"t": "2026-12-22 04:20:24 WIB", "mint": "Hn7xiYugATcBrikktZUg2wZ1FWi1SbPJ5pwSwLFQ4gza", "sym": "RON", "reason": "vol1h 26123<40k"}
-{"t": "2026-12-22 04:21:10 WIB", "mint": "G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc", "sym": "PUMPC", "reason": "liq 10635<20k"}
-{"t": "2026-12-22 04:21:12 WIB", "mint": "Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump", "sym": "PUMPC", "reason": "liq 1125<20k"}
 {"t": "2026-12-22 04:21:59 WIB", "mint": "FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump", "sym": "CATEMAS", "reason": "liq 18041<20k"}
 {"t": "2026-12-22 04:23:30 WIB", "mint": "AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump", "sym": "Pipenv", "reason": "vol1h 37871<40k"}
 {"t": "2026-12-22 04:24:17 WIB", "mint": "295BT92Rigercw9FLGFfxGyun6srx3p66x9M5oEBpump", "sym": "clog", "reason": "vol1h 4<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-22 04:37:39 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 156<40k"}
 {"t": "2026-12-22 04:38:26 WIB", "mint": "s24NkrzaWRSLv1QS3er7PSvK6VpshgTpmUbTbAUpump", "sym": "DEGENSANTA", "reason": "vol1h 9866<40k"}
 {"t": "2026-12-22 04:39:59 WIB", "mint": "AXtHErAN5QxPNVvvSDad39evw89h26NeaG11Lmt3pump", "sym": "RECORD", "reason": "liq 6877<20k"}
+{"t": "2026-12-22 04:43:01 WIB", "mint": "ENLsstgecri4uu4WqfFnbQ8UPSiCMVabj5QWdP8Xpump", "sym": "PAY", "reason": "vol1h 27968<40k"}
+{"t": "2026-12-22 04:43:03 WIB", "mint": "DqpPHofwThJjeATUwwfBKMTRhsedNxRSPZiJEmWmCQQH", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-22 04:43:04 WIB", "mint": "2W5pHcvWbF14aXi4EwkoWAtjxH3fYFDjV6wq8C2Spump", "sym": "PVE", "reason": "vol1h 711<40k"}
+{"t": "2026-12-22 04:43:51 WIB", "mint": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM", "sym": "Solami", "reason": "vol1h 1087<40k"}
+{"t": "2026-12-22 04:43:52 WIB", "mint": "HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump", "sym": "BTCC", "reason": "liq 1536<20k"}
