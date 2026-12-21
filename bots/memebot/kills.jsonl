@@ -16113,3 +16113,9 @@
 {"t": "2026-12-22 04:06:59 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 288<40k"}
 {"t": "2026-12-22 04:07:45 WIB", "mint": "s24NkrzaWRSLv1QS3er7PSvK6VpshgTpmUbTbAUpump", "sym": "DEGENSANTA", "reason": "vol1h 35333<40k"}
 {"t": "2026-12-22 04:09:19 WIB", "mint": "AXtHErAN5QxPNVvvSDad39evw89h26NeaG11Lmt3pump", "sym": "RECORD", "reason": "liq 5919<20k"}
+{"t": "2026-12-22 04:12:21 WIB", "mint": "DqpPHofwThJjeATUwwfBKMTRhsedNxRSPZiJEmWmCQQH", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-22 04:12:22 WIB", "mint": "2W5pHcvWbF14aXi4EwkoWAtjxH3fYFDjV6wq8C2Spump", "sym": "PVE", "reason": "vol1h 10002<40k"}
+{"t": "2026-12-22 04:13:09 WIB", "mint": "4sP843e44T7eXoEmkads4i6d3sxmGwMwBT7FwzUteB4u", "sym": "APEROAD", "reason": "vol1h 3121<40k"}
+{"t": "2026-12-22 04:13:11 WIB", "mint": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM", "sym": "Solami", "reason": "vol1h 1446<40k"}
+{"t": "2026-12-22 04:13:12 WIB", "mint": "ENfhE81ANRYJiSQmpy3Uk9wiN3aHsVWsAW9Ypg2dpump", "sym": "AGENTBAY", "reason": "vol1h 2504<40k"}
+{"t": "2026-12-22 04:13:14 WIB", "mint": "HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump", "sym": "BTCC", "reason": "liq 1679<20k"}
