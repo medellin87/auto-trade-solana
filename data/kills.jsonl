@@ -1,8 +1,3 @@
-{"t": "2026-12-21 08:15:48 WIB", "mint": "5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump", "sym": "PUMPMAS", "reason": "liq 2344<20k"}
-{"t": "2026-12-21 08:16:34 WIB", "mint": "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump", "sym": "SANTADOGE", "reason": "vol1h 68<40k"}
-{"t": "2026-12-21 08:17:21 WIB", "mint": "GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump", "sym": "Monchy", "reason": "liq 18563<20k"}
-{"t": "2026-12-21 08:18:07 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1730<40k"}
-{"t": "2026-12-21 08:18:10 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "score 0.304<0.6"}
 {"t": "2026-12-21 08:18:56 WIB", "mint": "ERNjroUijM8GBfJThTzxX9Fqhe9j62EuHJXhZRiGpz3i", "sym": "MOUSE", "reason": "vol1h 10373<40k"}
 {"t": "2026-12-21 08:19:43 WIB", "mint": "4FjSfawhiU7sxPPXMPW7usu5dKVubS1u9XfMLat6pump", "sym": "LAYQ", "reason": "vol1h 106<40k"}
 {"t": "2026-12-21 08:20:30 WIB", "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump", "sym": "NYAN", "reason": "vol1h 956<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-21 08:35:22 WIB", "mint": "DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump", "sym": "ETCHED", "reason": "vol1h 37625<40k"}
 {"t": "2026-12-21 08:36:08 WIB", "mint": "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump", "sym": "DAUGHTER", "reason": "vol1h 5870<40k"}
 {"t": "2026-12-21 08:37:41 WIB", "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump", "sym": "MISANTHROPIC", "reason": "LP locked 76%<90"}
+{"t": "2026-12-21 08:37:42 WIB", "mint": "EGH7qTewmfWHM9xh6uPugQ5DgL87tjzWez5ZV6Zcpump", "sym": "daughter", "reason": "vol1h 0<40k"}
+{"t": "2026-12-21 08:38:29 WIB", "mint": "29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump", "sym": "FWOGBOY", "reason": "vol1h 1604<40k"}
+{"t": "2026-12-21 08:39:15 WIB", "mint": "9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump", "sym": "ROBO", "reason": "liq 16090<20k"}
+{"t": "2026-12-21 08:39:17 WIB", "mint": "5jC1ALpUDKvQpSBUPS273v3YdSsGzduc8Fw3xjYUpump", "sym": "calm", "reason": "vol1h 983<40k"}
+{"t": "2026-12-21 08:39:18 WIB", "mint": "BULLENxRbvuwjo4DLBKBbh23cNQ4ZbpDeQKuoVXL7exN", "sym": "BULLEN", "reason": "vol1h 13<40k"}
