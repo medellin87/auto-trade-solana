@@ -15421,3 +15421,7 @@
 {"t": "2026-12-21 19:10:58 WIB", "mint": "HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH", "sym": "NETCOIN", "reason": "vol1h 12919<40k"}
 {"t": "2026-12-21 19:11:00 WIB", "mint": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump", "sym": "SPEPE", "reason": "score 0.572<0.6"}
 {"t": "2026-12-21 19:11:46 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1194<40k"}
+{"t": "2026-12-21 19:14:48 WIB", "mint": "DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump", "sym": "ETCHED", "reason": "vol1h 1<40k"}
+{"t": "2026-12-21 19:17:06 WIB", "mint": "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH", "sym": "POPCAT", "reason": "top10 27.8%>25"}
+{"t": "2026-12-21 19:17:07 WIB", "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump", "sym": "MIRIN", "reason": "liq 18526<20k"}
+{"t": "2026-12-21 19:17:09 WIB", "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump", "sym": "MISANTHROPIC", "reason": "LP locked 76%<90"}
