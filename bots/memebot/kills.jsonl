@@ -15892,3 +15892,8 @@
 {"t": "2026-12-22 01:41:25 WIB", "mint": "ASJmRxJ7aGzxPHqiUCLWVR8CUTPwTrV8ukXza4Dkpump", "sym": "bart", "reason": "liq 2038<20k"}
 {"t": "2026-12-22 01:42:12 WIB", "mint": "Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump", "sym": "Yin", "reason": "vol1h 38094<40k"}
 {"t": "2026-12-22 01:42:14 WIB", "mint": "4WQ8AKxJpXTtCPB3doPtFSEyx5K22GAyF7wxyTkdpump", "sym": "tfb", "reason": "vol1h 681<40k"}
+{"t": "2026-12-22 01:43:01 WIB", "mint": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump", "sym": "CATMAS", "reason": "top10 58.2%>25"}
+{"t": "2026-12-22 01:43:02 WIB", "mint": "J6uRRgK7gXFqjjWR5Dy8LzCbxHP7t6Stew9Qj5uM1Ruc", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-22 01:45:19 WIB", "mint": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump", "sym": "SPEPE", "reason": "score 0.502<0.6"}
+{"t": "2026-12-22 01:45:21 WIB", "mint": "BvLUA9ZJRjd3NsSXSrErqzcRruyAiMSVsY7NaQPapump", "sym": "ASTRA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 01:45:23 WIB", "mint": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump", "sym": "Planwise", "reason": "vol1h 94<40k"}
