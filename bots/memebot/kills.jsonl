@@ -19587,3 +19587,7 @@
 {"t": "2026-12-21 09:27:38 WIB", "mint": "DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump", "sym": "Electrician", "reason": "vol1h 12854<40k"}
 {"t": "2026-12-21 09:28:24 WIB", "mint": "Abb2VR5SxvMUCjNE7eCeP6sJ2koCew8v54LYxfFqpump", "sym": "BEACH", "reason": "liq 10540<20k"}
 {"t": "2026-12-21 09:28:26 WIB", "mint": "13pNZ8cqYYFkAe1QZw3KQVANCrrLRkMV4FqEuembpump", "sym": "Pablito", "reason": "liq 14119<20k"}
+{"t": "2026-12-21 09:30:43 WIB", "mint": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump", "sym": "PROBE", "reason": "score 0.556<0.6"}
+{"t": "2026-12-21 09:31:30 WIB", "mint": "5WFEZQHoqYTC3kLnBR4ikaCX1HEuAJThgDxUzTispump", "sym": "MMGA", "reason": "vol1h 32583<40k"}
+{"t": "2026-12-21 09:31:32 WIB", "mint": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH", "sym": "ETHCH", "reason": "vol1h 13142<40k"}
+{"t": "2026-12-21 09:32:19 WIB", "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC", "sym": "SOLC", "reason": "top10 26.3%>25"}
