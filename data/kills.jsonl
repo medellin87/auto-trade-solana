@@ -1,8 +1,3 @@
-{"t": "2026-12-22 02:39:23 WIB", "mint": "6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump", "sym": "PUMPILLIONS", "reason": "liq 19708<20k"}
-{"t": "2026-12-22 02:40:10 WIB", "mint": "RENTB9sgnbxgtnK3V27jYcQej8ao9N6AZiSHsTbQfKm", "sym": "RENT", "reason": "liq 2312<20k"}
-{"t": "2026-12-22 02:41:42 WIB", "mint": "ENfhE81ANRYJiSQmpy3Uk9wiN3aHsVWsAW9Ypg2dpump", "sym": "AGENTBAY", "reason": "liq 8373<20k"}
-{"t": "2026-12-22 02:41:44 WIB", "mint": "4sP843e44T7eXoEmkads4i6d3sxmGwMwBT7FwzUteB4u", "sym": "APEROAD", "reason": "vol1h 28031<40k"}
-{"t": "2026-12-22 02:41:45 WIB", "mint": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM", "sym": "Solami", "reason": "vol1h 9911<40k"}
 {"t": "2026-12-22 02:42:32 WIB", "mint": "ACTP91Zp8jw2rpA9SPnPSdQfpHd6oTZo4pCf5T8Kpump", "sym": "SHROUD", "reason": "vol1h 2541<40k"}
 {"t": "2026-12-22 02:43:19 WIB", "mint": "Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump", "sym": "Yin", "reason": "vol1h 7575<40k"}
 {"t": "2026-12-22 02:43:20 WIB", "mint": "4WQ8AKxJpXTtCPB3doPtFSEyx5K22GAyF7wxyTkdpump", "sym": "tfb", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-22 02:54:24 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 302<40k"}
 {"t": "2026-12-22 02:54:25 WIB", "mint": "fZcxYpjYVStXE84XzZeAr7Hh8mi7Q9ehLbWN9xgpump", "sym": "SI", "reason": "vol1h 12540<40k"}
 {"t": "2026-12-22 02:55:57 WIB", "mint": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump", "sym": "Cheesemas", "reason": "top10 49.0%>25"}
+{"t": "2026-12-22 02:56:45 WIB", "mint": "gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump", "sym": "mental", "reason": "score 0.46<0.6"}
+{"t": "2026-12-22 02:58:16 WIB", "mint": "9S6zmSTc5WhupHMwQDYePnGt1Q4QrayNoxtto4jSpump", "sym": "ASTRODOGE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 02:59:03 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 8116<40k"}
+{"t": "2026-12-22 02:59:05 WIB", "mint": "v5MH52uQyNucWw5XATBfBJ3MEbFRcpDHa3eJHZnpump", "sym": "SORAMI", "reason": "vol1h 33975<40k"}
+{"t": "2026-12-22 02:59:06 WIB", "mint": "bro8reRfQBZEXeFhEcEgYUMK6VZCtuRVXo8xp4LymjX", "sym": "bro", "reason": "vol1h 8327<40k"}
