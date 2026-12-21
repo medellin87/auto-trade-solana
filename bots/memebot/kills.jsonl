@@ -16094,3 +16094,7 @@
 {"t": "2026-12-22 03:53:40 WIB", "mint": "295BT92Rigercw9FLGFfxGyun6srx3p66x9M5oEBpump", "sym": "clog", "reason": "vol1h 4<40k"}
 {"t": "2026-12-22 03:54:26 WIB", "mint": "DBDSsNJLxP6eUY1fVnRVrGwhtMiroyXEQh2FaW8bhide", "sym": "BOLIDE", "reason": "vol1h 15425<40k"}
 {"t": "2026-12-22 03:54:28 WIB", "mint": "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z", "sym": "ORBITAS", "reason": "vol1h 1018<40k"}
+{"t": "2026-12-22 03:55:14 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 2507<40k"}
+{"t": "2026-12-22 03:55:16 WIB", "mint": "ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump", "sym": "MAS", "reason": "liq 11960<20k"}
+{"t": "2026-12-22 03:55:18 WIB", "mint": "GrCXKM1mHyoHa7JyuoV2T5AvpzWNjDKgBDAwGkXdpump", "sym": "AMNESIA", "reason": "liq 0<20k"}
+{"t": "2026-12-22 03:56:04 WIB", "mint": "4TPkPDsD74TXoJ9N44qWburJZkTCh46MoCMRACVMpump", "sym": "TED", "reason": "vol1h 2390<40k"}
