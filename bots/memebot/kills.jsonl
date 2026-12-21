@@ -15457,3 +15457,6 @@
 {"t": "2026-12-21 19:41:14 WIB", "mint": "HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH", "sym": "NETCOIN", "reason": "vol1h 1951<40k"}
 {"t": "2026-12-21 19:41:16 WIB", "mint": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump", "sym": "SPEPE", "reason": "score 0.588<0.6"}
 {"t": "2026-12-21 19:42:02 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1470<40k"}
+{"t": "2026-12-21 19:45:04 WIB", "mint": "DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump", "sym": "ETCHED", "reason": "vol1h 13<40k"}
+{"t": "2026-12-21 19:47:21 WIB", "mint": "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH", "sym": "POPCAT", "reason": "liq 16942<20k"}
+{"t": "2026-12-21 19:47:23 WIB", "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump", "sym": "MISANTHROPIC", "reason": "LP locked 76%<90"}
