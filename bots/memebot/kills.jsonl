@@ -15741,3 +15741,8 @@
 {"t": "2026-12-21 23:35:27 WIB", "mint": "3FhbkkAP7BWmxniSTuNmaknQcsRS4rShhuywrqjupump", "sym": "PSC", "reason": "vol1h 20802<40k"}
 {"t": "2026-12-21 23:39:59 WIB", "mint": "2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump", "sym": "Library", "reason": "liq 15572<20k"}
 {"t": "2026-12-21 23:41:31 WIB", "mint": "J6uRRgK7gXFqjjWR5Dy8LzCbxHP7t6Stew9Qj5uM1Ruc", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-21 23:43:49 WIB", "mint": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump", "sym": "Planwise", "reason": "vol1h 18684<40k"}
+{"t": "2026-12-21 23:44:36 WIB", "mint": "Du1XDGjJYx2dqCG51AMspVHSvzEsMBHvaV4X3fPxpump", "sym": "AXLO", "reason": "vol1h 3538<40k"}
+{"t": "2026-12-21 23:44:38 WIB", "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump", "sym": "Bears", "reason": "liq 0<20k"}
+{"t": "2026-12-21 23:44:39 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1402<40k"}
+{"t": "2026-12-21 23:45:26 WIB", "mint": "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump", "sym": "SHIBMAS", "reason": "vol1h 10146<40k"}
