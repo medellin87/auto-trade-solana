@@ -1,8 +1,3 @@
-{"t": "2026-12-21 10:01:54 WIB", "mint": "5WFEZQHoqYTC3kLnBR4ikaCX1HEuAJThgDxUzTispump", "sym": "MMGA", "reason": "vol1h 29249<40k"}
-{"t": "2026-12-21 10:01:55 WIB", "mint": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH", "sym": "ETHCH", "reason": "vol1h 9778<40k"}
-{"t": "2026-12-21 10:03:27 WIB", "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump", "sym": "PRIME", "reason": "vol1h 243<40k"}
-{"t": "2026-12-21 10:03:28 WIB", "mint": "AsGboNnJ56b98kBjVTtaQ4LypZ2VPbybRkNggntnpump", "sym": "SOLANA", "reason": "vol1h 1501<40k"}
-{"t": "2026-12-21 10:05:00 WIB", "mint": "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump", "sym": "MEDITATION", "reason": "vol1h 0<40k"}
 {"t": "2026-12-21 10:06:32 WIB", "mint": "DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump", "sym": "ETCHED", "reason": "vol1h 8159<40k"}
 {"t": "2026-12-21 10:07:19 WIB", "mint": "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump", "sym": "DAUGHTER", "reason": "liq 8872<20k"}
 {"t": "2026-12-21 10:09:55 WIB", "mint": "EsK76ju2ZoZMQ9yN1KgsKWgf6HF4cDG9ezXpq9SLQ42Q", "sym": "SORA", "reason": "liq 4585<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-21 10:23:14 WIB", "mint": "DcobMYV2Ey7DF9HsgYSK2FzzxWACjy8BQ7P3wSgU5ZYu", "sym": "SCAT", "reason": "vol1h 506<40k"}
 {"t": "2026-12-21 10:24:45 WIB", "mint": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump", "sym": "LITT", "reason": "vol1h 24819<40k"}
 {"t": "2026-12-21 10:24:47 WIB", "mint": "J2PWKJunF26W2zkgZqx96HFPvPPjNERL5cKv7BjKTdfZ", "sym": "LAURA", "reason": "vol1h 13282<40k"}
+{"t": "2026-12-21 10:27:04 WIB", "mint": "EAaje3gs8tPkVPDjGkYuoo2QZ6VN3geYfRDKq74qpump", "sym": "BISCOTTI", "reason": "vol1h 62<40k"}
+{"t": "2026-12-21 10:27:05 WIB", "mint": "AoBLZcQbpTN8aowwyrcGxcfrxwoPjqrLsgro4853S53E", "sym": "HOTOT", "reason": "vol1h 840<40k"}
+{"t": "2026-12-21 10:27:52 WIB", "mint": "9dDk5YUjf7xcP3hSoZwxeCQUVpr8xYN9ydGEUK9QyAy4", "sym": "BITSTONK", "reason": "vol1h 313<40k"}
+{"t": "2026-12-21 10:27:54 WIB", "mint": "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump", "sym": "BUTTHOLE", "reason": "vol1h 77<40k"}
+{"t": "2026-12-21 10:27:55 WIB", "mint": "GKa5rhYpCPY94M65pF6fEbZizKUMS1xDmczSJBMYztrd", "sym": "TREID", "reason": "vol1h 95<40k"}
