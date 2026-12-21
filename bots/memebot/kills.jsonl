@@ -19630,3 +19630,6 @@
 {"t": "2026-12-21 10:01:07 WIB", "mint": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump", "sym": "PROBE", "reason": "liq 18161<20k"}
 {"t": "2026-12-21 10:01:54 WIB", "mint": "5WFEZQHoqYTC3kLnBR4ikaCX1HEuAJThgDxUzTispump", "sym": "MMGA", "reason": "vol1h 29249<40k"}
 {"t": "2026-12-21 10:01:55 WIB", "mint": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH", "sym": "ETHCH", "reason": "vol1h 9778<40k"}
+{"t": "2026-12-21 10:03:27 WIB", "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump", "sym": "PRIME", "reason": "vol1h 243<40k"}
+{"t": "2026-12-21 10:03:28 WIB", "mint": "AsGboNnJ56b98kBjVTtaQ4LypZ2VPbybRkNggntnpump", "sym": "SOLANA", "reason": "vol1h 1501<40k"}
+{"t": "2026-12-21 10:05:00 WIB", "mint": "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump", "sym": "MEDITATION", "reason": "vol1h 0<40k"}
