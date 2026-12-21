@@ -15676,3 +15676,9 @@
 {"t": "2026-12-21 22:48:35 WIB", "mint": "CraqfL116QggM22czMd9SMAqCuPERVi6W5Wc7N9bRXsr", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-21 22:49:22 WIB", "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump", "sym": "MISANTHROPIC", "reason": "LP locked 76%<90"}
 {"t": "2026-12-21 22:49:24 WIB", "mint": "295BT92Rigercw9FLGFfxGyun6srx3p66x9M5oEBpump", "sym": "clog", "reason": "vol1h 81<40k"}
+{"t": "2026-12-21 22:50:11 WIB", "mint": "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z", "sym": "ORBITAS", "reason": "vol1h 3413<40k"}
+{"t": "2026-12-21 22:50:12 WIB", "mint": "G8NQF5Q9GwEeoCA4FuappzDe4R89YpPfkj4Luo76pump", "sym": "PRE", "reason": "vol1h 21<40k"}
+{"t": "2026-12-21 22:50:14 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "score 0.582<0.6"}
+{"t": "2026-12-21 22:51:01 WIB", "mint": "29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump", "sym": "FWOGBOY", "reason": "vol1h 201<40k"}
+{"t": "2026-12-21 22:51:47 WIB", "mint": "6CrLyQMzHXfkGJhUsURCNP5jvsovFHYCZZVhWtaApump", "sym": "ArtemisIV", "reason": "vol1h 20309<40k"}
+{"t": "2026-12-21 22:51:49 WIB", "mint": "6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn", "sym": "AUTON", "reason": "liq 4059<20k"}
