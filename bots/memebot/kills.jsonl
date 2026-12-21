@@ -16383,3 +16383,10 @@
 {"t": "2026-12-22 06:53:48 WIB", "mint": "ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun", "sym": "GLAB", "reason": "top10 52.1%>25"}
 {"t": "2026-12-22 06:54:35 WIB", "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR", "sym": "ODALL", "reason": "vol1h 3399<40k"}
 {"t": "2026-12-22 06:54:36 WIB", "mint": "8VZdks1jEbWuPs6rUWwd43Rq1TmZ2YVHu8Du8X5ZzSSA", "sym": "MANEKIc", "reason": "vol1h 34820<40k"}
+{"t": "2026-12-22 06:56:08 WIB", "mint": "5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump", "sym": "BTCC", "reason": "liq 1368<20k"}
+{"t": "2026-12-22 06:56:09 WIB", "mint": "AKVZgv2ydt4Bv2rZC99chooU5ANXdsJuQSVkFTSMWTaG", "sym": "LANA", "reason": "liq 8270<20k"}
+{"t": "2026-12-22 06:56:56 WIB", "mint": "DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd", "sym": "Fifo", "reason": "liq 0<20k"}
+{"t": "2026-12-22 06:56:58 WIB", "mint": "HSMzVDQ2F8rd3o9yJeuGFhej4T5pq6P735bzjeAntaW1", "sym": "BUILD", "reason": "vol1h 18647<40k"}
+{"t": "2026-12-22 06:57:44 WIB", "mint": "295BT92Rigercw9FLGFfxGyun6srx3p66x9M5oEBpump", "sym": "clog", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 06:58:31 WIB", "mint": "8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump", "sym": "FUC", "reason": "vol1h 25021<40k"}
+{"t": "2026-12-22 06:58:32 WIB", "mint": "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z", "sym": "ORBITAS", "reason": "vol1h 108<40k"}
