@@ -16373,3 +16373,9 @@
 {"t": "2026-12-22 06:47:31 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "score 0.576<0.6"}
 {"t": "2026-12-22 06:47:33 WIB", "mint": "3CmbmKWtMbk1VZcU3enht1VB5qvT2GtTiJW9LenGNoVA", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-22 06:48:19 WIB", "mint": "4WQ8AKxJpXTtCPB3doPtFSEyx5K22GAyF7wxyTkdpump", "sym": "tfb", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 06:50:36 WIB", "mint": "4DZXzvtWiSEeBSEWBzmp1v7DR6vZhVCJd8Y8d6rcpump", "sym": "YOBRO", "reason": "vol1h 216<40k"}
+{"t": "2026-12-22 06:51:23 WIB", "mint": "AfterL9UDAJLxsZf343zSQnQsL9B4Ld9reMdqwHDHwvR", "sym": "after", "reason": "liq 0<20k"}
+{"t": "2026-12-22 06:51:24 WIB", "mint": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump", "sym": "Planwise", "reason": "vol1h 43<40k"}
+{"t": "2026-12-22 06:52:11 WIB", "mint": "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump", "sym": "SHIBMAS", "reason": "vol1h 3418<40k"}
+{"t": "2026-12-22 06:52:13 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1838<40k"}
+{"t": "2026-12-22 06:52:14 WIB", "mint": "CdedntPei3nWu1kDon5nYM7CcLQKFKF3ZUZ3wpMupump", "sym": "FATBIRD", "reason": "vol1h 677<40k"}
