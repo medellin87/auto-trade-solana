@@ -1,8 +1,3 @@
-{"t": "2026-12-21 23:14:14 WIB", "mint": "8ND7JjNMU7y7PB7E3cBsvvp9tYuFK7axbBrSXXS8ETCH", "sym": "HVST", "reason": "vol1h 0<40k"}
-{"t": "2026-12-21 23:14:16 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 926<40k"}
-{"t": "2026-12-21 23:15:02 WIB", "mint": "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump", "sym": "SHIBMAS", "reason": "vol1h 9010<40k"}
-{"t": "2026-12-21 23:15:49 WIB", "mint": "SNAREaDeVWEF91jmwFnXSeALZNxW3vYqmsjFnR9QjAs", "sym": "SNARE", "reason": "vol1h 23749<40k"}
-{"t": "2026-12-21 23:17:21 WIB", "mint": "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump", "sym": "CTOLY", "reason": "liq 18910<20k"}
 {"t": "2026-12-21 23:18:52 WIB", "mint": "2pPVMHcaMrfNfRHxdNK9PCj2NVsr1V8TwmtHCjU7pump", "sym": "ALLOY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-21 23:18:54 WIB", "mint": "CraqfL116QggM22czMd9SMAqCuPERVi6W5Wc7N9bRXsr", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-21 23:19:41 WIB", "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump", "sym": "MISANTHROPIC", "reason": "LP locked 76%<90"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-21 23:31:30 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3587<40k"}
 {"t": "2026-12-21 23:31:32 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 22238<40k"}
 {"t": "2026-12-21 23:31:33 WIB", "mint": "DPWbGFgDe7Y1k21viAUqeNKxucpiW6KqWutrgox83WQ7", "sym": "MUTINY", "reason": "vol1h 9628<40k"}
+{"t": "2026-12-21 23:33:05 WIB", "mint": "F6FzeR5muUPuA3EX7iddqvo12cLGPFVwFeysgYBupump", "sym": "Sol", "reason": "vol1h 20666<40k"}
+{"t": "2026-12-21 23:34:37 WIB", "mint": "C5XduBG4dansdzKC6Hg31obuGdvooDZNa4wD8tntoooo", "sym": "PRETRAIN", "reason": "vol1h 275<40k"}
+{"t": "2026-12-21 23:34:38 WIB", "mint": "2vK8Uo8tYzef2TWAnHpBwx1wcZsKNysXdG349qGApump", "sym": "Adam", "reason": "vol1h 286<40k"}
+{"t": "2026-12-21 23:34:40 WIB", "mint": "GER9skML5d5ajcPFRSEZPNRczBgLsgCQoowgjKPDpump", "sym": "SOLCHY", "reason": "vol1h 162<40k"}
+{"t": "2026-12-21 23:35:27 WIB", "mint": "3FhbkkAP7BWmxniSTuNmaknQcsRS4rShhuywrqjupump", "sym": "PSC", "reason": "vol1h 20802<40k"}
