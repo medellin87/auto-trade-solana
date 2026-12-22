@@ -1,9 +1,3 @@
-{"t": "2026-12-22 14:00:48 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1064<40k"}
-{"t": "2026-12-22 14:01:34 WIB", "mint": "FnzZqs4QXuEtF3WJeo7rnjZKk68qY5ayee9GYGHtNBfQ", "sym": "WIF", "reason": "vol1h 28955<40k"}
-{"t": "2026-12-22 14:03:06 WIB", "mint": "7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump", "sym": "PUMPFOLIO", "reason": "vol1h 3<40k"}
-{"t": "2026-12-22 14:03:08 WIB", "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR", "sym": "ODALL", "reason": "vol1h 872<40k"}
-{"t": "2026-12-22 14:06:10 WIB", "mint": "7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump", "sym": "TRIMMY", "reason": "vol1h 14386<40k"}
-{"t": "2026-12-22 14:06:56 WIB", "mint": "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z", "sym": "ORBITAS", "reason": "vol1h 1<40k"}
 {"t": "2026-12-22 14:06:58 WIB", "mint": "8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump", "sym": "FUC", "reason": "vol1h 65<40k"}
 {"t": "2026-12-22 14:06:59 WIB", "mint": "9sZJYfqbSqdEMNNuDqifZK3JCdLwAGjLtqfttqmpump", "sym": "PQANET", "reason": "liq 0<20k"}
 {"t": "2026-12-22 14:08:31 WIB", "mint": "9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump", "sym": "m/ext", "reason": "vol1h 29120<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-22 14:21:48 WIB", "mint": "Evvap7jJmS6Hjhjdg9NQDPF8eZ6d8cHCgWHAiA3rpump", "sym": "\u305d\u3046\u304f\u3093", "reason": "vol1h 957<40k"}
 {"t": "2026-12-22 14:21:49 WIB", "mint": "AYpfK5pVFnKSio3gsSiLJ3u3MScXnFNEgLbtSq26QVWB", "sym": "SONA", "reason": "vol1h 288<40k"}
 {"t": "2026-12-22 14:21:51 WIB", "mint": "21u2WFpazubEe1oVbnc2y6dFeBDzJJd2UWm5tnZWETCH", "sym": "HASH", "reason": "vol1h 252<40k"}
+{"t": "2026-12-22 14:22:37 WIB", "mint": "HPQ3nzRhTc5FdiDMDzEJBJTS9CNSdTvnRHq8pFcApump", "sym": "FOODCOIN", "reason": "vol1h 17880<40k"}
+{"t": "2026-12-22 14:23:24 WIB", "mint": "3K3LMuVrgZEsu3cXerbP42nzCmAsAQgowYqatYHXpump", "sym": "Greg", "reason": "vol1h 67<40k"}
+{"t": "2026-12-22 14:23:26 WIB", "mint": "4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump", "sym": "InferX", "reason": "vol1h 31<40k"}
+{"t": "2026-12-22 14:23:27 WIB", "mint": "2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump", "sym": "POSTY", "reason": "vol1h 72<40k"}
+{"t": "2026-12-22 14:23:29 WIB", "mint": "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump", "sym": "PumpYear", "reason": "vol1h 11<40k"}
+{"t": "2026-12-22 14:24:15 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 292<40k"}
