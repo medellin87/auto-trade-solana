@@ -18410,3 +18410,7 @@
 {"t": "2026-12-23 06:46:56 WIB", "mint": "37wAQdPiotA5AnBxMRHeG2JxWXPRz8KYz9Y5E52Ypump", "sym": "Gavel", "reason": "liq 0<20k"}
 {"t": "2026-12-23 06:46:57 WIB", "mint": "7B3xKjBMLuMmkuVtNCmia4nwgof37v4XSEdTefdMmZEC", "sym": "ZECPAD", "reason": "liq 1697<20k"}
 {"t": "2026-12-23 06:46:59 WIB", "mint": "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW", "sym": "KISHU", "reason": "liq 19570<20k"}
+{"t": "2026-12-23 06:47:46 WIB", "mint": "BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump", "sym": "Wifmas", "reason": "vol1h 10623<40k"}
+{"t": "2026-12-23 06:49:17 WIB", "mint": "HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump", "sym": "CAT", "reason": "vol1h 44<40k"}
+{"t": "2026-12-23 06:50:04 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 4009<40k"}
+{"t": "2026-12-23 06:50:06 WIB", "mint": "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump", "sym": "Goonman", "reason": "vol1h 1785<40k"}
