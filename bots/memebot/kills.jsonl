@@ -18068,3 +18068,6 @@
 {"t": "2026-12-23 02:34:14 WIB", "mint": "vB43vPwYpQLhCvPz54prGbLy3HmCBj3BgTbB446METC", "sym": "METC", "reason": "vol1h 7088<40k"}
 {"t": "2026-12-23 02:34:16 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 1684<40k"}
 {"t": "2026-12-23 02:34:18 WIB", "mint": "8iQFm3VwVUy2Go5HF15m7tzQ7C8ANxap1J24NtcyETCH", "sym": "XSEED", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 02:36:34 WIB", "mint": "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH", "sym": "BTCC", "reason": "vol1h 5044<40k"}
+{"t": "2026-12-23 02:36:36 WIB", "mint": "9WksNycWkFrqzQYuXmbnFPpT6jMpuiFWEp49wWMQh3Az", "sym": "Slopcoin", "reason": "liq 10790<20k"}
+{"t": "2026-12-23 02:36:38 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "score 0.5<0.6"}
