@@ -16511,3 +16511,7 @@
 {"t": "2026-12-22 08:11:47 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 213<40k"}
 {"t": "2026-12-22 08:12:34 WIB", "mint": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump", "sym": "CC", "reason": "vol1h 32680<40k"}
 {"t": "2026-12-22 08:13:20 WIB", "mint": "FzBbH3vHPJrMJgKNQK9T5dDUBjoex8GHgGsWMFijpump", "sym": "connectome", "reason": "vol1h 57<40k"}
+{"t": "2026-12-22 08:17:10 WIB", "mint": "vhebBzF552u97bfQXFfdvNVN8BPoBSiEsgYJXTrpump", "sym": "ALLCHY", "reason": "liq 0<20k"}
+{"t": "2026-12-22 08:17:11 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 648<40k"}
+{"t": "2026-12-22 08:17:58 WIB", "mint": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM", "sym": "Solami", "reason": "vol1h 89<40k"}
+{"t": "2026-12-22 08:17:59 WIB", "mint": "3nAB7pzJKWFbCdftayLFhyQK5ibb6CVG6cLzxgD5SixM", "sym": "DCTY", "reason": "vol1h 0<40k"}
