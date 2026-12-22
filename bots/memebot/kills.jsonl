@@ -17426,3 +17426,5 @@
 {"t": "2026-12-22 18:32:21 WIB", "mint": "DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump", "sym": "SSI", "reason": "liq 0<20k"}
 {"t": "2026-12-22 18:33:07 WIB", "mint": "46pVDLnzU3AjwEEiq4rRHnuLpKGutcrjM4WzxjNypump", "sym": "Tide", "reason": "vol1h 21<40k"}
 {"t": "2026-12-22 18:33:54 WIB", "mint": "AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ", "sym": "APEGENT", "reason": "liq 4079<20k"}
+{"t": "2026-12-22 18:34:40 WIB", "mint": "5Vzy5286H275GXyU4tgEk25kXztTRi16o3LGA91Rpump", "sym": "peely", "reason": "vol1h 22600<40k"}
+{"t": "2026-12-22 18:36:57 WIB", "mint": "78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump", "sym": "RTM", "reason": "vol1h 27507<40k"}
