@@ -18259,3 +18259,8 @@
 {"t": "2026-12-23 04:48:55 WIB", "mint": "6roJuwpYH814rXR3igX3sfGruKh29URbXQdYpmyPpump", "sym": "SSTR", "reason": "liq 11608<20k"}
 {"t": "2026-12-23 04:48:59 WIB", "mint": "e1mM9uB2TRLzbtaBgPwA5TFjDLnNABsKg3infXnpump", "sym": "botbook", "reason": "liq 1427<20k"}
 {"t": "2026-12-23 04:49:47 WIB", "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump", "sym": "SWEENY", "reason": "liq 1456<20k"}
+{"t": "2026-12-23 04:50:34 WIB", "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump", "sym": "CLANKER", "reason": "LP locked 61%<90"}
+{"t": "2026-12-23 04:50:36 WIB", "mint": "3LzU35fT7f1kQ8GH8e9uLsa21SCSVohznz2KrTGcpump", "sym": "CHIPS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 04:52:08 WIB", "mint": "Fotu4Sn2vJCrSAZv144yWfx2vjNS9fd15D7JjcVFpump", "sym": "TROLLMAS", "reason": "vol1h 35005<40k"}
+{"t": "2026-12-23 04:52:09 WIB", "mint": "3gm5dRBN4QDj8BH24SZuGj8aU6Gh9V5s8FC1w2qwpump", "sym": "ZBANK", "reason": "liq 0<20k"}
+{"t": "2026-12-23 04:52:56 WIB", "mint": "BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump", "sym": "Fartmas", "reason": "vol1h 343<40k"}
