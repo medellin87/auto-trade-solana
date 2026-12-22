@@ -1,7 +1,3 @@
-{"t": "2026-12-22 22:17:44 WIB", "mint": "DAMGPkzikNLfc4mEKip26PykhxqBzSxAMZX3LdWtV3dD", "sym": "GREEN", "reason": "vol1h 84<40k"}
-{"t": "2026-12-22 22:17:45 WIB", "mint": "5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump", "sym": "WoW", "reason": "vol1h 4721<40k"}
-{"t": "2026-12-22 22:17:47 WIB", "mint": "BFdNMFJ7kKy9WefX16LwcEoHyJ8e9eHdVuab3bGBHB5Y", "sym": "CAUCUS", "reason": "vol1h 9641<40k"}
-{"t": "2026-12-22 22:17:48 WIB", "mint": "GBrU4f9iydPyQ4R6MhoTH9pwaSqSUyG2VeD1p9e3pump", "sym": "PS2", "reason": "liq 11522<20k"}
 {"t": "2026-12-22 22:18:35 WIB", "mint": "J9Ro2TVQT9Q6yWBMVRkmKPNaAKy99uQmCuFtLZoJpump", "sym": "Tesera", "reason": "vol1h 24<40k"}
 {"t": "2026-12-22 22:18:37 WIB", "mint": "eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump", "sym": "PURRLO", "reason": "score 0.408<0.6"}
 {"t": "2026-12-22 22:19:23 WIB", "mint": "sEWnQbVaS5tabf2cDMPsgTTU6Xofw3XdyQdTiDHpump", "sym": "Trader", "reason": "vol1h 0<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-22 22:37:16 WIB", "mint": "HgF4Dw4MiatUB6ov7wDBHmz3t9pUjGSCZ3dvYgvLKoPG", "sym": "FRANK", "reason": "vol1h 1868<40k"}
 {"t": "2026-12-22 22:37:18 WIB", "mint": "8J2Aki7mWHjsQ5yp6fQK8huBY3xqa95FFKvPaF1LF5wK", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-22 22:39:34 WIB", "mint": "CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump", "sym": "BREED", "reason": "vol1h 244<40k"}
+{"t": "2026-12-22 22:41:06 WIB", "mint": "Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump", "sym": "Grinch", "reason": "liq 13167<20k"}
+{"t": "2026-12-22 22:41:53 WIB", "mint": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump", "sym": "MERS", "reason": "vol1h 4848<40k"}
+{"t": "2026-12-22 22:42:40 WIB", "mint": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump", "sym": "fomo", "reason": "score 0.417<0.6"}
+{"t": "2026-12-22 22:42:41 WIB", "mint": "6kVrop5wSFYxjvjY1c4HXS8D3onPi3PDEQ9x51JzXBqj", "sym": "BLOCKS", "reason": "liq 0<20k"}
