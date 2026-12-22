@@ -17811,3 +17811,7 @@
 {"t": "2026-12-22 23:38:17 WIB", "mint": "8J2Aki7mWHjsQ5yp6fQK8huBY3xqa95FFKvPaF1LF5wK", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-22 23:38:19 WIB", "mint": "7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump", "sym": "WICK", "reason": "vol1h 27453<40k"}
 {"t": "2026-12-22 23:42:06 WIB", "mint": "Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump", "sym": "Grinch", "reason": "vol1h 30786<40k"}
+{"t": "2026-12-22 23:42:53 WIB", "mint": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump", "sym": "MERS", "reason": "vol1h 860<40k"}
+{"t": "2026-12-22 23:43:40 WIB", "mint": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump", "sym": "fomo", "reason": "score 0.447<0.6"}
+{"t": "2026-12-22 23:43:41 WIB", "mint": "6kVrop5wSFYxjvjY1c4HXS8D3onPi3PDEQ9x51JzXBqj", "sym": "BLOCKS", "reason": "vol1h 17077<40k"}
+{"t": "2026-12-22 23:45:15 WIB", "mint": "3LzU35fT7f1kQ8GH8e9uLsa21SCSVohznz2KrTGcpump", "sym": "CHIPS", "reason": "vol1h 201<40k"}
