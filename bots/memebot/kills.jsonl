@@ -17847,3 +17847,8 @@
 {"t": "2026-12-23 00:04:07 WIB", "mint": "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH", "sym": "BTCC", "reason": "vol1h 9616<40k"}
 {"t": "2026-12-23 00:04:10 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "score 0.531<0.6"}
 {"t": "2026-12-23 00:06:26 WIB", "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump", "sym": "KESTREL", "reason": "vol1h 5999<40k"}
+{"t": "2026-12-23 00:07:13 WIB", "mint": "CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump", "sym": "SEPCOIN", "reason": "vol1h 29<40k"}
+{"t": "2026-12-23 00:08:45 WIB", "mint": "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E", "sym": "L2E", "reason": "vol1h 38318<40k"}
+{"t": "2026-12-23 00:08:46 WIB", "mint": "HgF4Dw4MiatUB6ov7wDBHmz3t9pUjGSCZ3dvYgvLKoPG", "sym": "FRANK", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 00:08:48 WIB", "mint": "8J2Aki7mWHjsQ5yp6fQK8huBY3xqa95FFKvPaF1LF5wK", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 00:08:49 WIB", "mint": "7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump", "sym": "WICK", "reason": "vol1h 22873<40k"}
