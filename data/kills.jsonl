@@ -1,4 +1,3 @@
-{"t": "2026-12-22 06:54:36 WIB", "mint": "8VZdks1jEbWuPs6rUWwd43Rq1TmZ2YVHu8Du8X5ZzSSA", "sym": "MANEKIc", "reason": "vol1h 34820<40k"}
 {"t": "2026-12-22 06:56:08 WIB", "mint": "5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump", "sym": "BTCC", "reason": "liq 1368<20k"}
 {"t": "2026-12-22 06:56:09 WIB", "mint": "AKVZgv2ydt4Bv2rZC99chooU5ANXdsJuQSVkFTSMWTaG", "sym": "LANA", "reason": "liq 8270<20k"}
 {"t": "2026-12-22 06:56:56 WIB", "mint": "DGCZYJf8hnqCA8vZGQJSPfpL5ZvZksP11be8b9XZzfRd", "sym": "Fifo", "reason": "liq 0<20k"}
@@ -28,3 +27,4 @@
 {"t": "2026-12-22 07:11:09 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 0<40k"}
 {"t": "2026-12-22 07:12:43 WIB", "mint": "FzBbH3vHPJrMJgKNQK9T5dDUBjoex8GHgGsWMFijpump", "sym": "connectome", "reason": "liq 0<20k"}
 {"t": "2026-12-22 07:13:29 WIB", "mint": "8VmwMsaeeb7Dm3vrSQCvXW15DKzDPN1ESDUf3NjPpump", "sym": "Poke", "reason": "vol1h 1321<40k"}
+{"t": "2026-12-22 07:16:33 WIB", "mint": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM", "sym": "Solami", "reason": "vol1h 22<40k"}
