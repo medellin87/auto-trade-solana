@@ -17731,3 +17731,6 @@
 {"t": "2026-12-22 22:41:53 WIB", "mint": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump", "sym": "MERS", "reason": "vol1h 4848<40k"}
 {"t": "2026-12-22 22:42:40 WIB", "mint": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump", "sym": "fomo", "reason": "score 0.417<0.6"}
 {"t": "2026-12-22 22:42:41 WIB", "mint": "6kVrop5wSFYxjvjY1c4HXS8D3onPi3PDEQ9x51JzXBqj", "sym": "BLOCKS", "reason": "liq 0<20k"}
+{"t": "2026-12-22 22:44:13 WIB", "mint": "3LzU35fT7f1kQ8GH8e9uLsa21SCSVohznz2KrTGcpump", "sym": "CHIPS", "reason": "vol1h 508<40k"}
+{"t": "2026-12-22 22:45:45 WIB", "mint": "7bEb8AZ2rxuBhf73jMXPvAQz39jk4WzLb3HDnizJpump", "sym": "RFIVE", "reason": "vol1h 5296<40k"}
+{"t": "2026-12-22 22:46:31 WIB", "mint": "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump", "sym": "SANTADOGE", "reason": "vol1h 0<40k"}
