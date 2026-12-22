@@ -16562,3 +16562,5 @@
 {"t": "2026-12-22 08:41:43 WIB", "mint": "B9ZNxUskbV2gVEJ6M6uj4iG8HKXpTtoj7okEbSeWB1oK", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-22 08:42:30 WIB", "mint": "HEY9ZzGKYXoHmG4bgh3zuJNVqKT939FKNYN2VrMqsu2H", "sym": "Pilly", "reason": "vol1h 19108<40k"}
 {"t": "2026-12-22 08:42:31 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 90<40k"}
+{"t": "2026-12-22 08:43:18 WIB", "mint": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump", "sym": "CC", "reason": "vol1h 29664<40k"}
+{"t": "2026-12-22 08:44:04 WIB", "mint": "FzBbH3vHPJrMJgKNQK9T5dDUBjoex8GHgGsWMFijpump", "sym": "connectome", "reason": "vol1h 48<40k"}
