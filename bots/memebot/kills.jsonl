@@ -18032,3 +18032,7 @@
 {"t": "2026-12-23 02:10:44 WIB", "mint": "EYtgo8sT6jXmMjJYMQvBmcA45zJ9KjT97h66f5r5pump", "sym": "KIN", "reason": "vol1h 12478<40k"}
 {"t": "2026-12-23 02:11:31 WIB", "mint": "D1c7Wsma9PAuTbzyGRYEp1craXWnVrRgqVzLnkqAZv2s", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 02:13:03 WIB", "mint": "DvLU8gxn5rcJYMPikG5VwzTBqd5WdW4UKtkffGqcpump", "sym": "PUMPC", "reason": "liq 1114<20k"}
+{"t": "2026-12-23 02:15:19 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 4870<40k"}
+{"t": "2026-12-23 02:15:21 WIB", "mint": "81LiD2GCMd8EeBP4EpYhqfmTaMrBqBakhoA3vzffpump", "sym": "GOKU", "reason": "vol1h 1689<40k"}
+{"t": "2026-12-23 02:15:23 WIB", "mint": "EjNy6iNt78WGtpmeYKEtQWwHbvwH3SBsFjTmZe2jpump", "sym": "PELICAN", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 02:16:09 WIB", "mint": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump", "sym": "fomo", "reason": "liq 1315<20k"}
