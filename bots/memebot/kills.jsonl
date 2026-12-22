@@ -17898,3 +17898,6 @@
 {"t": "2026-12-23 00:39:21 WIB", "mint": "7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump", "sym": "WICK", "reason": "vol1h 11215<40k"}
 {"t": "2026-12-23 00:40:53 WIB", "mint": "2pudBzDPamjabJXd2sKmjZdPSDDtHQcPHNgFJjbRpump", "sym": "AI", "reason": "liq 13539<20k"}
 {"t": "2026-12-23 00:43:55 WIB", "mint": "G4EejAoQc79DnLuhNK36a3eBbgM1ugprqfPC42sxpump", "sym": "MERS", "reason": "vol1h 8277<40k"}
+{"t": "2026-12-23 00:44:42 WIB", "mint": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump", "sym": "fomo", "reason": "score 0.416<0.6"}
+{"t": "2026-12-23 00:44:43 WIB", "mint": "6kVrop5wSFYxjvjY1c4HXS8D3onPi3PDEQ9x51JzXBqj", "sym": "BLOCKS", "reason": "vol1h 17378<40k"}
+{"t": "2026-12-23 00:46:17 WIB", "mint": "3LzU35fT7f1kQ8GH8e9uLsa21SCSVohznz2KrTGcpump", "sym": "CHIPS", "reason": "vol1h 21<40k"}
