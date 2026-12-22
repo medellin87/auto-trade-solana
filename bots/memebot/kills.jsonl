@@ -16587,3 +16587,7 @@
 {"t": "2026-12-22 08:57:18 WIB", "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR", "sym": "ODALL", "reason": "vol1h 3208<40k"}
 {"t": "2026-12-22 08:58:05 WIB", "mint": "Huv9WKj7QjCtwHnbWV1Lw5xRpWw8n5qB7uxE3Pspump", "sym": "BLOXFORGE", "reason": "liq 0<20k"}
 {"t": "2026-12-22 08:58:06 WIB", "mint": "HuqYFEManPUPQYXRmYrdg4pmnBQhXp4KQJCDd6Nkpump", "sym": "DONKEH", "reason": "vol1h 19385<40k"}
+{"t": "2026-12-22 09:01:08 WIB", "mint": "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z", "sym": "ORBITAS", "reason": "vol1h 37<40k"}
+{"t": "2026-12-22 09:01:10 WIB", "mint": "8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump", "sym": "FUC", "reason": "vol1h 4727<40k"}
+{"t": "2026-12-22 09:01:11 WIB", "mint": "4z2ZsJTzAbLq7i2YFWHd1oSKoL5zHaV9gjRLwbArRQXj", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-22 09:01:13 WIB", "mint": "GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump", "sym": "SANTAPILL", "reason": "liq 19135<20k"}
