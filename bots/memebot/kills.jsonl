@@ -16719,3 +16719,11 @@
 {"t": "2026-12-22 10:15:21 WIB", "mint": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump", "sym": "CC", "reason": "liq 1428<20k"}
 {"t": "2026-12-22 10:16:53 WIB", "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump", "sym": "ADA", "reason": "vol1h 7605<40k"}
 {"t": "2026-12-22 10:18:25 WIB", "mint": "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump", "sym": "PumpYear", "reason": "vol1h 31233<40k"}
+{"t": "2026-12-22 10:19:12 WIB", "mint": "67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump", "sym": "CANDLES", "reason": "liq 0<20k"}
+{"t": "2026-12-22 10:19:13 WIB", "mint": "vhebBzF552u97bfQXFfdvNVN8BPoBSiEsgYJXTrpump", "sym": "ALLCHY", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 10:19:15 WIB", "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump", "sym": "$XMAS", "reason": "vol1h 468<40k"}
+{"t": "2026-12-22 10:20:01 WIB", "mint": "AZPzLVaywFprxnHsv3hwafgsZTx3DFKAdsvEay53SnPM", "sym": "Solami", "reason": "vol1h 149<40k"}
+{"t": "2026-12-22 10:20:03 WIB", "mint": "3nAB7pzJKWFbCdftayLFhyQK5ibb6CVG6cLzxgD5SixM", "sym": "DCTY", "reason": "vol1h 18<40k"}
+{"t": "2026-12-22 10:20:04 WIB", "mint": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump", "sym": "SPILLY", "reason": "vol1h 15525<40k"}
+{"t": "2026-12-22 10:20:06 WIB", "mint": "2pe4YWPN51AiARfUNwpriAau9hDjDH5CRbr8Gxzypump", "sym": "SI", "reason": "vol1h 132<40k"}
+{"t": "2026-12-22 10:20:53 WIB", "mint": "ACTP91Zp8jw2rpA9SPnPSdQfpHd6oTZo4pCf5T8Kpump", "sym": "SHROUD", "reason": "vol1h 0<40k"}
