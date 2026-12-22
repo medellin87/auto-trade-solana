@@ -18119,3 +18119,9 @@
 {"t": "2026-12-23 03:07:10 WIB", "mint": "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH", "sym": "BTCC", "reason": "vol1h 3695<40k"}
 {"t": "2026-12-23 03:07:12 WIB", "mint": "9WksNycWkFrqzQYuXmbnFPpT6jMpuiFWEp49wWMQh3Az", "sym": "Slopcoin", "reason": "vol1h 33249<40k"}
 {"t": "2026-12-23 03:07:14 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "score 0.476<0.6"}
+{"t": "2026-12-23 03:09:31 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 7888<40k"}
+{"t": "2026-12-23 03:10:17 WIB", "mint": "CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump", "sym": "SEPCOIN", "reason": "vol1h 55<40k"}
+{"t": "2026-12-23 03:11:04 WIB", "mint": "ANupKgxVs8GcWGucm2S8Azj6Kx5iBVtUsbFg6Z1pump", "sym": "INFERA", "reason": "vol1h 35041<40k"}
+{"t": "2026-12-23 03:11:06 WIB", "mint": "3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump", "sym": "BTCC", "reason": "top10 46.7%>25"}
+{"t": "2026-12-23 03:11:08 WIB", "mint": "27nLfGABFMut3wPXQqJoBcqRRvaP2jqzorWfuZxzpump", "sym": "Assthropic", "reason": "top10 25.2%>25"}
+{"t": "2026-12-23 03:11:10 WIB", "mint": "2yne4GCea3EeLb1cGaCog75hJFsSA2xkobt3ZUuRpump", "sym": "Grumpy", "reason": "liq 18793<20k"}

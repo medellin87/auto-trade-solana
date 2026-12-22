@@ -1,9 +1,3 @@
-{"t": "2026-12-23 02:51:27 WIB", "mint": "J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump", "sym": "botbook", "reason": "liq 7904<20k"}
-{"t": "2026-12-23 02:51:28 WIB", "mint": "578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump", "sym": "frogboy", "reason": "vol1h 142<40k"}
-{"t": "2026-12-23 02:52:15 WIB", "mint": "6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump", "sym": "MUNARA", "reason": "liq 8738<20k"}
-{"t": "2026-12-23 02:53:01 WIB", "mint": "8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump", "sym": "CACHE", "reason": "liq 14905<20k"}
-{"t": "2026-12-23 02:53:48 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2293<40k"}
-{"t": "2026-12-23 02:54:35 WIB", "mint": "sEWnQbVaS5tabf2cDMPsgTTU6Xofw3XdyQdTiDHpump", "sym": "Trader", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 02:55:21 WIB", "mint": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump", "sym": "Rotabo", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 02:55:23 WIB", "mint": "B1ZLYp6iqnz7255vfDimX8TsUAgVrB4RCFe3Jga9M1yX", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 02:56:55 WIB", "mint": "2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump", "sym": "MONA", "reason": "liq 13572<20k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-23 03:07:10 WIB", "mint": "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH", "sym": "BTCC", "reason": "vol1h 3695<40k"}
 {"t": "2026-12-23 03:07:12 WIB", "mint": "9WksNycWkFrqzQYuXmbnFPpT6jMpuiFWEp49wWMQh3Az", "sym": "Slopcoin", "reason": "vol1h 33249<40k"}
 {"t": "2026-12-23 03:07:14 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "score 0.476<0.6"}
+{"t": "2026-12-23 03:09:31 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 7888<40k"}
+{"t": "2026-12-23 03:10:17 WIB", "mint": "CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump", "sym": "SEPCOIN", "reason": "vol1h 55<40k"}
+{"t": "2026-12-23 03:11:04 WIB", "mint": "ANupKgxVs8GcWGucm2S8Azj6Kx5iBVtUsbFg6Z1pump", "sym": "INFERA", "reason": "vol1h 35041<40k"}
+{"t": "2026-12-23 03:11:06 WIB", "mint": "3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump", "sym": "BTCC", "reason": "top10 46.7%>25"}
+{"t": "2026-12-23 03:11:08 WIB", "mint": "27nLfGABFMut3wPXQqJoBcqRRvaP2jqzorWfuZxzpump", "sym": "Assthropic", "reason": "top10 25.2%>25"}
+{"t": "2026-12-23 03:11:10 WIB", "mint": "2yne4GCea3EeLb1cGaCog75hJFsSA2xkobt3ZUuRpump", "sym": "Grumpy", "reason": "liq 18793<20k"}
