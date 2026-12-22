@@ -16410,3 +16410,5 @@
 {"t": "2026-12-22 07:10:21 WIB", "mint": "13Ae1nfBh5HxohiwzcVrqy42RKqr4zpEXEieNwUCpump", "sym": "GODWHEEL", "reason": "vol1h 22486<40k"}
 {"t": "2026-12-22 07:10:22 WIB", "mint": "B9ZNxUskbV2gVEJ6M6uj4iG8HKXpTtoj7okEbSeWB1oK", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-22 07:11:09 WIB", "mint": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump", "sym": "NOVA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-22 07:12:43 WIB", "mint": "FzBbH3vHPJrMJgKNQK9T5dDUBjoex8GHgGsWMFijpump", "sym": "connectome", "reason": "liq 0<20k"}
+{"t": "2026-12-22 07:13:29 WIB", "mint": "8VmwMsaeeb7Dm3vrSQCvXW15DKzDPN1ESDUf3NjPpump", "sym": "Poke", "reason": "vol1h 1321<40k"}
