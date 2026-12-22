@@ -1,6 +1,3 @@
-{"t": "2026-12-23 01:54:56 WIB", "mint": "49wqbLPkX9XP3Hj22mwQNB3wjpEEZVYocnfNSPFXg9Td", "sym": "MND", "reason": "vol1h 440<40k"}
-{"t": "2026-12-23 01:55:43 WIB", "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump", "sym": "SADCAT", "reason": "vol1h 1483<40k"}
-{"t": "2026-12-23 01:56:29 WIB", "mint": "rushTurRLznnhH2JrdopmDJUgB9i9QabE5sPRu4d8Tr", "sym": "RUSH", "reason": "vol1h 28517<40k"}
 {"t": "2026-12-23 01:58:46 WIB", "mint": "HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump", "sym": "Rato", "reason": "vol1h 17539<40k"}
 {"t": "2026-12-23 01:59:33 WIB", "mint": "EyepprcK51AjTSb6LMYUtDtSe8i4STxwtkYRN1y1KLP6", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 02:00:19 WIB", "mint": "HVXT8ptHKieKtDzfTZZGJ4QLjPZvMFwR3sj77Hznpump", "sym": "aeyong", "reason": "vol1h 15707<40k"}
@@ -28,3 +25,6 @@
 {"t": "2026-12-23 02:15:21 WIB", "mint": "81LiD2GCMd8EeBP4EpYhqfmTaMrBqBakhoA3vzffpump", "sym": "GOKU", "reason": "vol1h 1689<40k"}
 {"t": "2026-12-23 02:15:23 WIB", "mint": "EjNy6iNt78WGtpmeYKEtQWwHbvwH3SBsFjTmZe2jpump", "sym": "PELICAN", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 02:16:09 WIB", "mint": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump", "sym": "fomo", "reason": "liq 1315<20k"}
+{"t": "2026-12-23 02:16:56 WIB", "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump", "sym": "SWEENY", "reason": "score 0.595<0.6"}
+{"t": "2026-12-23 02:17:43 WIB", "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump", "sym": "CLANKER", "reason": "LP locked 61%<90"}
+{"t": "2026-12-23 02:17:45 WIB", "mint": "3LzU35fT7f1kQ8GH8e9uLsa21SCSVohznz2KrTGcpump", "sym": "CHIPS", "reason": "vol1h 27<40k"}
