@@ -19838,3 +19838,6 @@
 {"t": "2026-12-23 22:51:45 WIB", "mint": "GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH", "sym": "Zclassic", "reason": "liq 9223<20k"}
 {"t": "2026-12-23 22:51:46 WIB", "mint": "F41SzQ7e5cF2bidUfGKQpP19VWbWSnNf8ATKASg1pump", "sym": "Qora", "reason": "vol1h 20686<40k"}
 {"t": "2026-12-23 22:52:33 WIB", "mint": "G2AR4UWzqTyMHJoczSNzxiUnYmX6ow7sbNCojTGNpump", "sym": "DOOM", "reason": "vol1h 19804<40k"}
+{"t": "2026-12-23 22:54:49 WIB", "mint": "GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump", "sym": "FOMOC", "reason": "vol1h 110<40k"}
+{"t": "2026-12-23 22:55:36 WIB", "mint": "CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT", "sym": "PUMPC", "reason": "liq 9398<20k"}
+{"t": "2026-12-23 22:55:37 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 177<40k"}
