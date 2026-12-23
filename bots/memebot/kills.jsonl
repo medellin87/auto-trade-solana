@@ -19434,3 +19434,5 @@
 {"t": "2026-12-23 17:59:31 WIB", "mint": "9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump", "sym": "BWORLD", "reason": "liq 12776<20k"}
 {"t": "2026-12-23 17:59:33 WIB", "mint": "4hfji3xhRapYF85qups7seuFC6kXRJuJPVwbrpYjAGdA", "sym": "FEES", "reason": "vol1h 9516<40k"}
 {"t": "2026-12-23 18:00:19 WIB", "mint": "BZN986xKnqK2QAhp9xvdzf92giZE8xjCW6vsiZaqzZ93", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 18:01:51 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 82<40k"}
+{"t": "2026-12-23 18:03:23 WIB", "mint": "AoBLZcQbpTN8aowwyrcGxcfrxwoPjqrLsgro4853S53E", "sym": "HOTOT", "reason": "vol1h 71<40k"}
