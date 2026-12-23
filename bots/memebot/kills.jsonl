@@ -19609,3 +19609,7 @@
 {"t": "2026-12-23 20:01:59 WIB", "mint": "BZN986xKnqK2QAhp9xvdzf92giZE8xjCW6vsiZaqzZ93", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 20:03:31 WIB", "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4", "sym": "Parker", "reason": "vol1h 32611<40k"}
 {"t": "2026-12-23 20:05:47 WIB", "mint": "6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump", "sym": "ROKKO", "reason": "liq 1307<20k"}
+{"t": "2026-12-23 20:07:19 WIB", "mint": "95K8tJtsGANqfdCgvJvt4YE9wgiKQtu7CLKp6uWpump", "sym": "SKYRELAY", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 20:08:06 WIB", "mint": "GF53Mtpq49crsbB2jFBwomEZuxqkJW1LLtHUCL6fpump", "sym": "MERS", "reason": "vol1h 3906<40k"}
+{"t": "2026-12-23 20:08:07 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 5587<40k"}
+{"t": "2026-12-23 20:09:39 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "vol1h 0<40k"}
