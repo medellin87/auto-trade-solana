@@ -15136,3 +15136,8 @@
 {"t": "2026-12-24 02:12:07 WIB", "mint": "8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump", "sym": "$PASS", "reason": "vol1h 13986<40k"}
 {"t": "2026-12-24 02:12:54 WIB", "mint": "24bkuEAwYSRTTetHw1sYP4zpxby3UjjzoZ2JWUympump", "sym": "KM", "reason": "liq 4497<20k"}
 {"t": "2026-12-24 02:12:55 WIB", "mint": "9DEMrjfw8BQRCg8PRP5wBuXf1qJPkWXfc8sxvGknpump", "sym": "67C", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 02:13:42 WIB", "mint": "GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump", "sym": "DREAM", "reason": "liq 19165<20k"}
+{"t": "2026-12-24 02:13:44 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 4921<40k"}
+{"t": "2026-12-24 02:14:30 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 197<40k"}
+{"t": "2026-12-24 02:14:32 WIB", "mint": "FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump", "sym": "PUMBA", "reason": "liq 12257<20k"}
+{"t": "2026-12-24 02:15:19 WIB", "mint": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump", "sym": "NOCLAUDE", "reason": "score 0.355<0.6"}
