@@ -15141,3 +15141,6 @@
 {"t": "2026-12-24 02:14:30 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 197<40k"}
 {"t": "2026-12-24 02:14:32 WIB", "mint": "FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump", "sym": "PUMBA", "reason": "liq 12257<20k"}
 {"t": "2026-12-24 02:15:19 WIB", "mint": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump", "sym": "NOCLAUDE", "reason": "score 0.355<0.6"}
+{"t": "2026-12-24 02:17:36 WIB", "mint": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump", "sym": "ROBO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 02:18:23 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 1505<40k"}
+{"t": "2026-12-24 02:19:10 WIB", "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump", "sym": "BTCC", "reason": "vol1h 0<40k"}
