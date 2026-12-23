@@ -1,7 +1,3 @@
-{"t": "2026-12-23 23:32:39 WIB", "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump", "sym": "SWEENY", "reason": "vol1h 0<40k"}
-{"t": "2026-12-23 23:34:56 WIB", "mint": "FrjPFgbjpgJihUWxQAQMgLQk9kEZA4YKDJwqJsaVpump", "sym": "67MAS", "reason": "liq 1254<20k"}
-{"t": "2026-12-23 23:35:42 WIB", "mint": "HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump", "sym": "ZOLC", "reason": "liq 19403<20k"}
-{"t": "2026-12-23 23:36:29 WIB", "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4", "sym": "Parker", "reason": "vol1h 30160<40k"}
 {"t": "2026-12-23 23:37:16 WIB", "mint": "5UNVtAhudJmgubijHY6SXbkUzmym9ebTbVAwYhtpump", "sym": "TIMEGPT", "reason": "vol1h 3730<40k"}
 {"t": "2026-12-23 23:38:02 WIB", "mint": "5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump", "sym": "Qzol", "reason": "liq 1188<20k"}
 {"t": "2026-12-23 23:38:49 WIB", "mint": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu", "sym": "NOTE", "reason": "vol1h 6274<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-23 23:53:41 WIB", "mint": "ZovJm2QTRt98ia2Cn7sAu8AsWtZusaT7jc1nZSwLEDG", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 23:53:43 WIB", "mint": "YNUvrGpEdXACmWeqLDJ211zHg99JLZMxLxmmGuxpump", "sym": "DINO", "reason": "liq 0<20k"}
 {"t": "2026-12-23 23:54:30 WIB", "mint": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE", "sym": "CHIPS", "reason": "top10 27.0%>25"}
+{"t": "2026-12-23 23:56:46 WIB", "mint": "AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump", "sym": "ZMAS", "reason": "liq 19442<20k"}
+{"t": "2026-12-23 23:56:48 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 252<40k"}
+{"t": "2026-12-23 23:56:50 WIB", "mint": "7R4eTZV9gAYRgpTuWoDWfF8SAQKVjLYN7payhpwxpump", "sym": "EASTWOOD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 23:57:36 WIB", "mint": "HGXHTb3fUR6mcuV5CAgHY9iEKTL1dC61mvXEKeySToRE", "sym": "Keystore", "reason": "vol1h 1312<40k"}

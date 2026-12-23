@@ -19934,3 +19934,7 @@
 {"t": "2026-12-23 23:53:41 WIB", "mint": "ZovJm2QTRt98ia2Cn7sAu8AsWtZusaT7jc1nZSwLEDG", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 23:53:43 WIB", "mint": "YNUvrGpEdXACmWeqLDJ211zHg99JLZMxLxmmGuxpump", "sym": "DINO", "reason": "liq 0<20k"}
 {"t": "2026-12-23 23:54:30 WIB", "mint": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE", "sym": "CHIPS", "reason": "top10 27.0%>25"}
+{"t": "2026-12-23 23:56:46 WIB", "mint": "AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump", "sym": "ZMAS", "reason": "liq 19442<20k"}
+{"t": "2026-12-23 23:56:48 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 252<40k"}
+{"t": "2026-12-23 23:56:50 WIB", "mint": "7R4eTZV9gAYRgpTuWoDWfF8SAQKVjLYN7payhpwxpump", "sym": "EASTWOOD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 23:57:36 WIB", "mint": "HGXHTb3fUR6mcuV5CAgHY9iEKTL1dC61mvXEKeySToRE", "sym": "Keystore", "reason": "vol1h 1312<40k"}
