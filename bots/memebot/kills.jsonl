@@ -15022,3 +15022,6 @@
 {"t": "2026-12-24 00:54:26 WIB", "mint": "ZovJm2QTRt98ia2Cn7sAu8AsWtZusaT7jc1nZSwLEDG", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-24 00:54:28 WIB", "mint": "YNUvrGpEdXACmWeqLDJ211zHg99JLZMxLxmmGuxpump", "sym": "DINO", "reason": "vol1h 7728<40k"}
 {"t": "2026-12-24 00:55:15 WIB", "mint": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE", "sym": "CHIPS", "reason": "vol1h 35890<40k"}
+{"t": "2026-12-24 00:57:32 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 978<40k"}
+{"t": "2026-12-24 00:57:33 WIB", "mint": "7R4eTZV9gAYRgpTuWoDWfF8SAQKVjLYN7payhpwxpump", "sym": "EASTWOOD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 00:57:35 WIB", "mint": "AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump", "sym": "ZMAS", "reason": "liq 1188<20k"}
