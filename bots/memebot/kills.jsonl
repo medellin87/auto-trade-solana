@@ -19524,3 +19524,7 @@
 {"t": "2026-12-23 19:01:16 WIB", "mint": "BZN986xKnqK2QAhp9xvdzf92giZE8xjCW6vsiZaqzZ93", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 19:02:48 WIB", "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH", "sym": "FINE", "reason": "vol1h 629<40k"}
 {"t": "2026-12-23 19:04:19 WIB", "mint": "AoBLZcQbpTN8aowwyrcGxcfrxwoPjqrLsgro4853S53E", "sym": "HOTOT", "reason": "vol1h 14<40k"}
+{"t": "2026-12-23 19:06:36 WIB", "mint": "95K8tJtsGANqfdCgvJvt4YE9wgiKQtu7CLKp6uWpump", "sym": "SKYRELAY", "reason": "vol1h 69<40k"}
+{"t": "2026-12-23 19:07:22 WIB", "mint": "GF53Mtpq49crsbB2jFBwomEZuxqkJW1LLtHUCL6fpump", "sym": "MERS", "reason": "vol1h 6981<40k"}
+{"t": "2026-12-23 19:07:24 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 872<40k"}
+{"t": "2026-12-23 19:08:10 WIB", "mint": "BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump", "sym": "zChat", "reason": "vol1h 44<40k"}
