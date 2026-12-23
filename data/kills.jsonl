@@ -1,8 +1,3 @@
-{"t": "2026-12-24 05:04:59 WIB", "mint": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv", "sym": "ZSHIB", "reason": "vol1h 8066<40k"}
-{"t": "2026-12-24 05:05:01 WIB", "mint": "2vNheMcHkP6UXGu9UZKsTBpehS6rRJYxZ8S5W7oipump", "sym": "Boost", "reason": "liq 0<20k"}
-{"t": "2026-12-24 05:05:47 WIB", "mint": "7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump", "sym": "Monkey", "reason": "liq 19010<20k"}
-{"t": "2026-12-24 05:05:49 WIB", "mint": "E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump", "sym": "Treeman", "reason": "vol1h 4036<40k"}
-{"t": "2026-12-24 05:05:51 WIB", "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump", "sym": "Achi", "reason": "vol1h 4019<40k"}
 {"t": "2026-12-24 05:05:52 WIB", "mint": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump", "sym": "ELONIUS", "reason": "LP locked 61%<90"}
 {"t": "2026-12-24 05:08:10 WIB", "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR", "sym": "ODALL", "reason": "vol1h 10018<40k"}
 {"t": "2026-12-24 05:10:27 WIB", "mint": "23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump", "sym": "JYNX", "reason": "vol1h 9080<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-24 05:19:15 WIB", "mint": "Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump", "sym": "TRUMPIUS", "reason": "liq 1722<20k"}
 {"t": "2026-12-24 05:20:02 WIB", "mint": "Cca4xzhpcM5p2pgmJv1UWNMZfDcg5rTecMj7yszDpump", "sym": "TRUST", "reason": "vol1h 7915<40k"}
 {"t": "2026-12-24 05:20:49 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 2234<40k"}
+{"t": "2026-12-24 05:22:21 WIB", "mint": "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump", "sym": "ICEFROG", "reason": "vol1h 11821<40k"}
+{"t": "2026-12-24 05:23:08 WIB", "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump", "sym": "GPRO", "reason": "score 0.38<0.6"}
+{"t": "2026-12-24 05:23:09 WIB", "mint": "BfaFcjYHjhWZjbSdQ9AXQgJGK1DgfHQzV3WpWmq5pump", "sym": "GPC", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 05:23:11 WIB", "mint": "4G74bu2c6CWQfWtLGm6GW6kV2r4qu6tETWQoCnfcpump", "sym": "Farmer", "reason": "liq 0<20k"}
+{"t": "2026-12-24 05:23:58 WIB", "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump", "sym": "GRINCH", "reason": "vol1h 17721<40k"}
