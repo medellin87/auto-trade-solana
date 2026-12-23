@@ -18634,3 +18634,6 @@
 {"t": "2026-12-23 09:30:08 WIB", "mint": "7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump", "sym": "ZECVIRUS", "reason": "liq 0<20k"}
 {"t": "2026-12-23 09:30:55 WIB", "mint": "AjoikbeSLg9Eag2MhRiQGe4n93Tm1Gf7cXrUwy6ATCvs", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 09:30:56 WIB", "mint": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump", "sym": "ROBO", "reason": "vol1h 1<40k"}
+{"t": "2026-12-23 09:34:45 WIB", "mint": "HBbdQbXMUX457E1C36jLJYqGoVXtJpFisKqExQJcE9to", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 09:35:32 WIB", "mint": "CJgEDRYr7PG9dAaPyt44RmZ6ZHuoP2pniPiS9NrPpump", "sym": "BORO", "reason": "vol1h 35077<40k"}
+{"t": "2026-12-23 09:35:33 WIB", "mint": "42MPyfK7micdr7ERoey8EXkdhywysHZ5FPEsxWrhpump", "sym": "ZOEL", "reason": "vol1h 17262<40k"}
