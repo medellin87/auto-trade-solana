@@ -1,8 +1,3 @@
-{"t": "2026-12-23 18:10:21 WIB", "mint": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump", "sym": "ROBO", "reason": "vol1h 4<40k"}
-{"t": "2026-12-23 18:11:53 WIB", "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump", "sym": "BTCC", "reason": "score 0.49<0.6"}
-{"t": "2026-12-23 18:14:10 WIB", "mint": "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH", "sym": "BTCC", "reason": "vol1h 4375<40k"}
-{"t": "2026-12-23 18:15:42 WIB", "mint": "DMMRS7QGD9m2jRhNDngWx6H8vaanxKzXv4EdvjTGVERN", "sym": "VERN", "reason": "vol1h 0<40k"}
-{"t": "2026-12-23 18:15:44 WIB", "mint": "EG9Uxg1rB61ji58fPYtrXuQMQ86d7oqetDtZgdWKpump", "sym": "$DICKMAS", "reason": "vol1h 3093<40k"}
 {"t": "2026-12-23 18:15:45 WIB", "mint": "296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rHasWNpump", "sym": "frank", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 18:16:32 WIB", "mint": "4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump", "sym": "Zetched", "reason": "liq 14530<20k"}
 {"t": "2026-12-23 18:16:33 WIB", "mint": "A1Lh1pBbTpTJNBGHxFG4vSdHxwAPjdY5Pmce5Bgxpump", "sym": "CHUDPE", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-23 18:27:36 WIB", "mint": "Dtp9VXZRZURZpB88Vs386z6uCBMfPVY78nRXGzPWpump", "sym": "JIN", "reason": "vol1h 690<40k"}
 {"t": "2026-12-23 18:28:23 WIB", "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump", "sym": "SWEENY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 18:28:25 WIB", "mint": "ESkDZ93ZHVzHthJMuosNYZny1rDhUNVZ9VGaCrsEpump", "sym": "botbook", "reason": "vol1h 4141<40k"}
+{"t": "2026-12-23 18:29:11 WIB", "mint": "DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q", "sym": "qGLOW", "reason": "vol1h 6186<40k"}
+{"t": "2026-12-23 18:29:58 WIB", "mint": "FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump", "sym": "SHIBMAS", "reason": "vol1h 63<40k"}
+{"t": "2026-12-23 18:29:59 WIB", "mint": "9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump", "sym": "BWORLD", "reason": "liq 12481<20k"}
+{"t": "2026-12-23 18:30:01 WIB", "mint": "4hfji3xhRapYF85qups7seuFC6kXRJuJPVwbrpYjAGdA", "sym": "FEES", "reason": "vol1h 2743<40k"}
+{"t": "2026-12-23 18:30:48 WIB", "mint": "BZN986xKnqK2QAhp9xvdzf92giZE8xjCW6vsiZaqzZ93", "sym": "?", "reason": "no solana pair"}
