@@ -19977,3 +19977,6 @@
 {"t": "2026-12-24 00:24:12 WIB", "mint": "ZovJm2QTRt98ia2Cn7sAu8AsWtZusaT7jc1nZSwLEDG", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-24 00:24:14 WIB", "mint": "YNUvrGpEdXACmWeqLDJ211zHg99JLZMxLxmmGuxpump", "sym": "DINO", "reason": "liq 0<20k"}
 {"t": "2026-12-24 00:25:01 WIB", "mint": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE", "sym": "CHIPS", "reason": "top10 25.8%>25"}
+{"t": "2026-12-24 00:27:17 WIB", "mint": "AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump", "sym": "ZMAS", "reason": "liq 19698<20k"}
+{"t": "2026-12-24 00:27:19 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 1201<40k"}
+{"t": "2026-12-24 00:27:20 WIB", "mint": "7R4eTZV9gAYRgpTuWoDWfF8SAQKVjLYN7payhpwxpump", "sym": "EASTWOOD", "reason": "vol1h 0<40k"}
