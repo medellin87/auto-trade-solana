@@ -19699,3 +19699,6 @@
 {"t": "2026-12-23 21:12:38 WIB", "mint": "FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA", "sym": "ZADI", "reason": "vol1h 39175<40k"}
 {"t": "2026-12-23 21:14:10 WIB", "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump", "sym": "BTCC", "reason": "vol1h 53<40k"}
 {"t": "2026-12-23 21:14:11 WIB", "mint": "5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump", "sym": "VANTA", "reason": "vol1h 10507<40k"}
+{"t": "2026-12-23 21:16:28 WIB", "mint": "7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 21:16:29 WIB", "mint": "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH", "sym": "BTCC", "reason": "vol1h 1169<40k"}
+{"t": "2026-12-23 21:17:16 WIB", "mint": "FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi", "sym": "QCAT", "reason": "vol1h 4<40k"}
