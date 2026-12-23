@@ -15160,3 +15160,10 @@
 {"t": "2026-12-24 02:25:33 WIB", "mint": "DEyeDEgzCL5Qfz9F58NKySrCgHGd1i2FC6qkSXQnXB6r", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-24 02:27:05 WIB", "mint": "4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump", "sym": "Harvo", "reason": "liq 9217<20k"}
 {"t": "2026-12-24 02:28:37 WIB", "mint": "3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump", "sym": "ORIGIO", "reason": "liq 0<20k"}
+{"t": "2026-12-24 02:29:24 WIB", "mint": "9GMBwg1EoDPRu7YmNWHFWrMdz7HsE9CrqUXmNWYVpump", "sym": "WIFMAS", "reason": "vol1h 8787<40k"}
+{"t": "2026-12-24 02:29:26 WIB", "mint": "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump", "sym": "KEKIUS", "reason": "LP locked 63%<90"}
+{"t": "2026-12-24 02:29:27 WIB", "mint": "2ZajweXwyPpK7xcARuDiFB6Qy6HNjfm9XrqtGFvPpump", "sym": "ELAPI", "reason": "liq 2203<20k"}
+{"t": "2026-12-24 02:29:29 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 245<40k"}
+{"t": "2026-12-24 02:31:01 WIB", "mint": "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump", "sym": "humanso", "reason": "liq 13297<20k"}
+{"t": "2026-12-24 02:31:48 WIB", "mint": "7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump", "sym": "WICK", "reason": "vol1h 909<40k"}
+{"t": "2026-12-24 02:31:49 WIB", "mint": "mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump", "sym": "BUNO", "reason": "vol1h 2287<40k"}
