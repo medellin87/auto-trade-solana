@@ -19954,3 +19954,6 @@
 {"t": "2026-12-24 00:08:31 WIB", "mint": "5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump", "sym": "Qzol", "reason": "liq 1161<20k"}
 {"t": "2026-12-24 00:08:33 WIB", "mint": "6aSfg3AFCaDtomVsovxgt4WdQ8TxnBRMfwTgLcWvpump", "sym": "ZECC", "reason": "LP locked 57%<90"}
 {"t": "2026-12-24 00:09:20 WIB", "mint": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu", "sym": "NOTE", "reason": "vol1h 5573<40k"}
+{"t": "2026-12-24 00:10:07 WIB", "mint": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv", "sym": "NETCHY", "reason": "top10 27.1%>25"}
+{"t": "2026-12-24 00:11:40 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2886<40k"}
+{"t": "2026-12-24 00:12:27 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 663<40k"}
