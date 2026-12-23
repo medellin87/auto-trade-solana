@@ -19991,3 +19991,7 @@
 {"t": "2026-12-24 00:33:37 WIB", "mint": "DBKEyt3BpXbJ5fU1sMTPsewk9ijD3FxiQs61hsZyupup", "sym": "UP", "reason": "vol1h 15122<40k"}
 {"t": "2026-12-24 00:36:39 WIB", "mint": "9hKh3c4LgXiGMxhNP5QouYWgaaC7iybc7FpL4fovncsR", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-24 00:37:25 WIB", "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4", "sym": "Parker", "reason": "vol1h 18008<40k"}
+{"t": "2026-12-24 00:38:12 WIB", "mint": "3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump", "sym": "ELF", "reason": "vol1h 8786<40k"}
+{"t": "2026-12-24 00:38:59 WIB", "mint": "6aSfg3AFCaDtomVsovxgt4WdQ8TxnBRMfwTgLcWvpump", "sym": "ZECC", "reason": "liq 1187<20k"}
+{"t": "2026-12-24 00:39:45 WIB", "mint": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu", "sym": "NOTE", "reason": "vol1h 1460<40k"}
+{"t": "2026-12-24 00:40:32 WIB", "mint": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv", "sym": "NETCHY", "reason": "top10 26.9%>25"}
