@@ -18497,3 +18497,6 @@
 {"t": "2026-12-23 07:51:00 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 1418<40k"}
 {"t": "2026-12-23 07:51:03 WIB", "mint": "4yY9TZCLBxYzFH61sxetJQEeN9ncE7ynbNT1LnEWpump", "sym": "LEAVEN", "reason": "vol1h 39528<40k"}
 {"t": "2026-12-23 07:51:50 WIB", "mint": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump", "sym": "FRAUDE", "reason": "liq 1258<20k"}
+{"t": "2026-12-23 07:52:37 WIB", "mint": "AoBLZcQbpTN8aowwyrcGxcfrxwoPjqrLsgro4853S53E", "sym": "HOTOT", "reason": "vol1h 23<40k"}
+{"t": "2026-12-23 07:53:23 WIB", "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump", "sym": "CLANKER", "reason": "liq 14589<20k"}
+{"t": "2026-12-23 07:54:10 WIB", "mint": "FmjGxDHWKnT9oc4TgT2EvZZHSCgWao75vEDDoYYkpump", "sym": "ZLAUDE", "reason": "vol1h 1825<40k"}
