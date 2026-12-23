@@ -1,8 +1,3 @@
-{"t": "2026-12-24 01:39:52 WIB", "mint": "gwBsw8adumY9RytXDSvGwSDsdahdGfBokzLunwQVCjf", "sym": "FI", "reason": "vol1h 10884<40k"}
-{"t": "2026-12-24 01:40:39 WIB", "mint": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu", "sym": "NOTE", "reason": "vol1h 1729<40k"}
-{"t": "2026-12-24 01:41:25 WIB", "mint": "8WEWaT3RYfg4yJxAKkqLWrp1aB6Vc9umBcpqdcfdpump", "sym": "DROP", "reason": "vol1h 10132<40k"}
-{"t": "2026-12-24 01:41:27 WIB", "mint": "8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump", "sym": "$PASS", "reason": "liq 0<20k"}
-{"t": "2026-12-24 01:42:14 WIB", "mint": "24bkuEAwYSRTTetHw1sYP4zpxby3UjjzoZ2JWUympump", "sym": "KM", "reason": "liq 5225<20k"}
 {"t": "2026-12-24 01:42:15 WIB", "mint": "9DEMrjfw8BQRCg8PRP5wBuXf1qJPkWXfc8sxvGknpump", "sym": "67C", "reason": "vol1h 1<40k"}
 {"t": "2026-12-24 01:43:02 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1362<40k"}
 {"t": "2026-12-24 01:43:49 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 1100<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-24 01:55:40 WIB", "mint": "YNUvrGpEdXACmWeqLDJ211zHg99JLZMxLxmmGuxpump", "sym": "DINO", "reason": "vol1h 19<40k"}
 {"t": "2026-12-24 01:56:27 WIB", "mint": "4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump", "sym": "Harvo", "reason": "liq 15855<20k"}
 {"t": "2026-12-24 01:57:59 WIB", "mint": "3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump", "sym": "ORIGIO", "reason": "vol1h 17582<40k"}
+{"t": "2026-12-24 01:58:46 WIB", "mint": "9GMBwg1EoDPRu7YmNWHFWrMdz7HsE9CrqUXmNWYVpump", "sym": "WIFMAS", "reason": "vol1h 2772<40k"}
+{"t": "2026-12-24 01:58:48 WIB", "mint": "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump", "sym": "KEKIUS", "reason": "top10 25.7%>25"}
+{"t": "2026-12-24 01:58:49 WIB", "mint": "2ZajweXwyPpK7xcARuDiFB6Qy6HNjfm9XrqtGFvPpump", "sym": "ELAPI", "reason": "liq 8039<20k"}
+{"t": "2026-12-24 01:58:51 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 705<40k"}
+{"t": "2026-12-24 01:58:52 WIB", "mint": "7R4eTZV9gAYRgpTuWoDWfF8SAQKVjLYN7payhpwxpump", "sym": "EASTWOOD", "reason": "vol1h 0<40k"}
