@@ -18868,3 +18868,8 @@
 {"t": "2026-12-23 12:09:45 WIB", "mint": "GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump", "sym": "ZOLC", "reason": "liq 1133<20k"}
 {"t": "2026-12-23 12:10:32 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 802<40k"}
 {"t": "2026-12-23 12:10:33 WIB", "mint": "CRQoP5frAYWyugNhGYc2m3ASejrDReviXPdejncHpump", "sym": "FEED", "reason": "vol1h 979<40k"}
+{"t": "2026-12-23 12:10:35 WIB", "mint": "GN8QYBFZ3Runygg2cuV1gkpKtJYnecQ9yFsXPRd1QXzq", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 12:10:36 WIB", "mint": "EF6LzZygmgHyQmKe3Fba9LBbvEYL18t1WkdFrQVGpump", "sym": "SOLIS", "reason": "vol1h 17021<40k"}
+{"t": "2026-12-23 12:12:10 WIB", "mint": "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv", "sym": "zANT", "reason": "vol1h 21107<40k"}
+{"t": "2026-12-23 12:12:12 WIB", "mint": "GfKbykXsVCALHFCBx51PxmzZDXQmTf5EKWV9s3bYpump", "sym": "SH!T", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 12:12:59 WIB", "mint": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp", "sym": "SYRUP", "reason": "top10 34.2%>25"}

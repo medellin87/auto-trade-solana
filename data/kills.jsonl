@@ -1,8 +1,3 @@
-{"t": "2026-12-23 11:50:17 WIB", "mint": "HcS5jSJdz4tTkbVCyUsNrxoeYKYwyFfKDwpqgh4Apump", "sym": "Pnut", "reason": "vol1h 2745<40k"}
-{"t": "2026-12-23 11:50:18 WIB", "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ", "sym": "DOUGH", "reason": "liq 15643<20k"}
-{"t": "2026-12-23 11:51:05 WIB", "mint": "FWvjcgdgZQ2obSfEC4vRKAhjhREh3DCt1LPGuzyTpump", "sym": "CHEESUS", "reason": "vol1h 47<40k"}
-{"t": "2026-12-23 11:51:51 WIB", "mint": "8vGr1eX9vfpootWiUPYa5kYoGx9bTuRy2Xc4dNMrpump", "sym": "Fapcoin", "reason": "vol1h 7065<40k"}
-{"t": "2026-12-23 11:52:38 WIB", "mint": "BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump", "sym": "Wifmas", "reason": "vol1h 9944<40k"}
 {"t": "2026-12-23 11:52:40 WIB", "mint": "FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump", "sym": "SHIBMAS", "reason": "vol1h 37574<40k"}
 {"t": "2026-12-23 11:54:11 WIB", "mint": "6YezRDmPfvBE1z3YF9YYah1EjNW57MKeawS4vyoymYa9", "sym": "SOLCNS", "reason": "vol1h 770<40k"}
 {"t": "2026-12-23 11:54:58 WIB", "mint": "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump", "sym": "Goonman", "reason": "vol1h 16396<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-23 12:09:45 WIB", "mint": "GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump", "sym": "ZOLC", "reason": "liq 1133<20k"}
 {"t": "2026-12-23 12:10:32 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 802<40k"}
 {"t": "2026-12-23 12:10:33 WIB", "mint": "CRQoP5frAYWyugNhGYc2m3ASejrDReviXPdejncHpump", "sym": "FEED", "reason": "vol1h 979<40k"}
+{"t": "2026-12-23 12:10:35 WIB", "mint": "GN8QYBFZ3Runygg2cuV1gkpKtJYnecQ9yFsXPRd1QXzq", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 12:10:36 WIB", "mint": "EF6LzZygmgHyQmKe3Fba9LBbvEYL18t1WkdFrQVGpump", "sym": "SOLIS", "reason": "vol1h 17021<40k"}
+{"t": "2026-12-23 12:12:10 WIB", "mint": "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv", "sym": "zANT", "reason": "vol1h 21107<40k"}
+{"t": "2026-12-23 12:12:12 WIB", "mint": "GfKbykXsVCALHFCBx51PxmzZDXQmTf5EKWV9s3bYpump", "sym": "SH!T", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 12:12:59 WIB", "mint": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp", "sym": "SYRUP", "reason": "top10 34.2%>25"}
