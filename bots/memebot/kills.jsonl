@@ -19074,3 +19074,13 @@
 {"t": "2026-12-23 14:15:48 WIB", "mint": "7KuMxxbYurUSqP14SuSn37LJhDTgFs5yRJVFxXpwpump", "sym": "BILLION", "reason": "vol1h 20863<40k"}
 {"t": "2026-12-23 14:17:20 WIB", "mint": "ohmBeU2te4xcFraBxUyGVhWVvADmAPAgWetLcowQ1uC", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 14:18:07 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 2787<40k"}
+{"t": "2026-12-23 14:20:24 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 1422<40k"}
+{"t": "2026-12-23 14:20:25 WIB", "mint": "3fZ7wgRmqmgZUS34JPKp4zWubtT7xYxJw3HBmb2kpump", "sym": "NOAH", "reason": "vol1h 54<40k"}
+{"t": "2026-12-23 14:21:12 WIB", "mint": "57F7mENpbS6QNCCdt6Vdm698ea4Lr3Xy3yXdBqLspump", "sym": "VLAT", "reason": "vol1h 18<40k"}
+{"t": "2026-12-23 14:21:13 WIB", "mint": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv", "sym": "ZSHIB", "reason": "vol1h 3389<40k"}
+{"t": "2026-12-23 14:21:15 WIB", "mint": "H5MuoKi791LFJb8euMZTbXm9MgfvEzYDgMZQptW6pump", "sym": "SHIELD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 14:21:16 WIB", "mint": "926Vy5JSNgrp7UWugDS2SihY4wLo8DCpjxTh4uDtzJMS", "sym": "RUSTY", "reason": "vol1h 83<40k"}
+{"t": "2026-12-23 14:22:03 WIB", "mint": "7gF7uMzMXGUQGqwpt9UW6RqQ8vHPm9pLYwiJqvTfpump", "sym": "\u305d\u3046\u304f\u3093", "reason": "vol1h 14496<40k"}
+{"t": "2026-12-23 14:22:05 WIB", "mint": "9WoLGfvFZAov4rShMahHDRQm4Y1ebEVqjM1nPtJapump", "sym": "FOOD", "reason": "liq 1984<20k"}
+{"t": "2026-12-23 14:22:51 WIB", "mint": "Dtp9VXZRZURZpB88Vs386z6uCBMfPVY78nRXGzPWpump", "sym": "JIN", "reason": "liq 0<20k"}
+{"t": "2026-12-23 14:22:53 WIB", "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ", "sym": "DOUGH", "reason": "liq 10545<20k"}
