@@ -15037,3 +15037,10 @@
 {"t": "2026-12-24 01:06:54 WIB", "mint": "9hKh3c4LgXiGMxhNP5QouYWgaaC7iybc7FpL4fovncsR", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-24 01:07:41 WIB", "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4", "sym": "Parker", "reason": "vol1h 14431<40k"}
 {"t": "2026-12-24 01:08:28 WIB", "mint": "3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump", "sym": "ELF", "reason": "vol1h 5197<40k"}
+{"t": "2026-12-24 01:09:15 WIB", "mint": "6aSfg3AFCaDtomVsovxgt4WdQ8TxnBRMfwTgLcWvpump", "sym": "ZECC", "reason": "vol1h 47<40k"}
+{"t": "2026-12-24 01:10:01 WIB", "mint": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu", "sym": "NOTE", "reason": "vol1h 983<40k"}
+{"t": "2026-12-24 01:10:48 WIB", "mint": "8WEWaT3RYfg4yJxAKkqLWrp1aB6Vc9umBcpqdcfdpump", "sym": "DROP", "reason": "vol1h 29571<40k"}
+{"t": "2026-12-24 01:10:50 WIB", "mint": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv", "sym": "NETCHY", "reason": "top10 26.9%>25"}
+{"t": "2026-12-24 01:10:52 WIB", "mint": "8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump", "sym": "$PASS", "reason": "vol1h 29675<40k"}
+{"t": "2026-12-24 01:11:38 WIB", "mint": "24bkuEAwYSRTTetHw1sYP4zpxby3UjjzoZ2JWUympump", "sym": "KM", "reason": "vol1h 15338<40k"}
+{"t": "2026-12-24 01:11:40 WIB", "mint": "9DEMrjfw8BQRCg8PRP5wBuXf1qJPkWXfc8sxvGknpump", "sym": "67C", "reason": "liq 1189<20k"}
