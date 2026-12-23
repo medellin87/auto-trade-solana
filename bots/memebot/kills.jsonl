@@ -18458,3 +18458,11 @@
 {"t": "2026-12-23 07:22:53 WIB", "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump", "sym": "CLANKER", "reason": "LP locked 47%<90"}
 {"t": "2026-12-23 07:23:39 WIB", "mint": "A455ap9tuSkdVL54myMY9jR5YzE8iTJbwKHcFmDorniq", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 07:23:41 WIB", "mint": "FmjGxDHWKnT9oc4TgT2EvZZHSCgWao75vEDDoYYkpump", "sym": "ZLAUDE", "reason": "vol1h 10875<40k"}
+{"t": "2026-12-23 07:25:13 WIB", "mint": "BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump", "sym": "Fartmas", "reason": "vol1h 0<40k"}
+{"t": "2026-12-23 07:25:14 WIB", "mint": "3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE", "sym": "ZINU", "reason": "vol1h 21525<40k"}
+{"t": "2026-12-23 07:25:16 WIB", "mint": "98njWv4xv188tTeHi92mFKJPBngWpu17kMQ9YUZupump", "sym": "fungus", "reason": "vol1h 4326<40k"}
+{"t": "2026-12-23 07:26:02 WIB", "mint": "6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS", "sym": "LADDER", "reason": "vol1h 685<40k"}
+{"t": "2026-12-23 07:26:04 WIB", "mint": "J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump", "sym": "botbook", "reason": "vol1h 142<40k"}
+{"t": "2026-12-23 07:26:06 WIB", "mint": "B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU", "sym": "dih", "reason": "liq 12682<20k"}
+{"t": "2026-12-23 07:26:52 WIB", "mint": "DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS", "sym": "QTC", "reason": "liq 14180<20k"}
+{"t": "2026-12-23 07:26:54 WIB", "mint": "8KacjbxvutoKAv6x2rFwsK4nUDWUY1VpeA6KjV4apump", "sym": "sCAT", "reason": "vol1h 22575<40k"}
