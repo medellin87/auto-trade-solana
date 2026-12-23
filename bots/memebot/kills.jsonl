@@ -18676,3 +18676,8 @@
 {"t": "2026-12-23 10:00:33 WIB", "mint": "7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump", "sym": "ZECVIRUS", "reason": "liq 0<20k"}
 {"t": "2026-12-23 10:01:20 WIB", "mint": "AjoikbeSLg9Eag2MhRiQGe4n93Tm1Gf7cXrUwy6ATCvs", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 10:01:22 WIB", "mint": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump", "sym": "ROBO", "reason": "vol1h 1<40k"}
+{"t": "2026-12-23 10:05:11 WIB", "mint": "HBbdQbXMUX457E1C36jLJYqGoVXtJpFisKqExQJcE9to", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 10:05:57 WIB", "mint": "CJgEDRYr7PG9dAaPyt44RmZ6ZHuoP2pniPiS9NrPpump", "sym": "BORO", "reason": "liq 0<20k"}
+{"t": "2026-12-23 10:05:59 WIB", "mint": "42MPyfK7micdr7ERoey8EXkdhywysHZ5FPEsxWrhpump", "sym": "ZOEL", "reason": "vol1h 187<40k"}
+{"t": "2026-12-23 10:07:30 WIB", "mint": "HJ4kNPYFxJ6tBTKSzNB53HGUFmkbWBWvdycnNgNWpump", "sym": "BENNY", "reason": "vol1h 18393<40k"}
+{"t": "2026-12-23 10:07:32 WIB", "mint": "N7GkjSAT9NmLUXZgNt65goYWDaTodZ6pwPTEMLKpump", "sym": "ZECLANA", "reason": "vol1h 36011<40k"}
