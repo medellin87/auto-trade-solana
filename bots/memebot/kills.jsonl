@@ -15158,3 +15158,5 @@
 {"t": "2026-12-24 02:24:45 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 5787<40k"}
 {"t": "2026-12-24 02:25:32 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 3<40k"}
 {"t": "2026-12-24 02:25:33 WIB", "mint": "DEyeDEgzCL5Qfz9F58NKySrCgHGd1i2FC6qkSXQnXB6r", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-24 02:27:05 WIB", "mint": "4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump", "sym": "Harvo", "reason": "liq 9217<20k"}
+{"t": "2026-12-24 02:28:37 WIB", "mint": "3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump", "sym": "ORIGIO", "reason": "liq 0<20k"}
