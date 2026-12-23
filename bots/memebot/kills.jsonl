@@ -18552,3 +18552,5 @@
 {"t": "2026-12-23 08:30:02 WIB", "mint": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump", "sym": "ROBO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 08:30:49 WIB", "mint": "7Ha1YRDEfUUPYN4LMUn4ASLizU9p1GpQurokibVapump", "sym": "Graph", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 08:30:51 WIB", "mint": "HvbpimyhHKA46izYVZ1f1wHivTsbqW8S5shiWod9pump", "sym": "ATTUNE", "reason": "vol1h 3873<40k"}
+{"t": "2026-12-23 08:33:52 WIB", "mint": "HBbdQbXMUX457E1C36jLJYqGoVXtJpFisKqExQJcE9to", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 08:34:39 WIB", "mint": "42MPyfK7micdr7ERoey8EXkdhywysHZ5FPEsxWrhpump", "sym": "ZOEL", "reason": "vol1h 22553<40k"}
