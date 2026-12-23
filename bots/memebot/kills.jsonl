@@ -18908,3 +18908,10 @@
 {"t": "2026-12-23 12:34:07 WIB", "mint": "CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump", "sym": "ROBO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 12:34:54 WIB", "mint": "tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump", "sym": "zSDOGE", "reason": "score 0.532<0.6"}
 {"t": "2026-12-23 12:36:26 WIB", "mint": "DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump", "sym": "REFUTE", "reason": "liq 9613<20k"}
+{"t": "2026-12-23 12:38:43 WIB", "mint": "EaQF4c6qWzUZQMPUA9bzhFzzsMkfWazLkqXvJ8mpump", "sym": "FOOD", "reason": "liq 12007<20k"}
+{"t": "2026-12-23 12:39:29 WIB", "mint": "DMMRS7QGD9m2jRhNDngWx6H8vaanxKzXv4EdvjTGVERN", "sym": "VERN", "reason": "vol1h 21648<40k"}
+{"t": "2026-12-23 12:40:16 WIB", "mint": "GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump", "sym": "ZOLC", "reason": "liq 1122<20k"}
+{"t": "2026-12-23 12:41:02 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 322<40k"}
+{"t": "2026-12-23 12:41:04 WIB", "mint": "CRQoP5frAYWyugNhGYc2m3ASejrDReviXPdejncHpump", "sym": "FEED", "reason": "vol1h 73<40k"}
+{"t": "2026-12-23 12:41:06 WIB", "mint": "GN8QYBFZ3Runygg2cuV1gkpKtJYnecQ9yFsXPRd1QXzq", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-23 12:41:07 WIB", "mint": "EF6LzZygmgHyQmKe3Fba9LBbvEYL18t1WkdFrQVGpump", "sym": "SOLIS", "reason": "vol1h 5537<40k"}
