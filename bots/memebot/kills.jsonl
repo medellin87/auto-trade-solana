@@ -15109,3 +15109,7 @@
 {"t": "2026-12-24 01:54:04 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 7187<40k"}
 {"t": "2026-12-24 01:54:50 WIB", "mint": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo", "sym": "XARA", "reason": "vol1h 0<40k"}
 {"t": "2026-12-24 01:54:52 WIB", "mint": "DEyeDEgzCL5Qfz9F58NKySrCgHGd1i2FC6qkSXQnXB6r", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-24 01:55:39 WIB", "mint": "ZovJm2QTRt98ia2Cn7sAu8AsWtZusaT7jc1nZSwLEDG", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-24 01:55:40 WIB", "mint": "YNUvrGpEdXACmWeqLDJ211zHg99JLZMxLxmmGuxpump", "sym": "DINO", "reason": "vol1h 19<40k"}
+{"t": "2026-12-24 01:56:27 WIB", "mint": "4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump", "sym": "Harvo", "reason": "liq 15855<20k"}
+{"t": "2026-12-24 01:57:59 WIB", "mint": "3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump", "sym": "ORIGIO", "reason": "vol1h 17582<40k"}
