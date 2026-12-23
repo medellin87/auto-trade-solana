@@ -1,8 +1,3 @@
-{"t": "2026-12-23 15:47:38 WIB", "mint": "8hbvcSYM53EZTuXJnVCtqvKJejW2aWEKsjoUSowfpump", "sym": "\u23f9\ufe0f", "reason": "vol1h 146<40k"}
-{"t": "2026-12-23 15:47:40 WIB", "mint": "7KuMxxbYurUSqP14SuSn37LJhDTgFs5yRJVFxXpwpump", "sym": "BILLION", "reason": "vol1h 416<40k"}
-{"t": "2026-12-23 15:49:12 WIB", "mint": "ohmBeU2te4xcFraBxUyGVhWVvADmAPAgWetLcowQ1uC", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-23 15:49:59 WIB", "mint": "2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump", "sym": "Nakima", "reason": "liq 3085<20k"}
-{"t": "2026-12-23 15:51:30 WIB", "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump", "sym": "CLANKER", "reason": "vol1h 367<40k"}
 {"t": "2026-12-23 15:52:17 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 12519<40k"}
 {"t": "2026-12-23 15:52:19 WIB", "mint": "3fZ7wgRmqmgZUS34JPKp4zWubtT7xYxJw3HBmb2kpump", "sym": "NOAH", "reason": "vol1h 7<40k"}
 {"t": "2026-12-23 15:53:05 WIB", "mint": "57F7mENpbS6QNCCdt6Vdm698ea4Lr3Xy3yXdBqLspump", "sym": "VLAT", "reason": "vol1h 2<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-23 16:03:23 WIB", "mint": "7WhkPS3Ag27JFh36h2pmN56f4ESqqhBRujmqwJCQpump", "sym": "Loong", "reason": "vol1h 0<40k"}
 {"t": "2026-12-23 16:03:25 WIB", "mint": "95K8tJtsGANqfdCgvJvt4YE9wgiKQtu7CLKp6uWpump", "sym": "SKYRELAY", "reason": "vol1h 29<40k"}
 {"t": "2026-12-23 16:04:11 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 3410<40k"}
+{"t": "2026-12-23 16:04:58 WIB", "mint": "6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS", "sym": "LADDER", "reason": "vol1h 98<40k"}
+{"t": "2026-12-23 16:04:59 WIB", "mint": "BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump", "sym": "zChat", "reason": "vol1h 15036<40k"}
+{"t": "2026-12-23 16:05:46 WIB", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "sym": "BANTHROPIC", "reason": "vol1h 2<40k"}
+{"t": "2026-12-23 16:06:33 WIB", "mint": "HpQ1sE9Z3p9ai2uyV7aYQ1G7h88CWzXMrQs4qMWrpump", "sym": "AMC", "reason": "vol1h 103<40k"}
+{"t": "2026-12-23 16:06:34 WIB", "mint": "XY3gpyL7J3a3DZ6twaZW2BrVDfG9bkv2eppFdi4pump", "sym": "Blood", "reason": "vol1h 22274<40k"}
