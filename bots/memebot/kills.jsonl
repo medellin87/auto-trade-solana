@@ -15554,3 +15554,7 @@
 {"t": "2026-12-24 06:19:08 WIB", "mint": "6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump", "sym": "bobbles", "reason": "liq 0<20k"}
 {"t": "2026-12-24 06:19:10 WIB", "mint": "6EPwAh9r9KqfThzurjHwgeZS5QmFKb3XhuqrzVbvpump", "sym": "rAgency", "reason": "liq 10527<20k"}
 {"t": "2026-12-24 06:19:11 WIB", "mint": "3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH", "sym": "LCATS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 06:21:30 WIB", "mint": "Cca4xzhpcM5p2pgmJv1UWNMZfDcg5rTecMj7yszDpump", "sym": "TRUST", "reason": "vol1h 4666<40k"}
+{"t": "2026-12-24 06:22:17 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 1032<40k"}
+{"t": "2026-12-24 06:22:18 WIB", "mint": "ApxTDBus4Qz7avZaLnJXJCYyqJMKLiaHsaajgS9MB1yp", "sym": "MANNY", "reason": "liq 3830<20k"}
+{"t": "2026-12-24 06:23:05 WIB", "mint": "FEMiSfLk6gTSS6UYxDapf3G1hB4q2VdFK8jn3NAgpump", "sym": "QCHAIN", "reason": "vol1h 38625<40k"}
