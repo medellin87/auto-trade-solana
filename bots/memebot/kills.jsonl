@@ -15515,3 +15515,11 @@
 {"t": "2026-12-24 05:57:01 WIB", "mint": "3MhBg1tsXjjwWgYLhQvYxfNS43QKm4wpfe2wPFxpXMAS", "sym": "HOLDMAS", "reason": "vol1h 18103<40k"}
 {"t": "2026-12-24 05:57:02 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 2224<40k"}
 {"t": "2026-12-24 05:57:49 WIB", "mint": "8TVr3U85V3Uazkxd5DJbmzdUWaxhQdEGNNGJ7eNTpump", "sym": "TULSA", "reason": "vol1h 68<40k"}
+{"t": "2026-12-24 05:59:21 WIB", "mint": "6SJyTn8pJtNgu3cXQkoWVVnPLYv1GS7eTT3xJ9uLFire", "sym": "FIREBALL", "reason": "vol1h 158<40k"}
+{"t": "2026-12-24 05:59:23 WIB", "mint": "92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh", "sym": "SINGULARITY", "reason": "risk:Symbol Mismatch"}
+{"t": "2026-12-24 06:00:10 WIB", "mint": "FtXpRBZfQZysucWhP9mMaLmxyQMce7pxifArEiyqpump", "sym": "BOOST", "reason": "liq 0<20k"}
+{"t": "2026-12-24 06:00:11 WIB", "mint": "8jWkgjDgLDiikf6yMQbrBEZHFvT5BsnqvGgpJSm9Bdbz", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-24 06:00:13 WIB", "mint": "5CEToedhxuUdwTpM8DSnhZGNQnjPaeJ1fXp2Xsjjbite", "sym": "BITE", "reason": "vol1h 5650<40k"}
+{"t": "2026-12-24 06:00:59 WIB", "mint": "G6F2YNENxJtPiL5fZC4WHKr4mj4fQGCSJpvcBoKPpump", "sym": "Farmooor", "reason": "liq 0<20k"}
+{"t": "2026-12-24 06:01:01 WIB", "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump", "sym": "GROKAMI", "reason": "vol1h 700<40k"}
+{"t": "2026-12-24 06:01:03 WIB", "mint": "DhvqnVJ4DqCFEtU2DJ4S2E8hr1WHEs4FPagPqg5xpump", "sym": "HEADCAT", "reason": "vol1h 10718<40k"}
