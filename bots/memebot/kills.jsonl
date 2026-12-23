@@ -19649,3 +19649,5 @@
 {"t": "2026-12-23 20:32:17 WIB", "mint": "BZN986xKnqK2QAhp9xvdzf92giZE8xjCW6vsiZaqzZ93", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-23 20:33:49 WIB", "mint": "AP1B8ZHoXnbnnWPYPrNp5c1Q7vtn7BAYTuk2SQ7upump", "sym": "Elevator", "reason": "vol1h 1666<40k"}
 {"t": "2026-12-23 20:33:50 WIB", "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4", "sym": "Parker", "reason": "liq 16287<20k"}
+{"t": "2026-12-23 20:36:07 WIB", "mint": "6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump", "sym": "ROKKO", "reason": "vol1h 92<40k"}
+{"t": "2026-12-23 20:37:39 WIB", "mint": "95K8tJtsGANqfdCgvJvt4YE9wgiKQtu7CLKp6uWpump", "sym": "SKYRELAY", "reason": "vol1h 2111<40k"}
