@@ -15749,3 +15749,9 @@
 {"t": "2026-12-24 08:15:29 WIB", "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4", "sym": "Parker", "reason": "vol1h 2675<40k"}
 {"t": "2026-12-24 08:16:16 WIB", "mint": "93aombLaVdCTW9evGt5aBtxUMyH3HU4xaopBFPDoVccb", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-24 08:17:02 WIB", "mint": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu", "sym": "NOTE", "reason": "vol1h 717<40k"}
+{"t": "2026-12-24 08:17:49 WIB", "mint": "DVd4TopCBsrCJnjhuNsLESVAnJLvQguC7y1HXMBUpump", "sym": "SI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 08:18:36 WIB", "mint": "G5TjFipsAw8PZCv9j2ud7hPzuugDcXdxXEXXwnxNpump", "sym": "Shibu", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 08:18:37 WIB", "mint": "7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump", "sym": "ROLL", "reason": "liq 1662<20k"}
+{"t": "2026-12-24 08:19:24 WIB", "mint": "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump", "sym": "Mameshiba", "reason": "liq 0<20k"}
+{"t": "2026-12-24 08:20:11 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 417<40k"}
+{"t": "2026-12-24 08:20:12 WIB", "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump", "sym": "JENTRI", "reason": "vol1h 1<40k"}
