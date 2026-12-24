@@ -16765,3 +16765,7 @@
 {"t": "2026-12-24 20:26:23 WIB", "mint": "8Mj78rHoJvoWF8Z97Ug1BwKqunZq6ySvxn6LgsEGpump", "sym": "Coin", "reason": "liq 4889<20k"}
 {"t": "2026-12-24 20:27:10 WIB", "mint": "6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU", "sym": "SNOWBAG", "reason": "vol1h 6906<40k"}
 {"t": "2026-12-24 20:27:12 WIB", "mint": "DFM82mVdPTDkprUAdtYcjjf8ghoEKq1ZhyDALsgXpump", "sym": "year", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 20:27:58 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 573<40k"}
+{"t": "2026-12-24 20:28:45 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 20:29:33 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 20:30:20 WIB", "mint": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump", "sym": "PAIR", "reason": "score 0.502<0.6"}
