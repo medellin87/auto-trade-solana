@@ -1,8 +1,3 @@
-{"t": "2026-12-24 14:52:35 WIB", "mint": "7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump", "sym": "READ", "reason": "vol1h 18<40k"}
-{"t": "2026-12-24 14:54:06 WIB", "mint": "88dJCtsYuGreUqhC4K4J3yZBhvNSwr1esHLkxZbhBAGS", "sym": "POPCAT", "reason": "vol1h 94<40k"}
-{"t": "2026-12-24 14:56:23 WIB", "mint": "4vHpcQkio3BYhugh3WUTJyareeNgvAHqj3Mi8Pg5pump", "sym": "RIZZMAS3", "reason": "vol1h 0<40k"}
-{"t": "2026-12-24 14:56:24 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
-{"t": "2026-12-24 14:56:26 WIB", "mint": "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump", "sym": "BTCC", "reason": "vol1h 3<40k"}
 {"t": "2026-12-24 14:57:12 WIB", "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump", "sym": "JENTRI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-24 14:58:44 WIB", "mint": "FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump", "sym": "ELF", "reason": "vol1h 388<40k"}
 {"t": "2026-12-24 14:58:46 WIB", "mint": "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump", "sym": "KEKIUS", "reason": "liq 17157<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-24 15:16:32 WIB", "mint": "Er59UnL2ih1UzkCUPhuSAB4m1zfonbZ38b5MCBHcpump", "sym": "SANTA", "reason": "vol1h 2699<40k"}
 {"t": "2026-12-24 15:16:34 WIB", "mint": "8sFrMAYa1e9sjY7LcTgpPT2yjqRe9593MXCcpMLHpump", "sym": "BEARS", "reason": "vol1h 7<40k"}
 {"t": "2026-12-24 15:17:20 WIB", "mint": "9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump", "sym": "KEKIUS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 15:18:07 WIB", "mint": "CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump", "sym": "Christmas", "reason": "vol1h 4641<40k"}
+{"t": "2026-12-24 15:18:08 WIB", "mint": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump", "sym": "LITT", "reason": "vol1h 278<40k"}
+{"t": "2026-12-24 15:18:10 WIB", "mint": "Gy2iyXYE8PfNLAF2T5kciwtbJf7MAndjEGnTyLPUpump", "sym": "BILL", "reason": "vol1h 19747<40k"}
+{"t": "2026-12-24 15:18:57 WIB", "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR", "sym": "ODALL", "reason": "vol1h 1667<40k"}
+{"t": "2026-12-24 15:18:58 WIB", "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump", "sym": "Santa", "reason": "vol1h 4122<40k"}
