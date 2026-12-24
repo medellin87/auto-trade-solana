@@ -17477,3 +17477,7 @@
 {"t": "2026-12-25 04:49:02 WIB", "mint": "GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump", "sym": "CI", "reason": "liq 0<20k"}
 {"t": "2026-12-25 04:49:04 WIB", "mint": "9AA2orHF2dziWG95pWS7Jf3XrTUPrt6kniobnqDApump", "sym": "BRAWL", "reason": "vol1h 5137<40k"}
 {"t": "2026-12-25 04:49:06 WIB", "mint": "HLbVUpG79NuPDPmpmbLoq4hNXn7NDQAmBuaXAjvsZMK7", "sym": "EUREKA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-25 04:52:54 WIB", "mint": "HtZH721jtGUkLtH8KPZt6ZSi8sMPLZupZwyE2zD7pump", "sym": "WICK", "reason": "vol1h 4749<40k"}
+{"t": "2026-12-25 04:53:41 WIB", "mint": "Bx6iK9cBA8GVtpFNHrwFxDNtWNqJtScVSUbtuNaQpump", "sym": "Chris", "reason": "vol1h 58<40k"}
+{"t": "2026-12-25 04:53:43 WIB", "mint": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump", "sym": "SA", "reason": "LP locked 54%<90"}
+{"t": "2026-12-25 04:53:45 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 7362<40k"}
