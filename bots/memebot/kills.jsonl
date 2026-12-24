@@ -16384,3 +16384,5 @@
 {"t": "2026-12-24 15:27:29 WIB", "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump", "sym": "JENTRI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-24 15:29:01 WIB", "mint": "FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump", "sym": "ELF", "reason": "vol1h 334<40k"}
 {"t": "2026-12-24 15:29:02 WIB", "mint": "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump", "sym": "KEKIUS", "reason": "liq 1202<20k"}
+{"t": "2026-12-24 15:30:34 WIB", "mint": "EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy", "sym": "EVE", "reason": "vol1h 12029<40k"}
+{"t": "2026-12-24 15:31:21 WIB", "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump", "sym": "GOAT", "reason": "top10 29.0%>25"}
