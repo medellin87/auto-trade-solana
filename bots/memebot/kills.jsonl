@@ -16615,3 +16615,8 @@
 {"t": "2026-12-24 18:26:05 WIB", "mint": "6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU", "sym": "SNOWBAG", "reason": "liq 0<20k"}
 {"t": "2026-12-24 18:26:06 WIB", "mint": "DFM82mVdPTDkprUAdtYcjjf8ghoEKq1ZhyDALsgXpump", "sym": "year", "reason": "vol1h 0<40k"}
 {"t": "2026-12-24 18:27:38 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 246<40k"}
+{"t": "2026-12-24 18:28:24 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 18:29:11 WIB", "mint": "FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump", "sym": "MR", "reason": "liq 0<20k"}
+{"t": "2026-12-24 18:30:44 WIB", "mint": "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump", "sym": "KEKIUS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 18:30:46 WIB", "mint": "H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump", "sym": "PQSOL", "reason": "vol1h 9919<40k"}
+{"t": "2026-12-24 18:30:47 WIB", "mint": "FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump", "sym": "ELF", "reason": "vol1h 23<40k"}
