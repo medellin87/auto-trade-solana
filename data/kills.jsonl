@@ -1,9 +1,3 @@
-{"t": "2026-12-25 01:28:33 WIB", "mint": "4YMcgmc2oFX62jDxDEhiPwhNjGCFrv4cWpB87AEcpump", "sym": "STRKCAT", "reason": "vol1h 0<40k"}
-{"t": "2026-12-25 01:28:34 WIB", "mint": "EQsQVzKkveVSk261sQfMiq5LuV6Y76RRPW1KFrhgpump", "sym": "SJESUS", "reason": "liq 18780<20k"}
-{"t": "2026-12-25 01:28:36 WIB", "mint": "H6s4u7QW9CCL7R3U2c2kqQgjZHpjoGD14j8S4RuzYXqr", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-25 01:30:53 WIB", "mint": "ExZ6vz65DLu3q2FdoGYdkHr6n1HXTCTsjsdHwpFBpump", "sym": "FROSTY", "reason": "vol1h 7694<40k"}
-{"t": "2026-12-25 01:30:54 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 6286<40k"}
-{"t": "2026-12-25 01:31:41 WIB", "mint": "F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump", "sym": "ALLOWS", "reason": "vol1h 15158<40k"}
 {"t": "2026-12-25 01:31:42 WIB", "mint": "6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU", "sym": "SNOWBAG", "reason": "vol1h 1592<40k"}
 {"t": "2026-12-25 01:31:44 WIB", "mint": "3YDVu5bUSwNKdn7obFsTTqeiWKheRvy5eJqDKvxnHB1G", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-25 01:32:30 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 28252<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-25 01:45:06 WIB", "mint": "Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump", "sym": "CI", "reason": "top10 48.5%>25"}
 {"t": "2026-12-25 01:46:37 WIB", "mint": "7yHvbLxa4NMpifPty4MKmJH78nkuTnKdUry9PfponvSu", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-25 01:46:39 WIB", "mint": "BRz468AQqLgmK8q6XcgUWG9cfh8xTb3zfS6DcyRspump", "sym": "SWARM", "reason": "vol1h 24146<40k"}
+{"t": "2026-12-25 01:47:26 WIB", "mint": "GjpysLN3HRho9bw6VcKpW2X5pZqDeNPGbTGckPFvpump", "sym": "waged", "reason": "vol1h 16271<40k"}
+{"t": "2026-12-25 01:48:12 WIB", "mint": "BLMfps2SwWWrzoDTAJKWUuuqWrmEY5pY1K5XzGppump", "sym": "ULTRON", "reason": "vol1h 0<40k"}
+{"t": "2026-12-25 01:48:59 WIB", "mint": "7pjb4yDH4rSNNnkKdCngakLRgmPRakAVHxZLL5zBpump", "sym": "Cater ", "reason": "liq 5495<20k"}
+{"t": "2026-12-25 01:49:00 WIB", "mint": "2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc", "sym": "RESIST", "reason": "vol1h 21593<40k"}
+{"t": "2026-12-25 01:49:02 WIB", "mint": "CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump", "sym": "RIFFLE", "reason": "vol1h 13803<40k"}
+{"t": "2026-12-25 01:49:49 WIB", "mint": "ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump", "sym": "SA", "reason": "LP locked 62%<90"}

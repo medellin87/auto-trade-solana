@@ -17207,3 +17207,9 @@
 {"t": "2026-12-25 01:45:06 WIB", "mint": "Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump", "sym": "CI", "reason": "top10 48.5%>25"}
 {"t": "2026-12-25 01:46:37 WIB", "mint": "7yHvbLxa4NMpifPty4MKmJH78nkuTnKdUry9PfponvSu", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-25 01:46:39 WIB", "mint": "BRz468AQqLgmK8q6XcgUWG9cfh8xTb3zfS6DcyRspump", "sym": "SWARM", "reason": "vol1h 24146<40k"}
+{"t": "2026-12-25 01:47:26 WIB", "mint": "GjpysLN3HRho9bw6VcKpW2X5pZqDeNPGbTGckPFvpump", "sym": "waged", "reason": "vol1h 16271<40k"}
+{"t": "2026-12-25 01:48:12 WIB", "mint": "BLMfps2SwWWrzoDTAJKWUuuqWrmEY5pY1K5XzGppump", "sym": "ULTRON", "reason": "vol1h 0<40k"}
+{"t": "2026-12-25 01:48:59 WIB", "mint": "7pjb4yDH4rSNNnkKdCngakLRgmPRakAVHxZLL5zBpump", "sym": "Cater ", "reason": "liq 5495<20k"}
+{"t": "2026-12-25 01:49:00 WIB", "mint": "2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc", "sym": "RESIST", "reason": "vol1h 21593<40k"}
+{"t": "2026-12-25 01:49:02 WIB", "mint": "CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump", "sym": "RIFFLE", "reason": "vol1h 13803<40k"}
+{"t": "2026-12-25 01:49:49 WIB", "mint": "ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump", "sym": "SA", "reason": "LP locked 62%<90"}
