@@ -16172,3 +16172,6 @@
 {"t": "2026-12-24 12:54:44 WIB", "mint": "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump", "sym": "BTCC", "reason": "liq 1290<20k"}
 {"t": "2026-12-24 12:55:31 WIB", "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump", "sym": "JENTRI", "reason": "vol1h 1<40k"}
 {"t": "2026-12-24 12:57:02 WIB", "mint": "FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump", "sym": "ELF", "reason": "vol1h 16378<40k"}
+{"t": "2026-12-24 13:01:34 WIB", "mint": "FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump", "sym": "thitcho", "reason": "liq 1479<20k"}
+{"t": "2026-12-24 13:01:36 WIB", "mint": "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump", "sym": "ICEFROG", "reason": "vol1h 71<40k"}
+{"t": "2026-12-24 13:02:22 WIB", "mint": "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc", "sym": "AXQ", "reason": "vol1h 14<40k"}
