@@ -16694,3 +16694,8 @@
 {"t": "2026-12-24 19:28:15 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 197<40k"}
 {"t": "2026-12-24 19:29:02 WIB", "mint": "3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump", "sym": "Honke", "reason": "liq 17989<20k"}
 {"t": "2026-12-24 19:29:03 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 19:29:50 WIB", "mint": "FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump", "sym": "MR", "reason": "vol1h 198<40k"}
+{"t": "2026-12-24 19:29:52 WIB", "mint": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump", "sym": "PAIR", "reason": "score 0.575<0.6"}
+{"t": "2026-12-24 19:31:23 WIB", "mint": "H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump", "sym": "PQSOL", "reason": "vol1h 13127<40k"}
+{"t": "2026-12-24 19:31:25 WIB", "mint": "FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump", "sym": "ELF", "reason": "vol1h 8<40k"}
+{"t": "2026-12-24 19:32:11 WIB", "mint": "B5oqVJCjReGwmL3cwuptQYX7ZKrjMDSugS5cEQ2Cbond", "sym": "?", "reason": "no solana pair"}
