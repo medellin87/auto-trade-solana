@@ -16214,3 +16214,4 @@
 {"t": "2026-12-24 13:25:07 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-24 13:25:09 WIB", "mint": "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump", "sym": "BTCC", "reason": "vol1h 21<40k"}
 {"t": "2026-12-24 13:25:55 WIB", "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump", "sym": "JENTRI", "reason": "vol1h 11<40k"}
+{"t": "2026-12-24 13:27:27 WIB", "mint": "FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump", "sym": "ELF", "reason": "liq 1863<20k"}
