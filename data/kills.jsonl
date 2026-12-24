@@ -1,8 +1,3 @@
-{"t": "2026-12-24 17:55:01 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 8198<40k"}
-{"t": "2026-12-24 17:55:48 WIB", "mint": "6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU", "sym": "SNOWBAG", "reason": "liq 0<20k"}
-{"t": "2026-12-24 17:55:50 WIB", "mint": "DFM82mVdPTDkprUAdtYcjjf8ghoEKq1ZhyDALsgXpump", "sym": "year", "reason": "vol1h 0<40k"}
-{"t": "2026-12-24 17:57:21 WIB", "mint": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump", "sym": "KILL", "reason": "vol1h 741<40k"}
-{"t": "2026-12-24 17:58:08 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-24 17:58:54 WIB", "mint": "FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump", "sym": "MR", "reason": "liq 0<20k"}
 {"t": "2026-12-24 18:00:28 WIB", "mint": "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump", "sym": "KEKIUS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-24 18:00:29 WIB", "mint": "FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump", "sym": "ELF", "reason": "vol1h 34<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-24 18:16:01 WIB", "mint": "HfjUHd2Upwse5hEX6Ue4gUhczqTZND2wycdeDCVpump", "sym": "UNAGE", "reason": "vol1h 1214<40k"}
 {"t": "2026-12-24 18:17:33 WIB", "mint": "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH", "sym": "SPC", "reason": "top10 27.4%>25"}
 {"t": "2026-12-24 18:18:20 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "top10 28.4%>25"}
+{"t": "2026-12-24 18:19:52 WIB", "mint": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump", "sym": "LITT", "reason": "vol1h 71<40k"}
+{"t": "2026-12-24 18:19:53 WIB", "mint": "CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump", "sym": "Christmas", "reason": "vol1h 349<40k"}
+{"t": "2026-12-24 18:20:40 WIB", "mint": "5SDYdKvwLPk3ghcVqjr94S9otATHTYa9KcdmexonXLdg", "sym": "COVID-19", "reason": "vol1h 9711<40k"}
+{"t": "2026-12-24 18:20:42 WIB", "mint": "CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump", "sym": "Elf", "reason": "vol1h 39420<40k"}
+{"t": "2026-12-24 18:20:43 WIB", "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump", "sym": "Santa", "reason": "vol1h 5143<40k"}
