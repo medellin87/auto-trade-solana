@@ -15703,3 +15703,9 @@
 {"t": "2026-12-24 07:47:56 WIB", "mint": "7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump", "sym": "ROLL", "reason": "liq 0<20k"}
 {"t": "2026-12-24 07:49:28 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 433<40k"}
 {"t": "2026-12-24 07:49:30 WIB", "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump", "sym": "JENTRI", "reason": "vol1h 16<40k"}
+{"t": "2026-12-24 07:50:16 WIB", "mint": "7gEDWVEaXFi9AtSeG7hZyUgESYG1DJXXtqJAFf4tpump", "sym": "Grapeify", "reason": "vol1h 3563<40k"}
+{"t": "2026-12-24 07:50:18 WIB", "mint": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump", "sym": "NOCLAUDE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 07:50:19 WIB", "mint": "7iwQXUQiJXzFLjqTHbzvgpjnv9N2htdyr6GLnARupump", "sym": "Vx16z", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 07:51:06 WIB", "mint": "6EPwAh9r9KqfThzurjHwgeZS5QmFKb3XhuqrzVbvpump", "sym": "rAgency", "reason": "vol1h 4626<40k"}
+{"t": "2026-12-24 07:51:08 WIB", "mint": "3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH", "sym": "LCATS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 07:51:55 WIB", "mint": "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump", "sym": "SC", "reason": "score 0.418<0.6"}
