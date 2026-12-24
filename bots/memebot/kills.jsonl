@@ -15988,3 +15988,5 @@
 {"t": "2026-12-24 10:50:02 WIB", "mint": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu", "sym": "NOTE", "reason": "vol1h 158<40k"}
 {"t": "2026-12-24 10:51:34 WIB", "mint": "6onVeT29XvQQjsyv9XAAYv8C2MZho2T6BqA8W6SzEcho", "sym": "ECHO", "reason": "liq 11819<20k"}
 {"t": "2026-12-24 10:53:05 WIB", "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump", "sym": "JENTRI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-24 10:59:08 WIB", "mint": "8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump", "sym": "ICEFROG", "reason": "vol1h 9<40k"}
+{"t": "2026-12-24 10:59:10 WIB", "mint": "FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump", "sym": "thitcho", "reason": "risk:Creator history of rugged tokens"}
