@@ -1,8 +1,3 @@
-{"t": "2026-12-24 09:00:50 WIB", "mint": "8TVr3U85V3Uazkxd5DJbmzdUWaxhQdEGNNGJ7eNTpump", "sym": "TULSA", "reason": "vol1h 70<40k"}
-{"t": "2026-12-24 09:00:51 WIB", "mint": "BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump", "sym": "Mameshiba", "reason": "liq 5285<20k"}
-{"t": "2026-12-24 09:02:23 WIB", "mint": "CHTngaAVaUFqkW73wVSiKX2mmiqx9g2AMbbGacWQpump", "sym": "Manny", "reason": "vol1h 0<40k"}
-{"t": "2026-12-24 09:02:25 WIB", "mint": "9FhuiaBi31Az11cML9dmSjevgTE69pZ7wC4xuoeMpump", "sym": "VRAM", "reason": "vol1h 16566<40k"}
-{"t": "2026-12-24 09:03:11 WIB", "mint": "SLikDLuE69BG8ybRLQ6fZDwptkJX8evKqJ7F7dFmeta", "sym": "SLIK", "reason": "vol1h 482<40k"}
 {"t": "2026-12-24 09:03:13 WIB", "mint": "9CRkwDJRhhDzh1fhfzJWL3zghPXFzMDDRTH2Tv5spump", "sym": "SPHINCS+", "reason": "liq 0<20k"}
 {"t": "2026-12-24 09:03:59 WIB", "mint": "29stg6ieo5NDQh4jG5DLUSGWHHSePtLSJ9sysPEQcreb", "sym": "creb", "reason": "vol1h 20445<40k"}
 {"t": "2026-12-24 09:04:46 WIB", "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump", "sym": "PumpMas", "reason": "vol1h 493<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-24 09:16:36 WIB", "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump", "sym": "RYOSHI ", "reason": "vol1h 2266<40k"}
 {"t": "2026-12-24 09:16:37 WIB", "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4", "sym": "Parker", "reason": "vol1h 850<40k"}
 {"t": "2026-12-24 09:18:09 WIB", "mint": "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu", "sym": "NOTE", "reason": "vol1h 184<40k"}
+{"t": "2026-12-24 09:19:41 WIB", "mint": "G5TjFipsAw8PZCv9j2ud7hPzuugDcXdxXEXXwnxNpump", "sym": "Shibu", "reason": "vol1h 80<40k"}
+{"t": "2026-12-24 09:19:42 WIB", "mint": "7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump", "sym": "ROLL", "reason": "vol1h 981<40k"}
+{"t": "2026-12-24 09:20:29 WIB", "mint": "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump", "sym": "Mameshiba", "reason": "liq 2134<20k"}
+{"t": "2026-12-24 09:21:16 WIB", "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge", "sym": "EDGE", "reason": "vol1h 145<40k"}
+{"t": "2026-12-24 09:21:17 WIB", "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump", "sym": "JENTRI", "reason": "vol1h 0<40k"}
