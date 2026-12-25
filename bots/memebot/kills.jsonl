@@ -18690,3 +18690,6 @@
 {"t": "2026-12-25 19:13:29 WIB", "mint": "E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump", "sym": "jellyball", "reason": "liq 0<20k"}
 {"t": "2026-12-25 19:13:31 WIB", "mint": "3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump", "sym": "Mootoo", "reason": "vol1h 14709<40k"}
 {"t": "2026-12-25 19:13:32 WIB", "mint": "AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump", "sym": "ZBOND", "reason": "vol1h 8915<40k"}
+{"t": "2026-12-25 19:17:19 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 6230<40k"}
+{"t": "2026-12-25 19:17:21 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 957<40k"}
+{"t": "2026-12-25 19:17:22 WIB", "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump", "sym": "DSI", "reason": "LP locked 59%<90"}
