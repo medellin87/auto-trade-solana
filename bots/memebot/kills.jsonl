@@ -18869,3 +18869,9 @@
 {"t": "2026-12-25 21:44:35 WIB", "mint": "AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump", "sym": "ZBOND", "reason": "vol1h 2380<40k"}
 {"t": "2026-12-25 21:48:22 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 11312<40k"}
 {"t": "2026-12-25 21:48:24 WIB", "mint": "AbjVzjWDPUFUNfBDeJvRSgRtd4icV7n3MhRVC46pump", "sym": "ZEC-MAS", "reason": "liq 16808<20k"}
+{"t": "2026-12-25 21:51:25 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "vol1h 32824<40k"}
+{"t": "2026-12-25 21:51:27 WIB", "mint": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump", "sym": "STAMPED", "reason": "vol1h 1593<40k"}
+{"t": "2026-12-25 21:51:28 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-25 21:52:15 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 2874<40k"}
+{"t": "2026-12-25 21:53:01 WIB", "mint": "69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP", "sym": "HELP", "reason": "vol1h 2<40k"}
+{"t": "2026-12-25 21:53:03 WIB", "mint": "5KMk5ABiXHxR5fL4DEoebr8UzWb9XHaFfkZzXCXcpump", "sym": "Gift", "reason": "liq 0<20k"}
