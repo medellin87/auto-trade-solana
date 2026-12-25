@@ -18799,3 +18799,7 @@
 {"t": "2026-12-25 20:44:12 WIB", "mint": "AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump", "sym": "ZBOND", "reason": "vol1h 36194<40k"}
 {"t": "2026-12-25 20:47:59 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 7170<40k"}
 {"t": "2026-12-25 20:48:00 WIB", "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump", "sym": "DSI", "reason": "LP locked 59%<90"}
+{"t": "2026-12-25 20:51:02 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "score 0.47<0.6"}
+{"t": "2026-12-25 20:51:04 WIB", "mint": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump", "sym": "STAMPED", "reason": "vol1h 1978<40k"}
+{"t": "2026-12-25 20:51:05 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-25 20:51:52 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 771<40k"}
