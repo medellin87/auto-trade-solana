@@ -1,7 +1,3 @@
-{"t": "2026-12-25 19:22:49 WIB", "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump", "sym": "JESUS", "reason": "vol1h 4845<40k"}
-{"t": "2026-12-25 19:23:35 WIB", "mint": "F4swWjigMFBFi1FZaG6YJBtHpuPZYeSj3CGBMdiWpump", "sym": "IQRAM", "reason": "vol1h 10781<40k"}
-{"t": "2026-12-25 19:23:37 WIB", "mint": "FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5", "sym": "Token", "reason": "vol1h 31152<40k"}
-{"t": "2026-12-25 19:24:23 WIB", "mint": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump", "sym": "BBLX", "reason": "vol1h 667<40k"}
 {"t": "2026-12-25 19:25:55 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1644<40k"}
 {"t": "2026-12-25 19:26:41 WIB", "mint": "DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump", "sym": "SANTAGATE", "reason": "vol1h 944<40k"}
 {"t": "2026-12-25 19:28:13 WIB", "mint": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump", "sym": "KEKMAS", "reason": "vol1h 37054<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-25 19:47:32 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 2432<40k"}
 {"t": "2026-12-25 19:47:33 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 630<40k"}
 {"t": "2026-12-25 19:47:35 WIB", "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump", "sym": "DSI", "reason": "LP locked 59%<90"}
+{"t": "2026-12-25 19:50:37 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "top10 25.8%>25"}
+{"t": "2026-12-25 19:50:38 WIB", "mint": "3zGeQwFh5S6RDw2dW7kd3aScnE8Aq4aG3yCKLN5jpump", "sym": "CROWN", "reason": "vol1h 94<40k"}
+{"t": "2026-12-25 19:50:40 WIB", "mint": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump", "sym": "STAMPED", "reason": "vol1h 1769<40k"}
+{"t": "2026-12-25 19:50:42 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
