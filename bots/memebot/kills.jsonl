@@ -19506,3 +19506,5 @@
 {"t": "2026-12-26 05:51:59 WIB", "mint": "5wxmMk9r3jMvqseFeMr5xWLPdqHWvzjoB9XZYoktpum", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 05:52:46 WIB", "mint": "9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump", "sym": "STUPIDINU", "reason": "liq 15268<20k"}
 {"t": "2026-12-26 05:52:47 WIB", "mint": "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde", "sym": "GENESIS", "reason": "liq 14365<20k"}
+{"t": "2026-12-26 05:56:34 WIB", "mint": "2gR9bK9hpqqmPBKHmB7LXVYJashQYYL9YjUa2vuzTAPP", "sym": "JELLYTAPP", "reason": "liq 0<20k"}
+{"t": "2026-12-26 05:57:21 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "vol1h 12906<40k"}
