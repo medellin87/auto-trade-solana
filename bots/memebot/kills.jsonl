@@ -18943,3 +18943,12 @@
 {"t": "2026-12-25 22:49:09 WIB", "mint": "AbjVzjWDPUFUNfBDeJvRSgRtd4icV7n3MhRVC46pump", "sym": "ZEC-MAS", "reason": "liq 1380<20k"}
 {"t": "2026-12-25 22:49:11 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 1594<40k"}
 {"t": "2026-12-25 22:49:12 WIB", "mint": "AboDsez8LSwnmfJrESrL3aLzpVg7w3a4oFC5MzACpump", "sym": "ARRAKEEN", "reason": "liq 0<20k"}
+{"t": "2026-12-25 22:52:14 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "vol1h 31609<40k"}
+{"t": "2026-12-25 22:52:16 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2026-12-25 22:52:17 WIB", "mint": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump", "sym": "STAMPED", "reason": "vol1h 388<40k"}
+{"t": "2026-12-25 22:53:04 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 1061<40k"}
+{"t": "2026-12-25 22:53:50 WIB", "mint": "5KMk5ABiXHxR5fL4DEoebr8UzWb9XHaFfkZzXCXcpump", "sym": "Gift", "reason": "vol1h 11639<40k"}
+{"t": "2026-12-25 22:54:37 WIB", "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump", "sym": "JESUS", "reason": "vol1h 1041<40k"}
+{"t": "2026-12-25 22:54:38 WIB", "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump", "sym": "JELLYT", "reason": "vol1h 29332<40k"}
+{"t": "2026-12-25 22:54:40 WIB", "mint": "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL", "sym": "REPL", "reason": "top10 25.3%>25"}
+{"t": "2026-12-25 22:54:42 WIB", "mint": "CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump", "sym": "FKFS", "reason": "vol1h 5<40k"}
