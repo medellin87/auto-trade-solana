@@ -18803,3 +18803,9 @@
 {"t": "2026-12-25 20:51:04 WIB", "mint": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump", "sym": "STAMPED", "reason": "vol1h 1978<40k"}
 {"t": "2026-12-25 20:51:05 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-25 20:51:52 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 771<40k"}
+{"t": "2026-12-25 20:52:39 WIB", "mint": "69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP", "sym": "HELP", "reason": "vol1h 2<40k"}
+{"t": "2026-12-25 20:53:25 WIB", "mint": "7gdhmRUeYad9pewzv22hjkfpDA7gWsRaoBCKEsPTXj7Z", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-25 20:53:29 WIB", "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump", "sym": "JESUS", "reason": "vol1h 1608<40k"}
+{"t": "2026-12-25 20:53:30 WIB", "mint": "CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump", "sym": "FKFS", "reason": "liq 1533<20k"}
+{"t": "2026-12-25 20:54:17 WIB", "mint": "F4swWjigMFBFi1FZaG6YJBtHpuPZYeSj3CGBMdiWpump", "sym": "IQRAM", "reason": "vol1h 3575<40k"}
+{"t": "2026-12-25 20:54:18 WIB", "mint": "FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5", "sym": "Token", "reason": "vol1h 108<40k"}
