@@ -1,5 +1,3 @@
-{"t": "2026-12-25 19:51:28 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 3178<40k"}
-{"t": "2026-12-25 19:52:15 WIB", "mint": "69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP", "sym": "HELP", "reason": "vol1h 7<40k"}
 {"t": "2026-12-25 19:53:01 WIB", "mint": "7gdhmRUeYad9pewzv22hjkfpDA7gWsRaoBCKEsPTXj7Z", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-25 19:53:03 WIB", "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump", "sym": "JELLYT", "reason": "score 0.309<0.6"}
 {"t": "2026-12-25 19:53:05 WIB", "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump", "sym": "JESUS", "reason": "vol1h 3363<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-25 20:13:57 WIB", "mint": "E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump", "sym": "jellyball", "reason": "liq 0<20k"}
 {"t": "2026-12-25 20:13:59 WIB", "mint": "3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump", "sym": "Mootoo", "reason": "vol1h 6303<40k"}
 {"t": "2026-12-25 20:14:00 WIB", "mint": "AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump", "sym": "ZBOND", "reason": "liq 7326<20k"}
+{"t": "2026-12-25 20:17:47 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 4079<40k"}
+{"t": "2026-12-25 20:17:49 WIB", "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump", "sym": "DSI", "reason": "LP locked 59%<90"}
