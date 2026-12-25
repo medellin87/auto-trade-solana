@@ -19511,3 +19511,7 @@
 {"t": "2026-12-26 05:58:07 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 0<40k"}
 {"t": "2026-12-26 05:58:09 WIB", "mint": "Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump", "sym": "MITNC", "reason": "vol1h 1481<40k"}
 {"t": "2026-12-26 06:00:26 WIB", "mint": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump", "sym": "CATMAS", "reason": "vol1h 77<40k"}
+{"t": "2026-12-26 06:01:12 WIB", "mint": "3pY4zef7vD4Qvk7inE9QHbZseCMR2UmEVBwWfo4vpump", "sym": "Donke", "reason": "vol1h 39730<40k"}
+{"t": "2026-12-26 06:01:14 WIB", "mint": "5ZZJzQjWPmh4cGhwqK8xSHNrvnZEneVfhq7jQfCGpump", "sym": "Orchard", "reason": "liq 0<20k"}
+{"t": "2026-12-26 06:02:00 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 307<40k"}
+{"t": "2026-12-26 06:02:47 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1593<40k"}
