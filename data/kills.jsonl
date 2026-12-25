@@ -1,8 +1,3 @@
-{"t": "2026-12-26 04:30:41 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 404<40k"}
-{"t": "2026-12-26 04:31:28 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3448<40k"}
-{"t": "2026-12-26 04:32:14 WIB", "mint": "8ZKqvjMimSAEFgHASTPi14Eq2cMrfe227ymxDPXb5HPx", "sym": "Pays", "reason": "vol1h 0<40k"}
-{"t": "2026-12-26 04:33:01 WIB", "mint": "GARmxDnHDXWZKuxsth5Ma8Uy7mSnjut7JHjn4bBApump", "sym": "2027", "reason": "vol1h 4059<40k"}
-{"t": "2026-12-26 04:35:18 WIB", "mint": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E", "sym": "GOSPEL", "reason": "vol1h 1342<40k"}
 {"t": "2026-12-26 04:35:19 WIB", "mint": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump", "sym": "ZECARD", "reason": "LP locked 65%<90"}
 {"t": "2026-12-26 04:36:51 WIB", "mint": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump", "sym": "RNWP", "reason": "vol1h 213<40k"}
 {"t": "2026-12-26 04:36:53 WIB", "mint": "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump", "sym": "SKYNETCAT", "reason": "vol1h 10987<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-26 04:48:40 WIB", "mint": "FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump", "sym": "HUSH", "reason": "vol1h 14141<40k"}
 {"t": "2026-12-26 04:49:27 WIB", "mint": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump", "sym": "wobbles", "reason": "score 0.452<0.6"}
 {"t": "2026-12-26 04:50:14 WIB", "mint": "AQquBdiAy8511uX5dgrAt2nU94917zhBTEoFywz5pump", "sym": "kek", "reason": "vol1h 1111<40k"}
+{"t": "2026-12-26 04:51:00 WIB", "mint": "DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump", "sym": "Fred", "reason": "vol1h 231<40k"}
+{"t": "2026-12-26 04:51:02 WIB", "mint": "5wxmMk9r3jMvqseFeMr5xWLPdqHWvzjoB9XZYoktpum", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-26 04:51:48 WIB", "mint": "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde", "sym": "GENESIS", "reason": "liq 14498<20k"}
+{"t": "2026-12-26 04:52:35 WIB", "mint": "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX", "sym": "TEX", "reason": "vol1h 14278<40k"}
+{"t": "2026-12-26 04:52:37 WIB", "mint": "29BqDgBaGMWhANEK6u7gmqsoMVZSmeF8bKKsZkSDpump", "sym": "Wick", "reason": "vol1h 11404<40k"}
