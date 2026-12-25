@@ -19455,3 +19455,8 @@
 {"t": "2026-12-26 05:19:06 WIB", "mint": "FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump", "sym": "HUSH", "reason": "liq 8173<20k"}
 {"t": "2026-12-26 05:19:52 WIB", "mint": "ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD", "sym": "FLOOD", "reason": "vol1h 78<40k"}
 {"t": "2026-12-26 05:19:54 WIB", "mint": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump", "sym": "wobbles", "reason": "score 0.485<0.6"}
+{"t": "2026-12-26 05:21:26 WIB", "mint": "DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump", "sym": "Fred", "reason": "vol1h 695<40k"}
+{"t": "2026-12-26 05:21:28 WIB", "mint": "5wxmMk9r3jMvqseFeMr5xWLPdqHWvzjoB9XZYoktpum", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-26 05:22:14 WIB", "mint": "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde", "sym": "GENESIS", "reason": "liq 19299<20k"}
+{"t": "2026-12-26 05:23:01 WIB", "mint": "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX", "sym": "TEX", "reason": "vol1h 6451<40k"}
+{"t": "2026-12-26 05:23:02 WIB", "mint": "29BqDgBaGMWhANEK6u7gmqsoMVZSmeF8bKKsZkSDpump", "sym": "Wick", "reason": "vol1h 4085<40k"}
