@@ -1,8 +1,3 @@
-{"t": "2026-12-25 16:18:20 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
-{"t": "2026-12-25 16:19:06 WIB", "mint": "Dc6owS2yfXkHgghsxw4fmr3W3kij1iAZvwzABLUZweLL", "sym": "stairwell", "reason": "vol1h 76<40k"}
-{"t": "2026-12-25 16:20:38 WIB", "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump", "sym": "JESUS", "reason": "vol1h 1533<40k"}
-{"t": "2026-12-25 16:20:40 WIB", "mint": "4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump", "sym": "neuronball", "reason": "vol1h 67<40k"}
-{"t": "2026-12-25 16:22:56 WIB", "mint": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump", "sym": "BBLX", "reason": "vol1h 1256<40k"}
 {"t": "2026-12-25 16:23:43 WIB", "mint": "3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump", "sym": "Fronke", "reason": "vol1h 34<40k"}
 {"t": "2026-12-25 16:24:30 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 8586<40k"}
 {"t": "2026-12-25 16:25:16 WIB", "mint": "DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump", "sym": "SANTAGATE", "reason": "vol1h 20027<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-25 16:40:33 WIB", "mint": "Dcj44K4KsQbZs8Sh7AksTGJ1sjUpL6XeyUiNphZjpump", "sym": "nousball", "reason": "vol1h 0<40k"}
 {"t": "2026-12-25 16:40:34 WIB", "mint": "66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump", "sym": "cca", "reason": "vol1h 341<40k"}
 {"t": "2026-12-25 16:41:21 WIB", "mint": "AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump", "sym": "TRANSPARENCY", "reason": "vol1h 31221<40k"}
+{"t": "2026-12-25 16:45:08 WIB", "mint": "3zoHYkDQCEwx8VjGmkAsdBr98n8ZhTRJzW2RJZ6cpump", "sym": "crypto", "reason": "vol1h 2<40k"}
+{"t": "2026-12-25 16:45:54 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 5601<40k"}
+{"t": "2026-12-25 16:45:56 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 146<40k"}
+{"t": "2026-12-25 16:45:57 WIB", "mint": "2zMERLkGDC5Ji6DgFQ9JcvThPppGF2i3SwRodzs6pump", "sym": "ANTUMP", "reason": "vol1h 2104<40k"}
+{"t": "2026-12-25 16:45:59 WIB", "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump", "sym": "DSI", "reason": "LP locked 59%<90"}
