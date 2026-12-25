@@ -19330,3 +19330,7 @@
 {"t": "2026-12-26 03:52:02 WIB", "mint": "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX", "sym": "TEX", "reason": "liq 8474<20k"}
 {"t": "2026-12-26 03:52:04 WIB", "mint": "29BqDgBaGMWhANEK6u7gmqsoMVZSmeF8bKKsZkSDpump", "sym": "Wick", "reason": "liq 0<20k"}
 {"t": "2026-12-26 03:53:35 WIB", "mint": "2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump", "sym": "JELLYC", "reason": "vol1h 14<40k"}
+{"t": "2026-12-26 03:55:52 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "vol1h 20883<40k"}
+{"t": "2026-12-26 03:56:39 WIB", "mint": "Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump", "sym": "MITNC", "reason": "vol1h 2698<40k"}
+{"t": "2026-12-26 03:56:40 WIB", "mint": "3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump", "sym": "COT", "reason": "liq 9932<20k"}
+{"t": "2026-12-26 03:56:42 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 1274<40k"}
