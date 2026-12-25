@@ -18266,3 +18266,7 @@
 {"t": "2026-12-25 13:36:29 WIB", "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump", "sym": "SANT", "reason": "vol1h 160<40k"}
 {"t": "2026-12-25 13:38:01 WIB", "mint": "DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS", "sym": "\u02e3Mass", "reason": "liq 0<20k"}
 {"t": "2026-12-25 13:38:48 WIB", "mint": "HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump", "sym": "3000", "reason": "vol1h 23669<40k"}
+{"t": "2026-12-25 13:40:20 WIB", "mint": "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc", "sym": "AXQ", "reason": "vol1h 29<40k"}
+{"t": "2026-12-25 13:41:52 WIB", "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump", "sym": "2099", "reason": "score 0.56<0.6"}
+{"t": "2026-12-25 13:42:38 WIB", "mint": "3zoHYkDQCEwx8VjGmkAsdBr98n8ZhTRJzW2RJZ6cpump", "sym": "crypto", "reason": "liq 1503<20k"}
+{"t": "2026-12-25 13:42:40 WIB", "mint": "5y1YJJyc2R4SRAik1i7xtestkLnUKwVWKVM49jqcvaw6", "sym": "GRINCH", "reason": "vol1h 0<40k"}

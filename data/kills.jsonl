@@ -1,7 +1,3 @@
-{"t": "2026-12-25 13:15:30 WIB", "mint": "9BP6c3eCkJc3rikFLMQSG5KLhTUfYV6ge4eKgLRbpump", "sym": "CW", "reason": "vol1h 0<40k"}
-{"t": "2026-12-25 13:15:32 WIB", "mint": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E", "sym": "GOSPEL", "reason": "vol1h 0<40k"}
-{"t": "2026-12-25 13:16:18 WIB", "mint": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump", "sym": "STAMPED", "reason": "vol1h 36792<40k"}
-{"t": "2026-12-25 13:16:20 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2026-12-25 13:17:07 WIB", "mint": "Dc6owS2yfXkHgghsxw4fmr3W3kij1iAZvwzABLUZweLL", "sym": "stairwell", "reason": "vol1h 18306<40k"}
 {"t": "2026-12-25 13:18:38 WIB", "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump", "sym": "JESUS", "reason": "vol1h 7612<40k"}
 {"t": "2026-12-25 13:18:40 WIB", "mint": "4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump", "sym": "neuronball", "reason": "liq 2850<20k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-25 13:36:29 WIB", "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump", "sym": "SANT", "reason": "vol1h 160<40k"}
 {"t": "2026-12-25 13:38:01 WIB", "mint": "DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS", "sym": "\u02e3Mass", "reason": "liq 0<20k"}
 {"t": "2026-12-25 13:38:48 WIB", "mint": "HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump", "sym": "3000", "reason": "vol1h 23669<40k"}
+{"t": "2026-12-25 13:40:20 WIB", "mint": "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc", "sym": "AXQ", "reason": "vol1h 29<40k"}
+{"t": "2026-12-25 13:41:52 WIB", "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump", "sym": "2099", "reason": "score 0.56<0.6"}
+{"t": "2026-12-25 13:42:38 WIB", "mint": "3zoHYkDQCEwx8VjGmkAsdBr98n8ZhTRJzW2RJZ6cpump", "sym": "crypto", "reason": "liq 1503<20k"}
+{"t": "2026-12-25 13:42:40 WIB", "mint": "5y1YJJyc2R4SRAik1i7xtestkLnUKwVWKVM49jqcvaw6", "sym": "GRINCH", "reason": "vol1h 0<40k"}
