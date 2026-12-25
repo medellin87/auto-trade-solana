@@ -18537,3 +18537,7 @@
 {"t": "2026-12-25 17:11:37 WIB", "mint": "BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump", "sym": "REFUND", "reason": "vol1h 19033<40k"}
 {"t": "2026-12-25 17:11:38 WIB", "mint": "AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump", "sym": "TRANSPARENCY", "reason": "liq 0<20k"}
 {"t": "2026-12-25 17:12:25 WIB", "mint": "3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump", "sym": "Mootoo", "reason": "liq 0<20k"}
+{"t": "2026-12-25 17:15:27 WIB", "mint": "3zoHYkDQCEwx8VjGmkAsdBr98n8ZhTRJzW2RJZ6cpump", "sym": "crypto", "reason": "vol1h 2<40k"}
+{"t": "2026-12-25 17:16:13 WIB", "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo", "sym": "KEKIUS", "reason": "vol1h 15205<40k"}
+{"t": "2026-12-25 17:16:15 WIB", "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump", "sym": "FROGBOY", "reason": "vol1h 794<40k"}
+{"t": "2026-12-25 17:16:17 WIB", "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump", "sym": "DSI", "reason": "LP locked 59%<90"}
