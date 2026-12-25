@@ -19368,3 +19368,7 @@
 {"t": "2026-12-26 04:18:11 WIB", "mint": "FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump", "sym": "ZCASHCAT", "reason": "vol1h 2345<40k"}
 {"t": "2026-12-26 04:19:45 WIB", "mint": "AQquBdiAy8511uX5dgrAt2nU94917zhBTEoFywz5pump", "sym": "kek", "reason": "vol1h 1788<40k"}
 {"t": "2026-12-26 04:19:46 WIB", "mint": "B6xLxgGQmmR11D9ofnrfJQh2EjS6uXUQMbjbuyNUyY6G", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-26 04:20:33 WIB", "mint": "DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump", "sym": "Fred", "reason": "vol1h 98<40k"}
+{"t": "2026-12-26 04:20:35 WIB", "mint": "5wxmMk9r3jMvqseFeMr5xWLPdqHWvzjoB9XZYoktpum", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-26 04:22:06 WIB", "mint": "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX", "sym": "TEX", "reason": "liq 5693<20k"}
+{"t": "2026-12-26 04:22:08 WIB", "mint": "29BqDgBaGMWhANEK6u7gmqsoMVZSmeF8bKKsZkSDpump", "sym": "Wick", "reason": "vol1h 37148<40k"}
