@@ -1,8 +1,3 @@
-{"t": "2026-12-25 23:58:19 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 2408<40k"}
-{"t": "2026-12-25 23:59:06 WIB", "mint": "x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z", "sym": "HIVE", "reason": "vol1h 19779<40k"}
-{"t": "2026-12-25 23:59:07 WIB", "mint": "FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump", "sym": "JELLYPAY", "reason": "vol1h 23712<40k"}
-{"t": "2026-12-26 00:00:39 WIB", "mint": "9dFLFwKaDz14TfmLfGbA7iDUHo8dXirG5BmqdvZGpump", "sym": "VALENTINE", "reason": "vol1h 2824<40k"}
-{"t": "2026-12-26 00:02:11 WIB", "mint": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E", "sym": "GOSPEL", "reason": "vol1h 114<40k"}
 {"t": "2026-12-26 00:03:43 WIB", "mint": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump", "sym": "RNWP", "reason": "vol1h 0<40k"}
 {"t": "2026-12-26 00:04:29 WIB", "mint": "ueyui5DGnVkauQ84Fgkwe6hefd6cDP3EgCAz3Eypump", "sym": "SHARKITA", "reason": "vol1h 6<40k"}
 {"t": "2026-12-26 00:04:31 WIB", "mint": "FQJVGwwurbxmnj6L55xMJiXmrVw54wgndEjSfr9zdact", "sym": "?", "reason": "no solana pair"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-26 00:25:22 WIB", "mint": "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL", "sym": "REPL", "reason": "liq 19731<20k"}
 {"t": "2026-12-26 00:25:24 WIB", "mint": "CKfbYSRC71BzzHEoVmthy8h7V1oeb3iWLyzJEGJ9qnqJ", "sym": "PAYPHONE", "reason": "vol1h 9869<40k"}
 {"t": "2026-12-26 00:26:10 WIB", "mint": "EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump", "sym": "ZTRADE", "reason": "vol1h 7947<40k"}
+{"t": "2026-12-26 00:26:59 WIB", "mint": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump", "sym": "BBLX", "reason": "vol1h 15389<40k"}
+{"t": "2026-12-26 00:27:45 WIB", "mint": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump", "sym": "wizardcat", "reason": "vol1h 1585<40k"}
+{"t": "2026-12-26 00:27:47 WIB", "mint": "HCaDqfuQcyBYri3PJs8DNeFURnK9hFPDitqpBiu2pump", "sym": "BANKLESS", "reason": "vol1h 4206<40k"}
+{"t": "2026-12-26 00:28:34 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1982<40k"}
+{"t": "2026-12-26 00:29:20 WIB", "mint": "FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump", "sym": "JELLYPAY", "reason": "vol1h 15475<40k"}
