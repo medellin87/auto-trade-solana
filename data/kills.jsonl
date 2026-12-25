@@ -1,9 +1,3 @@
-{"t": "2026-12-26 05:19:04 WIB", "mint": "FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump", "sym": "ZCASHCAT", "reason": "vol1h 1859<40k"}
-{"t": "2026-12-26 05:19:06 WIB", "mint": "FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump", "sym": "HUSH", "reason": "liq 8173<20k"}
-{"t": "2026-12-26 05:19:52 WIB", "mint": "ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD", "sym": "FLOOD", "reason": "vol1h 78<40k"}
-{"t": "2026-12-26 05:19:54 WIB", "mint": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump", "sym": "wobbles", "reason": "score 0.485<0.6"}
-{"t": "2026-12-26 05:21:26 WIB", "mint": "DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump", "sym": "Fred", "reason": "vol1h 695<40k"}
-{"t": "2026-12-26 05:21:28 WIB", "mint": "5wxmMk9r3jMvqseFeMr5xWLPdqHWvzjoB9XZYoktpum", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 05:22:14 WIB", "mint": "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde", "sym": "GENESIS", "reason": "liq 19299<20k"}
 {"t": "2026-12-26 05:23:01 WIB", "mint": "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX", "sym": "TEX", "reason": "vol1h 6451<40k"}
 {"t": "2026-12-26 05:23:02 WIB", "mint": "29BqDgBaGMWhANEK6u7gmqsoMVZSmeF8bKKsZkSDpump", "sym": "Wick", "reason": "vol1h 4085<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-26 05:36:18 WIB", "mint": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump", "sym": "ZECARD", "reason": "LP locked 65%<90"}
 {"t": "2026-12-26 05:37:50 WIB", "mint": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump", "sym": "RNWP", "reason": "vol1h 108<40k"}
 {"t": "2026-12-26 05:37:52 WIB", "mint": "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump", "sym": "SKYNETCAT", "reason": "vol1h 81<40k"}
+{"t": "2026-12-26 05:40:08 WIB", "mint": "6zKQyyENAn3jVWEQ9Z5WL51kUoxKhy1vS2rXbbTypump", "sym": "Salary", "reason": "vol1h 21083<40k"}
+{"t": "2026-12-26 05:40:55 WIB", "mint": "8jcK8H4bMP9PLiQiFS77MjHVb4mQjCLERnR2bDMHpump", "sym": "QuCard", "reason": "vol1h 81<40k"}
+{"t": "2026-12-26 05:40:56 WIB", "mint": "A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump", "sym": "VANISH", "reason": "vol1h 31997<40k"}
+{"t": "2026-12-26 05:40:58 WIB", "mint": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump", "sym": "DOGEHELP", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-26 05:41:00 WIB", "mint": "8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump", "sym": "2027", "reason": "vol1h 19160<40k"}
+{"t": "2026-12-26 05:41:47 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 1585<40k"}
