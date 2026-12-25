@@ -19262,3 +19262,6 @@
 {"t": "2026-12-26 03:02:06 WIB", "mint": "7XCeJJ32aXEAuChYWfLxsVg9STr29tvrJ5LUy3Atcray", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 03:02:08 WIB", "mint": "GARmxDnHDXWZKuxsth5Ma8Uy7mSnjut7JHjn4bBApump", "sym": "2027", "reason": "vol1h 4240<40k"}
 {"t": "2026-12-26 03:02:54 WIB", "mint": "C7DtNC5fmaCBSwNivA1TPtVXD5RPHHdfbeX3y5Ytpump", "sym": "Penguin", "reason": "vol1h 96<40k"}
+{"t": "2026-12-26 03:04:26 WIB", "mint": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E", "sym": "GOSPEL", "reason": "vol1h 26<40k"}
+{"t": "2026-12-26 03:05:13 WIB", "mint": "tqLZZnHZkqtfyKR49JV4LrzjsVUYtLDZh4XjeY3pump", "sym": "GIFT", "reason": "vol1h 4<40k"}
+{"t": "2026-12-26 03:05:59 WIB", "mint": "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump", "sym": "RNWP", "reason": "vol1h 9<40k"}
