@@ -1,9 +1,3 @@
-{"t": "2026-12-26 04:18:11 WIB", "mint": "FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump", "sym": "ZCASHCAT", "reason": "vol1h 2345<40k"}
-{"t": "2026-12-26 04:19:45 WIB", "mint": "AQquBdiAy8511uX5dgrAt2nU94917zhBTEoFywz5pump", "sym": "kek", "reason": "vol1h 1788<40k"}
-{"t": "2026-12-26 04:19:46 WIB", "mint": "B6xLxgGQmmR11D9ofnrfJQh2EjS6uXUQMbjbuyNUyY6G", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-26 04:20:33 WIB", "mint": "DBTMXnVMLLziLkEdNVjBgaSpbXhfREoYZFfKQQCApump", "sym": "Fred", "reason": "vol1h 98<40k"}
-{"t": "2026-12-26 04:20:35 WIB", "mint": "5wxmMk9r3jMvqseFeMr5xWLPdqHWvzjoB9XZYoktpum", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-26 04:22:06 WIB", "mint": "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX", "sym": "TEX", "reason": "liq 5693<20k"}
 {"t": "2026-12-26 04:22:08 WIB", "mint": "29BqDgBaGMWhANEK6u7gmqsoMVZSmeF8bKKsZkSDpump", "sym": "Wick", "reason": "vol1h 37148<40k"}
 {"t": "2026-12-26 04:23:39 WIB", "mint": "2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump", "sym": "JELLYC", "reason": "vol1h 168<40k"}
 {"t": "2026-12-26 04:25:56 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "vol1h 15222<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-26 04:39:58 WIB", "mint": "26BXpsV5HxydTwKmYeVe9KJCQVmi3ehvAFKv94pnpump", "sym": "JELLYROLL", "reason": "vol1h 0<40k"}
 {"t": "2026-12-26 04:40:00 WIB", "mint": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump", "sym": "DOGEHELP", "reason": "risk:Creator history of rugged tokens"}
 {"t": "2026-12-26 04:40:46 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 3721<40k"}
+{"t": "2026-12-26 04:42:18 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 8370<40k"}
+{"t": "2026-12-26 04:42:19 WIB", "mint": "DuBughVsUoxAxN4Kd46TTW7JKAHchTVJfpFBzWvRSk53", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-26 04:43:06 WIB", "mint": "DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump", "sym": "PULLEY", "reason": "liq 2029<20k"}
+{"t": "2026-12-26 04:43:53 WIB", "mint": "AgqjN3Hoozbk3Y8H7rJEzkwmnJLwU5GWuvT1wiJpump", "sym": "HelpClub", "reason": "vol1h 11224<40k"}
+{"t": "2026-12-26 04:43:54 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 394<40k"}
+{"t": "2026-12-26 04:43:56 WIB", "mint": "2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump", "sym": "Daughter", "reason": "liq 3677<20k"}
