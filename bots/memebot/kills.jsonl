@@ -16163,3 +16163,5 @@
 {"t": "2026-12-27 03:04:50 WIB", "mint": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory", "sym": "PIE", "reason": "vol1h 684<40k"}
 {"t": "2026-12-27 03:05:36 WIB", "mint": "i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick", "sym": "BRICK", "reason": "vol1h 30080<40k"}
 {"t": "2026-12-27 03:05:38 WIB", "mint": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump", "sym": "ZANT", "reason": "LP locked 61%<90"}
+{"t": "2026-12-27 03:06:25 WIB", "mint": "56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump", "sym": "UBERDRIVER", "reason": "liq 15242<20k"}
+{"t": "2026-12-27 03:07:57 WIB", "mint": "G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1", "sym": "neuron", "reason": "liq 14290<20k"}
