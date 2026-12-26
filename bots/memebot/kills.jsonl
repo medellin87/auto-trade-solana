@@ -15693,3 +15693,7 @@
 {"t": "2026-12-26 21:15:43 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "vol1h 9478<40k"}
 {"t": "2026-12-26 21:17:15 WIB", "mint": "C3inWTEZLfCsKdt2dV2VpwysKk9QoTCsdgXeUJgtcave", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 21:17:17 WIB", "mint": "8rAj4Ku89Gxb35D2drUz1VAq4fscHYggsYS2sb1upump", "sym": "ZPLIT", "reason": "vol1h 350<40k"}
+{"t": "2026-12-26 21:18:04 WIB", "mint": "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump", "sym": "WLCCC", "reason": "score 0.447<0.6"}
+{"t": "2026-12-26 21:18:50 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 14627<40k"}
+{"t": "2026-12-26 21:18:52 WIB", "mint": "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump", "sym": "MICHAEL", "reason": "vol1h 41<40k"}
+{"t": "2026-12-26 21:18:53 WIB", "mint": "5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump", "sym": "SCREENR", "reason": "liq 0<20k"}
