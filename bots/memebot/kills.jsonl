@@ -16356,3 +16356,5 @@
 {"t": "2026-12-27 05:08:00 WIB", "mint": "2hZVShAcFyGWmCRNPSkekxBhniA1DD6d7CC1K6Nn4LTz", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-27 05:08:46 WIB", "mint": "56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump", "sym": "UBERDRIVER", "reason": "vol1h 6<40k"}
 {"t": "2026-12-27 05:10:18 WIB", "mint": "G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1", "sym": "neuron", "reason": "vol1h 58<40k"}
+{"t": "2026-12-27 05:12:37 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 05:14:09 WIB", "mint": "5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork", "sym": "FORK", "reason": "liq 15578<20k"}
