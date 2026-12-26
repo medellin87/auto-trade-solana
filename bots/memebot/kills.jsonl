@@ -15729,3 +15729,7 @@
 {"t": "2026-12-26 21:47:26 WIB", "mint": "C3inWTEZLfCsKdt2dV2VpwysKk9QoTCsdgXeUJgtcave", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 21:47:28 WIB", "mint": "8rAj4Ku89Gxb35D2drUz1VAq4fscHYggsYS2sb1upump", "sym": "ZPLIT", "reason": "vol1h 4<40k"}
 {"t": "2026-12-26 21:48:14 WIB", "mint": "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump", "sym": "WLCCC", "reason": "liq 19886<20k"}
+{"t": "2026-12-26 21:49:01 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "score 0.421<0.6"}
+{"t": "2026-12-26 21:49:03 WIB", "mint": "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump", "sym": "MICHAEL", "reason": "vol1h 156<40k"}
+{"t": "2026-12-26 21:49:04 WIB", "mint": "5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump", "sym": "SCREENR", "reason": "liq 0<20k"}
+{"t": "2026-12-26 21:49:51 WIB", "mint": "g6SfRGQNorMdo1jzACuRKmnTsYFa5WmoovSLi6mpump", "sym": "Ball", "reason": "vol1h 10322<40k"}
