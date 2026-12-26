@@ -15650,3 +15650,7 @@
 {"t": "2026-12-26 20:38:54 WIB", "mint": "96JmupnkaExhPimpzMa6pS32onQuyvkR4WcGqZNZFAce", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 20:38:56 WIB", "mint": "E2gioTi95oJ9Ax7DX5amoFr8hqTvSPKftVtqru8Mzhrc", "sym": "DCA", "reason": "vol1h 6823<40k"}
 {"t": "2026-12-26 20:39:43 WIB", "mint": "GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump", "sym": "BANKLESS", "reason": "vol1h 181<40k"}
+{"t": "2026-12-26 20:42:44 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 6170<40k"}
+{"t": "2026-12-26 20:42:46 WIB", "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump", "sym": "PRIME", "reason": "vol1h 412<40k"}
+{"t": "2026-12-26 20:42:47 WIB", "mint": "FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ", "sym": "GROK", "reason": "vol1h 1247<40k"}
+{"t": "2026-12-26 20:43:34 WIB", "mint": "EtcXG4pvfv5dcXKvebtJ9iA4ViBskkr5TaZeRCHepump", "sym": "ROYALDEX", "reason": "vol1h 24786<40k"}
