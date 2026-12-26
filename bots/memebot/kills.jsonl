@@ -19642,3 +19642,9 @@
 {"t": "2026-12-26 07:27:57 WIB", "mint": "3yr8C7jrCwYY3fVnuNopJs5iypUKQ3kR5tDwsNbhru1J", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 07:28:43 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "vol1h 21125<40k"}
 {"t": "2026-12-26 07:29:30 WIB", "mint": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech", "sym": "TECH", "reason": "vol1h 1378<40k"}
+{"t": "2026-12-26 07:30:17 WIB", "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump", "sym": "Scanny", "reason": "liq 13493<20k"}
+{"t": "2026-12-26 07:30:18 WIB", "mint": "9RwRiEAo3aLAC8hyV44gu9RhM2FEQFmyrpKbxbfwpump", "sym": "tAgenC", "reason": "vol1h 308<40k"}
+{"t": "2026-12-26 07:30:20 WIB", "mint": "BTiggzoC7hf54GVaEic8D8Ty3BrVhyWw14KwcAnuFZ4N", "sym": "BEPE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-26 07:31:52 WIB", "mint": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump", "sym": "CATMAS", "reason": "vol1h 53<40k"}
+{"t": "2026-12-26 07:32:38 WIB", "mint": "3pY4zef7vD4Qvk7inE9QHbZseCMR2UmEVBwWfo4vpump", "sym": "Donke", "reason": "vol1h 765<40k"}
+{"t": "2026-12-26 07:32:40 WIB", "mint": "5ZZJzQjWPmh4cGhwqK8xSHNrvnZEneVfhq7jQfCGpump", "sym": "Orchard", "reason": "vol1h 5<40k"}
