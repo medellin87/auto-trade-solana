@@ -16122,3 +16122,7 @@
 {"t": "2026-12-27 02:35:01 WIB", "mint": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump", "sym": "ZANT", "reason": "LP locked 61%<90"}
 {"t": "2026-12-27 02:35:03 WIB", "mint": "i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick", "sym": "BRICK", "reason": "vol1h 24151<40k"}
 {"t": "2026-12-27 02:35:49 WIB", "mint": "9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump", "sym": "didi", "reason": "vol1h 24220<40k"}
+{"t": "2026-12-27 02:38:51 WIB", "mint": "G3GqqK7VBnkudpNnCZhTUYADrqpDvunrzAfbHEwX1jyJ", "sym": "PAIR", "reason": "liq 8599<20k"}
+{"t": "2026-12-27 02:39:38 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 02:39:39 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 8<40k"}
+{"t": "2026-12-27 02:40:26 WIB", "mint": "73KEeEpFnCYME7Jyyw6viR7xodST1U7ovAHcLovypump", "sym": "Prompt", "reason": "liq 1546<20k"}
