@@ -16314,3 +16314,6 @@
 {"t": "2026-12-27 04:45:48 WIB", "mint": "Dq6yzGfuSub6K3adMhRB375AzFgyRZo31U95b3uiPtJ3", "sym": "Nemotron", "reason": "liq 17028<20k"}
 {"t": "2026-12-27 04:45:50 WIB", "mint": "ApVvHtNS3vCJzKH87a1uGuKPaQ5nyqtvK3SysTZepump", "sym": "BURNONE", "reason": "liq 0<20k"}
 {"t": "2026-12-27 04:46:36 WIB", "mint": "CHxHgaY81GmksN59Mk4EU8MbQbqWn7vpo2E6MoEF6b9z", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-27 04:48:08 WIB", "mint": "2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R", "sym": "DINO", "reason": "vol1h 22513<40k"}
+{"t": "2026-12-27 04:49:40 WIB", "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump", "sym": "PRIME", "reason": "vol1h 395<40k"}
+{"t": "2026-12-27 04:49:41 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 4939<40k"}
