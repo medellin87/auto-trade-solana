@@ -16074,3 +16074,7 @@
 {"t": "2026-12-27 02:02:53 WIB", "mint": "BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump", "sym": "ATTENTION", "reason": "liq 7863<20k"}
 {"t": "2026-12-27 02:02:55 WIB", "mint": "511uj7mZ76dpfkMKsmsmNg5EHmYvEStBeHt1HFDuXbwP", "sym": "MOMO", "reason": "vol1h 1120<40k"}
 {"t": "2026-12-27 02:03:42 WIB", "mint": "38E7jh4WnUUm1LTcE1hj3DFAwe4hvQV8vbfvshVTpump", "sym": "ELFP", "reason": "vol1h 12523<40k"}
+{"t": "2026-12-27 02:03:43 WIB", "mint": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory", "sym": "PIE", "reason": "vol1h 1192<40k"}
+{"t": "2026-12-27 02:04:30 WIB", "mint": "3jxnC2TnpyaagRJ56jyNw2xN8UQeTLBp78FKwRRapump", "sym": "OSEIBO", "reason": "vol1h 29<40k"}
+{"t": "2026-12-27 02:04:32 WIB", "mint": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump", "sym": "ZANT", "reason": "LP locked 61%<90"}
+{"t": "2026-12-27 02:05:19 WIB", "mint": "9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump", "sym": "didi", "reason": "liq 9066<20k"}
