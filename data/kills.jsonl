@@ -1,5 +1,3 @@
-{"t": "2026-12-26 20:59:53 WIB", "mint": "EvAn44Kjq2TRqDzqN5ZKgwZTfoyNwpYvVVYDiYv8TAPP", "sym": "MEMETAPP", "reason": "liq 0<20k"}
-{"t": "2026-12-26 21:00:40 WIB", "mint": "HA1MqEMj8JTCDVt21B62hs9f2Q8geRsHUnMYyZhEpump", "sym": "DUCKY", "reason": "vol1h 209<40k"}
 {"t": "2026-12-26 21:02:11 WIB", "mint": "DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump", "sym": "ZEAL", "reason": "vol1h 2<40k"}
 {"t": "2026-12-26 21:02:13 WIB", "mint": "3BYsH9QPhkdfwgWrT8xpwBC9Qc5XnF1xeyh9gaMV5dp9", "sym": "BTC3", "reason": "vol1h 18990<40k"}
 {"t": "2026-12-26 21:04:56 WIB", "mint": "39J8Azm7RiGTbqpuTnChZCJ4qBP7z9nnpyiAY9vopump", "sym": "e/acc", "reason": "vol1h 18706<40k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-26 21:25:48 WIB", "mint": "89VZ6qqfS6HwSuC1FGqNx4nxDpmtEmEhMq9diYjGpump", "sym": "Aileak.Zip", "reason": "vol1h 3003<40k"}
 {"t": "2026-12-26 21:25:49 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 314<40k"}
 {"t": "2026-12-26 21:25:51 WIB", "mint": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump", "sym": "BBLX", "reason": "vol1h 6580<40k"}
+{"t": "2026-12-26 21:28:08 WIB", "mint": "9ZYz72dgJmZfAhir7uhnBuvysgT1KJ1PaP3RCdSMpump", "sym": "CHICK", "reason": "vol1h 702<40k"}
+{"t": "2026-12-26 21:29:39 WIB", "mint": "CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump", "sym": "Clara", "reason": "liq 15404<20k"}
