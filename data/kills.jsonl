@@ -1,8 +1,3 @@
-{"t": "2026-12-26 22:05:14 WIB", "mint": "39J8Azm7RiGTbqpuTnChZCJ4qBP7z9nnpyiAY9vopump", "sym": "e/acc", "reason": "vol1h 190<40k"}
-{"t": "2026-12-26 22:06:01 WIB", "mint": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech", "sym": "INFR", "reason": "score 0.588<0.6"}
-{"t": "2026-12-26 22:06:02 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 33<40k"}
-{"t": "2026-12-26 22:08:19 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 0<40k"}
-{"t": "2026-12-26 22:08:20 WIB", "mint": "jaUo5KxgPCcvdJNsYhTQsYrytquXKUujX9VwvFPpump", "sym": "Amagaeru", "reason": "liq 1414<20k"}
 {"t": "2026-12-26 22:09:07 WIB", "mint": "FJjsekFi4D5W8jkpMegwR2PiWPMhnGbE4ADheqSdpump", "sym": "Clara ", "reason": "liq 5164<20k"}
 {"t": "2026-12-26 22:09:54 WIB", "mint": "96JmupnkaExhPimpzMa6pS32onQuyvkR4WcGqZNZFAce", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 22:09:55 WIB", "mint": "E2gioTi95oJ9Ax7DX5amoFr8hqTvSPKftVtqru8Mzhrc", "sym": "DCA", "reason": "vol1h 10220<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-26 22:26:12 WIB", "mint": "89VZ6qqfS6HwSuC1FGqNx4nxDpmtEmEhMq9diYjGpump", "sym": "Aileak.Zip", "reason": "vol1h 470<40k"}
 {"t": "2026-12-26 22:26:14 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1894<40k"}
 {"t": "2026-12-26 22:26:15 WIB", "mint": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump", "sym": "BBLX", "reason": "vol1h 1326<40k"}
+{"t": "2026-12-26 22:29:17 WIB", "mint": "G24rZ6Z7PMky31vhrThBZMBxzURaoJduQdCdEogxpump", "sym": "prime", "reason": "vol1h 37043<40k"}
+{"t": "2026-12-26 22:30:04 WIB", "mint": "7yDHjbWzmVRHU2tk5xvNpX11zcV4AQGDGtaco7Rngqtm", "sym": "JkRowling", "reason": "liq 0<20k"}
+{"t": "2026-12-26 22:30:05 WIB", "mint": "CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump", "sym": "Clara", "reason": "liq 1335<20k"}
+{"t": "2026-12-26 22:30:52 WIB", "mint": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory", "sym": "PIE", "reason": "vol1h 3512<40k"}
+{"t": "2026-12-26 22:30:53 WIB", "mint": "EvAn44Kjq2TRqDzqN5ZKgwZTfoyNwpYvVVYDiYv8TAPP", "sym": "MEMETAPP", "reason": "vol1h 296<40k"}
