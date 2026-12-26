@@ -15994,3 +15994,7 @@
 {"t": "2026-12-27 01:04:25 WIB", "mint": "9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump", "sym": "didi", "reason": "liq 11238<20k"}
 {"t": "2026-12-27 01:08:12 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 0<40k"}
 {"t": "2026-12-27 01:08:13 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 4<40k"}
+{"t": "2026-12-27 01:09:45 WIB", "mint": "13Cfi7eGyAuffL15R3etaLgJVz87PsNVqSFCFHdPNULL", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-27 01:10:32 WIB", "mint": "F89M6upPNNHm1T96SqTeDApMCrLskf4HtuDnWUfHhigh", "sym": "TOMMY", "reason": "liq 10119<20k"}
+{"t": "2026-12-27 01:10:33 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 206<40k"}
+{"t": "2026-12-27 01:10:35 WIB", "mint": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump", "sym": "FRIED", "reason": "liq 16932<20k"}
