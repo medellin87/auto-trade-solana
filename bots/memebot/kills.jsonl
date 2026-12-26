@@ -15908,3 +15908,7 @@
 {"t": "2026-12-27 00:08:08 WIB", "mint": "HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump", "sym": "elnino", "reason": "vol1h 2<40k"}
 {"t": "2026-12-27 00:08:55 WIB", "mint": "13Cfi7eGyAuffL15R3etaLgJVz87PsNVqSFCFHdPNULL", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-27 00:09:41 WIB", "mint": "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump", "sym": "LLD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 00:10:28 WIB", "mint": "9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump", "sym": "Hinode", "reason": "liq 1481<20k"}
+{"t": "2026-12-27 00:12:00 WIB", "mint": "DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump", "sym": "Happyfeet", "reason": "liq 13744<20k"}
+{"t": "2026-12-27 00:12:01 WIB", "mint": "4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump", "sym": "Inkfold", "reason": "liq 1791<20k"}
+{"t": "2026-12-27 00:12:48 WIB", "mint": "EKwWFQ4CH5rBSRPLtryJgCpxdGtSMghK4XqTRR8Kpump", "sym": "PPL", "reason": "liq 9093<20k"}
