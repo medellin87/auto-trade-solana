@@ -15079,3 +15079,7 @@
 {"t": "2026-12-26 13:03:08 WIB", "mint": "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump", "sym": "STARKT", "reason": "liq 1335<20k"}
 {"t": "2026-12-26 13:03:10 WIB", "mint": "E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump", "sym": "CRM", "reason": "vol1h 20945<40k"}
 {"t": "2026-12-26 13:03:11 WIB", "mint": "7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump", "sym": "Eden", "reason": "liq 6160<20k"}
+{"t": "2026-12-26 13:04:43 WIB", "mint": "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump", "sym": "STARKT", "reason": "vol1h 1<40k"}
+{"t": "2026-12-26 13:04:45 WIB", "mint": "2y9e9PafuMU5uJf53mZAs8QR8ETxiXM75575cP6Apump", "sym": "HOLD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-26 13:05:31 WIB", "mint": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump", "sym": "JellyStocks", "reason": "vol1h 1838<40k"}
+{"t": "2026-12-26 13:07:03 WIB", "mint": "BemDK5p4Yr6w5B4VJSHdm5fTP4Bagr2Gt9ePZ2Jipump", "sym": "INUVATION", "reason": "vol1h 860<40k"}
