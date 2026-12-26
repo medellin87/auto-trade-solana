@@ -15038,3 +15038,6 @@
 {"t": "2026-12-26 12:32:02 WIB", "mint": "AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump", "sym": "TELEPAD", "reason": "vol1h 32726<40k"}
 {"t": "2026-12-26 12:32:48 WIB", "mint": "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump", "sym": "STARKT", "reason": "liq 1343<20k"}
 {"t": "2026-12-26 12:32:50 WIB", "mint": "7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump", "sym": "Eden", "reason": "vol1h 39950<40k"}
+{"t": "2026-12-26 12:34:22 WIB", "mint": "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump", "sym": "STARKT", "reason": "vol1h 30<40k"}
+{"t": "2026-12-26 12:34:23 WIB", "mint": "2y9e9PafuMU5uJf53mZAs8QR8ETxiXM75575cP6Apump", "sym": "HOLD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-26 12:35:10 WIB", "mint": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump", "sym": "JellyStocks", "reason": "liq 1377<20k"}
