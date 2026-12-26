@@ -15754,3 +15754,5 @@
 {"t": "2026-12-26 22:09:07 WIB", "mint": "FJjsekFi4D5W8jkpMegwR2PiWPMhnGbE4ADheqSdpump", "sym": "Clara ", "reason": "liq 5164<20k"}
 {"t": "2026-12-26 22:09:54 WIB", "mint": "96JmupnkaExhPimpzMa6pS32onQuyvkR4WcGqZNZFAce", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-26 22:09:55 WIB", "mint": "E2gioTi95oJ9Ax7DX5amoFr8hqTvSPKftVtqru8Mzhrc", "sym": "DCA", "reason": "vol1h 10220<40k"}
+{"t": "2026-12-26 22:10:42 WIB", "mint": "GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump", "sym": "BANKLESS", "reason": "vol1h 59<40k"}
+{"t": "2026-12-26 22:12:58 WIB", "mint": "HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump", "sym": "SolZ", "reason": "liq 17337<20k"}
