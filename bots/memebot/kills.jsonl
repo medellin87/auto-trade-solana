@@ -16222,3 +16222,7 @@
 {"t": "2026-12-27 03:43:59 WIB", "mint": "2uz6AaxaJTMvC4XErjjdn26XgebZfKrjEy8KNZ9Npump", "sym": "2026", "reason": "liq 0<20k"}
 {"t": "2026-12-27 03:45:30 WIB", "mint": "BmuVLw8oz6NZir1y5AHvvGoE2skrwaQyuyCai2F4pump", "sym": "Bumpo", "reason": "vol1h 15<40k"}
 {"t": "2026-12-27 03:45:32 WIB", "mint": "CHxHgaY81GmksN59Mk4EU8MbQbqWn7vpo2E6MoEF6b9z", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-27 03:47:04 WIB", "mint": "2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R", "sym": "DINO", "reason": "vol1h 16766<40k"}
+{"t": "2026-12-27 03:47:50 WIB", "mint": "8Y67fGx18hnQV439YALb3G4TPqDp9GBuZKdiX2t8pump", "sym": "SILVEX", "reason": "vol1h 1550<40k"}
+{"t": "2026-12-27 03:48:37 WIB", "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump", "sym": "PRIME", "reason": "vol1h 28<40k"}
+{"t": "2026-12-27 03:48:38 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3996<40k"}
