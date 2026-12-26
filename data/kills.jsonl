@@ -1,8 +1,3 @@
-{"t": "2026-12-26 10:37:36 WIB", "mint": "5Snc3TZUxvWWWEao8oQNMpaLLFwMvN87iT8BY6Fjpump", "sym": "ATTENTION", "reason": "vol1h 0<40k"}
-{"t": "2026-12-26 10:38:22 WIB", "mint": "GARmxDnHDXWZKuxsth5Ma8Uy7mSnjut7JHjn4bBApump", "sym": "2027", "reason": "vol1h 1502<40k"}
-{"t": "2026-12-26 10:40:39 WIB", "mint": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump", "sym": "LITT", "reason": "vol1h 642<40k"}
-{"t": "2026-12-26 10:41:26 WIB", "mint": "FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump", "sym": "Gany", "reason": "vol1h 3685<40k"}
-{"t": "2026-12-26 10:42:12 WIB", "mint": "5LYkrDnByPZ3juJJKnH9WQ2bMy7tMNx45mZGzN8opump", "sym": "RACK", "reason": "vol1h 8<40k"}
 {"t": "2026-12-26 10:42:14 WIB", "mint": "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump", "sym": "MICHAEL", "reason": "liq 13366<20k"}
 {"t": "2026-12-26 10:43:01 WIB", "mint": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump", "sym": "PEPE++", "reason": "score 0.33<0.6"}
 {"t": "2026-12-26 10:44:32 WIB", "mint": "6zKQyyENAn3jVWEQ9Z5WL51kUoxKhy1vS2rXbbTypump", "sym": "Salary", "reason": "vol1h 50<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-26 10:55:37 WIB", "mint": "HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump", "sym": "FROSTY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-26 10:58:38 WIB", "mint": "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump", "sym": "JELLYSTOCKS", "reason": "vol1h 36<40k"}
 {"t": "2026-12-26 11:00:10 WIB", "mint": "AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump", "sym": "Canju", "reason": "vol1h 0<40k"}
+{"t": "2026-12-26 11:01:42 WIB", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "sym": "ZECT", "reason": "vol1h 9842<40k"}
+{"t": "2026-12-26 11:01:44 WIB", "mint": "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump", "sym": "STARKT", "reason": "top10 26.7%>25"}
+{"t": "2026-12-26 11:03:16 WIB", "mint": "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump", "sym": "STARKT", "reason": "liq 1201<20k"}
+{"t": "2026-12-26 11:03:17 WIB", "mint": "2y9e9PafuMU5uJf53mZAs8QR8ETxiXM75575cP6Apump", "sym": "HOLD", "reason": "vol1h 66<40k"}
+{"t": "2026-12-26 11:04:04 WIB", "mint": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump", "sym": "JellyStocks", "reason": "score 0.599<0.6"}
