@@ -16165,3 +16165,7 @@
 {"t": "2026-12-27 03:05:38 WIB", "mint": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump", "sym": "ZANT", "reason": "LP locked 61%<90"}
 {"t": "2026-12-27 03:06:25 WIB", "mint": "56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump", "sym": "UBERDRIVER", "reason": "liq 15242<20k"}
 {"t": "2026-12-27 03:07:57 WIB", "mint": "G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1", "sym": "neuron", "reason": "liq 14290<20k"}
+{"t": "2026-12-27 03:09:28 WIB", "mint": "G3GqqK7VBnkudpNnCZhTUYADrqpDvunrzAfbHEwX1jyJ", "sym": "PAIR", "reason": "liq 11950<20k"}
+{"t": "2026-12-27 03:10:15 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 03:11:02 WIB", "mint": "73KEeEpFnCYME7Jyyw6viR7xodST1U7ovAHcLovypump", "sym": "Prompt", "reason": "liq 1517<20k"}
+{"t": "2026-12-27 03:11:48 WIB", "mint": "Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9", "sym": "IMP", "reason": "liq 6222<20k"}
