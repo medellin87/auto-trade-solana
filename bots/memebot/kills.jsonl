@@ -15150,3 +15150,9 @@
 {"t": "2026-12-26 14:01:22 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 8899<40k"}
 {"t": "2026-12-26 14:02:09 WIB", "mint": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump", "sym": "FMM", "reason": "liq 19780<20k"}
 {"t": "2026-12-26 14:02:10 WIB", "mint": "AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump", "sym": "Canju", "reason": "vol1h 0<40k"}
+{"t": "2026-12-26 14:02:57 WIB", "mint": "AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump", "sym": "TELEPAD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-26 14:02:59 WIB", "mint": "4b36A1GbBNDnv1ULAb6miL1PKxoUP4JigazgxkmYnyPF", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-26 14:03:45 WIB", "mint": "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump", "sym": "STARKT", "reason": "vol1h 41<40k"}
+{"t": "2026-12-26 14:03:47 WIB", "mint": "E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump", "sym": "CRM", "reason": "liq 14828<20k"}
+{"t": "2026-12-26 14:03:48 WIB", "mint": "7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump", "sym": "Eden", "reason": "vol1h 22372<40k"}
+{"t": "2026-12-26 14:05:20 WIB", "mint": "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump", "sym": "STARKT", "reason": "vol1h 0<40k"}
