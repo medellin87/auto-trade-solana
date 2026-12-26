@@ -1,11 +1,3 @@
-{"t": "2026-12-26 15:43:24 WIB", "mint": "4VGwosqWWhKGN2znULxte6aNfcow2fphH9L7Aq3Dpump", "sym": "mittens", "reason": "vol1h 2508<40k"}
-{"t": "2026-12-26 15:44:11 WIB", "mint": "catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq", "sym": "CC", "reason": "liq 10003<20k"}
-{"t": "2026-12-26 15:44:12 WIB", "mint": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump", "sym": "LITT", "reason": "vol1h 90<40k"}
-{"t": "2026-12-26 15:44:16 WIB", "mint": "28xZEyvhuDAvW867pvrXmASVM2qJL19EybynGMiAETCH", "sym": "HARD", "reason": "liq 0<20k"}
-{"t": "2026-12-26 15:44:17 WIB", "mint": "5w9G3xMEpgb9skPLE6jJxAcn1SBXyCmBVeBxahqcpump", "sym": "CUBA", "reason": "vol1h 317<40k"}
-{"t": "2026-12-26 15:44:19 WIB", "mint": "5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump", "sym": "ZEAL", "reason": "vol1h 6<40k"}
-{"t": "2026-12-26 15:45:05 WIB", "mint": "CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump", "sym": "zMeme", "reason": "liq 17788<20k"}
-{"t": "2026-12-26 15:45:07 WIB", "mint": "rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu", "sym": "MYSTERY", "reason": "vol1h 25553<40k"}
 {"t": "2026-12-26 15:45:53 WIB", "mint": "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump", "sym": "MICHAEL", "reason": "vol1h 75<40k"}
 {"t": "2026-12-26 15:47:25 WIB", "mint": "J9YbX4cv93K8tWgpybnHGfVvjUR32dUobbvDMo74pump", "sym": "CRUNKING", "reason": "vol1h 83<40k"}
 {"t": "2026-12-26 15:48:12 WIB", "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump", "sym": "FlyTrader", "reason": "score 0.487<0.6"}
@@ -28,3 +20,11 @@
 {"t": "2026-12-26 15:56:08 WIB", "mint": "5223yHRXkkUvp1jjhammddPndzrf81W2yDsPuTGLpump", "sym": "gort", "reason": "vol1h 209<40k"}
 {"t": "2026-12-26 15:57:40 WIB", "mint": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory", "sym": "PIE", "reason": "vol1h 3876<40k"}
 {"t": "2026-12-26 16:00:41 WIB", "mint": "CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump", "sym": "WICK", "reason": "vol1h 1273<40k"}
+{"t": "2026-12-26 16:02:58 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 947<40k"}
+{"t": "2026-12-26 16:02:59 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 10788<40k"}
+{"t": "2026-12-26 16:03:01 WIB", "mint": "H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump", "sym": "TFLY", "reason": "vol1h 26248<40k"}
+{"t": "2026-12-26 16:03:47 WIB", "mint": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump", "sym": "FMM", "reason": "vol1h 30524<40k"}
+{"t": "2026-12-26 16:04:34 WIB", "mint": "4b36A1GbBNDnv1ULAb6miL1PKxoUP4JigazgxkmYnyPF", "sym": "OIL", "reason": "vol1h 403<40k"}
+{"t": "2026-12-26 16:04:36 WIB", "mint": "AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump", "sym": "TELEPAD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-26 16:05:22 WIB", "mint": "E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump", "sym": "CRM", "reason": "vol1h 14281<40k"}
+{"t": "2026-12-26 16:05:24 WIB", "mint": "7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump", "sym": "Eden", "reason": "vol1h 120<40k"}
