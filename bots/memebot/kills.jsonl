@@ -15784,3 +15784,6 @@
 {"t": "2026-12-26 22:32:25 WIB", "mint": "GmkNK11Q9n234FsL46ghAPBJFySBDuYYEjxUwr1ppump", "sym": "LEVY", "reason": "vol1h 10625<40k"}
 {"t": "2026-12-26 22:33:12 WIB", "mint": "3BYsH9QPhkdfwgWrT8xpwBC9Qc5XnF1xeyh9gaMV5dp9", "sym": "BTC3", "reason": "vol1h 3660<40k"}
 {"t": "2026-12-26 22:34:43 WIB", "mint": "FtqpnxaVRN2BoiCJKWNzpgBiiZZSD1kEcQg6Eer1pump", "sym": "SMM", "reason": "vol1h 17827<40k"}
+{"t": "2026-12-26 22:35:30 WIB", "mint": "39J8Azm7RiGTbqpuTnChZCJ4qBP7z9nnpyiAY9vopump", "sym": "e/acc", "reason": "vol1h 99<40k"}
+{"t": "2026-12-26 22:36:19 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-26 22:37:05 WIB", "mint": "HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump", "sym": "elnino", "reason": "liq 15638<20k"}
