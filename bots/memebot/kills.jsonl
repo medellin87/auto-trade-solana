@@ -16681,3 +16681,6 @@
 {"t": "2026-12-27 08:42:44 WIB", "mint": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump", "sym": "3DDAMIEN", "reason": "liq 12936<20k"}
 {"t": "2026-12-27 08:45:47 WIB", "mint": "2ULATg5PhuLKt97bu94WexZs4zdmcUEW9KUnxZaXcNFT", "sym": "NFTIED", "reason": "vol1h 4856<40k"}
 {"t": "2026-12-27 08:46:34 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 14312<40k"}
+{"t": "2026-12-27 08:46:35 WIB", "mint": "H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump", "sym": "Plugin", "reason": "vol1h 114<40k"}
+{"t": "2026-12-27 08:48:07 WIB", "mint": "J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump", "sym": "$250", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2026-12-27 08:48:09 WIB", "mint": "5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork", "sym": "FORK", "reason": "vol1h 21577<40k"}
