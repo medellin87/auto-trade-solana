@@ -16536,3 +16536,7 @@
 {"t": "2026-12-27 07:10:18 WIB", "mint": "GRLjYtJT7Ksosfq9csvqDtfrUnsBxdu2uDqhRfJ1pump", "sym": "G2027", "reason": "vol1h 538<40k"}
 {"t": "2026-12-27 07:10:20 WIB", "mint": "2hZVShAcFyGWmCRNPSkekxBhniA1DD6d7CC1K6Nn4LTz", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-27 07:11:06 WIB", "mint": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump", "sym": "3DDAMIEN", "reason": "liq 11836<20k"}
+{"t": "2026-12-27 07:14:55 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 07:14:57 WIB", "mint": "H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump", "sym": "Plugin", "reason": "vol1h 29678<40k"}
+{"t": "2026-12-27 07:15:43 WIB", "mint": "9Z4cUCyCWHZrCsgDdVPp3gCn9aFgmcSpt3aMpwcZpump", "sym": "BLAST", "reason": "vol1h 16<40k"}
+{"t": "2026-12-27 07:16:30 WIB", "mint": "5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork", "sym": "FORK", "reason": "liq 17265<20k"}
