@@ -1,8 +1,3 @@
-{"t": "2026-12-27 10:08:11 WIB", "mint": "8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump", "sym": "$250", "reason": "vol1h 0<40k"}
-{"t": "2026-12-27 10:08:13 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2376<40k"}
-{"t": "2026-12-27 10:08:59 WIB", "mint": "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump", "sym": "CANDLE", "reason": "liq 11523<20k"}
-{"t": "2026-12-27 10:09:01 WIB", "mint": "HhwcP8xaLnZTHyBFZdNzHzRbQkKU5WYEn2AK9CMMpump", "sym": "EVEREST", "reason": "vol1h 9<40k"}
-{"t": "2026-12-27 10:10:32 WIB", "mint": "DKFj4aoMafxjtXf26VeSrXj6zLcTmwsbyya7PhkYpump", "sym": "BABYKEK", "reason": "vol1h 1186<40k"}
 {"t": "2026-12-27 10:10:34 WIB", "mint": "5SDKkjFk9smhixbj6zqyRmdAWcmd8DJkWRCrudS1pump", "sym": "NEXUM", "reason": "vol1h 1<40k"}
 {"t": "2026-12-27 10:11:20 WIB", "mint": "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK", "sym": "QPUMP", "reason": "liq 5433<20k"}
 {"t": "2026-12-27 10:11:22 WIB", "mint": "BTtBVQGg3g4RPmNEmUcD4BRpyo7WJ7FaxxDyDdq8pump", "sym": "Bullyear", "reason": "vol1h 39530<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-27 10:29:55 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 476<40k"}
 {"t": "2026-12-27 10:29:56 WIB", "mint": "C6BTd1LeNVB33473cYHAc9iGbWdN7GPHKmaEbkuSpump", "sym": "TIME", "reason": "vol1h 10<40k"}
 {"t": "2026-12-27 10:29:58 WIB", "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump", "sym": "RYOSHI ", "reason": "vol1h 701<40k"}
+{"t": "2026-12-27 10:31:29 WIB", "mint": "8Lb4r1YMCY7pJU18WAENpH67U6DB5JeGqmyayWXCpump", "sym": "LEAN", "reason": "vol1h 13895<40k"}
+{"t": "2026-12-27 10:31:31 WIB", "mint": "8rjyKtLKuD8AB1UY5us2Mem1km8XRuorCeWnGM6Upump", "sym": "2027", "reason": "vol1h 20<40k"}
+{"t": "2026-12-27 10:31:32 WIB", "mint": "4eidqpPhSqeqhCSoRn2zHMU3HvMWzyHdrxFYMHjnpuqa", "sym": "JOBS", "reason": "vol1h 2699<40k"}
+{"t": "2026-12-27 10:33:04 WIB", "mint": "9zL51U7f4QuE5NpQVdSVMfkLfvyKtHvUTFGFKbnEpump", "sym": "PUNCHLST", "reason": "vol1h 21<40k"}
+{"t": "2026-12-27 10:33:06 WIB", "mint": "5Cdvk8cCiTixwuuv4TkMZg9ng6yKrYb9hDPoNsZPpump", "sym": "OFFLINE", "reason": "liq 7764<20k"}
