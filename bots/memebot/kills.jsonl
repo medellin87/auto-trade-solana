@@ -17786,3 +17786,8 @@
 {"t": "2026-12-27 22:24:23 WIB", "mint": "BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf", "sym": "UASF", "reason": "liq 11955<20k"}
 {"t": "2026-12-27 22:24:25 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 37028<40k"}
 {"t": "2026-12-27 22:24:26 WIB", "mint": "7RR31uurbcFKZLRhCnBh9cmwE4XZJDzHrfwaymqdpump", "sym": "NEWYEARINU", "reason": "vol1h 2789<40k"}
+{"t": "2026-12-27 22:26:43 WIB", "mint": "J5ZBzy8Uyoq5UeBJapGYdu5zoHMdPkcqjeHAVpm5kTaD", "sym": "ai/acc", "reason": "vol1h 30914<40k"}
+{"t": "2026-12-27 22:26:44 WIB", "mint": "59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump", "sym": "PRISTINE", "reason": "vol1h 970<40k"}
+{"t": "2026-12-27 22:27:31 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 6<40k"}
+{"t": "2026-12-27 22:27:33 WIB", "mint": "BmCQNYLzEchs5KEdeT7eEe3gYEqoBAx3N5LmGvGYpump", "sym": "GenZ", "reason": "liq 1431<20k"}
+{"t": "2026-12-27 22:27:34 WIB", "mint": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump", "sym": "BBLX", "reason": "vol1h 1980<40k"}
