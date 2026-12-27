@@ -18232,3 +18232,6 @@
 {"t": "2026-12-28 03:50:42 WIB", "mint": "92Q7ktQq5zUVFMY2NLe68iHMyF9Utz8M2YSwcMeUYqPX", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-28 03:50:43 WIB", "mint": "6DDRce8xnHaoYBbEdWpHjF275rXpVJEVUjvNhJinfctd", "sym": "bacteria", "reason": "liq 0<20k"}
 {"t": "2026-12-28 03:50:45 WIB", "mint": "HXTkg77UPxvnxdAt4zeS75fg5gpo5QosW4cQ3vVapump", "sym": "arcpad", "reason": "liq 0<20k"}
+{"t": "2026-12-28 03:53:02 WIB", "mint": "CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4", "sym": "minecat", "reason": "score 0.318<0.6"}
+{"t": "2026-12-28 03:53:04 WIB", "mint": "GbajNrWvBpLZSvEcNngbmKMvGvSVN9XEevsuAZgnpump", "sym": "Pumpdit", "reason": "liq 0<20k"}
+{"t": "2026-12-28 03:53:50 WIB", "mint": "2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump", "sym": "OTTO", "reason": "liq 0<20k"}
