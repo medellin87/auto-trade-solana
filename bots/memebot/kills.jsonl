@@ -17395,3 +17395,7 @@
 {"t": "2026-12-27 17:20:22 WIB", "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump", "sym": "1SOL", "reason": "vol1h 0<40k"}
 {"t": "2026-12-27 17:20:23 WIB", "mint": "8o7gWi9iuFe2bLzdDMjSuYLLbcMSJbKz3FuUPhM2YF4b", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-27 17:21:10 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "score 0.402<0.6"}
+{"t": "2026-12-27 17:22:42 WIB", "mint": "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump", "sym": "HP", "reason": "vol1h 3933<40k"}
+{"t": "2026-12-27 17:22:44 WIB", "mint": "4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump", "sym": "APPBACK", "reason": "vol1h 7087<40k"}
+{"t": "2026-12-27 17:23:30 WIB", "mint": "59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump", "sym": "PRISTINE", "reason": "vol1h 1167<40k"}
+{"t": "2026-12-27 17:24:17 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 5<40k"}
