@@ -17581,3 +17581,8 @@
 {"t": "2026-12-27 19:51:04 WIB", "mint": "HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump", "sym": "zQash", "reason": "vol1h 0<40k"}
 {"t": "2026-12-27 19:51:50 WIB", "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump", "sym": "1SOL", "reason": "vol1h 13<40k"}
 {"t": "2026-12-27 19:51:52 WIB", "mint": "8o7gWi9iuFe2bLzdDMjSuYLLbcMSJbKz3FuUPhM2YF4b", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-27 19:52:38 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 24609<40k"}
+{"t": "2026-12-27 19:53:25 WIB", "mint": "Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump", "sym": "XPAIR", "reason": "vol1h 13854<40k"}
+{"t": "2026-12-27 19:54:12 WIB", "mint": "4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump", "sym": "APPBACK", "reason": "vol1h 20<40k"}
+{"t": "2026-12-27 19:54:13 WIB", "mint": "EkuGodRUaHvtKY6NNCqiyLaw7xQoAMAtjo6XxPw4pump", "sym": "AFTERPAD", "reason": "vol1h 33028<40k"}
+{"t": "2026-12-27 19:55:00 WIB", "mint": "59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump", "sym": "PRISTINE", "reason": "vol1h 1212<40k"}
