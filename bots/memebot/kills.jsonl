@@ -17425,3 +17425,7 @@
 {"t": "2026-12-27 17:45:13 WIB", "mint": "AzLzrGurG9QYsXAuYqZUYDzHyksaPnbekWEVuKTvfVHQ", "sym": "FEMME", "reason": "vol1h 191<40k"}
 {"t": "2026-12-27 17:48:15 WIB", "mint": "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump", "sym": "mewzilla", "reason": "vol1h 24040<40k"}
 {"t": "2026-12-27 17:48:16 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 161<40k"}
+{"t": "2026-12-27 17:49:48 WIB", "mint": "HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump", "sym": "zQash", "reason": "liq 1167<20k"}
+{"t": "2026-12-27 17:50:35 WIB", "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump", "sym": "1SOL", "reason": "vol1h 1<40k"}
+{"t": "2026-12-27 17:50:36 WIB", "mint": "8o7gWi9iuFe2bLzdDMjSuYLLbcMSJbKz3FuUPhM2YF4b", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-27 17:51:23 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "score 0.339<0.6"}
