@@ -1,9 +1,3 @@
-{"t": "2026-12-27 21:14:17 WIB", "mint": "5xJQ2q5Q77HUfbEFUwAtKpEMNjwxfPq8csuF6HYMVk7T", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-27 21:14:19 WIB", "mint": "BTfRBRpGeiXChuT1peTK4qmb13C3Wwzn8oTDLTbzpump", "sym": "IRA", "reason": "vol1h 7671<40k"}
-{"t": "2026-12-27 21:15:50 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 791<40k"}
-{"t": "2026-12-27 21:18:52 WIB", "mint": "8YC2NC5VmmYVciqaxRaM1xmwiQ8ZTnFSky6rS1xEpump", "sym": "HEDWIG", "reason": "vol1h 600<40k"}
-{"t": "2026-12-27 21:20:24 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 132<40k"}
-{"t": "2026-12-27 21:20:25 WIB", "mint": "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump", "sym": "mewzilla", "reason": "vol1h 4292<40k"}
 {"t": "2026-12-27 21:21:12 WIB", "mint": "DSK98himxHMAYeCtUztaVRvT726K5ESqmnTCc3jApump", "sym": "btc", "reason": "vol1h 941<40k"}
 {"t": "2026-12-27 21:21:14 WIB", "mint": "9rxQtUxRi32RMzHu3fVf2mhmyHdaqrXi25HsFWEXpump", "sym": "BUDDY", "reason": "vol1h 696<40k"}
 {"t": "2026-12-27 21:22:45 WIB", "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump", "sym": "1SOL", "reason": "vol1h 1<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-27 21:33:01 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 6235<40k"}
 {"t": "2026-12-27 21:33:47 WIB", "mint": "2osB66YQz2o9Vts2aPAFLskDXQBQEFTNKSpYCuFUpump", "sym": "CIRCUIT", "reason": "vol1h 11<40k"}
 {"t": "2026-12-27 21:36:04 WIB", "mint": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump", "sym": "PINA", "reason": "vol1h 7516<40k"}
+{"t": "2026-12-27 21:36:51 WIB", "mint": "CyVAAJj1z7j8MKVMFsGRL4xsnjTp1wMoHdKXV3oKngtg", "sym": "GOLDMOG", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 21:36:52 WIB", "mint": "CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump", "sym": "DOOMGROK", "reason": "vol1h 1123<40k"}
+{"t": "2026-12-27 21:37:39 WIB", "mint": "6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump", "sym": "BridgePad", "reason": "vol1h 12323<40k"}
+{"t": "2026-12-27 21:37:41 WIB", "mint": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump", "sym": "IRA", "reason": "liq 5339<20k"}
+{"t": "2026-12-27 21:38:27 WIB", "mint": "GgyLxhtwM3dH4JUy3mEsEg9teLWSS2Jvb6PW1Te7pump", "sym": "SINK", "reason": "vol1h 97<40k"}
+{"t": "2026-12-27 21:38:29 WIB", "mint": "F8pXWqwKSu8aK1Y6ArLEYfcY8qb5LvF7Btg1FmAEpump", "sym": "Purrcy", "reason": "vol1h 2591<40k"}
