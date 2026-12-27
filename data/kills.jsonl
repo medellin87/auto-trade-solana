@@ -1,9 +1,3 @@
-{"t": "2026-12-27 09:57:00 WIB", "mint": "H7R1FM34sVxiGcgJ456rza81YLUv8RJjnt3hQiCpSHWg", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-27 09:57:02 WIB", "mint": "4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES", "sym": "BMM", "reason": "vol1h 5280<40k"}
-{"t": "2026-12-27 09:57:48 WIB", "mint": "73jVFXgXu6SY77LzsQypt36FVwNtk7NEenQRnXospump", "sym": "IF", "reason": "vol1h 172<40k"}
-{"t": "2026-12-27 09:58:35 WIB", "mint": "DupG4vVbKbJpsSu3wHAFgLFnWLH2TgcuWJAEsigupump", "sym": "sapijiju", "reason": "liq 14109<20k"}
-{"t": "2026-12-27 09:59:22 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 335<40k"}
-{"t": "2026-12-27 09:59:23 WIB", "mint": "C6BTd1LeNVB33473cYHAc9iGbWdN7GPHKmaEbkuSpump", "sym": "TIME", "reason": "vol1h 14110<40k"}
 {"t": "2026-12-27 09:59:25 WIB", "mint": "H96g9dpHk4LNixKq83eRkj7y4sgf5j7t8EY8vhdPpump", "sym": "STG", "reason": "vol1h 56<40k"}
 {"t": "2026-12-27 09:59:26 WIB", "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump", "sym": "RYOSHI ", "reason": "vol1h 731<40k"}
 {"t": "2026-12-27 10:00:13 WIB", "mint": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump", "sym": "LITT", "reason": "vol1h 902<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-27 10:08:13 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2376<40k"}
 {"t": "2026-12-27 10:08:59 WIB", "mint": "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump", "sym": "CANDLE", "reason": "liq 11523<20k"}
 {"t": "2026-12-27 10:09:01 WIB", "mint": "HhwcP8xaLnZTHyBFZdNzHzRbQkKU5WYEn2AK9CMMpump", "sym": "EVEREST", "reason": "vol1h 9<40k"}
+{"t": "2026-12-27 10:10:32 WIB", "mint": "DKFj4aoMafxjtXf26VeSrXj6zLcTmwsbyya7PhkYpump", "sym": "BABYKEK", "reason": "vol1h 1186<40k"}
+{"t": "2026-12-27 10:10:34 WIB", "mint": "5SDKkjFk9smhixbj6zqyRmdAWcmd8DJkWRCrudS1pump", "sym": "NEXUM", "reason": "vol1h 1<40k"}
+{"t": "2026-12-27 10:11:20 WIB", "mint": "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK", "sym": "QPUMP", "reason": "liq 5433<20k"}
+{"t": "2026-12-27 10:11:22 WIB", "mint": "BTtBVQGg3g4RPmNEmUcD4BRpyo7WJ7FaxxDyDdq8pump", "sym": "Bullyear", "reason": "vol1h 39530<40k"}
+{"t": "2026-12-27 10:11:23 WIB", "mint": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13", "sym": "Ultron", "reason": "vol1h 646<40k"}
+{"t": "2026-12-27 10:12:10 WIB", "mint": "mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump", "sym": "BUNO", "reason": "vol1h 25<40k"}
