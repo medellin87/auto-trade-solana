@@ -17732,3 +17732,5 @@
 {"t": "2026-12-27 21:44:40 WIB", "mint": "5xJQ2q5Q77HUfbEFUwAtKpEMNjwxfPq8csuF6HYMVk7T", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-27 21:44:42 WIB", "mint": "BTfRBRpGeiXChuT1peTK4qmb13C3Wwzn8oTDLTbzpump", "sym": "IRA", "reason": "vol1h 109<40k"}
 {"t": "2026-12-27 21:45:29 WIB", "mint": "1M3o6EqJFrsfYw8TRTdrWkZHQB2qCMxBWUnfwbLpump", "sym": "FORMA", "reason": "vol1h 12777<40k"}
+{"t": "2026-12-27 21:46:15 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 684<40k"}
+{"t": "2026-12-27 21:47:47 WIB", "mint": "3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump", "sym": "Burt", "reason": "liq 15644<20k"}
