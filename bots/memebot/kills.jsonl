@@ -18228,3 +18228,7 @@
 {"t": "2026-12-28 03:46:50 WIB", "mint": "LhsyZuWwR85JCcuLgjU4KieE1jqTkaAUehFQh75pump", "sym": "tacocat", "reason": "vol1h 9<40k"}
 {"t": "2026-12-28 03:47:37 WIB", "mint": "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump", "sym": "NWB", "reason": "vol1h 372<40k"}
 {"t": "2026-12-28 03:47:38 WIB", "mint": "Gvrt6mSgvLbGekULWF8bmB3hsoz336ejYpDkR536LG3d", "sym": "SIM", "reason": "vol1h 1280<40k"}
+{"t": "2026-12-28 03:49:55 WIB", "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc", "sym": "PERC", "reason": "liq 14703<20k"}
+{"t": "2026-12-28 03:50:42 WIB", "mint": "92Q7ktQq5zUVFMY2NLe68iHMyF9Utz8M2YSwcMeUYqPX", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-28 03:50:43 WIB", "mint": "6DDRce8xnHaoYBbEdWpHjF275rXpVJEVUjvNhJinfctd", "sym": "bacteria", "reason": "liq 0<20k"}
+{"t": "2026-12-28 03:50:45 WIB", "mint": "HXTkg77UPxvnxdAt4zeS75fg5gpo5QosW4cQ3vVapump", "sym": "arcpad", "reason": "liq 0<20k"}
