@@ -1,9 +1,3 @@
-{"t": "2026-12-28 01:42:39 WIB", "mint": "CXPdqMC6AeWC7SR34nv8wtoWkDfaWyTrEC8Nxtunpump", "sym": "XBALL", "reason": "vol1h 0<40k"}
-{"t": "2026-12-28 01:43:26 WIB", "mint": "35Ccv6UMGCMSXmwb3gnu2HCauUwhVu87CBpbcrD5Y7jm", "sym": "GenZ", "reason": "vol1h 4516<40k"}
-{"t": "2026-12-28 01:44:13 WIB", "mint": "CpLpHwLMDZfaDtaYenAgGvEuhZZsWptbGYnr7XPTpump", "sym": "SEALED", "reason": "vol1h 5025<40k"}
-{"t": "2026-12-28 01:44:59 WIB", "mint": "DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump", "sym": "clark", "reason": "liq 18545<20k"}
-{"t": "2026-12-28 01:45:01 WIB", "mint": "LhsyZuWwR85JCcuLgjU4KieE1jqTkaAUehFQh75pump", "sym": "tacocat", "reason": "vol1h 32539<40k"}
-{"t": "2026-12-28 01:45:47 WIB", "mint": "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump", "sym": "NWB", "reason": "vol1h 1563<40k"}
 {"t": "2026-12-28 01:45:49 WIB", "mint": "Gvrt6mSgvLbGekULWF8bmB3hsoz336ejYpDkR536LG3d", "sym": "SIM", "reason": "liq 0<20k"}
 {"t": "2026-12-28 01:48:51 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1261<40k"}
 {"t": "2026-12-28 01:49:37 WIB", "mint": "EyM46st9ZBS811q2waauvBeRrW8WTUeTRoNMg8S2pump", "sym": "CLAUDIA", "reason": "vol1h 1383<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-28 02:00:38 WIB", "mint": "BtkcuHa6xBhCXsEfwQFBntBVedZhtapMETvz1Zsxpump", "sym": "CELL", "reason": "liq 4013<20k"}
 {"t": "2026-12-28 02:01:25 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 2327<40k"}
 {"t": "2026-12-28 02:01:26 WIB", "mint": "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump", "sym": "Inufinite", "reason": "liq 19354<20k"}
+{"t": "2026-12-28 02:04:28 WIB", "mint": "8MB6AbxqecuPVJqf8A9RXsgroKewdDrfqXw3mFsspump", "sym": "rovers", "reason": "vol1h 34509<40k"}
+{"t": "2026-12-28 02:05:15 WIB", "mint": "G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD", "sym": "HARD", "reason": "liq 16034<20k"}
+{"t": "2026-12-28 02:05:16 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3568<40k"}
+{"t": "2026-12-28 02:05:18 WIB", "mint": "6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump", "sym": "PAIRED", "reason": "liq 0<20k"}
+{"t": "2026-12-28 02:06:04 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 5363<40k"}
+{"t": "2026-12-28 02:06:07 WIB", "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc", "sym": "PERC", "reason": "score 0.375<0.6"}
