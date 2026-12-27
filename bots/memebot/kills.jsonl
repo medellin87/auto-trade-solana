@@ -18123,3 +18123,7 @@
 {"t": "2026-12-28 02:35:44 WIB", "mint": "6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump", "sym": "PAIRED", "reason": "liq 0<20k"}
 {"t": "2026-12-28 02:36:30 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 7114<40k"}
 {"t": "2026-12-28 02:36:33 WIB", "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc", "sym": "PERC", "reason": "score 0.312<0.6"}
+{"t": "2026-12-28 02:38:04 WIB", "mint": "7RR31uurbcFKZLRhCnBh9cmwE4XZJDzHrfwaymqdpump", "sym": "NEWYEARINU", "reason": "vol1h 1897<40k"}
+{"t": "2026-12-28 02:39:36 WIB", "mint": "GLX72EkKtUM5yTbhEu4WtrvcXhhPQzkDwpXHHBkTpump", "sym": "SEND", "reason": "vol1h 2<40k"}
+{"t": "2026-12-28 02:40:23 WIB", "mint": "CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump", "sym": "DOOMGROK", "reason": "vol1h 448<40k"}
+{"t": "2026-12-28 02:40:24 WIB", "mint": "8jGQFsiWvrvhx2RiWmZVsuPaDLBRiQu6hpzSmFBbQVH9", "sym": "BabyBTC", "reason": "vol1h 269<40k"}
