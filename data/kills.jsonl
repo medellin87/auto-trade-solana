@@ -1,8 +1,3 @@
-{"t": "2026-12-27 23:14:57 WIB", "mint": "98fduu2ueyLaafdy6La8rCTGxDrayrw9Q82q6k7Fpump", "sym": "SHEAF", "reason": "vol1h 0<40k"}
-{"t": "2026-12-27 23:15:44 WIB", "mint": "5xJQ2q5Q77HUfbEFUwAtKpEMNjwxfPq8csuF6HYMVk7T", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-27 23:16:30 WIB", "mint": "1M3o6EqJFrsfYw8TRTdrWkZHQB2qCMxBWUnfwbLpump", "sym": "FORMA", "reason": "vol1h 2528<40k"}
-{"t": "2026-12-27 23:17:17 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1558<40k"}
-{"t": "2026-12-27 23:18:04 WIB", "mint": "EyM46st9ZBS811q2waauvBeRrW8WTUeTRoNMg8S2pump", "sym": "CLAUDIA", "reason": "vol1h 10899<40k"}
 {"t": "2026-12-27 23:18:50 WIB", "mint": "3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump", "sym": "Burt", "reason": "liq 1357<20k"}
 {"t": "2026-12-27 23:21:07 WIB", "mint": "5zPJoMhdfrbq2wq4dPuWRWBbfT8HNjxXrswwEajspump", "sym": "TRADEVERSE", "reason": "liq 1790<20k"}
 {"t": "2026-12-27 23:21:54 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 256<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-27 23:34:26 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 22270<40k"}
 {"t": "2026-12-27 23:34:28 WIB", "mint": "Sp4yLT6iJCuo3pEd3YYbZrLDTgwbRBzSbZGxF4pWEmb", "sym": "Ember", "reason": "vol1h 446<40k"}
 {"t": "2026-12-27 23:34:29 WIB", "mint": "2ZB6LHGpFATgXjK1LJxZucwyKpt8WGcEkrFzW9Lppump", "sym": "Aguri", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 23:36:46 WIB", "mint": "ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd", "sym": "SI", "reason": "liq 19567<20k"}
+{"t": "2026-12-27 23:37:33 WIB", "mint": "GLX72EkKtUM5yTbhEu4WtrvcXhhPQzkDwpXHHBkTpump", "sym": "SEND", "reason": "vol1h 28786<40k"}
+{"t": "2026-12-27 23:38:19 WIB", "mint": "8jGQFsiWvrvhx2RiWmZVsuPaDLBRiQu6hpzSmFBbQVH9", "sym": "BabyBTC", "reason": "vol1h 2210<40k"}
+{"t": "2026-12-27 23:38:21 WIB", "mint": "CyVAAJj1z7j8MKVMFsGRL4xsnjTp1wMoHdKXV3oKngtg", "sym": "GOLDMOG", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 23:38:22 WIB", "mint": "CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump", "sym": "DOOMGROK", "reason": "vol1h 609<40k"}
