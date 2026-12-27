@@ -17544,3 +17544,9 @@
 {"t": "2026-12-27 19:22:18 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "liq 17145<20k"}
 {"t": "2026-12-27 19:23:50 WIB", "mint": "EkuGodRUaHvtKY6NNCqiyLaw7xQoAMAtjo6XxPw4pump", "sym": "AFTERPAD", "reason": "liq 0<20k"}
 {"t": "2026-12-27 19:23:52 WIB", "mint": "4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump", "sym": "APPBACK", "reason": "vol1h 3435<40k"}
+{"t": "2026-12-27 19:24:38 WIB", "mint": "59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump", "sym": "PRISTINE", "reason": "vol1h 2063<40k"}
+{"t": "2026-12-27 19:25:25 WIB", "mint": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump", "sym": "BBLX", "reason": "vol1h 6603<40k"}
+{"t": "2026-12-27 19:25:27 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 44<40k"}
+{"t": "2026-12-27 19:26:58 WIB", "mint": "7NWiiQp8dXNConASPMBDG5N1DWeYpZisMihPErqkpump", "sym": "DabUp", "reason": "vol1h 453<40k"}
+{"t": "2026-12-27 19:27:00 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 1590<40k"}
+{"t": "2026-12-27 19:27:02 WIB", "mint": "9oijxK7S89VrbbqycxxY8ZNHvyJDmJQco32grH8Spump", "sym": "$1ZOLLAR", "reason": "vol1h 0<40k"}
