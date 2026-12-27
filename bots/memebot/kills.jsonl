@@ -17126,3 +17126,5 @@
 {"t": "2026-12-27 13:45:54 WIB", "mint": "5upB9avRKrQdmXYgyTfmwQo9v1ShMzGkZQyRmUtTpump", "sym": "QGLOW", "reason": "vol1h 0<40k"}
 {"t": "2026-12-27 13:48:11 WIB", "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump", "sym": "1SOL", "reason": "liq 2530<20k"}
 {"t": "2026-12-27 13:48:57 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "liq 17992<20k"}
+{"t": "2026-12-27 13:49:44 WIB", "mint": "85Y9KVjP76oYVV1XHpmF4b3A7ETZCGrfuKc3BThRpump", "sym": "ANYONE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 13:49:45 WIB", "mint": "GNgQJxeVdY65RQAP71j6Jn4CCtG5KEYMNcJxdhUapump", "sym": "$1", "reason": "vol1h 60<40k"}
