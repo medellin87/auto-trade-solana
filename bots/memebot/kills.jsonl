@@ -16581,3 +16581,7 @@
 {"t": "2026-12-27 07:40:51 WIB", "mint": "5q3gvKtmGhpM7xdckMUoBay4q7tqFD68L6d4UDaVpump", "sym": "RATTLAS", "reason": "liq 0<20k"}
 {"t": "2026-12-27 07:40:53 WIB", "mint": "GRLjYtJT7Ksosfq9csvqDtfrUnsBxdu2uDqhRfJ1pump", "sym": "G2027", "reason": "vol1h 75<40k"}
 {"t": "2026-12-27 07:41:40 WIB", "mint": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump", "sym": "3DDAMIEN", "reason": "top10 27.0%>25"}
+{"t": "2026-12-27 07:45:29 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 07:45:30 WIB", "mint": "H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump", "sym": "Plugin", "reason": "vol1h 30384<40k"}
+{"t": "2026-12-27 07:46:17 WIB", "mint": "9Z4cUCyCWHZrCsgDdVPp3gCn9aFgmcSpt3aMpwcZpump", "sym": "BLAST", "reason": "vol1h 8<40k"}
+{"t": "2026-12-27 07:47:04 WIB", "mint": "5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork", "sym": "FORK", "reason": "vol1h 34536<40k"}
