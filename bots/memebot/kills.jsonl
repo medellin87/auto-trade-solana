@@ -18428,3 +18428,6 @@
 {"t": "2026-12-28 06:04:26 WIB", "mint": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump", "sym": "LITT", "reason": "vol1h 1419<40k"}
 {"t": "2026-12-28 06:05:12 WIB", "mint": "HhmMp5AWt4GemgJehdKgqHkLXksK2LgTpxg47diZ8kbZ", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-28 06:05:59 WIB", "mint": "3xviP3odYZ8xTSVJYiqNW5Eh7SguouYpo1r2R5fxpump", "sym": "LION", "reason": "vol1h 22877<40k"}
+{"t": "2026-12-28 06:06:46 WIB", "mint": "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump", "sym": "MISO", "reason": "liq 15170<20k"}
+{"t": "2026-12-28 06:06:47 WIB", "mint": "ACpzkGJV3DDU8HXy8yjab7RL9qNmDGym2GwLkzNppump", "sym": "SON", "reason": "vol1h 337<40k"}
+{"t": "2026-12-28 06:09:06 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 4480<40k"}
