@@ -16730,3 +16730,6 @@
 {"t": "2026-12-27 09:17:09 WIB", "mint": "H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump", "sym": "Plugin", "reason": "vol1h 19<40k"}
 {"t": "2026-12-27 09:18:41 WIB", "mint": "J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump", "sym": "$250", "reason": "liq 1409<20k"}
 {"t": "2026-12-27 09:18:42 WIB", "mint": "5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork", "sym": "FORK", "reason": "vol1h 11762<40k"}
+{"t": "2026-12-27 09:22:29 WIB", "mint": "HvBxkrGb1fwG2iEqyfDxcukgcGaHc8nwc75CtVsSpump", "sym": "DIH", "reason": "vol1h 26389<40k"}
+{"t": "2026-12-27 09:23:16 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1269<40k"}
+{"t": "2026-12-27 09:23:19 WIB", "mint": "5NLQXpXx1yfaZMR1xwPooA4MkNUc7gPk4yudhWyKxqQJ", "sym": "NEBARI", "reason": "vol1h 26239<40k"}
