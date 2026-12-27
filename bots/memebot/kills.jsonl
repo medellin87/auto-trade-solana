@@ -17621,3 +17621,9 @@
 {"t": "2026-12-27 20:22:09 WIB", "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump", "sym": "1SOL", "reason": "vol1h 14<40k"}
 {"t": "2026-12-27 20:22:10 WIB", "mint": "8o7gWi9iuFe2bLzdDMjSuYLLbcMSJbKz3FuUPhM2YF4b", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-27 20:22:57 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 26331<40k"}
+{"t": "2026-12-27 20:23:43 WIB", "mint": "Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump", "sym": "XPAIR", "reason": "liq 8511<20k"}
+{"t": "2026-12-27 20:24:30 WIB", "mint": "4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump", "sym": "APPBACK", "reason": "vol1h 1<40k"}
+{"t": "2026-12-27 20:24:32 WIB", "mint": "EkuGodRUaHvtKY6NNCqiyLaw7xQoAMAtjo6XxPw4pump", "sym": "AFTERPAD", "reason": "vol1h 13971<40k"}
+{"t": "2026-12-27 20:25:18 WIB", "mint": "59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump", "sym": "PRISTINE", "reason": "vol1h 1726<40k"}
+{"t": "2026-12-27 20:26:05 WIB", "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa", "sym": "WHOOPZEE", "reason": "vol1h 3<40k"}
+{"t": "2026-12-27 20:26:06 WIB", "mint": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump", "sym": "BBLX", "reason": "vol1h 1698<40k"}
