@@ -17539,3 +17539,8 @@
 {"t": "2026-12-27 19:19:55 WIB", "mint": "DSK98himxHMAYeCtUztaVRvT726K5ESqmnTCc3jApump", "sym": "btc", "reason": "vol1h 31516<40k"}
 {"t": "2026-12-27 19:19:57 WIB", "mint": "9rxQtUxRi32RMzHu3fVf2mhmyHdaqrXi25HsFWEXpump", "sym": "BUDDY", "reason": "vol1h 610<40k"}
 {"t": "2026-12-27 19:20:43 WIB", "mint": "HFHZyRPJLwe8G7qhJfUeAcEbCrsdSKf4KiwXn6uMpump", "sym": "zQash", "reason": "vol1h 4<40k"}
+{"t": "2026-12-27 19:21:30 WIB", "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump", "sym": "1SOL", "reason": "vol1h 30<40k"}
+{"t": "2026-12-27 19:21:32 WIB", "mint": "8o7gWi9iuFe2bLzdDMjSuYLLbcMSJbKz3FuUPhM2YF4b", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-27 19:22:18 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "liq 17145<20k"}
+{"t": "2026-12-27 19:23:50 WIB", "mint": "EkuGodRUaHvtKY6NNCqiyLaw7xQoAMAtjo6XxPw4pump", "sym": "AFTERPAD", "reason": "liq 0<20k"}
+{"t": "2026-12-27 19:23:52 WIB", "mint": "4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump", "sym": "APPBACK", "reason": "vol1h 3435<40k"}
