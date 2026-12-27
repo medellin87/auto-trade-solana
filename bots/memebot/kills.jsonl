@@ -17637,3 +17637,8 @@
 {"t": "2026-12-27 20:31:35 WIB", "mint": "F7rrYjDkKvPi8E4GuxvBexYgKfNW8QL22DnYnyrLcQyo", "sym": "Zvika", "reason": "vol1h 29440<40k"}
 {"t": "2026-12-27 20:33:06 WIB", "mint": "2osB66YQz2o9Vts2aPAFLskDXQBQEFTNKSpYCuFUpump", "sym": "CIRCUIT", "reason": "vol1h 6<40k"}
 {"t": "2026-12-27 20:35:24 WIB", "mint": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump", "sym": "PINA", "reason": "vol1h 17815<40k"}
+{"t": "2026-12-27 20:36:10 WIB", "mint": "CyVAAJj1z7j8MKVMFsGRL4xsnjTp1wMoHdKXV3oKngtg", "sym": "GOLDMOG", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 20:36:12 WIB", "mint": "CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump", "sym": "DOOMGROK", "reason": "vol1h 244<40k"}
+{"t": "2026-12-27 20:36:58 WIB", "mint": "6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump", "sym": "BridgePad", "reason": "liq 7904<20k"}
+{"t": "2026-12-27 20:37:00 WIB", "mint": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump", "sym": "IRA", "reason": "liq 12776<20k"}
+{"t": "2026-12-27 20:37:46 WIB", "mint": "GgyLxhtwM3dH4JUy3mEsEg9teLWSS2Jvb6PW1Te7pump", "sym": "SINK", "reason": "vol1h 1645<40k"}
