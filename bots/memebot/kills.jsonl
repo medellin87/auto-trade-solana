@@ -18030,3 +18030,10 @@
 {"t": "2026-12-28 01:30:09 WIB", "mint": "BtkcuHa6xBhCXsEfwQFBntBVedZhtapMETvz1Zsxpump", "sym": "CELL", "reason": "vol1h 39804<40k"}
 {"t": "2026-12-28 01:30:56 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 7952<40k"}
 {"t": "2026-12-28 01:30:58 WIB", "mint": "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump", "sym": "Inufinite", "reason": "score 0.576<0.6"}
+{"t": "2026-12-28 01:34:00 WIB", "mint": "8MB6AbxqecuPVJqf8A9RXsgroKewdDrfqXw3mFsspump", "sym": "rovers", "reason": "vol1h 36712<40k"}
+{"t": "2026-12-28 01:34:46 WIB", "mint": "G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD", "sym": "HARD", "reason": "liq 0<20k"}
+{"t": "2026-12-28 01:34:48 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 4256<40k"}
+{"t": "2026-12-28 01:34:50 WIB", "mint": "6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump", "sym": "PAIRED", "reason": "vol1h 21640<40k"}
+{"t": "2026-12-28 01:35:36 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 5703<40k"}
+{"t": "2026-12-28 01:35:38 WIB", "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc", "sym": "PERC", "reason": "score 0.563<0.6"}
+{"t": "2026-12-28 01:35:40 WIB", "mint": "2ZB6LHGpFATgXjK1LJxZucwyKpt8WGcEkrFzW9Lppump", "sym": "Aguri", "reason": "vol1h 0<40k"}
