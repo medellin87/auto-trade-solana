@@ -17695,3 +17695,8 @@
 {"t": "2026-12-27 21:20:25 WIB", "mint": "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump", "sym": "mewzilla", "reason": "vol1h 4292<40k"}
 {"t": "2026-12-27 21:21:12 WIB", "mint": "DSK98himxHMAYeCtUztaVRvT726K5ESqmnTCc3jApump", "sym": "btc", "reason": "vol1h 941<40k"}
 {"t": "2026-12-27 21:21:14 WIB", "mint": "9rxQtUxRi32RMzHu3fVf2mhmyHdaqrXi25HsFWEXpump", "sym": "BUDDY", "reason": "vol1h 696<40k"}
+{"t": "2026-12-27 21:22:45 WIB", "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump", "sym": "1SOL", "reason": "vol1h 1<40k"}
+{"t": "2026-12-27 21:23:32 WIB", "mint": "BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-27 21:23:34 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 26568<40k"}
+{"t": "2026-12-27 21:23:35 WIB", "mint": "7RR31uurbcFKZLRhCnBh9cmwE4XZJDzHrfwaymqdpump", "sym": "NEWYEARINU", "reason": "vol1h 4590<40k"}
+{"t": "2026-12-27 21:24:22 WIB", "mint": "Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump", "sym": "XPAIR", "reason": "liq 10149<20k"}
