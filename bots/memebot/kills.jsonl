@@ -17088,3 +17088,5 @@
 {"t": "2026-12-27 13:18:37 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 28802<40k"}
 {"t": "2026-12-27 13:19:23 WIB", "mint": "85Y9KVjP76oYVV1XHpmF4b3A7ETZCGrfuKc3BThRpump", "sym": "ANYONE", "reason": "vol1h 1<40k"}
 {"t": "2026-12-27 13:19:25 WIB", "mint": "GNgQJxeVdY65RQAP71j6Jn4CCtG5KEYMNcJxdhUapump", "sym": "$1", "reason": "vol1h 6<40k"}
+{"t": "2026-12-27 13:22:27 WIB", "mint": "FntxLNFEhCooJuowE2NDWWJreHBtpkAN56aKEaahpump", "sym": "ATLAS", "reason": "vol1h 4708<40k"}
+{"t": "2026-12-27 13:23:58 WIB", "mint": "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump", "sym": "BUNKER", "reason": "top10 37.1%>25"}
