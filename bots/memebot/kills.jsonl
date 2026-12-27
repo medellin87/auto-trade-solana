@@ -17440,3 +17440,7 @@
 {"t": "2026-12-27 17:59:54 WIB", "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump", "sym": "$1PILLY", "reason": "vol1h 30<40k"}
 {"t": "2026-12-27 17:59:55 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3460<40k"}
 {"t": "2026-12-27 18:01:27 WIB", "mint": "2osB66YQz2o9Vts2aPAFLskDXQBQEFTNKSpYCuFUpump", "sym": "CIRCUIT", "reason": "vol1h 16643<40k"}
+{"t": "2026-12-27 18:02:14 WIB", "mint": "TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH", "sym": "BATCH", "reason": "vol1h 117<40k"}
+{"t": "2026-12-27 18:04:31 WIB", "mint": "DQsMdXCL4kF54nC3pHfAaxpxh3ie6J3s6PXUtjkeXuiH", "sym": "Ocean", "reason": "liq 0<20k"}
+{"t": "2026-12-27 18:04:32 WIB", "mint": "CyVAAJj1z7j8MKVMFsGRL4xsnjTp1wMoHdKXV3oKngtg", "sym": "GOLDMOG", "reason": "vol1h 0<40k"}
+{"t": "2026-12-27 18:04:34 WIB", "mint": "CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump", "sym": "DOOMGROK", "reason": "vol1h 8514<40k"}
