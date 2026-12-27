@@ -16687,3 +16687,9 @@
 {"t": "2026-12-27 08:51:56 WIB", "mint": "HvBxkrGb1fwG2iEqyfDxcukgcGaHc8nwc75CtVsSpump", "sym": "DIH", "reason": "liq 1903<20k"}
 {"t": "2026-12-27 08:52:42 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 2085<40k"}
 {"t": "2026-12-27 08:52:46 WIB", "mint": "5NLQXpXx1yfaZMR1xwPooA4MkNUc7gPk4yudhWyKxqQJ", "sym": "NEBARI", "reason": "vol1h 10039<40k"}
+{"t": "2026-12-27 08:53:32 WIB", "mint": "memecFFGPFM2eEumQmLmZyqMNuB4sTchKQ8gKXRUs8y", "sym": "Memecoin", "reason": "vol1h 205<40k"}
+{"t": "2026-12-27 08:54:19 WIB", "mint": "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump", "sym": "TORRES", "reason": "LP locked 60%<90"}
+{"t": "2026-12-27 08:55:06 WIB", "mint": "37ZAWhy7Kr3NwHpbGsxPSQ7sLP3JVhpcxuZkx2Skpump", "sym": "SLUT", "reason": "vol1h 25<40k"}
+{"t": "2026-12-27 08:55:52 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 3824<40k"}
+{"t": "2026-12-27 08:55:54 WIB", "mint": "H7R1FM34sVxiGcgJ456rza81YLUv8RJjnt3hQiCpSHWg", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-27 08:55:55 WIB", "mint": "4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES", "sym": "BMM", "reason": "liq 3867<20k"}
