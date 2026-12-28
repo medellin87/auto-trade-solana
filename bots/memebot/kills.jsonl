@@ -19733,3 +19733,7 @@
 {"t": "2026-12-28 23:03:25 WIB", "mint": "ASpBTYGwnujiRKsQVfnBHYw6pygeojNwEJmjkr1upump", "sym": "TRUMPO", "reason": "liq 2031<20k"}
 {"t": "2026-12-28 23:04:12 WIB", "mint": "7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-28 23:06:28 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "vol1h 275<40k"}
+{"t": "2026-12-28 23:08:00 WIB", "mint": "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump", "sym": "WRAW", "reason": "vol1h 4696<40k"}
+{"t": "2026-12-28 23:08:47 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 8960<40k"}
+{"t": "2026-12-28 23:09:33 WIB", "mint": "sea1uwk1sU9UqkLswg1TM5DLuMP2them6HyL3qC2av6", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-28 23:09:35 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 18272<40k"}
