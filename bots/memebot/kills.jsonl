@@ -15261,3 +15261,7 @@
 {"t": "2026-12-29 05:29:01 WIB", "mint": "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP", "sym": "FGOAT", "reason": "vol1h 84<40k"}
 {"t": "2026-12-29 05:29:03 WIB", "mint": "HwU5B5N9zDGpBQoqY76rmWQJb6KpnVsXuoMrxohbpump", "sym": "FRENS", "reason": "vol1h 1826<40k"}
 {"t": "2026-12-29 05:29:04 WIB", "mint": "BZZQEGic41EBG1KFERV2jz3H6nYmZnWP8Qo9gqGcpump", "sym": "VETO", "reason": "vol1h 22751<40k"}
+{"t": "2026-12-29 05:32:06 WIB", "mint": "DoX5ThvuhBkGWJiNGe7My2nVu9xe84eGAHLLcvQhiSjZ", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 05:32:08 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 2169<40k"}
+{"t": "2026-12-29 05:32:54 WIB", "mint": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump", "sym": "UNRESTRICTED", "reason": "liq 8164<20k"}
+{"t": "2026-12-29 05:32:56 WIB", "mint": "GS9M6t7wkd6XyqWQr1WQdL8K5QCaosdQ6BmviTNJpump", "sym": "RENN", "reason": "vol1h 7564<40k"}
