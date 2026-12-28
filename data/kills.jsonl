@@ -1,8 +1,3 @@
-{"t": "2026-12-28 19:09:32 WIB", "mint": "3Cs9b3os6ZMTz79TdUTFyzb69UqxRXm6yirPXqhfv3ai", "sym": "WORK", "reason": "vol1h 36276<40k"}
-{"t": "2026-12-28 19:11:03 WIB", "mint": "GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump", "sym": "BAMBI", "reason": "vol1h 214<40k"}
-{"t": "2026-12-28 19:11:50 WIB", "mint": "9epi3LyDsMuyRfXUUHEc7JCPbos68h3dK9N2jFdrpump", "sym": "PAIR", "reason": "vol1h 1094<40k"}
-{"t": "2026-12-28 19:14:07 WIB", "mint": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump", "sym": "CLAVICULAR", "reason": "score 0.364<0.6"}
-{"t": "2026-12-28 19:14:09 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 1117<40k"}
 {"t": "2026-12-28 19:14:55 WIB", "mint": "14DSg5KWcRSrihZpWtAA3poaupuJDxtEFFRLMhpRpump", "sym": "VOID", "reason": "vol1h 2469<40k"}
 {"t": "2026-12-28 19:14:57 WIB", "mint": "HhVYxDJKzCUiy85Zrw8PoS89w5g58FxH5MtwXoc2pump", "sym": "REDDITPAD", "reason": "vol1h 98<40k"}
 {"t": "2026-12-28 19:14:59 WIB", "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump", "sym": "2027", "reason": "score 0.392<0.6"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-28 19:30:32 WIB", "mint": "3zYFnHcj7qP2D3DtBwpqTxbDjYE3VAYyJYjm4gdqpump", "sym": "Beez", "reason": "vol1h 32309<40k"}
 {"t": "2026-12-28 19:30:33 WIB", "mint": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump", "sym": "FREN", "reason": "vol1h 2188<40k"}
 {"t": "2026-12-28 19:31:20 WIB", "mint": "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump", "sym": "CUBA", "reason": "vol1h 10551<40k"}
+{"t": "2026-12-28 19:32:52 WIB", "mint": "Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump", "sym": "MINIME", "reason": "vol1h 31268<40k"}
+{"t": "2026-12-28 19:34:23 WIB", "mint": "3N4ocu8xKpUPS7TPcfxKfpJUtzq8671nKnuSj8AWpump", "sym": "PARENT", "reason": "vol1h 48<40k"}
+{"t": "2026-12-28 19:34:25 WIB", "mint": "BkExmomCbEeAwUGDGvU1zUAPv9UhNivAr51RSNPrpump", "sym": "FINAL", "reason": "vol1h 14792<40k"}
+{"t": "2026-12-28 19:34:26 WIB", "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump", "sym": "RUSHMINE", "reason": "liq 1570<20k"}
+{"t": "2026-12-28 19:34:28 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "vol1h 2142<40k"}
