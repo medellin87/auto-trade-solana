@@ -19737,3 +19737,7 @@
 {"t": "2026-12-28 23:08:47 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 8960<40k"}
 {"t": "2026-12-28 23:09:33 WIB", "mint": "sea1uwk1sU9UqkLswg1TM5DLuMP2them6HyL3qC2av6", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-28 23:09:35 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 18272<40k"}
+{"t": "2026-12-28 23:10:22 WIB", "mint": "BkVhorUjwva6NtA5rz9Vwt95tPR1Yn7hNSPUEdmFpump", "sym": "STOCKMAKER", "reason": "vol1h 32674<40k"}
+{"t": "2026-12-28 23:10:23 WIB", "mint": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump", "sym": "PINA", "reason": "vol1h 443<40k"}
+{"t": "2026-12-28 23:11:10 WIB", "mint": "J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump", "sym": "NORA", "reason": "liq 1339<20k"}
+{"t": "2026-12-28 23:11:11 WIB", "mint": "CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump", "sym": "HOPE", "reason": "vol1h 11827<40k"}
