@@ -19703,3 +19703,7 @@
 {"t": "2026-12-28 22:38:32 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 12199<40k"}
 {"t": "2026-12-28 22:39:18 WIB", "mint": "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH", "sym": "VOUCH", "reason": "vol1h 1<40k"}
 {"t": "2026-12-28 22:39:20 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 18192<40k"}
+{"t": "2026-12-28 22:40:07 WIB", "mint": "BkVhorUjwva6NtA5rz9Vwt95tPR1Yn7hNSPUEdmFpump", "sym": "STOCKMAKER", "reason": "vol1h 32639<40k"}
+{"t": "2026-12-28 22:40:08 WIB", "mint": "bGurovZwJGm2Ct11ALSm37AW9bYxefBQ8LzgXDFpump", "sym": "USRNR", "reason": "vol1h 17<40k"}
+{"t": "2026-12-28 22:40:55 WIB", "mint": "J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump", "sym": "NORA", "reason": "liq 18960<20k"}
+{"t": "2026-12-28 22:40:56 WIB", "mint": "CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump", "sym": "HOPE", "reason": "vol1h 20494<40k"}
