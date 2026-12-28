@@ -15302,3 +15302,6 @@
 {"t": "2026-12-29 05:58:48 WIB", "mint": "9QjeTY2GMZrFswdjrkSBNK8KxeFi4p5CNExN7r2zpump", "sym": "M&S", "reason": "liq 14191<20k"}
 {"t": "2026-12-29 05:59:34 WIB", "mint": "BZZQEGic41EBG1KFERV2jz3H6nYmZnWP8Qo9gqGcpump", "sym": "VETO", "reason": "liq 0<20k"}
 {"t": "2026-12-29 05:59:36 WIB", "mint": "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP", "sym": "FGOAT", "reason": "vol1h 32<40k"}
+{"t": "2026-12-29 06:02:38 WIB", "mint": "DoX5ThvuhBkGWJiNGe7My2nVu9xe84eGAHLLcvQhiSjZ", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 06:02:39 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 12911<40k"}
+{"t": "2026-12-29 06:03:26 WIB", "mint": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump", "sym": "UNRESTRICTED", "reason": "liq 19098<20k"}
