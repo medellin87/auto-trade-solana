@@ -19096,3 +19096,7 @@
 {"t": "2026-12-28 14:57:44 WIB", "mint": "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump", "sym": "eCash 2.0", "reason": "vol1h 52<40k"}
 {"t": "2026-12-28 14:59:16 WIB", "mint": "CWwULHy2ufWBMVhYV9NJADwjVbzBFouou2KgyzgXcPCT", "sym": "PCTPAD", "reason": "vol1h 0<40k"}
 {"t": "2026-12-28 15:00:04 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "liq 0<20k"}
+{"t": "2026-12-28 15:01:36 WIB", "mint": "8r48DftT1DVSVrCmRDrYdKDV17ssoaWxJP986Nkrpump", "sym": "EA", "reason": "vol1h 7632<40k"}
+{"t": "2026-12-28 15:02:23 WIB", "mint": "61wm5dWia4dpkzsi21z21q9BzbExGLuE7XCXcgp6RdSo", "sym": "Accrue", "reason": "vol1h 0<40k"}
+{"t": "2026-12-28 15:02:24 WIB", "mint": "WULWtbqATWbVhSqKBxwb7EN8MPgPkwU7oduhbqjpump", "sym": "UNREDACTED", "reason": "vol1h 8110<40k"}
+{"t": "2026-12-28 15:03:11 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 9672<40k"}
