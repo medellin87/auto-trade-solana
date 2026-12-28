@@ -15150,3 +15150,8 @@
 {"t": "2026-12-29 04:09:25 WIB", "mint": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump", "sym": "AGI", "reason": "vol1h 271<40k"}
 {"t": "2026-12-29 04:09:26 WIB", "mint": "8wVVkb35T3EjHUe3GtEVfSbfmpkusTL1vQM68kPm77aG", "sym": "Screwed", "reason": "vol1h 4884<40k"}
 {"t": "2026-12-29 04:10:13 WIB", "mint": "4pHX7g31phNDoen5k9qB9wqA97q8rNPfhRdWG7Qxpump", "sym": "NERD", "reason": "vol1h 314<40k"}
+{"t": "2026-12-29 04:11:00 WIB", "mint": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC", "sym": "ASC", "reason": "LP locked 68%<90"}
+{"t": "2026-12-29 04:12:32 WIB", "mint": "5XmTBMgpVMgTW2ceAVc5d2N16Xcy5Dw89ALsJzR9pump", "sym": "SCRIP", "reason": "liq 1866<20k"}
+{"t": "2026-12-29 04:12:33 WIB", "mint": "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump", "sym": "WRAW", "reason": "vol1h 480<40k"}
+{"t": "2026-12-29 04:13:20 WIB", "mint": "5YckbQVwnzH7AFevxtE14mYkCRhhx4BZT6L44a2qpump", "sym": "ORLO", "reason": "vol1h 5314<40k"}
+{"t": "2026-12-29 04:13:21 WIB", "mint": "A3UNUhTT8U7aiqtgKRvSxYi879q4TwvchWtvcyEfpump", "sym": "VERSTAND", "reason": "vol1h 492<40k"}
