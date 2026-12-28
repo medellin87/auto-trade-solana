@@ -15317,3 +15317,8 @@
 {"t": "2026-12-29 06:11:12 WIB", "mint": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump", "sym": "AGI", "reason": "vol1h 445<40k"}
 {"t": "2026-12-29 06:12:45 WIB", "mint": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump", "sym": "IF", "reason": "vol1h 6003<40k"}
 {"t": "2026-12-29 06:12:47 WIB", "mint": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC", "sym": "ASC", "reason": "vol1h 205<40k"}
+{"t": "2026-12-29 06:14:18 WIB", "mint": "EoTWvH9Wc7hntzPeufX9uvv84ZCepuzec9T8z7zrpump", "sym": "INBOUND", "reason": "vol1h 12657<40k"}
+{"t": "2026-12-29 06:14:20 WIB", "mint": "CHuGZGs3qYNJJXNSkQgAGGtSgZ2f9Wd5qpCeWYSkBuKP", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 06:15:52 WIB", "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump", "sym": "PCT", "reason": "score 0.309<0.6"}
+{"t": "2026-12-29 06:16:38 WIB", "mint": "3eQRA8aSJSUSpAi3ERT1DpaUpbzGqmoXLReDbBPgtxsv", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 06:16:40 WIB", "mint": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump", "sym": "PINA", "reason": "vol1h 216<40k"}
