@@ -15282,3 +15282,6 @@
 {"t": "2026-12-29 05:43:52 WIB", "mint": "EoTWvH9Wc7hntzPeufX9uvv84ZCepuzec9T8z7zrpump", "sym": "INBOUND", "reason": "vol1h 12184<40k"}
 {"t": "2026-12-29 05:44:38 WIB", "mint": "5YckbQVwnzH7AFevxtE14mYkCRhhx4BZT6L44a2qpump", "sym": "ORLO", "reason": "vol1h 7<40k"}
 {"t": "2026-12-29 05:45:25 WIB", "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump", "sym": "PCT", "reason": "score 0.324<0.6"}
+{"t": "2026-12-29 05:46:12 WIB", "mint": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump", "sym": "PINA", "reason": "vol1h 22<40k"}
+{"t": "2026-12-29 05:46:58 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 270<40k"}
+{"t": "2026-12-29 05:47:45 WIB", "mint": "4DSs8JEGjqkuwMoCCASiRQsBB5iDsAuJ7DmAYxCUpump", "sym": "Pumpyear", "reason": "vol1h 1994<40k"}
