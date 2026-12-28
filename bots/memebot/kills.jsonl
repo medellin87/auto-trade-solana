@@ -19430,3 +19430,6 @@
 {"t": "2026-12-28 19:00:09 WIB", "mint": "5QoYoGboVbJuiXdqKJ7V1FaxY817LcfJ6YoHTQiDpump", "sym": "Peace", "reason": "liq 0<20k"}
 {"t": "2026-12-28 19:00:10 WIB", "mint": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump", "sym": "FREN", "reason": "vol1h 3321<40k"}
 {"t": "2026-12-28 19:00:57 WIB", "mint": "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump", "sym": "CUBA", "reason": "vol1h 6939<40k"}
+{"t": "2026-12-28 19:02:29 WIB", "mint": "Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump", "sym": "MINIME", "reason": "vol1h 25221<40k"}
+{"t": "2026-12-28 19:04:00 WIB", "mint": "3N4ocu8xKpUPS7TPcfxKfpJUtzq8671nKnuSj8AWpump", "sym": "PARENT", "reason": "vol1h 92<40k"}
+{"t": "2026-12-28 19:04:02 WIB", "mint": "BkExmomCbEeAwUGDGvU1zUAPv9UhNivAr51RSNPrpump", "sym": "FINAL", "reason": "liq 0<20k"}
