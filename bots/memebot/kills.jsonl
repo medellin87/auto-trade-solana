@@ -19684,3 +19684,7 @@
 {"t": "2026-12-28 22:20:44 WIB", "mint": "2zBi1HJ8ZEWku9byzpvn54tqGJqoJQw4bp4pRPsHpump", "sym": "WSS", "reason": "vol1h 20851<40k"}
 {"t": "2026-12-28 22:22:16 WIB", "mint": "AkxTaY9FjjAm4YQdV8UFk2CCo198Z2LWvmSbJFwXdrip", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-28 22:22:18 WIB", "mint": "DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump", "sym": "SI", "reason": "LP locked 79%<90"}
+{"t": "2026-12-28 22:25:20 WIB", "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump", "sym": "PCT", "reason": "vol1h 16908<40k"}
+{"t": "2026-12-28 22:26:06 WIB", "mint": "HZpG7zL7PiEc2J3wJoXQUGDxErYrT6acWQFezbGkpump", "sym": "Peace ", "reason": "liq 7369<20k"}
+{"t": "2026-12-28 22:26:08 WIB", "mint": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump", "sym": "GOLDPHANT", "reason": "score 0.261<0.6"}
+{"t": "2026-12-28 22:26:55 WIB", "mint": "ZBaJmdF5Ct7vm51FDfVG3vVPTSNUnPenXNrQBTygiga", "sym": "GIGA", "reason": "vol1h 326<40k"}
