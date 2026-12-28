@@ -18934,3 +18934,6 @@
 {"t": "2026-12-28 12:41:12 WIB", "mint": "DfjXPZWHhYem1Rd7FZgPxKkrU9YDjEpsyXDMHC8buEEE", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-28 12:41:14 WIB", "mint": "ACpzkGJV3DDU8HXy8yjab7RL9qNmDGym2GwLkzNppump", "sym": "SON", "reason": "vol1h 125<40k"}
 {"t": "2026-12-28 12:42:00 WIB", "mint": "ipsGZkpobfRjRLvvsQveE8THgya4HfW7Wi3M7qUoTED", "sym": "QUOTED", "reason": "vol1h 63<40k"}
+{"t": "2026-12-28 12:43:32 WIB", "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump", "sym": "POTTER", "reason": "vol1h 49<40k"}
+{"t": "2026-12-28 12:43:33 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1443<40k"}
+{"t": "2026-12-28 12:45:05 WIB", "mint": "7AT9ebkVYYDW2e7ySDbHMYzM839uXNYBVM4UvNGnpump", "sym": "Eidos", "reason": "vol1h 34775<40k"}
