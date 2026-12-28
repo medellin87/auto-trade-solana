@@ -1,8 +1,3 @@
-{"t": "2026-12-28 15:10:11 WIB", "mint": "AmsnMFqhEYSVVzpVvf4GyXHcoUq1M5AJrWL1TE4Q5uat", "sym": "Peccy", "reason": "vol1h 1212<40k"}
-{"t": "2026-12-28 15:10:57 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 1723<40k"}
-{"t": "2026-12-28 15:11:01 WIB", "mint": "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump", "sym": "GOAT", "reason": "vol1h 9908<40k"}
-{"t": "2026-12-28 15:11:49 WIB", "mint": "9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump", "sym": "SI", "reason": "vol1h 15569<40k"}
-{"t": "2026-12-28 15:11:51 WIB", "mint": "48UCoG9WdkgTEsaXjvmuKX7S9RHL2Rgs8cUYguEfpump", "sym": "Rengu", "reason": "vol1h 13879<40k"}
 {"t": "2026-12-28 15:12:37 WIB", "mint": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump", "sym": "HUSS", "reason": "vol1h 1990<40k"}
 {"t": "2026-12-28 15:12:39 WIB", "mint": "DfjXPZWHhYem1Rd7FZgPxKkrU9YDjEpsyXDMHC8buEEE", "sym": "SUST", "reason": "vol1h 6133<40k"}
 {"t": "2026-12-28 15:12:41 WIB", "mint": "ACpzkGJV3DDU8HXy8yjab7RL9qNmDGym2GwLkzNppump", "sym": "SON", "reason": "vol1h 1<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-28 15:31:59 WIB", "mint": "8r48DftT1DVSVrCmRDrYdKDV17ssoaWxJP986Nkrpump", "sym": "EA", "reason": "vol1h 4281<40k"}
 {"t": "2026-12-28 15:32:46 WIB", "mint": "WULWtbqATWbVhSqKBxwb7EN8MPgPkwU7oduhbqjpump", "sym": "UNREDACTED", "reason": "vol1h 3516<40k"}
 {"t": "2026-12-28 15:33:32 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 18211<40k"}
+{"t": "2026-12-28 15:34:19 WIB", "mint": "heeM18rH9R8Jn4q7RqwqSU9XhPAvL56pe1ntYuvpump", "sym": "LIBRE", "reason": "vol1h 36853<40k"}
+{"t": "2026-12-28 15:34:20 WIB", "mint": "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH", "sym": "VOUCH", "reason": "vol1h 24<40k"}
+{"t": "2026-12-28 15:34:22 WIB", "mint": "RushcAuD4DiwCoTmcbtwg17a9NMjyxthaA7LCfTr8GP", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-28 15:35:54 WIB", "mint": "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r", "sym": "NUKE", "reason": "vol1h 27986<40k"}
+{"t": "2026-12-28 15:35:55 WIB", "mint": "tRSp66BYKG6haCvBt6wi4y8d5z7YbMUCffEpcsxpump", "sym": "MarketCat", "reason": "liq 4480<20k"}
