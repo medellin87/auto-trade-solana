@@ -15002,3 +15002,7 @@
 {"t": "2026-12-29 02:30:51 WIB", "mint": "9wQUpF1M7iwRbq2hJ8aFRbT3p9drPr8udFByNEVmpump", "sym": "HS", "reason": "liq 1892<20k"}
 {"t": "2026-12-29 02:30:52 WIB", "mint": "8ZuTtbFUYLmeeVbRstkVYJDDgErcfQbbVmNxuqumpump", "sym": "WAR", "reason": "vol1h 4<40k"}
 {"t": "2026-12-29 02:32:26 WIB", "mint": "8Pm76xQ49QZJLmFeLtQkpbicnwHvjb9LkKr4acgdpump", "sym": "EDGER", "reason": "vol1h 28879<40k"}
+{"t": "2026-12-29 02:33:57 WIB", "mint": "5xNcFoixwmmEBTmT8udtYCPgntyDwUnaRLzB3eLSpump", "sym": "PREC", "reason": "vol1h 3877<40k"}
+{"t": "2026-12-29 02:34:44 WIB", "mint": "F8kLmBtisWhyTZ1nN4UF8ckn1LSv9ASpneT9rW2Ypump", "sym": "PEAR", "reason": "vol1h 15379<40k"}
+{"t": "2026-12-29 02:35:31 WIB", "mint": "EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump", "sym": "GPROINU", "reason": "top10 53.8%>25"}
+{"t": "2026-12-29 02:35:32 WIB", "mint": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump", "sym": "FREN", "reason": "vol1h 871<40k"}
