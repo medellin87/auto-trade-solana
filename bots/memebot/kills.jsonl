@@ -19170,3 +19170,6 @@
 {"t": "2026-12-28 15:55:24 WIB", "mint": "Hq4cAMHfSKR4sVPB4wed39TuGxdPcoCC3jZUBZCNpump", "sym": "CALY", "reason": "liq 0<20k"}
 {"t": "2026-12-28 15:57:40 WIB", "mint": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump", "sym": "FREN", "reason": "vol1h 4074<40k"}
 {"t": "2026-12-28 15:58:27 WIB", "mint": "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump", "sym": "eCash 2.0", "reason": "liq 11297<20k"}
+{"t": "2026-12-28 16:00:44 WIB", "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump", "sym": "RUSHMINE", "reason": "score 0.512<0.6"}
+{"t": "2026-12-28 16:00:46 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "liq 6085<20k"}
+{"t": "2026-12-28 16:01:32 WIB", "mint": "3N4ocu8xKpUPS7TPcfxKfpJUtzq8671nKnuSj8AWpump", "sym": "PARENT", "reason": "vol1h 27028<40k"}
