@@ -19480,3 +19480,5 @@
 {"t": "2026-12-28 19:36:46 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 6953<40k"}
 {"t": "2026-12-28 19:37:33 WIB", "mint": "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH", "sym": "VOUCH", "reason": "vol1h 0<40k"}
 {"t": "2026-12-28 19:37:34 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 2107<40k"}
+{"t": "2026-12-28 19:38:21 WIB", "mint": "D54sc9in6nvUVbREWqmZ97DiuZtvW4C7vDaw3sNgpump", "sym": "BAMBI", "reason": "vol1h 40<40k"}
+{"t": "2026-12-28 19:39:53 WIB", "mint": "3Cs9b3os6ZMTz79TdUTFyzb69UqxRXm6yirPXqhfv3ai", "sym": "WORK", "reason": "liq 6584<20k"}
