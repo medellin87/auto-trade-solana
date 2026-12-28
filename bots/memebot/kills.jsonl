@@ -19173,3 +19173,9 @@
 {"t": "2026-12-28 16:00:44 WIB", "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump", "sym": "RUSHMINE", "reason": "score 0.512<0.6"}
 {"t": "2026-12-28 16:00:46 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "liq 6085<20k"}
 {"t": "2026-12-28 16:01:32 WIB", "mint": "3N4ocu8xKpUPS7TPcfxKfpJUtzq8671nKnuSj8AWpump", "sym": "PARENT", "reason": "vol1h 27028<40k"}
+{"t": "2026-12-28 16:02:19 WIB", "mint": "8r48DftT1DVSVrCmRDrYdKDV17ssoaWxJP986Nkrpump", "sym": "EA", "reason": "vol1h 2108<40k"}
+{"t": "2026-12-28 16:03:06 WIB", "mint": "WULWtbqATWbVhSqKBxwb7EN8MPgPkwU7oduhbqjpump", "sym": "UNREDACTED", "reason": "vol1h 3972<40k"}
+{"t": "2026-12-28 16:03:52 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 15164<40k"}
+{"t": "2026-12-28 16:04:39 WIB", "mint": "heeM18rH9R8Jn4q7RqwqSU9XhPAvL56pe1ntYuvpump", "sym": "LIBRE", "reason": "liq 9472<20k"}
+{"t": "2026-12-28 16:04:40 WIB", "mint": "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH", "sym": "VOUCH", "reason": "vol1h 2<40k"}
+{"t": "2026-12-28 16:04:42 WIB", "mint": "RushcAuD4DiwCoTmcbtwg17a9NMjyxthaA7LCfTr8GP", "sym": "?", "reason": "no solana pair"}
