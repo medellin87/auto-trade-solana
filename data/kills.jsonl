@@ -1,5 +1,3 @@
-{"t": "2026-12-29 00:34:31 WIB", "mint": "5Zsd8scpsoaSGymP9i4rF8sMNchW3BL3eaRc2cx4pump", "sym": "SPAWN", "reason": "vol1h 34048<40k"}
-{"t": "2026-12-29 00:35:18 WIB", "mint": "7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN", "sym": "MAINNET", "reason": "vol1h 11399<40k"}
 {"t": "2026-12-29 00:36:49 WIB", "mint": "8sJY3yept9W5xP2jyMayEViUt2BgGt4JpuFux6kKmMcC", "sym": "CHAD", "reason": "vol1h 19165<40k"}
 {"t": "2026-12-29 00:37:36 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "vol1h 40<40k"}
 {"t": "2026-12-29 00:38:24 WIB", "mint": "2ApUb5JLkwJWrLLguz4EuyRrubhmE93DAwmHt4cypump", "sym": "warcoin", "reason": "liq 0<20k"}
@@ -28,3 +26,5 @@
 {"t": "2026-12-29 00:51:46 WIB", "mint": "4u9MJv5vURW55hBiZdj2t9Z1dtL3YMLktZ2UJQ9ypump", "sym": "MARVIN", "reason": "liq 8539<20k"}
 {"t": "2026-12-29 00:54:48 WIB", "mint": "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP", "sym": "FGOAT", "reason": "vol1h 1452<40k"}
 {"t": "2026-12-29 00:56:19 WIB", "mint": "Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump", "sym": "Trump", "reason": "liq 1293<20k"}
+{"t": "2026-12-29 00:58:36 WIB", "mint": "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump", "sym": "BULLY", "reason": "liq 19594<20k"}
+{"t": "2026-12-29 00:59:23 WIB", "mint": "8ZuTtbFUYLmeeVbRstkVYJDDgErcfQbbVmNxuqumpump", "sym": "WAR", "reason": "top10 42.8%>25"}
