@@ -15278,3 +15278,7 @@
 {"t": "2026-12-29 05:40:43 WIB", "mint": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump", "sym": "AGI", "reason": "vol1h 86<40k"}
 {"t": "2026-12-29 05:42:17 WIB", "mint": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump", "sym": "IF", "reason": "vol1h 15357<40k"}
 {"t": "2026-12-29 05:42:18 WIB", "mint": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC", "sym": "ASC", "reason": "vol1h 1610<40k"}
+{"t": "2026-12-29 05:43:50 WIB", "mint": "CHuGZGs3qYNJJXNSkQgAGGtSgZ2f9Wd5qpCeWYSkBuKP", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 05:43:52 WIB", "mint": "EoTWvH9Wc7hntzPeufX9uvv84ZCepuzec9T8z7zrpump", "sym": "INBOUND", "reason": "vol1h 12184<40k"}
+{"t": "2026-12-29 05:44:38 WIB", "mint": "5YckbQVwnzH7AFevxtE14mYkCRhhx4BZT6L44a2qpump", "sym": "ORLO", "reason": "vol1h 7<40k"}
+{"t": "2026-12-29 05:45:25 WIB", "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump", "sym": "PCT", "reason": "score 0.324<0.6"}
