@@ -19221,3 +19221,7 @@
 {"t": "2026-12-28 16:34:18 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 13566<40k"}
 {"t": "2026-12-28 16:35:05 WIB", "mint": "heeM18rH9R8Jn4q7RqwqSU9XhPAvL56pe1ntYuvpump", "sym": "LIBRE", "reason": "vol1h 10711<40k"}
 {"t": "2026-12-28 16:35:07 WIB", "mint": "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH", "sym": "VOUCH", "reason": "vol1h 20<40k"}
+{"t": "2026-12-28 16:35:53 WIB", "mint": "D54sc9in6nvUVbREWqmZ97DiuZtvW4C7vDaw3sNgpump", "sym": "BAMBI", "reason": "liq 3261<20k"}
+{"t": "2026-12-28 16:36:40 WIB", "mint": "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r", "sym": "NUKE", "reason": "vol1h 5022<40k"}
+{"t": "2026-12-28 16:36:41 WIB", "mint": "tRSp66BYKG6haCvBt6wi4y8d5z7YbMUCffEpcsxpump", "sym": "MarketCat", "reason": "vol1h 6096<40k"}
+{"t": "2026-12-28 16:38:13 WIB", "mint": "4CnWwRXGMKP2oEe8umnjAS5SUGY3m5v8ryc2Qwgbpump", "sym": "SI", "reason": "vol1h 5<40k"}
