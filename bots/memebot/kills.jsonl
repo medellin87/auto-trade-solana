@@ -19648,3 +19648,7 @@
 {"t": "2026-12-28 21:51:56 WIB", "mint": "AkxTaY9FjjAm4YQdV8UFk2CCo198Z2LWvmSbJFwXdrip", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-28 21:51:58 WIB", "mint": "DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump", "sym": "SI", "reason": "LP locked 79%<90"}
 {"t": "2026-12-28 21:55:00 WIB", "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump", "sym": "PCT", "reason": "vol1h 22888<40k"}
+{"t": "2026-12-28 21:56:32 WIB", "mint": "ZBaJmdF5Ct7vm51FDfVG3vVPTSNUnPenXNrQBTygiga", "sym": "GIGA", "reason": "vol1h 1591<40k"}
+{"t": "2026-12-28 21:56:33 WIB", "mint": "E8iGQ6kw93kP3UBCRiD7EkqQ5p2MTR7E5JKJJvjhpump", "sym": "SONA", "reason": "vol1h 3038<40k"}
+{"t": "2026-12-28 21:56:35 WIB", "mint": "GLDVQDWKZAGQLrC3xKtzGdchbE65bTsQ7NHqd4ixpump", "sym": "comcat", "reason": "vol1h 2031<40k"}
+{"t": "2026-12-28 21:58:06 WIB", "mint": "fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump", "sym": "QAUTH", "reason": "vol1h 4129<40k"}
