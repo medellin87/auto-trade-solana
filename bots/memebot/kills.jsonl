@@ -19799,3 +19799,7 @@
 {"t": "2026-12-29 00:03:17 WIB", "mint": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump", "sym": "FREN", "reason": "vol1h 1013<40k"}
 {"t": "2026-12-29 00:04:03 WIB", "mint": "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump", "sym": "CUBA", "reason": "vol1h 1048<40k"}
 {"t": "2026-12-29 00:04:50 WIB", "mint": "7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN", "sym": "MAINNET", "reason": "vol1h 11301<40k"}
+{"t": "2026-12-29 00:06:21 WIB", "mint": "8sJY3yept9W5xP2jyMayEViUt2BgGt4JpuFux6kKmMcC", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 00:07:08 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "vol1h 35<40k"}
+{"t": "2026-12-29 00:07:55 WIB", "mint": "5tq6nr4C2Uh8wAsnrobaHyA1RvYBuCP69QZxDw4rbMMS", "sym": "Rushwhale", "reason": "vol1h 11200<40k"}
+{"t": "2026-12-29 00:07:56 WIB", "mint": "2ApUb5JLkwJWrLLguz4EuyRrubhmE93DAwmHt4cypump", "sym": "warcoin", "reason": "liq 0<20k"}
