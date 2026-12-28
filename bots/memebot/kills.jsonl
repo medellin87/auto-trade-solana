@@ -18657,3 +18657,6 @@
 {"t": "2026-12-28 08:57:27 WIB", "mint": "H96Pspqez1yvHVuHymAJsqyoayQEpuonc8N31wzQpump", "sym": "Quant", "reason": "liq 16926<20k"}
 {"t": "2026-12-28 08:57:28 WIB", "mint": "4MHpxanCuHxPm5R8NA1FmpcPUtqGoipruftdCYuWvjHh", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-28 08:57:30 WIB", "mint": "Fv27FyFrHnet2YDfUfNkcMYn9MX9Ve6xPv1jSyGSpump", "sym": "Norbert", "reason": "liq 1204<20k"}
+{"t": "2026-12-28 08:59:01 WIB", "mint": "CFXVoFq9sTkPeFcbnV37ZHhizhf4BH7EwQvTiLfpump", "sym": "POTTER", "reason": "vol1h 500<40k"}
+{"t": "2026-12-28 08:59:48 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 659<40k"}
+{"t": "2026-12-28 08:59:49 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 71<40k"}
