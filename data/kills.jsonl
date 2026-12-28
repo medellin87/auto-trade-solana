@@ -1,8 +1,3 @@
-{"t": "2026-12-29 00:11:51 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 1894<40k"}
-{"t": "2026-12-29 00:11:52 WIB", "mint": "CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump", "sym": "HOPE", "reason": "vol1h 10616<40k"}
-{"t": "2026-12-29 00:12:39 WIB", "mint": "9aCrb72RRDpRoaRcoL6he5FfJc86tsKC2cuTKEDkgate", "sym": "GATE", "reason": "vol1h 0<40k"}
-{"t": "2026-12-29 00:13:26 WIB", "mint": "371B7pUrbXgZohPm5U3Qi8QUtatkvZ1cAqXo4p5Lpump", "sym": "ORC", "reason": "liq 11074<20k"}
-{"t": "2026-12-29 00:15:51 WIB", "mint": "2Q8iv73uaYzwYa9zuDtK7KmfSdfdWxyb32AVWx1ppump", "sym": "TESTHASH", "reason": "vol1h 3140<40k"}
 {"t": "2026-12-29 00:16:37 WIB", "mint": "ALJkae914uHWkhYpNakWU9FUdxJGzEwVd2zGJyqk4iMS", "sym": "GEMBER", "reason": "liq 18246<20k"}
 {"t": "2026-12-29 00:17:24 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 363<40k"}
 {"t": "2026-12-29 00:17:25 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 2334<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-29 00:34:30 WIB", "mint": "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump", "sym": "CUBA", "reason": "vol1h 614<40k"}
 {"t": "2026-12-29 00:34:31 WIB", "mint": "5Zsd8scpsoaSGymP9i4rF8sMNchW3BL3eaRc2cx4pump", "sym": "SPAWN", "reason": "vol1h 34048<40k"}
 {"t": "2026-12-29 00:35:18 WIB", "mint": "7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN", "sym": "MAINNET", "reason": "vol1h 11399<40k"}
+{"t": "2026-12-29 00:36:49 WIB", "mint": "8sJY3yept9W5xP2jyMayEViUt2BgGt4JpuFux6kKmMcC", "sym": "CHAD", "reason": "vol1h 19165<40k"}
+{"t": "2026-12-29 00:37:36 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "vol1h 40<40k"}
+{"t": "2026-12-29 00:38:24 WIB", "mint": "2ApUb5JLkwJWrLLguz4EuyRrubhmE93DAwmHt4cypump", "sym": "warcoin", "reason": "liq 0<20k"}
+{"t": "2026-12-29 00:38:26 WIB", "mint": "5tq6nr4C2Uh8wAsnrobaHyA1RvYBuCP69QZxDw4rbMMS", "sym": "Rushwhale", "reason": "vol1h 14870<40k"}
+{"t": "2026-12-29 00:39:13 WIB", "mint": "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump", "sym": "WRAW", "reason": "vol1h 894<40k"}
