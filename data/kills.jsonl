@@ -1,9 +1,3 @@
-{"t": "2026-12-29 00:40:52 WIB", "mint": "sea1uwk1sU9UqkLswg1TM5DLuMP2them6HyL3qC2av6", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-29 00:41:38 WIB", "mint": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump", "sym": "PINA", "reason": "vol1h 387<40k"}
-{"t": "2026-12-29 00:42:25 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 2704<40k"}
-{"t": "2026-12-29 00:43:12 WIB", "mint": "9aCrb72RRDpRoaRcoL6he5FfJc86tsKC2cuTKEDkgate", "sym": "GATE", "reason": "vol1h 0<40k"}
-{"t": "2026-12-29 00:43:58 WIB", "mint": "371B7pUrbXgZohPm5U3Qi8QUtatkvZ1cAqXo4p5Lpump", "sym": "ORC", "reason": "liq 6553<20k"}
-{"t": "2026-12-29 00:46:15 WIB", "mint": "B8G67Yk8rKsQ7Y7udzhJPibq2DqCY2sczaFakdnFeAxE", "sym": "FOX", "reason": "vol1h 7561<40k"}
 {"t": "2026-12-29 00:47:01 WIB", "mint": "ALJkae914uHWkhYpNakWU9FUdxJGzEwVd2zGJyqk4iMS", "sym": "GEMBER", "reason": "liq 17157<20k"}
 {"t": "2026-12-29 00:47:48 WIB", "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump", "sym": "Jesus", "reason": "vol1h 155<40k"}
 {"t": "2026-12-29 00:47:49 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 1621<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-29 01:05:36 WIB", "mint": "7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN", "sym": "MAINNET", "reason": "vol1h 115<40k"}
 {"t": "2026-12-29 01:06:23 WIB", "mint": "HyRRohQmwar6VXj1PdfTvEwo4KYt7JjcXerwYiBspump", "sym": "Xperps", "reason": "vol1h 11449<40k"}
 {"t": "2026-12-29 01:06:24 WIB", "mint": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump", "sym": "AGI", "reason": "vol1h 103<40k"}
+{"t": "2026-12-29 01:07:11 WIB", "mint": "8sJY3yept9W5xP2jyMayEViUt2BgGt4JpuFux6kKmMcC", "sym": "CHAD", "reason": "vol1h 19388<40k"}
+{"t": "2026-12-29 01:07:58 WIB", "mint": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump", "sym": "War", "reason": "vol1h 28<40k"}
+{"t": "2026-12-29 01:08:46 WIB", "mint": "2ApUb5JLkwJWrLLguz4EuyRrubhmE93DAwmHt4cypump", "sym": "warcoin", "reason": "vol1h 8012<40k"}
+{"t": "2026-12-29 01:08:48 WIB", "mint": "5tq6nr4C2Uh8wAsnrobaHyA1RvYBuCP69QZxDw4rbMMS", "sym": "Rushwhale", "reason": "vol1h 8151<40k"}
+{"t": "2026-12-29 01:08:49 WIB", "mint": "3EqWzHWKR6cKxrwYp6joD5nz2s7T1v4HCodBHdnQavvi", "sym": "PQPAY", "reason": "vol1h 21535<40k"}
+{"t": "2026-12-29 01:09:36 WIB", "mint": "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump", "sym": "WRAW", "reason": "vol1h 1651<40k"}
