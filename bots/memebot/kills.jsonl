@@ -19808,3 +19808,7 @@
 {"t": "2026-12-29 00:10:16 WIB", "mint": "sea1uwk1sU9UqkLswg1TM5DLuMP2them6HyL3qC2av6", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-29 00:10:18 WIB", "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1", "sym": "2027", "reason": "vol1h 3911<40k"}
 {"t": "2026-12-29 00:11:04 WIB", "mint": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump", "sym": "PINA", "reason": "vol1h 580<40k"}
+{"t": "2026-12-29 00:11:51 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 1894<40k"}
+{"t": "2026-12-29 00:11:52 WIB", "mint": "CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump", "sym": "HOPE", "reason": "vol1h 10616<40k"}
+{"t": "2026-12-29 00:12:39 WIB", "mint": "9aCrb72RRDpRoaRcoL6he5FfJc86tsKC2cuTKEDkgate", "sym": "GATE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-29 00:13:26 WIB", "mint": "371B7pUrbXgZohPm5U3Qi8QUtatkvZ1cAqXo4p5Lpump", "sym": "ORC", "reason": "liq 11074<20k"}
