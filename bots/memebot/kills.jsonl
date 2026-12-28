@@ -19100,3 +19100,9 @@
 {"t": "2026-12-28 15:02:23 WIB", "mint": "61wm5dWia4dpkzsi21z21q9BzbExGLuE7XCXcgp6RdSo", "sym": "Accrue", "reason": "vol1h 0<40k"}
 {"t": "2026-12-28 15:02:24 WIB", "mint": "WULWtbqATWbVhSqKBxwb7EN8MPgPkwU7oduhbqjpump", "sym": "UNREDACTED", "reason": "vol1h 8110<40k"}
 {"t": "2026-12-28 15:03:11 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 9672<40k"}
+{"t": "2026-12-28 15:03:57 WIB", "mint": "heeM18rH9R8Jn4q7RqwqSU9XhPAvL56pe1ntYuvpump", "sym": "LIBRE", "reason": "liq 0<20k"}
+{"t": "2026-12-28 15:03:59 WIB", "mint": "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH", "sym": "VOUCH", "reason": "vol1h 38<40k"}
+{"t": "2026-12-28 15:04:01 WIB", "mint": "RushcAuD4DiwCoTmcbtwg17a9NMjyxthaA7LCfTr8GP", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-28 15:04:47 WIB", "mint": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump", "sym": "3DDAMIEN", "reason": "vol1h 469<40k"}
+{"t": "2026-12-28 15:05:34 WIB", "mint": "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r", "sym": "NUKE", "reason": "liq 8828<20k"}
+{"t": "2026-12-28 15:05:35 WIB", "mint": "tRSp66BYKG6haCvBt6wi4y8d5z7YbMUCffEpcsxpump", "sym": "MarketCat", "reason": "liq 6627<20k"}
