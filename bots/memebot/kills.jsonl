@@ -19793,3 +19793,9 @@
 {"t": "2026-12-29 00:00:52 WIB", "mint": "7RUnPfPdYygRYvdkd5crcei99J1AzF9CQexWnwarpump", "sym": "HUMAN", "reason": "vol1h 3312<40k"}
 {"t": "2026-12-29 00:01:38 WIB", "mint": "4AhDPs8B91USbZ65vvS3jFFZAMxeN5EcYMLTqQN9pump", "sym": "SYM", "reason": "vol1h 34495<40k"}
 {"t": "2026-12-29 00:01:40 WIB", "mint": "3VoWcdBsK8iymPXQ8W9ooTVaPbdKUBqcvtbtYMnapump", "sym": "SWARM", "reason": "vol1h 19888<40k"}
+{"t": "2026-12-29 00:02:26 WIB", "mint": "7TX9F2iA5qcpj9MEJvLAesQJN6evHbgvYgH1tiFZFdep", "sym": "DEPTH", "reason": "vol1h 12216<40k"}
+{"t": "2026-12-29 00:02:28 WIB", "mint": "8MiywRTkBrEcSoYr8wJ94Z1Q6pnhiK5nTTWT8S6qpump", "sym": "TCL", "reason": "vol1h 1590<40k"}
+{"t": "2026-12-29 00:02:30 WIB", "mint": "AAtofrY3UA3YDqPJtdgUJPzbLFW31kexAY6dtuo5pump", "sym": "NUKE", "reason": "risk:Low Liquidity"}
+{"t": "2026-12-29 00:03:17 WIB", "mint": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump", "sym": "FREN", "reason": "vol1h 1013<40k"}
+{"t": "2026-12-29 00:04:03 WIB", "mint": "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump", "sym": "CUBA", "reason": "vol1h 1048<40k"}
+{"t": "2026-12-29 00:04:50 WIB", "mint": "7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN", "sym": "MAINNET", "reason": "vol1h 11301<40k"}
