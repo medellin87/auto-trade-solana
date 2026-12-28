@@ -19873,3 +19873,8 @@
 {"t": "2026-12-29 01:02:28 WIB", "mint": "5xNcFoixwmmEBTmT8udtYCPgntyDwUnaRLzB3eLSpump", "sym": "PREC", "reason": "vol1h 9750<40k"}
 {"t": "2026-12-29 01:03:14 WIB", "mint": "7TX9F2iA5qcpj9MEJvLAesQJN6evHbgvYgH1tiFZFdep", "sym": "DEPTH", "reason": "vol1h 37<40k"}
 {"t": "2026-12-29 01:04:01 WIB", "mint": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump", "sym": "FREN", "reason": "vol1h 1038<40k"}
+{"t": "2026-12-29 01:04:48 WIB", "mint": "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump", "sym": "CUBA", "reason": "vol1h 370<40k"}
+{"t": "2026-12-29 01:04:49 WIB", "mint": "5Zsd8scpsoaSGymP9i4rF8sMNchW3BL3eaRc2cx4pump", "sym": "SPAWN", "reason": "liq 0<20k"}
+{"t": "2026-12-29 01:05:36 WIB", "mint": "7EgrfhWP1poKP9rAQjKTGJL1KdaMYAhudrtSj2hT8MEN", "sym": "MAINNET", "reason": "vol1h 115<40k"}
+{"t": "2026-12-29 01:06:23 WIB", "mint": "HyRRohQmwar6VXj1PdfTvEwo4KYt7JjcXerwYiBspump", "sym": "Xperps", "reason": "vol1h 11449<40k"}
+{"t": "2026-12-29 01:06:24 WIB", "mint": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump", "sym": "AGI", "reason": "vol1h 103<40k"}
