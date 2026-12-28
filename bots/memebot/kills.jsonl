@@ -15052,3 +15052,5 @@
 {"t": "2026-12-29 03:01:27 WIB", "mint": "9wQUpF1M7iwRbq2hJ8aFRbT3p9drPr8udFByNEVmpump", "sym": "HS", "reason": "liq 1559<20k"}
 {"t": "2026-12-29 03:01:29 WIB", "mint": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump", "sym": "PEACE", "reason": "score 0.401<0.6"}
 {"t": "2026-12-29 03:03:01 WIB", "mint": "8Pm76xQ49QZJLmFeLtQkpbicnwHvjb9LkKr4acgdpump", "sym": "EDGER", "reason": "liq 7320<20k"}
+{"t": "2026-12-29 03:04:32 WIB", "mint": "AHTEnoCNGQ31EKSt8ZaGx41g4bnr4ve4qYJkSweSpump", "sym": "Qubnet", "reason": "vol1h 34489<40k"}
+{"t": "2026-12-29 03:05:19 WIB", "mint": "F8kLmBtisWhyTZ1nN4UF8ckn1LSv9ASpneT9rW2Ypump", "sym": "PEAR", "reason": "vol1h 26311<40k"}
