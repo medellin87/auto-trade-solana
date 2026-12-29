@@ -1,7 +1,3 @@
-{"t": "2026-12-29 22:46:59 WIB", "mint": "vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump", "sym": "REKT", "reason": "liq 7115<20k"}
-{"t": "2026-12-29 22:47:01 WIB", "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump", "sym": "QUANT", "reason": "score 0.415<0.6"}
-{"t": "2026-12-29 22:48:32 WIB", "mint": "2gAY7N8ebZ4oFqpHYRLXvuQ4os31D3dLNHN4Myompump", "sym": "\u65b0\u85e4\u52a0\u83dc", "reason": "liq 1302<20k"}
-{"t": "2026-12-29 22:48:34 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 2377<40k"}
 {"t": "2026-12-29 22:49:20 WIB", "mint": "DocyqSva3rkvP77UzF9BPzK8YDyUR2UZH8RrGrtgzGyq", "sym": "Tuly", "reason": "vol1h 3642<40k"}
 {"t": "2026-12-29 22:49:22 WIB", "mint": "CoWZzziWqHT3bRryNGH7NGiYiatFgCj347SjHB9fuyf9", "sym": "H4", "reason": "vol1h 343<40k"}
 {"t": "2026-12-29 22:49:23 WIB", "mint": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe", "sym": "MEMET", "reason": "vol1h 0<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-29 23:06:41 WIB", "mint": "DYDjKUnLxEfUqoewecjhTdbK1xZQprBYRs95TvuLvdp", "sym": "Soly", "reason": "vol1h 9508<40k"}
 {"t": "2026-12-29 23:06:42 WIB", "mint": "Dni98WjpdT4Z1RL2aDvRMtbQWVrLwewtdJ1oEWAbpump", "sym": "Trending", "reason": "vol1h 1042<40k"}
 {"t": "2026-12-29 23:07:29 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 868<40k"}
+{"t": "2026-12-29 23:08:15 WIB", "mint": "PCVScfaPkByPfZQ4sP6J2X2yLPpaHjp1EEiYconTRYD", "sym": "TROLLIONS", "reason": "vol1h 76<40k"}
+{"t": "2026-12-29 23:09:02 WIB", "mint": "GmNMPCzcEM5gbDHRRDUxiYGmrRoqB3uU1AanV29Bpump", "sym": "DODGY", "reason": "vol1h 1<40k"}
+{"t": "2026-12-29 23:09:04 WIB", "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX", "sym": "WOFL", "reason": "score 0.285<0.6"}
+{"t": "2026-12-29 23:10:36 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 527<40k"}
