@@ -16527,3 +16527,7 @@
 {"t": "2026-12-29 20:59:37 WIB", "mint": "2csPS1eq1fr6fYfdqA1h3uSHEKte62KZU9UCfsqFpump", "sym": "HEDGE", "reason": "vol1h 0<40k"}
 {"t": "2026-12-29 21:01:09 WIB", "mint": "Hmeju3J16Cbx1D6snGFNDGTV32AS9TYPaXyVYHBqpump", "sym": "2027", "reason": "vol1h 1278<40k"}
 {"t": "2026-12-29 21:01:11 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 7443<40k"}
+{"t": "2026-12-29 21:05:43 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 1106<40k"}
+{"t": "2026-12-29 21:06:29 WIB", "mint": "2c8WvitkAT2LNHJnK6LWyw332WWcejQHqw7Lq3FPpump", "sym": "UNFOLLOW", "reason": "vol1h 341<40k"}
+{"t": "2026-12-29 21:07:16 WIB", "mint": "GmNMPCzcEM5gbDHRRDUxiYGmrRoqB3uU1AanV29Bpump", "sym": "DODGY", "reason": "vol1h 4588<40k"}
+{"t": "2026-12-29 21:07:17 WIB", "mint": "47FqJWL8QAtDrJS2596uMeibYraQricCYpwcHvXXVoiB", "sym": "?", "reason": "no solana pair"}
