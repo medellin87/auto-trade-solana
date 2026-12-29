@@ -16570,3 +16570,7 @@
 {"t": "2026-12-29 21:37:35 WIB", "mint": "GmNMPCzcEM5gbDHRRDUxiYGmrRoqB3uU1AanV29Bpump", "sym": "DODGY", "reason": "vol1h 18648<40k"}
 {"t": "2026-12-29 21:37:37 WIB", "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX", "sym": "WOFL", "reason": "risk:Large Amount of LP Unlocked"}
 {"t": "2026-12-29 21:37:38 WIB", "mint": "47FqJWL8QAtDrJS2596uMeibYraQricCYpwcHvXXVoiB", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 21:38:25 WIB", "mint": "Djj3jKvb6aGMPLGrgtN6t3cnuiXhFXBSnWDRBZ1qrD93", "sym": "RIVALS", "reason": "liq 0<20k"}
+{"t": "2026-12-29 21:39:11 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1008<40k"}
+{"t": "2026-12-29 21:39:58 WIB", "mint": "9CnqJXctuu1mdr8uLu6tFtFZcezmyePATV3EjJT4pump", "sym": "OPTION", "reason": "vol1h 16375<40k"}
+{"t": "2026-12-29 21:40:45 WIB", "mint": "AHUkskcntpfnrh7sPHkrX6vfLPZDeQWyd9KzJGSJpump", "sym": "Mushroom", "reason": "vol1h 26202<40k"}
