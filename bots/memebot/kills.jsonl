@@ -16112,3 +16112,5 @@
 {"t": "2026-12-29 15:27:44 WIB", "mint": "B2DBErhfKhZj8ob8dGkH17e2QnTfmfJwrcuzL8zVbBky", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-29 15:27:45 WIB", "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump", "sym": "warcoin", "reason": "vol1h 24<40k"}
 {"t": "2026-12-29 15:27:47 WIB", "mint": "2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF", "sym": "TOMATO", "reason": "vol1h 5<40k"}
+{"t": "2026-12-29 15:30:49 WIB", "mint": "BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump", "sym": "2026", "reason": "vol1h 4592<40k"}
+{"t": "2026-12-29 15:30:50 WIB", "mint": "3ztqtg5hKVsPt4pE8UAADDi85dpW2QHo9Wc9PKfgpump", "sym": "PACKDROP", "reason": "liq 0<20k"}
