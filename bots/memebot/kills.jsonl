@@ -16951,3 +16951,8 @@
 {"t": "2026-12-30 02:06:31 WIB", "mint": "F7Mbbbw273FgypXPsHcyAnSprxVpdhW2ikboAFUVpump", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-30 02:07:17 WIB", "mint": "55tsEehhVC4c8EZBkJCDFemejiWuvkKqBhug2hh8pump", "sym": "FUDEL", "reason": "vol1h 11637<40k"}
 {"t": "2026-12-30 02:08:04 WIB", "mint": "EW7a12ZTHteXyBjSWmZpy52uEg52CFrPnFXtkkmipump", "sym": "Opium", "reason": "vol1h 10314<40k"}
+{"t": "2026-12-30 02:09:36 WIB", "mint": "DzgheiUqbTPyT1HAH8m3Qc4wdSVtW3bPAa3Sv4Qhpump", "sym": "100m", "reason": "vol1h 12200<40k"}
+{"t": "2026-12-30 02:09:37 WIB", "mint": "71KSxytHwFC5XAsNFe3VNjEaHKJ5QuShGUPwquE7pump", "sym": "BLUE", "reason": "liq 1231<20k"}
+{"t": "2026-12-30 02:10:24 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 1159<40k"}
+{"t": "2026-12-30 02:11:56 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1434<40k"}
+{"t": "2026-12-30 02:11:58 WIB", "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX", "sym": "WOFL", "reason": "score 0.421<0.6"}
