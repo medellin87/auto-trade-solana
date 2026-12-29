@@ -1,8 +1,3 @@
-{"t": "2026-12-29 21:50:54 WIB", "mint": "8iSboT6LZKizLaF73Fzct94VwZQS2fUoSmVCB6rRpump", "sym": "Kumchi", "reason": "vol1h 23034<40k"}
-{"t": "2026-12-29 21:52:26 WIB", "mint": "2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump", "sym": "WHOLE", "reason": "vol1h 24819<40k"}
-{"t": "2026-12-29 21:53:13 WIB", "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump", "sym": "SADCAT", "reason": "vol1h 122<40k"}
-{"t": "2026-12-29 21:53:59 WIB", "mint": "29Lwyf8F3P6jaLPKVXxWAMkk2xWnuFUNNCa78QuJpump", "sym": "gwoat", "reason": "vol1h 303<40k"}
-{"t": "2026-12-29 21:54:46 WIB", "mint": "ETmQAgEd9TVi64sHkMBecoPMtRNUKsNdn1qm7bUdpump", "sym": "Lunarlink", "reason": "vol1h 0<40k"}
 {"t": "2026-12-29 21:55:33 WIB", "mint": "GW4MHrrNrK8FinapG8BM1FSkQyH33zWVX64RfzjCHKDf", "sym": "LIQ", "reason": "vol1h 0<40k"}
 {"t": "2026-12-29 21:56:19 WIB", "mint": "5MbNjaqrgY3jZHjBPYBtAMeXwGfFs79mkhKiDWkqpump", "sym": "AGENT", "reason": "vol1h 243<40k"}
 {"t": "2026-12-29 21:57:51 WIB", "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump", "sym": "PCT", "reason": "vol1h 21472<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-29 22:12:40 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 786<40k"}
 {"t": "2026-12-29 22:14:12 WIB", "mint": "7dFAcjh6tZuJSo7ovUAuY73X7GvMt2aV1CnCMpMGpump", "sym": "EYE", "reason": "liq 1530<20k"}
 {"t": "2026-12-29 22:14:13 WIB", "mint": "3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ", "sym": "DCAY", "reason": "vol1h 33523<40k"}
+{"t": "2026-12-29 22:16:30 WIB", "mint": "vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump", "sym": "REKT", "reason": "liq 15014<20k"}
+{"t": "2026-12-29 22:16:32 WIB", "mint": "3vpFiVmhBYLTE2KfoARmWQqzZoMUZ4BvUqJ24dqFpump", "sym": "Max", "reason": "liq 14385<20k"}
+{"t": "2026-12-29 22:16:34 WIB", "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump", "sym": "QUANT", "reason": "score 0.425<0.6"}
+{"t": "2026-12-29 22:18:05 WIB", "mint": "2gAY7N8ebZ4oFqpHYRLXvuQ4os31D3dLNHN4Myompump", "sym": "\u65b0\u85e4\u52a0\u83dc", "reason": "liq 13332<20k"}
+{"t": "2026-12-29 22:18:07 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 1933<40k"}
