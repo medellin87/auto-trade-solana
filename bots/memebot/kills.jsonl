@@ -15490,3 +15490,9 @@
 {"t": "2026-12-29 08:02:31 WIB", "mint": "7qA88brwKDj29wfUvvJFn5xD5xBnzmz2p3hvfjqKpump", "sym": "SHRINK", "reason": "vol1h 2<40k"}
 {"t": "2026-12-29 08:04:03 WIB", "mint": "CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ", "sym": "SQUEEZE", "reason": "vol1h 22345<40k"}
 {"t": "2026-12-29 08:04:04 WIB", "mint": "B8JAJWuRMwjuFRiVY4EL517ZgiDwH2kXaiGoagFPpump", "sym": "Consol", "reason": "vol1h 18681<40k"}
+{"t": "2026-12-29 08:04:51 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 2055<40k"}
+{"t": "2026-12-29 08:05:38 WIB", "mint": "Cv1wSqNg8L5PxDrdUV85Z7xPDCgYeGwDj49xG4BpYAWE", "sym": "AWE", "reason": "vol1h 1932<40k"}
+{"t": "2026-12-29 08:06:25 WIB", "mint": "3PmHqRt4trxaW43C9ZWsayu2ceBdtdtDBpLhaeofpump", "sym": "TWOSIDES", "reason": "liq 0<20k"}
+{"t": "2026-12-29 08:07:12 WIB", "mint": "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump", "sym": "AGI2027", "reason": "liq 1310<20k"}
+{"t": "2026-12-29 08:07:13 WIB", "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump", "sym": "486", "reason": "vol1h 8301<40k"}
+{"t": "2026-12-29 08:07:15 WIB", "mint": "2thMpTR9yHixm31cZigRffpLyccvhU9B19QCKioqBryK", "sym": "DEXPAD", "reason": "vol1h 486<40k"}
