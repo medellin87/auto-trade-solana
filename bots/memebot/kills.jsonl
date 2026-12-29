@@ -16655,3 +16655,6 @@
 {"t": "2026-12-29 22:38:26 WIB", "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX", "sym": "WOFL", "reason": "score 0.428<0.6"}
 {"t": "2026-12-29 22:38:27 WIB", "mint": "47FqJWL8QAtDrJS2596uMeibYraQricCYpwcHvXXVoiB", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-29 22:39:14 WIB", "mint": "Djj3jKvb6aGMPLGrgtN6t3cnuiXhFXBSnWDRBZ1qrD93", "sym": "RIVALS", "reason": "vol1h 4448<40k"}
+{"t": "2026-12-29 22:40:01 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 416<40k"}
+{"t": "2026-12-29 22:41:32 WIB", "mint": "AHUkskcntpfnrh7sPHkrX6vfLPZDeQWyd9KzJGSJpump", "sym": "Mushroom", "reason": "vol1h 7239<40k"}
+{"t": "2026-12-29 22:41:34 WIB", "mint": "6spaaNia33sUnzhgN5ixfW6zCE7w8DysaRjxdTbRpump", "sym": "gln", "reason": "liq 14207<20k"}
