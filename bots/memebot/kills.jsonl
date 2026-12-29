@@ -16740,3 +16740,7 @@
 {"t": "2026-12-29 23:39:29 WIB", "mint": "GmNMPCzcEM5gbDHRRDUxiYGmrRoqB3uU1AanV29Bpump", "sym": "DODGY", "reason": "vol1h 0<40k"}
 {"t": "2026-12-29 23:39:32 WIB", "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX", "sym": "WOFL", "reason": "score 0.334<0.6"}
 {"t": "2026-12-29 23:41:03 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1370<40k"}
+{"t": "2026-12-29 23:42:35 WIB", "mint": "6spaaNia33sUnzhgN5ixfW6zCE7w8DysaRjxdTbRpump", "sym": "gln", "reason": "liq 17450<20k"}
+{"t": "2026-12-29 23:44:07 WIB", "mint": "CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki", "sym": "MKI", "reason": "vol1h 1466<40k"}
+{"t": "2026-12-29 23:44:08 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 676<40k"}
+{"t": "2026-12-29 23:44:10 WIB", "mint": "52RzGQ4U7pmFyyDHNSEiYC6UGsTbDcAq4piGixiQpump", "sym": "?", "reason": "no solana pair"}
