@@ -16233,3 +16233,8 @@
 {"t": "2026-12-29 16:56:32 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 124<40k"}
 {"t": "2026-12-29 16:56:34 WIB", "mint": "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump", "sym": "GOAT", "reason": "vol1h 5<40k"}
 {"t": "2026-12-29 16:58:06 WIB", "mint": "DJNbZUgNXMSA95QXewinECHmg8Nj6ZLWUYm6KZw9pump", "sym": "TERPS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-29 16:58:52 WIB", "mint": "Hmeju3J16Cbx1D6snGFNDGTV32AS9TYPaXyVYHBqpump", "sym": "2027", "reason": "vol1h 11765<40k"}
+{"t": "2026-12-29 16:58:54 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "liq 15060<20k"}
+{"t": "2026-12-29 16:58:55 WIB", "mint": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump", "sym": "IF", "reason": "vol1h 389<40k"}
+{"t": "2026-12-29 16:58:57 WIB", "mint": "8Da6e9tdmAwx6oMP31J67tYSgTkHE9nxKQbGFBtipump", "sym": "Stint", "reason": "vol1h 1703<40k"}
+{"t": "2026-12-29 16:58:58 WIB", "mint": "B2DBErhfKhZj8ob8dGkH17e2QnTfmfJwrcuzL8zVbBky", "sym": "?", "reason": "no solana pair"}
