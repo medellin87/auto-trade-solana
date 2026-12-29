@@ -16646,3 +16646,7 @@
 {"t": "2026-12-29 22:32:11 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 7887<40k"}
 {"t": "2026-12-29 22:32:13 WIB", "mint": "5sbYHFJSS8jqEy9YnSJm5wiyxod67XXkGuqA9W6mTLor", "sym": "OWM", "reason": "vol1h 3819<40k"}
 {"t": "2026-12-29 22:33:44 WIB", "mint": "9qdJGuM5snXiHd4KTV6d675AbM8eJpzzMWHS1Ur6pump", "sym": "BUIDL", "reason": "vol1h 22039<40k"}
+{"t": "2026-12-29 22:34:31 WIB", "mint": "2z526Apdo1QhydgUWq7uYhUx8LYqLhbgkYmNgastpump", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 22:36:03 WIB", "mint": "DYDjKUnLxEfUqoewecjhTdbK1xZQprBYRs95TvuLvdp", "sym": "Soly", "reason": "liq 4069<20k"}
+{"t": "2026-12-29 22:36:04 WIB", "mint": "Dni98WjpdT4Z1RL2aDvRMtbQWVrLwewtdJ1oEWAbpump", "sym": "Trending", "reason": "vol1h 18462<40k"}
+{"t": "2026-12-29 22:36:51 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 1137<40k"}
