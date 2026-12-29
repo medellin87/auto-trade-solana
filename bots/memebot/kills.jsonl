@@ -16794,3 +16794,7 @@
 {"t": "2026-12-30 00:18:35 WIB", "mint": "69mqDbeHneCcKjL9XNVHptuD6haaztGexgDAbzaZpump", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-30 00:18:36 WIB", "mint": "vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump", "sym": "REKT", "reason": "vol1h 9017<40k"}
 {"t": "2026-12-30 00:18:38 WIB", "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump", "sym": "QUANT", "reason": "score 0.269<0.6"}
+{"t": "2026-12-30 00:19:25 WIB", "mint": "HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-30 00:20:12 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 3876<40k"}
+{"t": "2026-12-30 00:20:58 WIB", "mint": "DocyqSva3rkvP77UzF9BPzK8YDyUR2UZH8RrGrtgzGyq", "sym": "Tuly", "reason": "vol1h 717<40k"}
+{"t": "2026-12-30 00:21:45 WIB", "mint": "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c", "sym": "dank", "reason": "vol1h 15745<40k"}
