@@ -16417,3 +16417,6 @@
 {"t": "2026-12-29 19:27:18 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "score 0.467<0.6"}
 {"t": "2026-12-29 19:28:05 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 942<40k"}
 {"t": "2026-12-29 19:28:52 WIB", "mint": "2csPS1eq1fr6fYfdqA1h3uSHEKte62KZU9UCfsqFpump", "sym": "HEDGE", "reason": "vol1h 0<40k"}
+{"t": "2026-12-29 19:30:23 WIB", "mint": "Hmeju3J16Cbx1D6snGFNDGTV32AS9TYPaXyVYHBqpump", "sym": "2027", "reason": "vol1h 11135<40k"}
+{"t": "2026-12-29 19:30:25 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 19900<40k"}
+{"t": "2026-12-29 19:30:26 WIB", "mint": "8Da6e9tdmAwx6oMP31J67tYSgTkHE9nxKQbGFBtipump", "sym": "Stint", "reason": "vol1h 8<40k"}
