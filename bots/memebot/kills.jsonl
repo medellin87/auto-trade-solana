@@ -16750,3 +16750,8 @@
 {"t": "2026-12-29 23:46:32 WIB", "mint": "8EMvv5vb2eaTbPVpj5BGVyhQwdqe5eoyCSHGkEkNbond", "sym": "BOPZOP", "reason": "score 0.428<0.6"}
 {"t": "2026-12-29 23:46:33 WIB", "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump", "sym": "2028", "reason": "liq 15387<20k"}
 {"t": "2026-12-29 23:47:20 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 1646<40k"}
+{"t": "2026-12-29 23:48:07 WIB", "mint": "69mqDbeHneCcKjL9XNVHptuD6haaztGexgDAbzaZpump", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 23:48:08 WIB", "mint": "vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump", "sym": "REKT", "reason": "vol1h 19671<40k"}
+{"t": "2026-12-29 23:48:10 WIB", "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump", "sym": "QUANT", "reason": "score 0.324<0.6"}
+{"t": "2026-12-29 23:49:42 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 4596<40k"}
+{"t": "2026-12-29 23:50:29 WIB", "mint": "DocyqSva3rkvP77UzF9BPzK8YDyUR2UZH8RrGrtgzGyq", "sym": "Tuly", "reason": "vol1h 694<40k"}
