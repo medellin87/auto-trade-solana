@@ -15900,3 +15900,7 @@
 {"t": "2026-12-29 12:53:20 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 634<40k"}
 {"t": "2026-12-29 12:53:21 WIB", "mint": "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump", "sym": "GOAT", "reason": "vol1h 256<40k"}
 {"t": "2026-12-29 12:54:08 WIB", "mint": "4DSs8JEGjqkuwMoCCASiRQsBB5iDsAuJ7DmAYxCUpump", "sym": "Pumpyear", "reason": "vol1h 5<40k"}
+{"t": "2026-12-29 12:55:40 WIB", "mint": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump", "sym": "IF", "reason": "vol1h 96<40k"}
+{"t": "2026-12-29 12:55:41 WIB", "mint": "B2DBErhfKhZj8ob8dGkH17e2QnTfmfJwrcuzL8zVbBky", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 12:55:43 WIB", "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump", "sym": "warcoin", "reason": "liq 1688<20k"}
+{"t": "2026-12-29 12:55:44 WIB", "mint": "2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF", "sym": "TOMATO", "reason": "vol1h 1<40k"}
