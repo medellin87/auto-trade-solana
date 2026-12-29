@@ -17232,3 +17232,7 @@
 {"t": "2026-12-30 05:05:45 WIB", "mint": "6d8zdZWpYDwP1R6mBGJFqWx32DLi5KvQjHvcWH86FRWK", "sym": "FW", "reason": "vol1h 37247<40k"}
 {"t": "2026-12-30 05:05:47 WIB", "mint": "C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP", "sym": "CIV", "reason": "liq 0<20k"}
 {"t": "2026-12-30 05:06:34 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "vol1h 44<40k"}
+{"t": "2026-12-30 05:08:51 WIB", "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump", "sym": "BRIAN", "reason": "top10 30.8%>25"}
+{"t": "2026-12-30 05:09:38 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 3792<40k"}
+{"t": "2026-12-30 05:10:24 WIB", "mint": "4cx9EUydy1mzUs5UnGi7gj329dWBj3yJmk8ph6Akpump", "sym": "EMM", "reason": "vol1h 37074<40k"}
+{"t": "2026-12-30 05:11:11 WIB", "mint": "HCeT45qzi4XTgH22jJQg7Xobg9QG1nAX2WL9kCQqiMga", "sym": "PERSONA", "reason": "vol1h 38545<40k"}
