@@ -1,8 +1,3 @@
-{"t": "2026-12-29 07:18:31 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 565<40k"}
-{"t": "2026-12-29 07:18:33 WIB", "mint": "9nu476w6Dt6fnxqMUpAT3kPE41QcKSR5gZiie77Zpump", "sym": "MMTerminal", "reason": "vol1h 25024<40k"}
-{"t": "2026-12-29 07:19:19 WIB", "mint": "4DSs8JEGjqkuwMoCCASiRQsBB5iDsAuJ7DmAYxCUpump", "sym": "Pumpyear", "reason": "vol1h 14<40k"}
-{"t": "2026-12-29 07:20:06 WIB", "mint": "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump", "sym": "XCOL", "reason": "top10 41.1%>25"}
-{"t": "2026-12-29 07:20:53 WIB", "mint": "HMtKRnSNNNytqjYrW46DbBD8pHhuD13osr5jMA6mpump", "sym": "CASHBACK", "reason": "liq 7315<20k"}
 {"t": "2026-12-29 07:20:56 WIB", "mint": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump", "sym": "IF", "reason": "vol1h 12710<40k"}
 {"t": "2026-12-29 07:20:58 WIB", "mint": "2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF", "sym": "TOMATO", "reason": "vol1h 59<40k"}
 {"t": "2026-12-29 07:22:29 WIB", "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump", "sym": "SUCHIR", "reason": "liq 14090<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-29 07:36:31 WIB", "mint": "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump", "sym": "AGI2027", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-29 07:36:33 WIB", "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump", "sym": "486", "reason": "vol1h 16702<40k"}
 {"t": "2026-12-29 07:36:34 WIB", "mint": "2thMpTR9yHixm31cZigRffpLyccvhU9B19QCKioqBryK", "sym": "DEXPAD", "reason": "vol1h 31331<40k"}
+{"t": "2026-12-29 07:38:06 WIB", "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump", "sym": "CI", "reason": "liq 19780<20k"}
+{"t": "2026-12-29 07:38:07 WIB", "mint": "CCh5tWSTzNNtXo6uuiScXGSwRvxrTExdPypzk2Nqpump", "sym": "Alive", "reason": "vol1h 30<40k"}
+{"t": "2026-12-29 07:38:09 WIB", "mint": "Do2D63gaCeW25vmpHEwJQw5ZG8nY3KC3CL5V1cBzpump", "sym": "GOAT", "reason": "vol1h 12055<40k"}
+{"t": "2026-12-29 07:38:56 WIB", "mint": "HuVPid2nseKhpTUxa2SZUxdDYGsqnsmpuzdjVKbapump", "sym": "EVERGO", "reason": "vol1h 1328<40k"}
+{"t": "2026-12-29 07:38:57 WIB", "mint": "dRqdH1U8jctmAL9EzxFJRhJ5eLP8nDqFxcW4Dijpump", "sym": "POWER", "reason": "vol1h 1377<40k"}

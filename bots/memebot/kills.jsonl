@@ -15443,3 +15443,8 @@
 {"t": "2026-12-29 07:36:31 WIB", "mint": "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump", "sym": "AGI2027", "reason": "risk:Low Liquidity"}
 {"t": "2026-12-29 07:36:33 WIB", "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump", "sym": "486", "reason": "vol1h 16702<40k"}
 {"t": "2026-12-29 07:36:34 WIB", "mint": "2thMpTR9yHixm31cZigRffpLyccvhU9B19QCKioqBryK", "sym": "DEXPAD", "reason": "vol1h 31331<40k"}
+{"t": "2026-12-29 07:38:06 WIB", "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump", "sym": "CI", "reason": "liq 19780<20k"}
+{"t": "2026-12-29 07:38:07 WIB", "mint": "CCh5tWSTzNNtXo6uuiScXGSwRvxrTExdPypzk2Nqpump", "sym": "Alive", "reason": "vol1h 30<40k"}
+{"t": "2026-12-29 07:38:09 WIB", "mint": "Do2D63gaCeW25vmpHEwJQw5ZG8nY3KC3CL5V1cBzpump", "sym": "GOAT", "reason": "vol1h 12055<40k"}
+{"t": "2026-12-29 07:38:56 WIB", "mint": "HuVPid2nseKhpTUxa2SZUxdDYGsqnsmpuzdjVKbapump", "sym": "EVERGO", "reason": "vol1h 1328<40k"}
+{"t": "2026-12-29 07:38:57 WIB", "mint": "dRqdH1U8jctmAL9EzxFJRhJ5eLP8nDqFxcW4Dijpump", "sym": "POWER", "reason": "vol1h 1377<40k"}
