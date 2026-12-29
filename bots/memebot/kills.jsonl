@@ -17270,3 +17270,6 @@
 {"t": "2026-12-30 05:33:07 WIB", "mint": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump", "sym": "MEME2027", "reason": "LP locked 75%<90"}
 {"t": "2026-12-30 05:33:09 WIB", "mint": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump", "sym": "Wifyear", "reason": "liq 5271<20k"}
 {"t": "2026-12-30 05:34:41 WIB", "mint": "5PsVcf2LoHSqjpmiU2cu6K1pA8UVPa1EoRhtfyjqpump", "sym": "PUMPATHON", "reason": "liq 12570<20k"}
+{"t": "2026-12-30 05:36:12 WIB", "mint": "6d8zdZWpYDwP1R6mBGJFqWx32DLi5KvQjHvcWH86FRWK", "sym": "FW", "reason": "liq 0<20k"}
+{"t": "2026-12-30 05:36:14 WIB", "mint": "C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP", "sym": "CIV", "reason": "liq 0<20k"}
+{"t": "2026-12-30 05:37:00 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "vol1h 117<40k"}
