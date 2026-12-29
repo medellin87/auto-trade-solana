@@ -16641,3 +16641,8 @@
 {"t": "2026-12-29 22:29:03 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "vol1h 82<40k"}
 {"t": "2026-12-29 22:29:50 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 129<40k"}
 {"t": "2026-12-29 22:30:36 WIB", "mint": "C9e5f4Y3sybh3wde2BW3NQUs5TK1JRyvcZAS32Gxpump", "sym": "Max", "reason": "liq 1401<20k"}
+{"t": "2026-12-29 22:31:23 WIB", "mint": "8WDjyNWs3YmhDgs16ZLb2rdMycPTwRE6f6q6Pu47pump", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 22:32:09 WIB", "mint": "Hmeju3J16Cbx1D6snGFNDGTV32AS9TYPaXyVYHBqpump", "sym": "2027", "reason": "vol1h 809<40k"}
+{"t": "2026-12-29 22:32:11 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 7887<40k"}
+{"t": "2026-12-29 22:32:13 WIB", "mint": "5sbYHFJSS8jqEy9YnSJm5wiyxod67XXkGuqA9W6mTLor", "sym": "OWM", "reason": "vol1h 3819<40k"}
+{"t": "2026-12-29 22:33:44 WIB", "mint": "9qdJGuM5snXiHd4KTV6d675AbM8eJpzzMWHS1Ur6pump", "sym": "BUIDL", "reason": "vol1h 22039<40k"}
