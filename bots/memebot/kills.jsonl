@@ -15454,3 +15454,8 @@
 {"t": "2026-12-29 07:43:34 WIB", "mint": "BYmCLSsv9kSpDX6KAMKcfULo5z2aAhZX1BgdJjj2fYvc", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-29 07:44:20 WIB", "mint": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC", "sym": "ASC", "reason": "vol1h 112<40k"}
 {"t": "2026-12-29 07:45:52 WIB", "mint": "EoTWvH9Wc7hntzPeufX9uvv84ZCepuzec9T8z7zrpump", "sym": "INBOUND", "reason": "vol1h 382<40k"}
+{"t": "2026-12-29 07:46:38 WIB", "mint": "8LCkjZuqDJMt2KsVHwTjHJEzkXqwf98F2KGNk7F3pump", "sym": "Lode", "reason": "vol1h 20601<40k"}
+{"t": "2026-12-29 07:47:25 WIB", "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump", "sym": "PCT", "reason": "vol1h 31372<40k"}
+{"t": "2026-12-29 07:48:12 WIB", "mint": "Grq4VwKNmYBHhay3Zq6Xcs12ALrCZC33x4qHKSsdpump", "sym": "BIDBRICK", "reason": "liq 0<20k"}
+{"t": "2026-12-29 07:48:13 WIB", "mint": "3eQRA8aSJSUSpAi3ERT1DpaUpbzGqmoXLReDbBPgtxsv", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 07:48:15 WIB", "mint": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump", "sym": "PINA", "reason": "vol1h 1<40k"}
