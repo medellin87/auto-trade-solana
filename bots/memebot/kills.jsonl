@@ -15547,3 +15547,6 @@
 {"t": "2026-12-29 08:42:19 WIB", "mint": "H3r3fPRodQMRwF9uMLVeLTwgqzEV6zaGc8ZjDekxpump", "sym": "WSMM", "reason": "liq 0<20k"}
 {"t": "2026-12-29 08:43:05 WIB", "mint": "CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump", "sym": "HOPE", "reason": "vol1h 5207<40k"}
 {"t": "2026-12-29 08:43:52 WIB", "mint": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump", "sym": "AGI", "reason": "vol1h 112<40k"}
+{"t": "2026-12-29 08:44:39 WIB", "mint": "7pvTkBUVr4ubQs6owhELEae53jXZcKMuSJkSWfEnpump", "sym": "SCANOOR", "reason": "vol1h 5915<40k"}
+{"t": "2026-12-29 08:44:40 WIB", "mint": "BYmCLSsv9kSpDX6KAMKcfULo5z2aAhZX1BgdJjj2fYvc", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 08:45:27 WIB", "mint": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC", "sym": "ASC", "reason": "vol1h 80<40k"}
