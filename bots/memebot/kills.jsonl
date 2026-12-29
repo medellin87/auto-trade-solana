@@ -17192,3 +17192,4 @@
 {"t": "2026-12-30 04:36:38 WIB", "mint": "AkrgEtKZ9NGzG5nNesGwZLzxJuRcRauEczzJ1uoQSTRM", "sym": "STRMR", "reason": "liq 0<20k"}
 {"t": "2026-12-30 04:38:10 WIB", "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump", "sym": "BRIAN", "reason": "liq 16549<20k"}
 {"t": "2026-12-30 04:38:57 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 4233<40k"}
+{"t": "2026-12-30 04:41:58 WIB", "mint": "4x4m7uecVP5MvUDfiChT1osWGDbYNSYGCUKjPWqApump", "sym": "TEST", "reason": "vol1h 200<40k"}
