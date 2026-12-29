@@ -17089,3 +17089,7 @@
 {"t": "2026-12-30 03:29:05 WIB", "mint": "HyxjDznvRsiyomFK2tW7hu9RxtNeEB3LAcyAboWjpump", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-30 03:29:07 WIB", "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump", "sym": "SADCAT", "reason": "vol1h 6<40k"}
 {"t": "2026-12-30 03:29:09 WIB", "mint": "DN2qqwZaR7LPhLPCbNv28nH5sQNB1DyczfeDE2URpump", "sym": "EMBER", "reason": "vol1h 1753<40k"}
+{"t": "2026-12-30 03:29:55 WIB", "mint": "29Lwyf8F3P6jaLPKVXxWAMkk2xWnuFUNNCa78QuJpump", "sym": "gwoat", "reason": "vol1h 158<40k"}
+{"t": "2026-12-30 03:30:42 WIB", "mint": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump", "sym": "Wifyear", "reason": "liq 19909<20k"}
+{"t": "2026-12-30 03:30:44 WIB", "mint": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump", "sym": "MEME2027", "reason": "top10 29.8%>25"}
+{"t": "2026-12-30 03:30:46 WIB", "mint": "Aaf3yN9xpn15NzPwh9QQedixnakL8pL6qX21PjSvpump", "sym": "FLAPPY", "reason": "vol1h 694<40k"}
