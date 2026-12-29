@@ -1,8 +1,3 @@
-{"t": "2026-12-30 01:15:42 WIB", "mint": "52RzGQ4U7pmFyyDHNSEiYC6UGsTbDcAq4piGixiQpump", "sym": "RMM", "reason": "vol1h 0<40k"}
-{"t": "2026-12-30 01:16:28 WIB", "mint": "7JaYHGUA36Khh3ZvRGu6zgLMwANvHdGWsNXc6JQbpump", "sym": "CORNCAT", "reason": "vol1h 0<40k"}
-{"t": "2026-12-30 01:16:30 WIB", "mint": "GTBFUV7gVB2Egxt5kaFgtSX27tffB5p1gHjD8mHppump", "sym": "1B", "reason": "liq 1786<20k"}
-{"t": "2026-12-30 01:17:17 WIB", "mint": "3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ", "sym": "DCAY", "reason": "vol1h 566<40k"}
-{"t": "2026-12-30 01:18:03 WIB", "mint": "aDMZjExA8TzVa3icbNCVDu9pnYKAxLcxwrgyywppump", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-30 01:18:05 WIB", "mint": "8EMvv5vb2eaTbPVpj5BGVyhQwdqe5eoyCSHGkEkNbond", "sym": "BOPZOP", "reason": "vol1h 8092<40k"}
 {"t": "2026-12-30 01:18:54 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 2383<40k"}
 {"t": "2026-12-30 01:19:40 WIB", "mint": "vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump", "sym": "REKT", "reason": "vol1h 8697<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-30 01:35:58 WIB", "mint": "F7Mbbbw273FgypXPsHcyAnSprxVpdhW2ikboAFUVpump", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-30 01:36:45 WIB", "mint": "55tsEehhVC4c8EZBkJCDFemejiWuvkKqBhug2hh8pump", "sym": "FUDEL", "reason": "liq 1200<20k"}
 {"t": "2026-12-30 01:37:32 WIB", "mint": "EW7a12ZTHteXyBjSWmZpy52uEg52CFrPnFXtkkmipump", "sym": "Opium", "reason": "vol1h 12656<40k"}
+{"t": "2026-12-30 01:39:03 WIB", "mint": "DzgheiUqbTPyT1HAH8m3Qc4wdSVtW3bPAa3Sv4Qhpump", "sym": "100m", "reason": "liq 3438<20k"}
+{"t": "2026-12-30 01:39:05 WIB", "mint": "71KSxytHwFC5XAsNFe3VNjEaHKJ5QuShGUPwquE7pump", "sym": "BLUE", "reason": "liq 1228<20k"}
+{"t": "2026-12-30 01:39:51 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 1891<40k"}
+{"t": "2026-12-30 01:41:23 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1568<40k"}
+{"t": "2026-12-30 01:41:25 WIB", "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX", "sym": "WOFL", "reason": "score 0.274<0.6"}
