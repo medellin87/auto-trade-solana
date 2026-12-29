@@ -1,8 +1,3 @@
-{"t": "2026-12-29 11:30:21 WIB", "mint": "6RKRToQV9MoqsaaJVXgtFJzQ6aFMgDMGPpsFhhh7pump", "sym": "EQUA", "reason": "vol1h 31<40k"}
-{"t": "2026-12-29 11:31:07 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1712<40k"}
-{"t": "2026-12-29 11:31:54 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3157<40k"}
-{"t": "2026-12-29 11:32:40 WIB", "mint": "GDXAzJ9w991HcYvHsH4xfLR7Rec89RMv3b6tqxYbpump", "sym": "PINU", "reason": "vol1h 12471<40k"}
-{"t": "2026-12-29 11:33:27 WIB", "mint": "D4qoWpaUXhk8aD6HwewAjNGmPY67hXzPmpG97Et9pump", "sym": "CUPE", "reason": "vol1h 396<40k"}
 {"t": "2026-12-29 11:33:29 WIB", "mint": "5NJyq1PDUw7EGKY7crprHfeuTRc5Vz2PHWmvwYYvpump", "sym": "areola", "reason": "vol1h 6331<40k"}
 {"t": "2026-12-29 11:33:30 WIB", "mint": "AtYkV5Ac9BDaHkZ2PCNCkYpcqec96tEPAhsxaK9ipump", "sym": "Eugene", "reason": "vol1h 5797<40k"}
 {"t": "2026-12-29 11:35:02 WIB", "mint": "B6HPizALK4hdZcdVta6oZPTJH67Kgk6UCVrvhxe1pump", "sym": "LOKI", "reason": "vol1h 333<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-29 11:52:26 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 1572<40k"}
 {"t": "2026-12-29 11:52:28 WIB", "mint": "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump", "sym": "GOAT", "reason": "vol1h 622<40k"}
 {"t": "2026-12-29 11:53:15 WIB", "mint": "4DSs8JEGjqkuwMoCCASiRQsBB5iDsAuJ7DmAYxCUpump", "sym": "Pumpyear", "reason": "vol1h 4<40k"}
+{"t": "2026-12-29 11:54:46 WIB", "mint": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump", "sym": "IF", "reason": "vol1h 188<40k"}
+{"t": "2026-12-29 11:54:48 WIB", "mint": "B2DBErhfKhZj8ob8dGkH17e2QnTfmfJwrcuzL8zVbBky", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-29 11:54:49 WIB", "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump", "sym": "warcoin", "reason": "liq 19909<20k"}
+{"t": "2026-12-29 11:54:51 WIB", "mint": "2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF", "sym": "TOMATO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-29 11:57:08 WIB", "mint": "3kgSRZzF4Mfv71QM1RoQ2CMCvBryEv8BYCe9yhaJpump", "sym": "CAMEO", "reason": "vol1h 0<40k"}
