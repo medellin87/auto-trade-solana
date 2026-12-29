@@ -1,9 +1,3 @@
-{"t": "2026-12-30 03:28:17 WIB", "mint": "3yGJrQqs1j4hMzybXTQdecRZG4w9pa2Kh1EXuMWRUnGk", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-30 03:28:19 WIB", "mint": "7DpksZ6znU1t8BkwUWpovTVaiFRxKPA7CEfGRdFTpump", "sym": "Lucky", "reason": "liq 16370<20k"}
-{"t": "2026-12-30 03:29:05 WIB", "mint": "HyxjDznvRsiyomFK2tW7hu9RxtNeEB3LAcyAboWjpump", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-30 03:29:07 WIB", "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump", "sym": "SADCAT", "reason": "vol1h 6<40k"}
-{"t": "2026-12-30 03:29:09 WIB", "mint": "DN2qqwZaR7LPhLPCbNv28nH5sQNB1DyczfeDE2URpump", "sym": "EMBER", "reason": "vol1h 1753<40k"}
-{"t": "2026-12-30 03:29:55 WIB", "mint": "29Lwyf8F3P6jaLPKVXxWAMkk2xWnuFUNNCa78QuJpump", "sym": "gwoat", "reason": "vol1h 158<40k"}
 {"t": "2026-12-30 03:30:42 WIB", "mint": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump", "sym": "Wifyear", "reason": "liq 19909<20k"}
 {"t": "2026-12-30 03:30:44 WIB", "mint": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump", "sym": "MEME2027", "reason": "top10 29.8%>25"}
 {"t": "2026-12-30 03:30:46 WIB", "mint": "Aaf3yN9xpn15NzPwh9QQedixnakL8pL6qX21PjSvpump", "sym": "FLAPPY", "reason": "vol1h 694<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-30 03:46:19 WIB", "mint": "B9VJUGNEDH6TXtbWY9mmimjUPoVD338YVF651LSDpump", "sym": "ST", "reason": "liq 2091<20k"}
 {"t": "2026-12-30 03:47:06 WIB", "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump", "sym": "mimbo", "reason": "liq 16034<20k"}
 {"t": "2026-12-30 03:47:07 WIB", "mint": "C5DfHg8ioPvHGtzK8ECxr7N8cXSATeX7P9vU7MpGpump", "sym": "M", "reason": "liq 1965<20k"}
+{"t": "2026-12-30 03:47:54 WIB", "mint": "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump", "sym": "2028", "reason": "vol1h 6841<40k"}
+{"t": "2026-12-30 03:47:55 WIB", "mint": "3syNzHvsPCnRrjB4XAe9s8JvtmLigfJHvfe9zG3Gpump", "sym": "LIVEWORK", "reason": "vol1h 6391<40k"}
+{"t": "2026-12-30 03:48:42 WIB", "mint": "CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki", "sym": "MKI", "reason": "vol1h 726<40k"}
+{"t": "2026-12-30 03:48:43 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 4535<40k"}
+{"t": "2026-12-30 03:49:30 WIB", "mint": "FaB48KfEQYbmFuFQma7QXjVjcJ7gBr7cFpDApZiwpHGn", "sym": "Craylo", "reason": "vol1h 41<40k"}
+{"t": "2026-12-30 03:50:17 WIB", "mint": "3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ", "sym": "DCAY", "reason": "vol1h 43<40k"}
