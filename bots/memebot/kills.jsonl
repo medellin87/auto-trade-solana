@@ -16636,3 +16636,8 @@
 {"t": "2026-12-29 22:25:10 WIB", "mint": "ETmQAgEd9TVi64sHkMBecoPMtRNUKsNdn1qm7bUdpump", "sym": "Lunarlink", "reason": "liq 9927<20k"}
 {"t": "2026-12-29 22:25:56 WIB", "mint": "GW4MHrrNrK8FinapG8BM1FSkQyH33zWVX64RfzjCHKDf", "sym": "LIQ", "reason": "vol1h 0<40k"}
 {"t": "2026-12-29 22:26:43 WIB", "mint": "5MbNjaqrgY3jZHjBPYBtAMeXwGfFs79mkhKiDWkqpump", "sym": "AGENT", "reason": "vol1h 15<40k"}
+{"t": "2026-12-29 22:28:15 WIB", "mint": "5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump", "sym": "bSOL", "reason": "liq 8907<20k"}
+{"t": "2026-12-29 22:28:16 WIB", "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump", "sym": "PCT", "reason": "vol1h 25301<40k"}
+{"t": "2026-12-29 22:29:03 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "vol1h 82<40k"}
+{"t": "2026-12-29 22:29:50 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 129<40k"}
+{"t": "2026-12-29 22:30:36 WIB", "mint": "C9e5f4Y3sybh3wde2BW3NQUs5TK1JRyvcZAS32Gxpump", "sym": "Max", "reason": "liq 1401<20k"}
