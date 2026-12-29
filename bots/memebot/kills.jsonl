@@ -17190,3 +17190,5 @@
 {"t": "2026-12-30 04:35:05 WIB", "mint": "C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP", "sym": "CIV", "reason": "liq 0<20k"}
 {"t": "2026-12-30 04:35:52 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-30 04:36:38 WIB", "mint": "AkrgEtKZ9NGzG5nNesGwZLzxJuRcRauEczzJ1uoQSTRM", "sym": "STRMR", "reason": "liq 0<20k"}
+{"t": "2026-12-30 04:38:10 WIB", "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump", "sym": "BRIAN", "reason": "liq 16549<20k"}
+{"t": "2026-12-30 04:38:57 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 4233<40k"}
