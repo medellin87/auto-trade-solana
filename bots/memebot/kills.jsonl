@@ -15822,3 +15822,8 @@
 {"t": "2026-12-29 11:54:49 WIB", "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump", "sym": "warcoin", "reason": "liq 19909<20k"}
 {"t": "2026-12-29 11:54:51 WIB", "mint": "2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF", "sym": "TOMATO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-29 11:57:08 WIB", "mint": "3kgSRZzF4Mfv71QM1RoQ2CMCvBryEv8BYCe9yhaJpump", "sym": "CAMEO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-29 11:57:55 WIB", "mint": "BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump", "sym": "2026", "reason": "top10 65.0%>25"}
+{"t": "2026-12-29 11:58:41 WIB", "mint": "CHBEnQo1koHEk3Mi4dFhTaan2RiAQuNthwvVXBnhpump", "sym": "EXAMPLE", "reason": "vol1h 9<40k"}
+{"t": "2026-12-29 12:00:13 WIB", "mint": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe", "sym": "PEPAD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-29 12:00:14 WIB", "mint": "GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump", "sym": "AGI", "reason": "liq 1374<20k"}
+{"t": "2026-12-29 12:00:16 WIB", "mint": "4nVC2effhm8kp254o1AF5BXJdpv5JSfffzA5nKEfpump", "sym": "Orangutan", "reason": "vol1h 701<40k"}

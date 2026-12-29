@@ -1,8 +1,3 @@
-{"t": "2026-12-29 11:33:29 WIB", "mint": "5NJyq1PDUw7EGKY7crprHfeuTRc5Vz2PHWmvwYYvpump", "sym": "areola", "reason": "vol1h 6331<40k"}
-{"t": "2026-12-29 11:33:30 WIB", "mint": "AtYkV5Ac9BDaHkZ2PCNCkYpcqec96tEPAhsxaK9ipump", "sym": "Eugene", "reason": "vol1h 5797<40k"}
-{"t": "2026-12-29 11:35:02 WIB", "mint": "B6HPizALK4hdZcdVta6oZPTJH67Kgk6UCVrvhxe1pump", "sym": "LOKI", "reason": "vol1h 333<40k"}
-{"t": "2026-12-29 11:36:33 WIB", "mint": "GQ6grA3375WX7FWBCAX3NXEJ4WjUFvjcWcWii5NCHSom", "sym": "CATBERUS", "reason": "vol1h 230<40k"}
-{"t": "2026-12-29 11:38:05 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 2436<40k"}
 {"t": "2026-12-29 11:39:09 WIB", "mint": "GyAQmXdnbd6KEteCKCdLYbg2Hk8hADhu3PNzt4nqpump", "sym": "HOLDBACK", "reason": "vol1h 7<40k"}
 {"t": "2026-12-29 11:40:41 WIB", "mint": "CNf9262VovHeLNfgpwUSE19367vuxnbKZLGFBoHfpump", "sym": "ONE", "reason": "vol1h 0<40k"}
 {"t": "2026-12-29 11:40:43 WIB", "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump", "sym": "486", "reason": "vol1h 9720<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-29 11:54:49 WIB", "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump", "sym": "warcoin", "reason": "liq 19909<20k"}
 {"t": "2026-12-29 11:54:51 WIB", "mint": "2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF", "sym": "TOMATO", "reason": "vol1h 0<40k"}
 {"t": "2026-12-29 11:57:08 WIB", "mint": "3kgSRZzF4Mfv71QM1RoQ2CMCvBryEv8BYCe9yhaJpump", "sym": "CAMEO", "reason": "vol1h 0<40k"}
+{"t": "2026-12-29 11:57:55 WIB", "mint": "BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump", "sym": "2026", "reason": "top10 65.0%>25"}
+{"t": "2026-12-29 11:58:41 WIB", "mint": "CHBEnQo1koHEk3Mi4dFhTaan2RiAQuNthwvVXBnhpump", "sym": "EXAMPLE", "reason": "vol1h 9<40k"}
+{"t": "2026-12-29 12:00:13 WIB", "mint": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe", "sym": "PEPAD", "reason": "vol1h 0<40k"}
+{"t": "2026-12-29 12:00:14 WIB", "mint": "GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump", "sym": "AGI", "reason": "liq 1374<20k"}
+{"t": "2026-12-29 12:00:16 WIB", "mint": "4nVC2effhm8kp254o1AF5BXJdpv5JSfffzA5nKEfpump", "sym": "Orangutan", "reason": "vol1h 701<40k"}
