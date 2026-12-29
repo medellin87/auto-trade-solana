@@ -15562,3 +15562,7 @@
 {"t": "2026-12-29 08:52:27 WIB", "mint": "HMtKRnSNNNytqjYrW46DbBD8pHhuD13osr5jMA6mpump", "sym": "CASHBACK", "reason": "vol1h 6048<40k"}
 {"t": "2026-12-29 08:52:31 WIB", "mint": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump", "sym": "IF", "reason": "vol1h 1489<40k"}
 {"t": "2026-12-29 08:52:32 WIB", "mint": "2oqw8YjLJwsC7Y6pA5VKfZGLKRMQAs3yjbv9F4Ks7zeF", "sym": "TOMATO", "reason": "vol1h 1<40k"}
+{"t": "2026-12-29 08:54:04 WIB", "mint": "3kgSRZzF4Mfv71QM1RoQ2CMCvBryEv8BYCe9yhaJpump", "sym": "CAMEO", "reason": "vol1h 18815<40k"}
+{"t": "2026-12-29 08:54:06 WIB", "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump", "sym": "SUCHIR", "reason": "score 0.532<0.6"}
+{"t": "2026-12-29 08:54:07 WIB", "mint": "Fys8m6TBGBtAAi4BEt57CNMNEeWxEiNNXJAtkH89pump", "sym": "WINU", "reason": "liq 1208<20k"}
+{"t": "2026-12-29 08:54:54 WIB", "mint": "4CntWZjD2BEbqNuqAeVriTv8PhuRT3RQiQtVFhoTpump", "sym": "AFFIRM", "reason": "vol1h 22025<40k"}
