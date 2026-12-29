@@ -16600,3 +16600,6 @@
 {"t": "2026-12-29 21:58:39 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "liq 1576<20k"}
 {"t": "2026-12-29 21:59:26 WIB", "mint": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP", "sym": "reCash", "reason": "vol1h 128<40k"}
 {"t": "2026-12-29 21:59:27 WIB", "mint": "FLiZADJ7hLJ71TX2E8LNN5tikbHQ3EHcrecPNfySpump", "sym": "LUNARLINK", "reason": "vol1h 9<40k"}
+{"t": "2026-12-29 22:00:14 WIB", "mint": "C9e5f4Y3sybh3wde2BW3NQUs5TK1JRyvcZAS32Gxpump", "sym": "Max", "reason": "liq 17146<20k"}
+{"t": "2026-12-29 22:01:46 WIB", "mint": "Hmeju3J16Cbx1D6snGFNDGTV32AS9TYPaXyVYHBqpump", "sym": "2027", "reason": "vol1h 481<40k"}
+{"t": "2026-12-29 22:01:47 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 5557<40k"}
