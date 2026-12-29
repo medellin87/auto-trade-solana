@@ -16578,3 +16578,5 @@
 {"t": "2026-12-29 21:42:18 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 1168<40k"}
 {"t": "2026-12-29 21:43:50 WIB", "mint": "7dFAcjh6tZuJSo7ovUAuY73X7GvMt2aV1CnCMpMGpump", "sym": "EYE", "reason": "liq 13803<20k"}
 {"t": "2026-12-29 21:43:51 WIB", "mint": "3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ", "sym": "DCAY", "reason": "vol1h 21595<40k"}
+{"t": "2026-12-29 21:46:08 WIB", "mint": "3vpFiVmhBYLTE2KfoARmWQqzZoMUZ4BvUqJ24dqFpump", "sym": "Max", "reason": "liq 16454<20k"}
+{"t": "2026-12-29 21:46:10 WIB", "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump", "sym": "QUANT", "reason": "score 0.38<0.6"}
