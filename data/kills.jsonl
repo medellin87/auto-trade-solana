@@ -1,8 +1,3 @@
-{"t": "2026-12-30 05:40:04 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 2113<40k"}
-{"t": "2026-12-30 05:40:06 WIB", "mint": "73Gmk5Cwby9SGEL8KcMGiLZ1QFacsvGNYRsCHhn4pump", "sym": "PERPY", "reason": "vol1h 14957<40k"}
-{"t": "2026-12-30 05:40:52 WIB", "mint": "4cx9EUydy1mzUs5UnGi7gj329dWBj3yJmk8ph6Akpump", "sym": "EMM", "reason": "liq 0<20k"}
-{"t": "2026-12-30 05:41:39 WIB", "mint": "4q1GoqNx1L6JW4P36va252YvvJGgAq1EU6RP6RUZpets", "sym": "PETS", "reason": "vol1h 23758<40k"}
-{"t": "2026-12-30 05:41:41 WIB", "mint": "HCeT45qzi4XTgH22jJQg7Xobg9QG1nAX2WL9kCQqiMga", "sym": "PERSONA", "reason": "liq 4365<20k"}
 {"t": "2026-12-30 05:44:43 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 7856<40k"}
 {"t": "2026-12-30 05:45:30 WIB", "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX", "sym": "WOFL", "reason": "vol1h 15679<40k"}
 {"t": "2026-12-30 05:45:32 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2198<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-30 05:58:07 WIB", "mint": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump", "sym": "QZEC", "reason": "top10 31.1%>25"}
 {"t": "2026-12-30 05:58:54 WIB", "mint": "7j2L3wnpFKQkMvAtzrkkx2hqDesw6kMJZE9AHpvPpump", "sym": "SLIVERS", "reason": "vol1h 24527<40k"}
 {"t": "2026-12-30 05:59:40 WIB", "mint": "6k1CKD3xSFoWm2hGAEpXt1VFvmsDaMwSKZNWVVQEbskt", "sym": "baskt", "reason": "vol1h 16654<40k"}
+{"t": "2026-12-30 06:01:12 WIB", "mint": "4z8Y6MbTiEkco6zZnwCyeMZKSCjwTYJt59Uz6jQKpump", "sym": "SolanaOS", "reason": "vol1h 29364<40k"}
+{"t": "2026-12-30 06:01:13 WIB", "mint": "6o6HtCgw24haraF6sBj6e8MoFuYrMATNQkuM3o6Ppump", "sym": "WAR", "reason": "vol1h 12712<40k"}
+{"t": "2026-12-30 06:01:15 WIB", "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump", "sym": "SADCAT", "reason": "vol1h 462<40k"}
+{"t": "2026-12-30 06:02:02 WIB", "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump", "sym": "Max", "reason": "score 0.579<0.6"}
+{"t": "2026-12-30 06:02:49 WIB", "mint": "29Lwyf8F3P6jaLPKVXxWAMkk2xWnuFUNNCa78QuJpump", "sym": "gwoat", "reason": "vol1h 0<40k"}
