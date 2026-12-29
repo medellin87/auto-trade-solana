@@ -17148,3 +17148,6 @@
 {"t": "2026-12-30 04:09:05 WIB", "mint": "FoCFovXWDAbCPUv29ME5ArQmQmD3QqKPwghFmWRMpump", "sym": "2027", "reason": "vol1h 59<40k"}
 {"t": "2026-12-30 04:11:22 WIB", "mint": "D69K7CpWYCd3WxPsygBPBP9HoNdssAiEb2SRTWARfpcV", "sym": "ST", "reason": "liq 8019<20k"}
 {"t": "2026-12-30 04:11:24 WIB", "mint": "4x4m7uecVP5MvUDfiChT1osWGDbYNSYGCUKjPWqApump", "sym": "TEST", "reason": "vol1h 8378<40k"}
+{"t": "2026-12-30 04:12:55 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 4489<40k"}
+{"t": "2026-12-30 04:14:27 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1509<40k"}
+{"t": "2026-12-30 04:14:30 WIB", "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX", "sym": "WOFL", "reason": "score 0.201<0.6"}
