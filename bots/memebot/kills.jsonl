@@ -17200,3 +17200,7 @@
 {"t": "2026-12-30 04:46:03 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 2688<40k"}
 {"t": "2026-12-30 04:46:05 WIB", "mint": "34Jz8bcs9CBsx4doEG1zHMBoAjNiRvCqeqThWnjVpump", "sym": "WDOG", "reason": "vol1h 12<40k"}
 {"t": "2026-12-30 04:46:06 WIB", "mint": "BeXastreHh4KkM1zhAm8stVgdyj4AogoRu3318iBpump", "sym": "GAPS", "reason": "liq 0<20k"}
+{"t": "2026-12-30 04:48:23 WIB", "mint": "C5DfHg8ioPvHGtzK8ECxr7N8cXSATeX7P9vU7MpGpump", "sym": "M", "reason": "vol1h 1193<40k"}
+{"t": "2026-12-30 04:48:25 WIB", "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump", "sym": "mimbo", "reason": "liq 14750<20k"}
+{"t": "2026-12-30 04:49:11 WIB", "mint": "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump", "sym": "2028", "reason": "vol1h 3755<40k"}
+{"t": "2026-12-30 04:49:13 WIB", "mint": "3syNzHvsPCnRrjB4XAe9s8JvtmLigfJHvfe9zG3Gpump", "sym": "LIVEWORK", "reason": "vol1h 51<40k"}
