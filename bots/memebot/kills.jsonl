@@ -19573,3 +19573,7 @@
 {"t": "2026-12-31 05:36:07 WIB", "mint": "Gug9hFh8UqKsags3DzNXFGmtLe1e4SBbBA3YsnzNpump", "sym": "\ud83d\udd25", "reason": "liq 1258<20k"}
 {"t": "2026-12-31 05:36:09 WIB", "mint": "7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump", "sym": "pumployed", "reason": "liq 12290<20k"}
 {"t": "2026-12-31 05:36:55 WIB", "mint": "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion", "sym": "RooWif", "reason": "vol1h 5095<40k"}
+{"t": "2026-12-31 05:38:27 WIB", "mint": "6JWvPD3rbMn4eQBLePors7txtskdP3dpRUN3G1U3pump", "sym": "MMM", "reason": "vol1h 2198<40k"}
+{"t": "2026-12-31 05:40:01 WIB", "mint": "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump", "sym": "SOCK", "reason": "score 0.48<0.6"}
+{"t": "2026-12-31 05:40:04 WIB", "mint": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump", "sym": "POPEMAX", "reason": "top10 41.9%>25"}
+{"t": "2026-12-31 05:40:05 WIB", "mint": "6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump", "sym": "PFN", "reason": "vol1h 29616<40k"}
