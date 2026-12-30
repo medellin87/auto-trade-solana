@@ -19666,3 +19666,5 @@
 {"t": "2026-12-31 06:36:06 WIB", "mint": "64w6jQJB96x9TMTeLgu5pC3rTGwdtAKXQQXHs6E6CURV", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-31 06:36:52 WIB", "mint": "Gug9hFh8UqKsags3DzNXFGmtLe1e4SBbBA3YsnzNpump", "sym": "\ud83d\udd25", "reason": "vol1h 20<40k"}
 {"t": "2026-12-31 06:36:54 WIB", "mint": "7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump", "sym": "pumployed", "reason": "vol1h 22245<40k"}
+{"t": "2026-12-31 06:37:41 WIB", "mint": "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion", "sym": "RooWif", "reason": "vol1h 4707<40k"}
+{"t": "2026-12-31 06:39:12 WIB", "mint": "9wmeF2dgsJWAUUGbpc66Z6JHmFyCArWanvCtfDYpump", "sym": "BMAX", "reason": "liq 1253<20k"}
