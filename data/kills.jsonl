@@ -1,9 +1,3 @@
-{"t": "2026-12-30 07:51:52 WIB", "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump", "sym": "SIR", "reason": "vol1h 35347<40k"}
-{"t": "2026-12-30 07:52:39 WIB", "mint": "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump", "sym": "2028", "reason": "vol1h 900<40k"}
-{"t": "2026-12-30 07:53:25 WIB", "mint": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP", "sym": "UNION DUES", "reason": "vol1h 563<40k"}
-{"t": "2026-12-30 07:54:12 WIB", "mint": "12XJCbYGnbKjBM9WmYFpioDdGA9TTPJzt8HYqiyKpump", "sym": "bub", "reason": "liq 0<20k"}
-{"t": "2026-12-30 07:54:59 WIB", "mint": "2SPtjCi3Tq9e8SweGKkHrmhpp7TGYYXDJf84A7zM9UEX", "sym": "TAKESIDE", "reason": "vol1h 9737<40k"}
-{"t": "2026-12-30 07:55:00 WIB", "mint": "4Yfo9pGahNAJQ8HxFu9K5651NfuYkPRQWhHitBDHpump", "sym": "GROK", "reason": "liq 1236<20k"}
 {"t": "2026-12-30 07:55:02 WIB", "mint": "3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ", "sym": "DCAY", "reason": "vol1h 1<40k"}
 {"t": "2026-12-30 07:56:33 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 1388<40k"}
 {"t": "2026-12-30 07:56:35 WIB", "mint": "4R9zQwkdNHEVN4BmnL7uutDu3aUPKNALhigskeompump", "sym": "GG", "reason": "vol1h 20511<40k"}
@@ -28,3 +22,9 @@
 {"t": "2026-12-30 08:09:58 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "vol1h 0<40k"}
 {"t": "2026-12-30 08:12:17 WIB", "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump", "sym": "BRIAN", "reason": "top10 35.6%>25"}
 {"t": "2026-12-30 08:12:19 WIB", "mint": "6khVD5sUsCn4n7VFgyQGtBkfKVj4QmXPC8qXtRrhpump", "sym": "STREAM", "reason": "liq 0<20k"}
+{"t": "2026-12-30 08:13:05 WIB", "mint": "Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump", "sym": "OBL", "reason": "vol1h 2405<40k"}
+{"t": "2026-12-30 08:13:07 WIB", "mint": "8AsSsQVYMdGg3pkjLG1ibuYMmyjya5991bCabgjwordy", "sym": "WORDY", "reason": "vol1h 97<40k"}
+{"t": "2026-12-30 08:13:08 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 784<40k"}
+{"t": "2026-12-30 08:13:55 WIB", "mint": "3SqUDibFnXK9NFiqYeeXn85nYacYGSSSTi5EoyRdBZ4K", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-30 08:14:42 WIB", "mint": "8djL73pAGMmHP4oXauPBHSoVJardSEz42xACJY5jc3bm", "sym": "SORE", "reason": "vol1h 12<40k"}
+{"t": "2026-12-30 08:15:28 WIB", "mint": "CutEXvt7zGnQP3E5CJTzvPhHfopCHJKy9xjMAP1Vpump", "sym": "Payload", "reason": "vol1h 51<40k"}
