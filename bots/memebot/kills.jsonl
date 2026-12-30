@@ -19577,3 +19577,6 @@
 {"t": "2026-12-31 05:40:01 WIB", "mint": "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump", "sym": "SOCK", "reason": "score 0.48<0.6"}
 {"t": "2026-12-31 05:40:04 WIB", "mint": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump", "sym": "POPEMAX", "reason": "top10 41.9%>25"}
 {"t": "2026-12-31 05:40:05 WIB", "mint": "6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump", "sym": "PFN", "reason": "vol1h 29616<40k"}
+{"t": "2026-12-31 05:41:37 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 3427<40k"}
+{"t": "2026-12-31 05:43:54 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 5096<40k"}
+{"t": "2026-12-31 05:43:55 WIB", "mint": "G8cQ8D3X9bkHJdQQp8bvrqt8ErcE54bQNx4HUCbzpump", "sym": "y=0.6\u00d7e\u02e3", "reason": "vol1h 2<40k"}
