@@ -19532,3 +19532,7 @@
 {"t": "2026-12-31 05:10:55 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 5414<40k"}
 {"t": "2026-12-31 05:13:12 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 2264<40k"}
 {"t": "2026-12-31 05:13:14 WIB", "mint": "G8cQ8D3X9bkHJdQQp8bvrqt8ErcE54bQNx4HUCbzpump", "sym": "y=0.6\u00d7e\u02e3", "reason": "vol1h 6<40k"}
+{"t": "2026-12-31 05:14:46 WIB", "mint": "4bmZnaBT7wj1SbkdXo7ci2578r8KMdYFZQzcvovgpump", "sym": "N\u016a", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 05:14:47 WIB", "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump", "sym": "FIDEL", "reason": "vol1h 15719<40k"}
+{"t": "2026-12-31 05:14:49 WIB", "mint": "2QE3LfLMYFvmxdtHM89n8EZuiMx5AVpbQY2eozDWpump", "sym": "PUMPBALL", "reason": "liq 0<20k"}
+{"t": "2026-12-31 05:15:35 WIB", "mint": "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc", "sym": "AXQ", "reason": "vol1h 0<40k"}
