@@ -17511,3 +17511,8 @@
 {"t": "2026-12-30 08:13:55 WIB", "mint": "3SqUDibFnXK9NFiqYeeXn85nYacYGSSSTi5EoyRdBZ4K", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-30 08:14:42 WIB", "mint": "8djL73pAGMmHP4oXauPBHSoVJardSEz42xACJY5jc3bm", "sym": "SORE", "reason": "vol1h 12<40k"}
 {"t": "2026-12-30 08:15:28 WIB", "mint": "CutEXvt7zGnQP3E5CJTzvPhHfopCHJKy9xjMAP1Vpump", "sym": "Payload", "reason": "vol1h 51<40k"}
+{"t": "2026-12-30 08:16:15 WIB", "mint": "8FSvuKjFjvh2jxEhYCjaJDZ7wk8DsfK6VkGL1DxSbuzz", "sym": "CALL", "reason": "vol1h 680<40k"}
+{"t": "2026-12-30 08:17:01 WIB", "mint": "4xT2QV6d32DfY5KmJGAZokUGBtzNH2GgA4v4dTCRpump", "sym": "ZECCA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-30 08:17:03 WIB", "mint": "BnkUuR8V3rqyDdvEfptLxRWfaipmUYGVym6URLWz4Tm9", "sym": "GHZ", "reason": "vol1h 3336<40k"}
+{"t": "2026-12-30 08:17:50 WIB", "mint": "BJ8X5b9HjN3oinCupfNRyCJR7NQYKtZkGdPnK6m5pump", "sym": "MAUSBOT", "reason": "liq 0<20k"}
+{"t": "2026-12-30 08:17:51 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 804<40k"}

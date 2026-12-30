@@ -1,8 +1,3 @@
-{"t": "2026-12-30 07:55:02 WIB", "mint": "3DcrnFTuYgit8K5jut7Gc17N15i85hUeD8VBgMHcg1ZQ", "sym": "DCAY", "reason": "vol1h 1<40k"}
-{"t": "2026-12-30 07:56:33 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 1388<40k"}
-{"t": "2026-12-30 07:56:35 WIB", "mint": "4R9zQwkdNHEVN4BmnL7uutDu3aUPKNALhigskeompump", "sym": "GG", "reason": "vol1h 20511<40k"}
-{"t": "2026-12-30 07:57:22 WIB", "mint": "8JEtEq7VFS5wugFPyZDeHTB9GVgDVWuCfdfcF716pump", "sym": "MIKO", "reason": "vol1h 6659<40k"}
-{"t": "2026-12-30 07:57:23 WIB", "mint": "vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump", "sym": "REKT", "reason": "vol1h 296<40k"}
 {"t": "2026-12-30 07:58:12 WIB", "mint": "HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump", "sym": "DEATH", "reason": "vol1h 1113<40k"}
 {"t": "2026-12-30 07:58:59 WIB", "mint": "9D33uDuQXxEcqo1xoNUPdoJrxwgChgYqTwqPJ4zBpump", "sym": "RAKE", "reason": "vol1h 7866<40k"}
 {"t": "2026-12-30 07:59:00 WIB", "mint": "DocyqSva3rkvP77UzF9BPzK8YDyUR2UZH8RrGrtgzGyq", "sym": "Tuly", "reason": "vol1h 611<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-30 08:13:55 WIB", "mint": "3SqUDibFnXK9NFiqYeeXn85nYacYGSSSTi5EoyRdBZ4K", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-30 08:14:42 WIB", "mint": "8djL73pAGMmHP4oXauPBHSoVJardSEz42xACJY5jc3bm", "sym": "SORE", "reason": "vol1h 12<40k"}
 {"t": "2026-12-30 08:15:28 WIB", "mint": "CutEXvt7zGnQP3E5CJTzvPhHfopCHJKy9xjMAP1Vpump", "sym": "Payload", "reason": "vol1h 51<40k"}
+{"t": "2026-12-30 08:16:15 WIB", "mint": "8FSvuKjFjvh2jxEhYCjaJDZ7wk8DsfK6VkGL1DxSbuzz", "sym": "CALL", "reason": "vol1h 680<40k"}
+{"t": "2026-12-30 08:17:01 WIB", "mint": "4xT2QV6d32DfY5KmJGAZokUGBtzNH2GgA4v4dTCRpump", "sym": "ZECCA", "reason": "vol1h 0<40k"}
+{"t": "2026-12-30 08:17:03 WIB", "mint": "BnkUuR8V3rqyDdvEfptLxRWfaipmUYGVym6URLWz4Tm9", "sym": "GHZ", "reason": "vol1h 3336<40k"}
+{"t": "2026-12-30 08:17:50 WIB", "mint": "BJ8X5b9HjN3oinCupfNRyCJR7NQYKtZkGdPnK6m5pump", "sym": "MAUSBOT", "reason": "liq 0<20k"}
+{"t": "2026-12-30 08:17:51 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 804<40k"}
