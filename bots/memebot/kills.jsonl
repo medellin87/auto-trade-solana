@@ -17553,3 +17553,9 @@
 {"t": "2026-12-30 08:38:21 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 17641<40k"}
 {"t": "2026-12-30 08:39:07 WIB", "mint": "DHcsQ1J38XspZSDnUgiXvASdUKGt7BSDiMj9QU1vpump", "sym": "QHEDGE", "reason": "liq 6640<20k"}
 {"t": "2026-12-30 08:39:54 WIB", "mint": "Apb5e1yEVEaUyb82358WcZMEuo4DqXL471cKBKDfMRBL", "sym": "MRBL", "reason": "vol1h 29550<40k"}
+{"t": "2026-12-30 08:40:41 WIB", "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump", "sym": "AI", "reason": "score 0.451<0.6"}
+{"t": "2026-12-30 08:40:43 WIB", "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump", "sym": "SI", "reason": "vol1h 0<40k"}
+{"t": "2026-12-30 08:40:46 WIB", "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump", "sym": "QUINNIE", "reason": "score 0.501<0.6"}
+{"t": "2026-12-30 08:42:19 WIB", "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump", "sym": "BRIAN", "reason": "top10 34.4%>25"}
+{"t": "2026-12-30 08:42:20 WIB", "mint": "6khVD5sUsCn4n7VFgyQGtBkfKVj4QmXPC8qXtRrhpump", "sym": "STREAM", "reason": "liq 0<20k"}
+{"t": "2026-12-30 08:43:07 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 620<40k"}
