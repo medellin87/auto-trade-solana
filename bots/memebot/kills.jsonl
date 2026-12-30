@@ -19683,3 +19683,7 @@
 {"t": "2026-12-31 06:50:52 WIB", "mint": "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump", "sym": "MM", "reason": "top10 32.4%>25"}
 {"t": "2026-12-31 06:51:39 WIB", "mint": "3j3KnogEzTQACRH9ggXGcnfKgUsDTtkSmGFKuQ9Cpump", "sym": "PLEDGE", "reason": "vol1h 0<40k"}
 {"t": "2026-12-31 06:51:40 WIB", "mint": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump", "sym": "7M", "reason": "vol1h 1978<40k"}
+{"t": "2026-12-31 06:52:27 WIB", "mint": "A9E2AopuG56LWYiXsvGLLTcLjUjQ539PY6k5Fhfepump", "sym": "KABUTO", "reason": "vol1h 473<40k"}
+{"t": "2026-12-31 06:53:14 WIB", "mint": "vanityKkymu755fz1tbPX9UxD58NrVPrtHg9Yw6Njrm", "sym": "VANITY", "reason": "vol1h 30<40k"}
+{"t": "2026-12-31 06:53:15 WIB", "mint": "Afbgsv8dVoNSb5fK1risXmCnxjbxms7XbNB3bQRapump", "sym": "BSKT", "reason": "vol1h 3<40k"}
+{"t": "2026-12-31 06:54:02 WIB", "mint": "DQpwL8wSFpkWwrwFhyty1oSUk3yLDHSanzJScXUGpump", "sym": "HORSEFLY", "reason": "vol1h 11138<40k"}
