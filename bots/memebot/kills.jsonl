@@ -17663,3 +17663,7 @@
 {"t": "2026-12-30 09:41:35 WIB", "mint": "5hA6zSNjFJpYHskw5Nrf73d99q1rNV38iEWfAS3tpump", "sym": "AGENTS", "reason": "liq 0<20k"}
 {"t": "2026-12-30 09:41:37 WIB", "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump", "sym": "QUINNIE", "reason": "score 0.227<0.6"}
 {"t": "2026-12-30 09:41:39 WIB", "mint": "FeFTFZAeQNMLHDzuGpWHUzfey87nbxbuxkY2Q1khbond", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-30 09:42:27 WIB", "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump", "sym": "BRIAN", "reason": "top10 35.0%>25"}
+{"t": "2026-12-30 09:42:29 WIB", "mint": "6khVD5sUsCn4n7VFgyQGtBkfKVj4QmXPC8qXtRrhpump", "sym": "STREAM", "reason": "vol1h 218<40k"}
+{"t": "2026-12-30 09:43:15 WIB", "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump", "sym": "WUF", "reason": "vol1h 171<40k"}
+{"t": "2026-12-30 09:44:47 WIB", "mint": "3SqUDibFnXK9NFiqYeeXn85nYacYGSSSTi5EoyRdBZ4K", "sym": "?", "reason": "no solana pair"}
