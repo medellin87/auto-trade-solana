@@ -19025,3 +19025,7 @@
 {"t": "2026-12-31 00:08:00 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1884<40k"}
 {"t": "2026-12-31 00:08:46 WIB", "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump", "sym": "FIDEL", "reason": "vol1h 6037<40k"}
 {"t": "2026-12-31 00:08:48 WIB", "mint": "H1kLrWMoZ8xsE4F6eAs91CowioL2n4nCwfyEcPNwpump", "sym": "SCROLL", "reason": "vol1h 244<40k"}
+{"t": "2026-12-31 00:10:19 WIB", "mint": "9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump", "sym": "WORTHLESS", "reason": "vol1h 5041<40k"}
+{"t": "2026-12-31 00:11:51 WIB", "mint": "8B264sUWsCtp4ZxX5yzxtqjYLcqW7axoiiWdgRsorion", "sym": "AIK", "reason": "vol1h 3042<40k"}
+{"t": "2026-12-31 00:11:53 WIB", "mint": "HEdo4BvLKkM9SspavYVnc3piYgY6SfFBgarqBnDQpump", "sym": "FELON", "reason": "liq 1431<20k"}
+{"t": "2026-12-31 00:11:54 WIB", "mint": "ARwX6ZxDiocE1FnxMLdExfQ2JM4fsv1Mmu3pXQajpump", "sym": "PENNY", "reason": "vol1h 13690<40k"}
