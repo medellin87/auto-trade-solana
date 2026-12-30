@@ -19625,3 +19625,5 @@
 {"t": "2026-12-31 06:10:08 WIB", "mint": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump", "sym": "POPEMAX", "reason": "rugcheck data unavailable"}
 {"t": "2026-12-31 06:10:09 WIB", "mint": "6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump", "sym": "PFN", "reason": "liq 16422<20k"}
 {"t": "2026-12-31 06:11:41 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 2807<40k"}
+{"t": "2026-12-31 06:12:28 WIB", "mint": "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump", "sym": "CRYPTOK", "reason": "vol1h 19875<40k"}
+{"t": "2026-12-31 06:13:59 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 7801<40k"}
