@@ -1,8 +1,3 @@
-{"t": "2026-12-30 16:10:18 WIB", "mint": "7tXVvKQwCC147u7WSdJ1qAce3x8v8ffTosBG5Jaspump", "sym": "SNIBBU", "reason": "vol1h 25040<40k"}
-{"t": "2026-12-30 16:10:19 WIB", "mint": "HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump", "sym": "RUSH", "reason": "liq 7817<20k"}
-{"t": "2026-12-30 16:11:06 WIB", "mint": "HKs5jHYyjDejdkt9G539hhdJCb6NPN4Ve5GRVHnMpump", "sym": "MM", "reason": "vol1h 39171<40k"}
-{"t": "2026-12-30 16:11:07 WIB", "mint": "BfyMzjaAxYLRu4nnxtP9EuPN9kkCJ7GB1Xxh4PShpump", "sym": "Swan", "reason": "liq 0<20k"}
-{"t": "2026-12-30 16:11:54 WIB", "mint": "7Maqdhr9Qg1vP7caC7VghPA99UVQZWtDkK4X2yXspump", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-30 16:12:40 WIB", "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump", "sym": "Max", "reason": "vol1h 0<40k"}
 {"t": "2026-12-30 16:12:42 WIB", "mint": "2c9P1qnDdtaQs14RVawFotDaJ5Rzv6KwpRdjKPRPpump", "sym": "68", "reason": "vol1h 56<40k"}
 {"t": "2026-12-30 16:13:28 WIB", "mint": "3LxzbCZAPPri1VHf1XoMVQY5GRVNxaWyWqcYXrsupump", "sym": "NOVA", "reason": "vol1h 1029<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-30 16:27:30 WIB", "mint": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe", "sym": "PEPAD", "reason": "vol1h 0<40k"}
 {"t": "2026-12-30 16:28:17 WIB", "mint": "8XpdzjgPoSvE2Hn9DHk1eVsWv76utEzh37WijHfapump", "sym": "Coin", "reason": "vol1h 38<40k"}
 {"t": "2026-12-30 16:28:18 WIB", "mint": "D4zExDYya22LjuoAimdsmRLKGNGqJXd7SCAqQe3apump", "sym": "CRAZY", "reason": "vol1h 0<40k"}
+{"t": "2026-12-30 16:29:05 WIB", "mint": "3SN4WNZpvir4jSEXu3vJcgvwFDvRCRRnKvZxaYqipump", "sym": "PERMA", "reason": "vol1h 37443<40k"}
+{"t": "2026-12-30 16:30:36 WIB", "mint": "FkvFAAnWUC41umCx2RtLszerAKGDaNJM4tMaHVUoBURN", "sym": "BURN2027", "reason": "vol1h 180<40k"}
+{"t": "2026-12-30 16:31:23 WIB", "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump", "sym": "FIDEL", "reason": "vol1h 31803<40k"}
+{"t": "2026-12-30 16:31:25 WIB", "mint": "BUChYdAKKajPof83xHVWV1uKZQSwwg5pAn5onBgzpump", "sym": "CCGTA6", "reason": "vol1h 0<40k"}
+{"t": "2026-12-30 16:31:26 WIB", "mint": "4KLzDc4Ra3DPnVziWXs1yHxdXQmWGb95s3jn7uxMpump", "sym": "Chunke", "reason": "vol1h 7<40k"}
