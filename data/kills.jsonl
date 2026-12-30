@@ -1,8 +1,3 @@
-{"t": "2026-12-30 20:31:24 WIB", "mint": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe", "sym": "PEPAD", "reason": "vol1h 319<40k"}
-{"t": "2026-12-30 20:32:11 WIB", "mint": "D4zExDYya22LjuoAimdsmRLKGNGqJXd7SCAqQe3apump", "sym": "CRAZY", "reason": "vol1h 8<40k"}
-{"t": "2026-12-30 20:34:28 WIB", "mint": "FkvFAAnWUC41umCx2RtLszerAKGDaNJM4tMaHVUoBURN", "sym": "BURN2027", "reason": "vol1h 307<40k"}
-{"t": "2026-12-30 20:34:29 WIB", "mint": "4YMTFM7xstnRqUGFLwZURQ42wW737rbCMV5reG7sSJsf", "sym": "?", "reason": "no solana pair"}
-{"t": "2026-12-30 20:34:31 WIB", "mint": "7mSgpkEtHZXoWrzqhex4jdCeXGNWQxo8hy1tS8N9pump", "sym": "Zoie", "reason": "liq 9952<20k"}
 {"t": "2026-12-30 20:35:17 WIB", "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump", "sym": "FIDEL", "reason": "vol1h 5957<40k"}
 {"t": "2026-12-30 20:35:19 WIB", "mint": "J4CtARARVFrGiFLp6tVDLJNwAE3DEaeZSbxEgbZ8pump", "sym": "ALTANNAR", "reason": "liq 18310<20k"}
 {"t": "2026-12-30 20:35:20 WIB", "mint": "BUChYdAKKajPof83xHVWV1uKZQSwwg5pAn5onBgzpump", "sym": "CCGTA6", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-30 20:47:07 WIB", "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump", "sym": "Max", "reason": "vol1h 13<40k"}
 {"t": "2026-12-30 20:47:53 WIB", "mint": "3LxzbCZAPPri1VHf1XoMVQY5GRVNxaWyWqcYXrsupump", "sym": "NOVA", "reason": "vol1h 1309<40k"}
 {"t": "2026-12-30 20:48:40 WIB", "mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump", "sym": "Claudinator", "reason": "LP locked 69%<90"}
+{"t": "2026-12-30 20:49:27 WIB", "mint": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump", "sym": "Wifyear", "reason": "vol1h 1<40k"}
+{"t": "2026-12-30 20:50:13 WIB", "mint": "5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump", "sym": "DRIPNODE", "reason": "vol1h 2<40k"}
+{"t": "2026-12-30 20:50:15 WIB", "mint": "VEwDrPgckR5zjtf6MFzivrKexMED7cEUtuth2S6pump", "sym": "Graveyard", "reason": "liq 0<20k"}
+{"t": "2026-12-30 20:51:01 WIB", "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump", "sym": "MM", "reason": "liq 15921<20k"}
+{"t": "2026-12-30 20:51:03 WIB", "mint": "6mEXx4pSrxwnCM9RkRXHgiXvPMBpwdfxxNzm8FjTGokX", "sym": "RETIRE", "reason": "vol1h 170<40k"}
