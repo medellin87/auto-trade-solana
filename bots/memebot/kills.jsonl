@@ -19621,3 +19621,7 @@
 {"t": "2026-12-31 06:06:57 WIB", "mint": "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion", "sym": "RooWif", "reason": "vol1h 4903<40k"}
 {"t": "2026-12-31 06:08:28 WIB", "mint": "6JWvPD3rbMn4eQBLePors7txtskdP3dpRUN3G1U3pump", "sym": "MMM", "reason": "vol1h 2022<40k"}
 {"t": "2026-12-31 06:08:30 WIB", "mint": "9wmeF2dgsJWAUUGbpc66Z6JHmFyCArWanvCtfDYpump", "sym": "BMAX", "reason": "liq 1369<20k"}
+{"t": "2026-12-31 06:10:04 WIB", "mint": "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump", "sym": "SOCK", "reason": "rugcheck data unavailable"}
+{"t": "2026-12-31 06:10:08 WIB", "mint": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump", "sym": "POPEMAX", "reason": "rugcheck data unavailable"}
+{"t": "2026-12-31 06:10:09 WIB", "mint": "6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump", "sym": "PFN", "reason": "liq 16422<20k"}
+{"t": "2026-12-31 06:11:41 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 2807<40k"}
