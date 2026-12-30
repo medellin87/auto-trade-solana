@@ -19671,3 +19671,6 @@
 {"t": "2026-12-31 06:40:46 WIB", "mint": "6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump", "sym": "PFN", "reason": "liq 8845<20k"}
 {"t": "2026-12-31 06:42:18 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 914<40k"}
 {"t": "2026-12-31 06:43:05 WIB", "mint": "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump", "sym": "CRYPTOK", "reason": "liq 16786<20k"}
+{"t": "2026-12-31 06:44:36 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 4209<40k"}
+{"t": "2026-12-31 06:46:08 WIB", "mint": "4bmZnaBT7wj1SbkdXo7ci2578r8KMdYFZQzcvovgpump", "sym": "N\u016a", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 06:46:10 WIB", "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump", "sym": "FIDEL", "reason": "vol1h 2958<40k"}
