@@ -1,7 +1,3 @@
-{"t": "2026-12-30 13:15:21 WIB", "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump", "sym": "BRIAN", "reason": "vol1h 4237<40k"}
-{"t": "2026-12-30 13:15:23 WIB", "mint": "Cw834YgeTzZ8YHBj4YMAjCGsgD4aEeDMmLJUgiwepump", "sym": "NOCAP", "reason": "vol1h 4026<40k"}
-{"t": "2026-12-30 13:16:54 WIB", "mint": "2rLR6D4kNN3qhuv5e3jJFkjA8JF5ALex6rRX6jPupump", "sym": "\u00bd", "reason": "vol1h 660<40k"}
-{"t": "2026-12-30 13:18:26 WIB", "mint": "9LoPCdBqHtujn6KqwmEomYPvVkr98eJTT5wrHeXTpump", "sym": "100M", "reason": "vol1h 2980<40k"}
 {"t": "2026-12-30 13:19:13 WIB", "mint": "8H8kDNvzMnosKwNsbv1m7ce2AyZZucnWh4bJWfX2pump", "sym": "7M", "reason": "vol1h 12720<40k"}
 {"t": "2026-12-30 13:19:59 WIB", "mint": "Y5hGU8e72NczgzcLhTF6zkqSHKH9hLaycBtjhXDpump", "sym": "1", "reason": "vol1h 17156<40k"}
 {"t": "2026-12-30 13:23:01 WIB", "mint": "A8R5jv7vewX14uSsqsK3scRdDpVxSkNntvdv9NjWpump", "sym": "0", "reason": "vol1h 347<40k"}
@@ -28,3 +24,7 @@
 {"t": "2026-12-30 13:34:50 WIB", "mint": "hDpn6kRdqTn6AgdDc1UAgL6uhjjjfpXPJh7hLqnpump", "sym": "Catholic", "reason": "vol1h 21662<40k"}
 {"t": "2026-12-30 13:34:51 WIB", "mint": "9CXkNLZuLMCtnuVRpAQ1apWiEYUAC8QSx3h7HGKopump", "sym": "1", "reason": "vol1h 332<40k"}
 {"t": "2026-12-30 13:35:38 WIB", "mint": "GAmqJcvYeJx1bt8X5XcetNMjPKQVz2zYz4L31etNpump", "sym": "KABUTOSHI", "reason": "vol1h 31<40k"}
+{"t": "2026-12-30 13:36:25 WIB", "mint": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump", "sym": "QZEC", "reason": "vol1h 29<40k"}
+{"t": "2026-12-30 13:37:11 WIB", "mint": "9TagDwKS89Rmg5kmB2oqo6SRn5FpH4d7ThyEjKGq3SYT", "sym": "BLOCK", "reason": "vol1h 0<40k"}
+{"t": "2026-12-30 13:37:58 WIB", "mint": "2HTZ1VHLPocyMc7qWShqa9GCRM7PJhKr3oFvkvx4pump", "sym": "DONATING", "reason": "liq 0<20k"}
+{"t": "2026-12-30 13:38:00 WIB", "mint": "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump", "sym": "PEPEF", "reason": "vol1h 2905<40k"}
