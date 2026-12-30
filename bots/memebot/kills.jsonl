@@ -19552,3 +19552,10 @@
 {"t": "2026-12-31 05:25:46 WIB", "mint": "DJVQcLW9VuiPhNzrSbxBkHQDaisGJLSYyHPjt3EPpump", "sym": "SINN", "reason": "liq 0<20k"}
 {"t": "2026-12-31 05:25:47 WIB", "mint": "9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT", "sym": "RATMM", "reason": "vol1h 243<40k"}
 {"t": "2026-12-31 05:25:49 WIB", "mint": "4jWBwWG6T4K99RbMtACWsXvmGVqsvSJmfDVBbF2Mpump", "sym": "BABYMAX", "reason": "liq 0<20k"}
+{"t": "2026-12-31 05:26:35 WIB", "mint": "8HzL8naU9BFzFxmHfZ9o3oQH8d82pT9hKpHuNqYKpump", "sym": "Paidper", "reason": "vol1h 23840<40k"}
+{"t": "2026-12-31 05:27:22 WIB", "mint": "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c", "sym": "dank", "reason": "vol1h 312<40k"}
+{"t": "2026-12-31 05:27:23 WIB", "mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump", "sym": "Claudinator", "reason": "vol1h 231<40k"}
+{"t": "2026-12-31 05:27:25 WIB", "mint": "4Nrs7CusJG4TdpNzNTUzYbcdqq5W9PJKc3pZ3Uedpump", "sym": "CRIMEYEAR", "reason": "vol1h 2<40k"}
+{"t": "2026-12-31 05:28:12 WIB", "mint": "9Hn9ofE1oNVUnBoAckfK8rWKxRYZTuyYV6LsDvuhpump", "sym": "\ud83d\udd25", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 05:28:13 WIB", "mint": "4jTEgyNurC2HWYkQLJHZ9Z5gDbSMPLq2LpupGbSYiCKQ", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-31 05:29:00 WIB", "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump", "sym": "SIR", "reason": "vol1h 942<40k"}
