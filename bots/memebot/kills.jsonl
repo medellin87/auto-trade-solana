@@ -16416,3 +16416,6 @@
 {"t": "2027-01-01 02:00:16 WIB", "mint": "7QGUEj4ZUe4teAmEHfN3YFAEJTqGdRUjWwMaZs7Epump", "sym": "1st", "reason": "liq 11635<20k"}
 {"t": "2027-01-01 02:00:18 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 02:02:35 WIB", "mint": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump", "sym": "LUNARIANS", "reason": "vol1h 106<40k"}
+{"t": "2027-01-01 02:04:06 WIB", "mint": "Gx3LV2cSzMMRtg7YVfihyfvKoC5KWoaKA4tRcPhcpump", "sym": "suit", "reason": "liq 6272<20k"}
+{"t": "2027-01-01 02:04:53 WIB", "mint": "Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump", "sym": "ATOMS", "reason": "vol1h 3887<40k"}
+{"t": "2027-01-01 02:06:25 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 86<40k"}
