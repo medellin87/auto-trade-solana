@@ -15737,3 +15737,5 @@
 {"t": "2026-12-31 18:00:58 WIB", "mint": "Gk1JHkunguKPVYCQ5nij2vs3p7QVU2ZWHgyuNrtppump", "sym": "Holdyear", "reason": "vol1h 2<40k"}
 {"t": "2026-12-31 18:01:45 WIB", "mint": "AHGNz4U9zW75fxHgVmxQ6hxakCLCMmEGtHpfi4ebpump", "sym": "BOOP", "reason": "vol1h 56<40k"}
 {"t": "2026-12-31 18:01:46 WIB", "mint": "J33b5uCL98eKCkyQnXkbEtkDfViPsE1e5UHcRdtGtN9Y", "sym": "2027", "reason": "liq 4965<20k"}
+{"t": "2026-12-31 18:03:18 WIB", "mint": "C2gnMi4ZEhRmgtwvMvmZ1FVDtpmZAV1TxX9jR1C2pump", "sym": "bob", "reason": "vol1h 48<40k"}
+{"t": "2026-12-31 18:03:19 WIB", "mint": "4yhgCHqYuenxHgngxn8LrzJNZR9oVNGmD5QDhCLRpump", "sym": "BRAIN", "reason": "vol1h 33<40k"}
