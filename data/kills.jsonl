@@ -1,8 +1,3 @@
-{"t": "2026-12-31 21:20:19 WIB", "mint": "B19BV2XfNYPtyn4q49wmzxaVnWbjCY8z2t6Kn46Chewn", "sym": "HEWN", "reason": "vol1h 4332<40k"}
-{"t": "2026-12-31 21:20:21 WIB", "mint": "HcjgcsgaYxHLavfVQXfnTgwdnPBErJs2Xu9rVsfbpump", "sym": "Proton", "reason": "vol1h 5394<40k"}
-{"t": "2026-12-31 21:20:23 WIB", "mint": "D6GEHfvRJpaDxQqRR4qNbwQrmc2oxQ9KQqwe7y62pump", "sym": "67", "reason": "vol1h 178<40k"}
-{"t": "2026-12-31 21:20:24 WIB", "mint": "5fEmihyj5UYT3qeGq5K6fe12Wc4KkR9ieHyCvV31pump", "sym": "DOTS", "reason": "vol1h 0<40k"}
-{"t": "2026-12-31 21:20:26 WIB", "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi", "sym": "PLUTO", "reason": "vol1h 5135<40k"}
 {"t": "2026-12-31 21:21:57 WIB", "mint": "9SAYpS78s7685xYk4PJjcCySg6aVuwNbxnpeiWdupump", "sym": "TOOLS", "reason": "vol1h 0<40k"}
 {"t": "2026-12-31 21:24:14 WIB", "mint": "VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK", "sym": "VOXOL", "reason": "vol1h 2358<40k"}
 {"t": "2026-12-31 21:25:01 WIB", "mint": "5ZjCd3CqSrVVwVdKi7zA6CfNK3CmFWcGGXac3Sgqpump", "sym": "VOPH", "reason": "vol1h 23<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-31 21:39:04 WIB", "mint": "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump", "sym": "\ud83d\ude42", "reason": "vol1h 3433<40k"}
 {"t": "2026-12-31 21:39:51 WIB", "mint": "DvxggX3Te4r1NN2JuUHd9B8sURK2CDGajZaAWLBGpump", "sym": "WAGMI", "reason": "liq 0<20k"}
 {"t": "2026-12-31 21:39:53 WIB", "mint": "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh", "sym": "TRENCHIES", "reason": "vol1h 6663<40k"}
+{"t": "2026-12-31 21:40:39 WIB", "mint": "5EhtvHrCDcnvKDQNAjuLpR7vETabATV3F5a4kUqWpump", "sym": "HODL", "reason": "vol1h 66<40k"}
+{"t": "2026-12-31 21:40:41 WIB", "mint": "56HJzYegrcf9urnn3xUA4JToe58bq1VB9rwBkva8pump", "sym": "\u30c9\u30d1\u30ac\u30ad", "reason": "vol1h 37888<40k"}
+{"t": "2026-12-31 21:42:13 WIB", "mint": "2R5L7byVhqH5sUGCwqpFrbSG4vSGRRnhRAW5Fg76pump", "sym": "COUNCIL", "reason": "vol1h 408<40k"}
+{"t": "2026-12-31 21:42:59 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 15398<40k"}
+{"t": "2026-12-31 21:43:01 WIB", "mint": "D275Mx7qRY46gFZDVcHFBjwzaetyXdRgQyY1AxY9KjKt", "sym": "Retire", "reason": "liq 0<20k"}
