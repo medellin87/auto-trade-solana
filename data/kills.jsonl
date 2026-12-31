@@ -1,8 +1,3 @@
-{"t": "2027-01-01 04:43:39 WIB", "mint": "BGcPy8MtAB6urwtugsGsRbUrbpFB4YsiYXdMT22QQgrw", "sym": "KRILL", "reason": "vol1h 771<40k"}
-{"t": "2027-01-01 04:45:11 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 3553<40k"}
-{"t": "2027-01-01 04:45:57 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 4114<40k"}
-{"t": "2027-01-01 04:45:59 WIB", "mint": "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump", "sym": "\ud83d\ude42", "reason": "vol1h 295<40k"}
-{"t": "2027-01-01 04:46:45 WIB", "mint": "R5SecZtQ6uNs6ueWymiHt3abS7P8uoHerMWpTV71Mkg", "sym": "STOIC", "reason": "vol1h 379<40k"}
 {"t": "2027-01-01 04:46:47 WIB", "mint": "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh", "sym": "TRENCHIES", "reason": "vol1h 261<40k"}
 {"t": "2027-01-01 04:46:49 WIB", "mint": "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump", "sym": "PROOF", "reason": "liq 7844<20k"}
 {"t": "2027-01-01 04:46:50 WIB", "mint": "BSGwzHfZsxFKCihMK8AQszJ7WFe6humSWtRhfY4epump", "sym": "TWOBOY", "reason": "liq 2355<20k"}
@@ -28,3 +23,8 @@
 {"t": "2027-01-01 04:57:51 WIB", "mint": "9sGoAP9RaRMy42fHVxrFsm76EB75po3zg1MhYvKvpump", "sym": "2027", "reason": "vol1h 180<40k"}
 {"t": "2027-01-01 04:59:23 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 3792<40k"}
 {"t": "2027-01-01 05:01:40 WIB", "mint": "Guntvpvms9EBzP6PYaVbZVfJ13WTsTrNPY6rvx7Ppump", "sym": "SPEEDRUN", "reason": "vol1h 129<40k"}
+{"t": "2027-01-01 05:02:26 WIB", "mint": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg", "sym": "Optimi", "reason": "score 0.565<0.6"}
+{"t": "2027-01-01 05:03:13 WIB", "mint": "7QGUEj4ZUe4teAmEHfN3YFAEJTqGdRUjWwMaZs7Epump", "sym": "1st", "reason": "vol1h 181<40k"}
+{"t": "2027-01-01 05:03:15 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2027-01-01 05:03:16 WIB", "mint": "8buNVNHMNc9LtrYWVbPqa3k53WZJgD2qcU62aKH9pump", "sym": "FIREWORK", "reason": "vol1h 38<40k"}
+{"t": "2027-01-01 05:04:03 WIB", "mint": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR", "sym": "CONFETTI", "reason": "vol1h 66<40k"}
