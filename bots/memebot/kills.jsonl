@@ -15652,3 +15652,6 @@
 {"t": "2026-12-31 16:57:55 WIB", "mint": "9Hdoy4PCdnSi2rHhdqxh9df49Zr3qu6acWZQKoPxLgaq", "sym": "PLUTO", "reason": "liq 12601<20k"}
 {"t": "2026-12-31 16:59:27 WIB", "mint": "6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump", "sym": "SOLICUP", "reason": "vol1h 180<40k"}
 {"t": "2026-12-31 17:00:13 WIB", "mint": "Gk1JHkunguKPVYCQ5nij2vs3p7QVU2ZWHgyuNrtppump", "sym": "Holdyear", "reason": "vol1h 2<40k"}
+{"t": "2026-12-31 17:01:00 WIB", "mint": "AHGNz4U9zW75fxHgVmxQ6hxakCLCMmEGtHpfi4ebpump", "sym": "BOOP", "reason": "vol1h 11<40k"}
+{"t": "2026-12-31 17:02:32 WIB", "mint": "C2gnMi4ZEhRmgtwvMvmZ1FVDtpmZAV1TxX9jR1C2pump", "sym": "bob", "reason": "vol1h 1243<40k"}
+{"t": "2026-12-31 17:02:33 WIB", "mint": "4yhgCHqYuenxHgngxn8LrzJNZR9oVNGmD5QDhCLRpump", "sym": "BRAIN", "reason": "liq 0<20k"}
