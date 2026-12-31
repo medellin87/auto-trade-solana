@@ -15182,3 +15182,7 @@
 {"t": "2026-12-31 11:46:20 WIB", "mint": "5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump", "sym": "Stilt", "reason": "vol1h 33561<40k"}
 {"t": "2026-12-31 11:46:22 WIB", "mint": "Gghp6pjHK2ndivrsS7kJJb1BfUPFSHaSAx8aogbipump", "sym": "Chud", "reason": "liq 0<20k"}
 {"t": "2026-12-31 11:47:08 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 1344<40k"}
+{"t": "2026-12-31 11:48:40 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 914<40k"}
+{"t": "2026-12-31 11:48:42 WIB", "mint": "4N9WJt1dAme6rCo98CT2z1eM2rLtpkTtynHhhQYipump", "sym": "DAIZU", "reason": "liq 2830<20k"}
+{"t": "2026-12-31 11:49:28 WIB", "mint": "E8VdiLZNcV2dwkRZQ9m6hyj1cDxwbKKt61zDrkQ1pump", "sym": "LORIA", "reason": "vol1h 3316<40k"}
+{"t": "2026-12-31 11:51:00 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 1399<40k"}
