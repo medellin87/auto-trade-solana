@@ -16795,3 +16795,8 @@
 {"t": "2027-01-01 06:01:15 WIB", "mint": "A8cDA7jpP7dmF7EB6pmfQWXVoLbcfESfUNwzT4gjpump", "sym": "2027", "reason": "liq 16943<20k"}
 {"t": "2027-01-01 06:02:47 WIB", "mint": "ECQuRuYJ5QEDJTkKYmFN9zQiFdjGBDogsQgkSJanpump", "sym": "m/m", "reason": "liq 0<20k"}
 {"t": "2027-01-01 06:02:48 WIB", "mint": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump", "sym": "RESOLUTION", "reason": "vol1h 14834<40k"}
+{"t": "2027-01-01 06:03:35 WIB", "mint": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg", "sym": "Optimi", "reason": "score 0.49<0.6"}
+{"t": "2027-01-01 06:04:22 WIB", "mint": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump", "sym": "NITE", "reason": "liq 10746<20k"}
+{"t": "2027-01-01 06:04:23 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2027-01-01 06:04:25 WIB", "mint": "8buNVNHMNc9LtrYWVbPqa3k53WZJgD2qcU62aKH9pump", "sym": "FIREWORK", "reason": "vol1h 42<40k"}
+{"t": "2027-01-01 06:05:11 WIB", "mint": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR", "sym": "CONFETTI", "reason": "vol1h 3152<40k"}
