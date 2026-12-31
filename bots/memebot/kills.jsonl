@@ -19852,3 +19852,10 @@
 {"t": "2026-12-31 08:37:07 WIB", "mint": "E52gm4R5ysCQWLwCHcCgK9EMb2WxdgSKMkqvvfg2pump", "sym": "FREEAI", "reason": "liq 0<20k"}
 {"t": "2026-12-31 08:37:08 WIB", "mint": "3LxzbCZAPPri1VHf1XoMVQY5GRVNxaWyWqcYXrsupump", "sym": "NOVA", "reason": "vol1h 579<40k"}
 {"t": "2026-12-31 08:37:10 WIB", "mint": "9AcNabvWxPz5FEVZRyAEhPcenqFzC7sReB2DpDphpump", "sym": "Bitgame", "reason": "liq 0<20k"}
+{"t": "2026-12-31 08:37:56 WIB", "mint": "Ae4KdNwUQoZsReV2D4cVLx6gt2sq1Mg34w8HdP63tumH", "sym": "CRUST", "reason": "vol1h 2063<40k"}
+{"t": "2026-12-31 08:37:58 WIB", "mint": "F9KporuptM7RHQkjFnnqcwVjYscDHjWcMEdqspZpump", "sym": "PERCOLATOR", "reason": "vol1h 21109<40k"}
+{"t": "2026-12-31 08:38:00 WIB", "mint": "vE6joLEedq58feSREL45u7goFtMVpiymjdHZ23ypump", "sym": "Game", "reason": "vol1h 24777<40k"}
+{"t": "2026-12-31 08:38:46 WIB", "mint": "64w6jQJB96x9TMTeLgu5pC3rTGwdtAKXQQXHs6E6CURV", "sym": "?", "reason": "no solana pair"}
+{"t": "2026-12-31 08:39:35 WIB", "mint": "7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump", "sym": "pumployed", "reason": "vol1h 261<40k"}
+{"t": "2026-12-31 08:39:36 WIB", "mint": "ERPvFFxZQabSZ8TWYoZyVcoUXhXNhj2FTeWufgHPpump", "sym": "Connie", "reason": "vol1h 33458<40k"}
+{"t": "2026-12-31 08:40:23 WIB", "mint": "2eFzhXMPHAJw8rvfjYfKNM5tjQ8WeKXnEpZqbyKsC1Y6", "sym": "LIVI", "reason": "liq 16902<20k"}
