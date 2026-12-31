@@ -16762,3 +16762,8 @@
 {"t": "2027-01-01 05:43:54 WIB", "mint": "GfRwNr7hgmHqhpegbWqbD497HmXngUboxFNYnsiTWsZD", "sym": "BRIT", "reason": "vol1h 26768<40k"}
 {"t": "2027-01-01 05:43:55 WIB", "mint": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E", "sym": "GOSPEL", "reason": "vol1h 70<40k"}
 {"t": "2027-01-01 05:43:57 WIB", "mint": "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump", "sym": "1", "reason": "vol1h 3894<40k"}
+{"t": "2027-01-01 05:44:43 WIB", "mint": "3cBDimX2r3x1zHa36FU1WC8bZEo2rCwAsM7sYun1pump", "sym": "LTERMINAL", "reason": "liq 2974<20k"}
+{"t": "2027-01-01 05:46:15 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 2638<40k"}
+{"t": "2027-01-01 05:46:16 WIB", "mint": "DJD5dNaJFwV3xiyEXu2qNaPJHrGBZeCzMZdERJm2eNNU", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-01 05:47:03 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 731<40k"}
+{"t": "2027-01-01 05:47:04 WIB", "mint": "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump", "sym": "\ud83d\ude42", "reason": "vol1h 487<40k"}
