@@ -1,8 +1,3 @@
-{"t": "2026-12-31 13:18:09 WIB", "mint": "E46xCKCiuUgfsPguRHJRqfTXTKsb8xAiGTCcSPUGy2S6", "sym": "Yura", "reason": "vol1h 1502<40k"}
-{"t": "2026-12-31 13:18:10 WIB", "mint": "5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump", "sym": "Stilt", "reason": "vol1h 5517<40k"}
-{"t": "2026-12-31 13:18:12 WIB", "mint": "4dEJ65wMTKNaBhhzveqDpgyRcWYNj7ygs5c1Rs4hpump", "sym": "MC", "reason": "vol1h 0<40k"}
-{"t": "2026-12-31 13:18:13 WIB", "mint": "Gghp6pjHK2ndivrsS7kJJb1BfUPFSHaSAx8aogbipump", "sym": "Chud", "reason": "vol1h 116<40k"}
-{"t": "2026-12-31 13:20:30 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 4038<40k"}
 {"t": "2026-12-31 13:20:32 WIB", "mint": "4N9WJt1dAme6rCo98CT2z1eM2rLtpkTtynHhhQYipump", "sym": "DAIZU", "reason": "vol1h 456<40k"}
 {"t": "2026-12-31 13:22:49 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 645<40k"}
 {"t": "2026-12-31 13:23:35 WIB", "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump", "sym": "faucet", "reason": "vol1h 25380<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-31 13:34:41 WIB", "mint": "A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump", "sym": "FRIED", "reason": "vol1h 1987<40k"}
 {"t": "2026-12-31 13:36:57 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 20950<40k"}
 {"t": "2026-12-31 13:37:44 WIB", "mint": "3fX1NGXnBvnb7tYtF9PVFNt5KseyKepVq8aygTq9pump", "sym": "goat", "reason": "liq 0<20k"}
+{"t": "2026-12-31 13:40:01 WIB", "mint": "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump", "sym": "WIFYEAR", "reason": "vol1h 1883<40k"}
+{"t": "2026-12-31 13:40:02 WIB", "mint": "HkRm2ivuWdv6efP6Km2jADvniWzcpY15ycUmWHKnpump", "sym": "JETBIRB", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 13:40:49 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "liq 6352<20k"}
+{"t": "2026-12-31 13:40:50 WIB", "mint": "6wf1t9VuFnT5J5Vt919TjGew95W75wK3aMFEM2XASTRA", "sym": "AMM", "reason": "liq 0<20k"}
+{"t": "2026-12-31 13:40:52 WIB", "mint": "QwXBhYQY38RZDy25jxJZoDgpGPV5cnpppQaKrYVpump", "sym": "MMA", "reason": "liq 0<20k"}
