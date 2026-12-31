@@ -1,8 +1,3 @@
-{"t": "2026-12-31 10:31:59 WIB", "mint": "7foePXjsyhza3BQZSA1mKaxTdB9ZWQXJcHTRtHt5pump", "sym": "ROOM", "reason": "vol1h 6042<40k"}
-{"t": "2026-12-31 10:32:00 WIB", "mint": "43FcKFqB5Jv8hk6FgbJ3pBxMoEg1eeT79a3kb276pump", "sym": "BULL", "reason": "vol1h 231<40k"}
-{"t": "2026-12-31 10:32:02 WIB", "mint": "A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump", "sym": "FRIED", "reason": "vol1h 5105<40k"}
-{"t": "2026-12-31 10:32:48 WIB", "mint": "4Wu545kQN1U9RtTg2XYHuj378cbbanpvxWqrypf7pump", "sym": "Dark", "reason": "vol1h 9339<40k"}
-{"t": "2026-12-31 10:32:50 WIB", "mint": "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c", "sym": "dank", "reason": "vol1h 171<40k"}
 {"t": "2026-12-31 10:32:51 WIB", "mint": "1ifeAY74ZoYsLFBDB56e2kcodo9sGoFpxC4d4AF9ruP", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-31 10:34:23 WIB", "mint": "E7X1GwgJDBHKb4nSUncviNdpezRgtpCmF9vpZcQu8MzK", "sym": "GGL", "reason": "vol1h 23371<40k"}
 {"t": "2026-12-31 10:34:25 WIB", "mint": "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump", "sym": "AINY", "reason": "liq 1343<20k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-31 10:44:43 WIB", "mint": "DTQ4deGmsPiHETANiFxD58QuhWSZ3ExEdrWpHPpXpump", "sym": "DIH", "reason": "vol1h 14089<40k"}
 {"t": "2026-12-31 10:46:15 WIB", "mint": "ABhzx9Wq7wn91uSpdrbLiCXgoFjdLKKjWRMXeQSUgivS", "sym": "CHIM", "reason": "vol1h 0<40k"}
 {"t": "2026-12-31 10:46:16 WIB", "mint": "5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump", "sym": "Stilt", "reason": "liq 0<20k"}
+{"t": "2026-12-31 10:47:03 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 1357<40k"}
+{"t": "2026-12-31 10:47:04 WIB", "mint": "ArUWTohVSiRDhWRaYzosdgE8ynjKTMCJcnthJEQZ4gWB", "sym": "HCAT", "reason": "vol1h 2446<40k"}
+{"t": "2026-12-31 10:47:51 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 1372<40k"}
+{"t": "2026-12-31 10:49:23 WIB", "mint": "BCqeEs2ksKBKtTCJ1Y3FzBj5KeCNi88i2pmrZFbUpump", "sym": "PENN", "reason": "vol1h 29<40k"}
+{"t": "2026-12-31 10:49:24 WIB", "mint": "E8VdiLZNcV2dwkRZQ9m6hyj1cDxwbKKt61zDrkQ1pump", "sym": "LORIA", "reason": "vol1h 15234<40k"}
