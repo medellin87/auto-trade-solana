@@ -1,8 +1,3 @@
-{"t": "2027-01-01 05:47:56 WIB", "mint": "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump", "sym": "PROOF", "reason": "vol1h 14810<40k"}
-{"t": "2027-01-01 05:47:57 WIB", "mint": "BSGwzHfZsxFKCihMK8AQszJ7WFe6humSWtRhfY4epump", "sym": "TWOBOY", "reason": "vol1h 6315<40k"}
-{"t": "2027-01-01 05:50:14 WIB", "mint": "9c3HjKr5iUosHtwieT2LyBo7htXLJQk7ZNxCyFfapump", "sym": "wMEMES", "reason": "vol1h 29938<40k"}
-{"t": "2027-01-01 05:51:00 WIB", "mint": "4NdhWYfNekfmYUcJrPZYW8ZGiaix29Lu6GR5ZigMpump", "sym": "papertrade", "reason": "vol1h 12<40k"}
-{"t": "2027-01-01 05:51:02 WIB", "mint": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6", "sym": "miu", "reason": "vol1h 255<40k"}
 {"t": "2027-01-01 05:51:48 WIB", "mint": "AJwkZbmcFvs1JDoC1u9B54LyiqsEpcJa6AZkSu1Npump", "sym": "1M", "reason": "vol1h 9347<40k"}
 {"t": "2027-01-01 05:51:50 WIB", "mint": "EV5FEAbD9Fj1riMhoN5duyQYQdtooABoQJBCdRSfpump", "sym": "NOTHING", "reason": "vol1h 43<40k"}
 {"t": "2027-01-01 05:51:51 WIB", "mint": "6JS34y9weHmHbPuMSNvt3xtH116TsuhR3YEpPRMvpump", "sym": "ENDLESS", "reason": "vol1h 3007<40k"}
@@ -28,3 +23,8 @@
 {"t": "2027-01-01 06:04:23 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 06:04:25 WIB", "mint": "8buNVNHMNc9LtrYWVbPqa3k53WZJgD2qcU62aKH9pump", "sym": "FIREWORK", "reason": "vol1h 42<40k"}
 {"t": "2027-01-01 06:05:11 WIB", "mint": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR", "sym": "CONFETTI", "reason": "vol1h 3152<40k"}
+{"t": "2027-01-01 06:05:58 WIB", "mint": "ADBsJGSQ61B5pQLLtv7Zy649gZ15qyEbbWSRSKvopump", "sym": "EigenState", "reason": "vol1h 22044<40k"}
+{"t": "2027-01-01 06:06:44 WIB", "mint": "G1Smwg87FWJRsv1XQM7T7Ko3BZSaNDc2vDUAhGhRpump", "sym": "FRONTIERRSI", "reason": "liq 1258<20k"}
+{"t": "2027-01-01 06:06:46 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3649<40k"}
+{"t": "2027-01-01 06:06:47 WIB", "mint": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump", "sym": "LUNARIANS", "reason": "vol1h 1007<40k"}
+{"t": "2027-01-01 06:07:34 WIB", "mint": "L8HxNxcHdDNFMTzAkx7KtT3Dd4oD7bjyp3mcw3edSRS", "sym": "SRS", "reason": "liq 0<20k"}

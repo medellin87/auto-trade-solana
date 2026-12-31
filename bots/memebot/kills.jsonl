@@ -16800,3 +16800,8 @@
 {"t": "2027-01-01 06:04:23 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 06:04:25 WIB", "mint": "8buNVNHMNc9LtrYWVbPqa3k53WZJgD2qcU62aKH9pump", "sym": "FIREWORK", "reason": "vol1h 42<40k"}
 {"t": "2027-01-01 06:05:11 WIB", "mint": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR", "sym": "CONFETTI", "reason": "vol1h 3152<40k"}
+{"t": "2027-01-01 06:05:58 WIB", "mint": "ADBsJGSQ61B5pQLLtv7Zy649gZ15qyEbbWSRSKvopump", "sym": "EigenState", "reason": "vol1h 22044<40k"}
+{"t": "2027-01-01 06:06:44 WIB", "mint": "G1Smwg87FWJRsv1XQM7T7Ko3BZSaNDc2vDUAhGhRpump", "sym": "FRONTIERRSI", "reason": "liq 1258<20k"}
+{"t": "2027-01-01 06:06:46 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 3649<40k"}
+{"t": "2027-01-01 06:06:47 WIB", "mint": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump", "sym": "LUNARIANS", "reason": "vol1h 1007<40k"}
+{"t": "2027-01-01 06:07:34 WIB", "mint": "L8HxNxcHdDNFMTzAkx7KtT3Dd4oD7bjyp3mcw3edSRS", "sym": "SRS", "reason": "liq 0<20k"}
