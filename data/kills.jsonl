@@ -1,8 +1,3 @@
-{"t": "2026-12-31 11:55:01 WIB", "mint": "BeTaZywTvu5GgcbDuvy7mmE4mAp9uZokiHiMfaPXVBBL", "sym": "BBL", "reason": "vol1h 14361<40k"}
-{"t": "2026-12-31 11:55:03 WIB", "mint": "Gk1JHkunguKPVYCQ5nij2vs3p7QVU2ZWHgyuNrtppump", "sym": "Holdyear", "reason": "vol1h 1<40k"}
-{"t": "2026-12-31 11:58:50 WIB", "mint": "35SDi62EWGhVWThbRa4i93PkQuXc3FAWasZFuzA7pump", "sym": "Claudius", "reason": "vol1h 6909<40k"}
-{"t": "2026-12-31 11:58:52 WIB", "mint": "DCuxZQqDdu598vgGsR3gpr1PfGZkec5K8vDQgrWmpump", "sym": "WIGCAT", "reason": "vol1h 9842<40k"}
-{"t": "2026-12-31 11:59:38 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 1310<40k"}
 {"t": "2026-12-31 12:01:57 WIB", "mint": "9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT", "sym": "RATMM", "reason": "vol1h 13<40k"}
 {"t": "2026-12-31 12:02:44 WIB", "mint": "HXHDLLHKp5CdYZbsu3fie8q6sRbLS9Stkg2D4Cznpump", "sym": "MAXI", "reason": "liq 0<20k"}
 {"t": "2026-12-31 12:02:46 WIB", "mint": "BJgsbHx6ZZAnfpq1FUC1ohyeuNdRgsqFe4BhCHcTpump", "sym": "Al", "reason": "vol1h 17922<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-31 12:13:06 WIB", "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi", "sym": "PLUTO", "reason": "vol1h 756<40k"}
 {"t": "2026-12-31 12:13:07 WIB", "mint": "D6GEHfvRJpaDxQqRR4qNbwQrmc2oxQ9KQqwe7y62pump", "sym": "67", "reason": "vol1h 1961<40k"}
 {"t": "2026-12-31 12:15:24 WIB", "mint": "DTQ4deGmsPiHETANiFxD58QuhWSZ3ExEdrWpHPpXpump", "sym": "DIH", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 12:16:11 WIB", "mint": "EuVcJgSbeHjZbB83ogAxaTCezrTPt9tmy2DBxmdYCnvb", "sym": "ZKSTRAT", "reason": "liq 8158<20k"}
+{"t": "2026-12-31 12:16:57 WIB", "mint": "ABhzx9Wq7wn91uSpdrbLiCXgoFjdLKKjWRMXeQSUgivS", "sym": "CHIM", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 12:16:59 WIB", "mint": "E46xCKCiuUgfsPguRHJRqfTXTKsb8xAiGTCcSPUGy2S6", "sym": "Yura", "reason": "vol1h 21483<40k"}
+{"t": "2026-12-31 12:17:01 WIB", "mint": "5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump", "sym": "Stilt", "reason": "liq 9436<20k"}
+{"t": "2026-12-31 12:17:02 WIB", "mint": "Gghp6pjHK2ndivrsS7kJJb1BfUPFSHaSAx8aogbipump", "sym": "Chud", "reason": "liq 1819<20k"}
