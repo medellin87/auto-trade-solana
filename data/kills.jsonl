@@ -1,8 +1,3 @@
-{"t": "2027-01-01 01:55:36 WIB", "mint": "HLdmQ7NzTa1kVZf2W13hSevU2LZGFgWxxM5XBarQpump", "sym": "Dirtgod", "reason": "vol1h 2922<40k"}
-{"t": "2027-01-01 01:55:38 WIB", "mint": "GvJEVt7pCpoX13nSS4pm4wndbYfKahU7Q9zrLY9jpump", "sym": "USB", "reason": "vol1h 41<40k"}
-{"t": "2027-01-01 01:58:40 WIB", "mint": "Guntvpvms9EBzP6PYaVbZVfJ13WTsTrNPY6rvx7Ppump", "sym": "SPEEDRUN", "reason": "liq 3970<20k"}
-{"t": "2027-01-01 02:00:11 WIB", "mint": "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump", "sym": "2027", "reason": "vol1h 34164<40k"}
-{"t": "2027-01-01 02:00:13 WIB", "mint": "5D2k2qDJ2n158jKZR7z7vUAeRhxpVc92PzjLgpRmpump", "sym": "AudaCity", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 02:00:15 WIB", "mint": "8buNVNHMNc9LtrYWVbPqa3k53WZJgD2qcU62aKH9pump", "sym": "FIREWORK", "reason": "vol1h 16501<40k"}
 {"t": "2027-01-01 02:00:16 WIB", "mint": "7QGUEj4ZUe4teAmEHfN3YFAEJTqGdRUjWwMaZs7Epump", "sym": "1st", "reason": "liq 11635<20k"}
 {"t": "2027-01-01 02:00:18 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2027-01-01 02:14:21 WIB", "mint": "EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump", "sym": "SIRM", "reason": "vol1h 4608<40k"}
 {"t": "2027-01-01 02:14:23 WIB", "mint": "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh", "sym": "TRENCHIES", "reason": "vol1h 871<40k"}
 {"t": "2027-01-01 02:15:55 WIB", "mint": "AL1tEWNWANGmtXLGk1cVj3x9bsP3H54U35Mfu1vVLAMo", "sym": "LAMOO", "reason": "vol1h 510<40k"}
+{"t": "2027-01-01 02:16:36 WIB", "mint": "3QtZ2XQudjTKmiGhPrR73cW9E6sBB6SYNuMMVscLUMDk", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-01 02:17:23 WIB", "mint": "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6", "sym": "miu", "reason": "vol1h 1090<40k"}
+{"t": "2027-01-01 02:18:09 WIB", "mint": "9BwZCH33GhZC9tr4FxBKbNn1gPNFpXWLmMQBLZ2BGEdS", "sym": "1B", "reason": "vol1h 504<40k"}
+{"t": "2027-01-01 02:18:11 WIB", "mint": "7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump", "sym": "10M", "reason": "risk:Creator history of rugged tokens"}
+{"t": "2027-01-01 02:18:58 WIB", "mint": "EVvK6TjMJYrkojjW4jmtr6bXCgTLHUABmBgiFfJGpump", "sym": "LUMI", "reason": "liq 0<20k"}
