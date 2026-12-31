@@ -16744,3 +16744,6 @@
 {"t": "2027-01-01 05:28:23 WIB", "mint": "D6GEHfvRJpaDxQqRR4qNbwQrmc2oxQ9KQqwe7y62pump", "sym": "67", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 05:28:25 WIB", "mint": "9sGoAP9RaRMy42fHVxrFsm76EB75po3zg1MhYvKvpump", "sym": "2027", "reason": "vol1h 30<40k"}
 {"t": "2027-01-01 05:29:56 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 2053<40k"}
+{"t": "2027-01-01 05:33:45 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2027-01-01 05:33:47 WIB", "mint": "8buNVNHMNc9LtrYWVbPqa3k53WZJgD2qcU62aKH9pump", "sym": "FIREWORK", "reason": "vol1h 37<40k"}
+{"t": "2027-01-01 05:34:33 WIB", "mint": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR", "sym": "CONFETTI", "reason": "vol1h 80<40k"}
