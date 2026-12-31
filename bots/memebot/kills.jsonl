@@ -16052,3 +16052,8 @@
 {"t": "2026-12-31 21:48:24 WIB", "mint": "FUUFzuqYG1X3aoTMTip57YuwpzfaJuVjwZWbMNZrnV8h", "sym": "?", "reason": "no solana pair"}
 {"t": "2026-12-31 21:49:11 WIB", "mint": "xf62YPW9tspM8bRsLVFLKd6MCmScy6FaJrmCooFpump", "sym": "1", "reason": "vol1h 357<40k"}
 {"t": "2026-12-31 21:49:13 WIB", "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE", "sym": "SAM", "reason": "score 0.39<0.6"}
+{"t": "2026-12-31 21:50:45 WIB", "mint": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump", "sym": "Katniss", "reason": "score 0.257<0.6"}
+{"t": "2026-12-31 21:50:47 WIB", "mint": "B19BV2XfNYPtyn4q49wmzxaVnWbjCY8z2t6Kn46Chewn", "sym": "HEWN", "reason": "vol1h 805<40k"}
+{"t": "2026-12-31 21:50:48 WIB", "mint": "D6GEHfvRJpaDxQqRR4qNbwQrmc2oxQ9KQqwe7y62pump", "sym": "67", "reason": "vol1h 89<40k"}
+{"t": "2026-12-31 21:50:50 WIB", "mint": "5fEmihyj5UYT3qeGq5K6fe12Wc4KkR9ieHyCvV31pump", "sym": "DOTS", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 21:50:52 WIB", "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi", "sym": "PLUTO", "reason": "vol1h 4089<40k"}
