@@ -16461,3 +16461,7 @@
 {"t": "2027-01-01 02:30:39 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 02:30:41 WIB", "mint": "8buNVNHMNc9LtrYWVbPqa3k53WZJgD2qcU62aKH9pump", "sym": "FIREWORK", "reason": "vol1h 7238<40k"}
 {"t": "2027-01-01 02:31:27 WIB", "mint": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR", "sym": "CONFETTI", "reason": "vol1h 19<40k"}
+{"t": "2027-01-01 02:32:59 WIB", "mint": "ARYNYn5AHP6ULGB5rvDxVufNMPAStt4z82qftKyZ1fWC", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-01 02:33:00 WIB", "mint": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump", "sym": "LUNARIANS", "reason": "vol1h 124<40k"}
+{"t": "2027-01-01 02:34:32 WIB", "mint": "Gx3LV2cSzMMRtg7YVfihyfvKoC5KWoaKA4tRcPhcpump", "sym": "suit", "reason": "liq 6342<20k"}
+{"t": "2027-01-01 02:34:34 WIB", "mint": "CurUBZZc9iP3SWxw43biBi7wYfa272isiJ8ou1NZpump", "sym": "Clickk", "reason": "vol1h 35180<40k"}
