@@ -1,8 +1,3 @@
-{"t": "2026-12-31 12:02:47 WIB", "mint": "ESSzVbRPRsXkWJoRozU85o4WxJoFzi8d457jTn5Kpump", "sym": "CROWN", "reason": "vol1h 3514<40k"}
-{"t": "2026-12-31 12:02:49 WIB", "mint": "CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki", "sym": "MKI", "reason": "vol1h 615<40k"}
-{"t": "2026-12-31 12:02:50 WIB", "mint": "A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump", "sym": "FRIED", "reason": "vol1h 1486<40k"}
-{"t": "2026-12-31 12:03:37 WIB", "mint": "4Wu545kQN1U9RtTg2XYHuj378cbbanpvxWqrypf7pump", "sym": "Dark", "reason": "vol1h 21<40k"}
-{"t": "2026-12-31 12:05:09 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 16160<40k"}
 {"t": "2026-12-31 12:05:10 WIB", "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump", "sym": "SIR", "reason": "vol1h 1639<40k"}
 {"t": "2026-12-31 12:05:12 WIB", "mint": "DctE8FDkSJRUAGzjcsKcL9hK42H2FRKmBsKTiXB41m1d", "sym": "1M", "reason": "vol1h 17<40k"}
 {"t": "2026-12-31 12:06:44 WIB", "mint": "78T3wpbmneNBLqtjWMTHU5w5S4K5z4Rtky2kqRGfpump", "sym": "ELON", "reason": "vol1h 10<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-31 12:19:19 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 487<40k"}
 {"t": "2026-12-31 12:19:21 WIB", "mint": "4N9WJt1dAme6rCo98CT2z1eM2rLtpkTtynHhhQYipump", "sym": "DAIZU", "reason": "liq 2549<20k"}
 {"t": "2026-12-31 12:21:38 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 479<40k"}
+{"t": "2026-12-31 12:22:24 WIB", "mint": "AiusrkbyTV3nh4kT49zraLYqpJf4Hhyvmc2vfmwPpump", "sym": "2027", "reason": "vol1h 5390<40k"}
+{"t": "2026-12-31 12:22:26 WIB", "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump", "sym": "FIDEL", "reason": "vol1h 4491<40k"}
+{"t": "2026-12-31 12:23:12 WIB", "mint": "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc", "sym": "AXQ", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 12:23:14 WIB", "mint": "AMi58TUixz4bZZd55qVVLBMsqKLAViQePoPi9LyXpump", "sym": "NEO", "reason": "vol1h 16170<40k"}
+{"t": "2026-12-31 12:24:01 WIB", "mint": "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6", "sym": "YUTO", "reason": "score 0.539<0.6"}
