@@ -19786,3 +19786,8 @@
 {"t": "2026-12-31 07:58:25 WIB", "mint": "AvbQPxJqXhi7btA87LggTdnvVaeKhQHChpScqULwP9WW", "sym": "bot", "reason": "liq 11175<20k"}
 {"t": "2026-12-31 07:59:11 WIB", "mint": "43FcKFqB5Jv8hk6FgbJ3pBxMoEg1eeT79a3kb276pump", "sym": "BULL", "reason": "liq 0<20k"}
 {"t": "2026-12-31 07:59:13 WIB", "mint": "WkoPpJWMB8V4TwTqg2G3g71VdanaqgGKnRgZRzrRXNN", "sym": "XNN ", "reason": "vol1h 25976<40k"}
+{"t": "2026-12-31 08:00:45 WIB", "mint": "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c", "sym": "dank", "reason": "vol1h 1364<40k"}
+{"t": "2026-12-31 08:02:17 WIB", "mint": "tfTqCesV8yRgEttpJjDAvFcGrnTcvzU93JGmbNygVQC", "sym": "SPB", "reason": "vol1h 746<40k"}
+{"t": "2026-12-31 08:02:18 WIB", "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump", "sym": "SIR", "reason": "vol1h 573<40k"}
+{"t": "2026-12-31 08:02:20 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 38114<40k"}
+{"t": "2026-12-31 08:03:07 WIB", "mint": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump", "sym": "RAT", "reason": "score 0.325<0.6"}
