@@ -1,10 +1,3 @@
-{"t": "2026-12-31 08:26:49 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 10444<40k"}
-{"t": "2026-12-31 08:27:36 WIB", "mint": "1msidMvpDAL9XohRroM6cYjSgxJgRQvdz1nRdpepump", "sym": "RIP", "reason": "vol1h 273<40k"}
-{"t": "2026-12-31 08:27:37 WIB", "mint": "H74pv91Efjav9aEhgrMK4T4phzChPg1XjTXTSkQgws74", "sym": "BLOCK", "reason": "vol1h 7965<40k"}
-{"t": "2026-12-31 08:28:24 WIB", "mint": "9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT", "sym": "RATMM", "reason": "vol1h 15<40k"}
-{"t": "2026-12-31 08:28:25 WIB", "mint": "AvbQPxJqXhi7btA87LggTdnvVaeKhQHChpScqULwP9WW", "sym": "bot", "reason": "liq 10287<20k"}
-{"t": "2026-12-31 08:29:12 WIB", "mint": "43FcKFqB5Jv8hk6FgbJ3pBxMoEg1eeT79a3kb276pump", "sym": "BULL", "reason": "liq 0<20k"}
-{"t": "2026-12-31 08:29:14 WIB", "mint": "7foePXjsyhza3BQZSA1mKaxTdB9ZWQXJcHTRtHt5pump", "sym": "ROOM", "reason": "vol1h 8340<40k"}
 {"t": "2026-12-31 08:29:15 WIB", "mint": "WkoPpJWMB8V4TwTqg2G3g71VdanaqgGKnRgZRzrRXNN", "sym": "XNN ", "reason": "vol1h 38606<40k"}
 {"t": "2026-12-31 08:30:47 WIB", "mint": "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c", "sym": "dank", "reason": "vol1h 591<40k"}
 {"t": "2026-12-31 08:32:19 WIB", "mint": "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump", "sym": "AINY", "reason": "risk:Creator history of rugged tokens"}
@@ -28,3 +21,10 @@
 {"t": "2026-12-31 08:39:36 WIB", "mint": "ERPvFFxZQabSZ8TWYoZyVcoUXhXNhj2FTeWufgHPpump", "sym": "Connie", "reason": "vol1h 33458<40k"}
 {"t": "2026-12-31 08:40:23 WIB", "mint": "2eFzhXMPHAJw8rvfjYfKNM5tjQ8WeKXnEpZqbyKsC1Y6", "sym": "LIVI", "reason": "liq 16902<20k"}
 {"t": "2026-12-31 08:40:25 WIB", "mint": "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion", "sym": "RooWif", "reason": "vol1h 4176<40k"}
+{"t": "2026-12-31 08:44:12 WIB", "mint": "2qpaM6Fqf7YGb9dwKrpQYGYwPSfKrqrVCQUioDP4pump", "sym": "BETIFY", "reason": "vol1h 26<40k"}
+{"t": "2026-12-31 08:44:13 WIB", "mint": "ABhzx9Wq7wn91uSpdrbLiCXgoFjdLKKjWRMXeQSUgivS", "sym": "CHIM", "reason": "vol1h 54<40k"}
+{"t": "2026-12-31 08:45:00 WIB", "mint": "ADYoia29Pkx5mkiy9Sudz3LNnqGK1NkwQfM1UjARhigh", "sym": "HIGH", "reason": "vol1h 13544<40k"}
+{"t": "2026-12-31 08:45:02 WIB", "mint": "HTXXNGjyhNLnvzeqWE3G32aKKja6La37dYYWnewspump", "sym": "SOCKS", "reason": "liq 19738<20k"}
+{"t": "2026-12-31 08:45:03 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 5739<40k"}
+{"t": "2026-12-31 08:45:05 WIB", "mint": "ArUWTohVSiRDhWRaYzosdgE8ynjKTMCJcnthJEQZ4gWB", "sym": "HCAT", "reason": "vol1h 23206<40k"}
+{"t": "2026-12-31 08:45:51 WIB", "mint": "Dn1rZ15qQ9bM2e212MZBVFe6bXptZDThozVetkAE4E5b", "sym": "CURIE", "reason": "vol1h 5796<40k"}
