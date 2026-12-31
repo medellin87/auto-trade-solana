@@ -19765,3 +19765,7 @@
 {"t": "2026-12-31 07:43:35 WIB", "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump", "sym": "TESTNET", "reason": "vol1h 3685<40k"}
 {"t": "2026-12-31 07:44:21 WIB", "mint": "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump", "sym": "CRYPTOK", "reason": "liq 3452<20k"}
 {"t": "2026-12-31 07:44:23 WIB", "mint": "Dn1rZ15qQ9bM2e212MZBVFe6bXptZDThozVetkAE4E5b", "sym": "CURIE", "reason": "vol1h 7396<40k"}
+{"t": "2026-12-31 07:45:55 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 1616<40k"}
+{"t": "2026-12-31 07:47:26 WIB", "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump", "sym": "FIDEL", "reason": "vol1h 5300<40k"}
+{"t": "2026-12-31 07:47:28 WIB", "mint": "EntoddcM8yhAzgxxQnm4sMenjDG2GYcHAVuhHPD9pump", "sym": "PEPE", "reason": "liq 4447<20k"}
+{"t": "2026-12-31 07:47:29 WIB", "mint": "2QE3LfLMYFvmxdtHM89n8EZuiMx5AVpbQY2eozDWpump", "sym": "PUMPBALL", "reason": "vol1h 2<40k"}
