@@ -16594,3 +16594,7 @@
 {"t": "2027-01-01 03:53:40 WIB", "mint": "3wtRVLRevW3pywp3WNHQQcdbGpXoyqaXiDusTYU7pump", "sym": "MMM", "reason": "liq 0<20k"}
 {"t": "2027-01-01 03:53:42 WIB", "mint": "4fYsVrTny8UvQxo29W8phB4Rzv6JMpQfyJfqjZmMpump", "sym": "shitpissass", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 03:53:43 WIB", "mint": "GV1UDtLyBeHhuhVTKqGf9VuQw3AgoVcVDJ2Q5xUFpump", "sym": "Q1", "reason": "vol1h 9795<40k"}
+{"t": "2027-01-01 03:55:15 WIB", "mint": "Ebh8CqQyzB4ngZDhmHDySD4ViJJpdCLd1keuodBtpump", "sym": "HOOD", "reason": "vol1h 1000<40k"}
+{"t": "2027-01-01 03:56:02 WIB", "mint": "8RuGP5UmF7JjPkKZWB9yvgVV5zr5CaA4GKrqkTG75fuS", "sym": "STREAM", "reason": "liq 6354<20k"}
+{"t": "2027-01-01 03:56:48 WIB", "mint": "D6GEHfvRJpaDxQqRR4qNbwQrmc2oxQ9KQqwe7y62pump", "sym": "67", "reason": "vol1h 0<40k"}
+{"t": "2027-01-01 03:56:50 WIB", "mint": "9sGoAP9RaRMy42fHVxrFsm76EB75po3zg1MhYvKvpump", "sym": "2027", "reason": "liq 1952<20k"}
