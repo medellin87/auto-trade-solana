@@ -19827,3 +19827,9 @@
 {"t": "2026-12-31 08:22:09 WIB", "mint": "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump", "sym": "MM", "reason": "liq 1381<20k"}
 {"t": "2026-12-31 08:22:55 WIB", "mint": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump", "sym": "7M", "reason": "vol1h 139<40k"}
 {"t": "2026-12-31 08:23:42 WIB", "mint": "A9E2AopuG56LWYiXsvGLLTcLjUjQ539PY6k5Fhfepump", "sym": "KABUTO", "reason": "vol1h 795<40k"}
+{"t": "2026-12-31 08:25:14 WIB", "mint": "ApfRRY6z6suNxkXetYZWtYSWJMXLHPG1FpDVKHhTpump", "sym": "RESPAWN", "reason": "liq 0<20k"}
+{"t": "2026-12-31 08:25:16 WIB", "mint": "DQpwL8wSFpkWwrwFhyty1oSUk3yLDHSanzJScXUGpump", "sym": "HORSEFLY", "reason": "vol1h 305<40k"}
+{"t": "2026-12-31 08:26:47 WIB", "mint": "GWxyKDVcSq6w5atuTbnhrpaq4WPVCYU524ypMm9vpump", "sym": "MD", "reason": "vol1h 19<40k"}
+{"t": "2026-12-31 08:26:49 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 10444<40k"}
+{"t": "2026-12-31 08:27:36 WIB", "mint": "1msidMvpDAL9XohRroM6cYjSgxJgRQvdz1nRdpepump", "sym": "RIP", "reason": "vol1h 273<40k"}
+{"t": "2026-12-31 08:27:37 WIB", "mint": "H74pv91Efjav9aEhgrMK4T4phzChPg1XjTXTSkQgws74", "sym": "BLOCK", "reason": "vol1h 7965<40k"}
