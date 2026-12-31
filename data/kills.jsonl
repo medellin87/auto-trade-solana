@@ -1,8 +1,3 @@
-{"t": "2026-12-31 13:48:50 WIB", "mint": "5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump", "sym": "Stilt", "reason": "vol1h 3420<40k"}
-{"t": "2026-12-31 13:48:51 WIB", "mint": "4dEJ65wMTKNaBhhzveqDpgyRcWYNj7ygs5c1Rs4hpump", "sym": "MC", "reason": "vol1h 0<40k"}
-{"t": "2026-12-31 13:48:53 WIB", "mint": "Gghp6pjHK2ndivrsS7kJJb1BfUPFSHaSAx8aogbipump", "sym": "Chud", "reason": "vol1h 46<40k"}
-{"t": "2026-12-31 13:51:10 WIB", "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump", "sym": "BABYZOGE", "reason": "vol1h 1812<40k"}
-{"t": "2026-12-31 13:51:11 WIB", "mint": "4N9WJt1dAme6rCo98CT2z1eM2rLtpkTtynHhhQYipump", "sym": "DAIZU", "reason": "vol1h 304<40k"}
 {"t": "2026-12-31 13:53:28 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 722<40k"}
 {"t": "2026-12-31 13:54:15 WIB", "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump", "sym": "faucet", "reason": "liq 19049<20k"}
 {"t": "2026-12-31 13:54:16 WIB", "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump", "sym": "FIDEL", "reason": "vol1h 2081<40k"}
@@ -28,3 +23,8 @@
 {"t": "2026-12-31 14:07:34 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 16187<40k"}
 {"t": "2026-12-31 14:07:35 WIB", "mint": "EgKLkYGJs7UdzbuLuCAhY5uHc7n7a9iPRrDmYW2pump", "sym": "Goat", "reason": "vol1h 24156<40k"}
 {"t": "2026-12-31 14:08:22 WIB", "mint": "3fX1NGXnBvnb7tYtF9PVFNt5KseyKepVq8aygTq9pump", "sym": "goat", "reason": "vol1h 15826<40k"}
+{"t": "2026-12-31 14:10:39 WIB", "mint": "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump", "sym": "WIFYEAR", "reason": "vol1h 1371<40k"}
+{"t": "2026-12-31 14:10:40 WIB", "mint": "HkRm2ivuWdv6efP6Km2jADvniWzcpY15ycUmWHKnpump", "sym": "JETBIRB", "reason": "vol1h 1<40k"}
+{"t": "2026-12-31 14:11:27 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 19748<40k"}
+{"t": "2026-12-31 14:11:29 WIB", "mint": "6wf1t9VuFnT5J5Vt919TjGew95W75wK3aMFEM2XASTRA", "sym": "AMM", "reason": "vol1h 9566<40k"}
+{"t": "2026-12-31 14:11:30 WIB", "mint": "QwXBhYQY38RZDy25jxJZoDgpGPV5cnpppQaKrYVpump", "sym": "MMA", "reason": "vol1h 25055<40k"}
