@@ -16319,3 +16319,6 @@
 {"t": "2027-01-01 00:53:44 WIB", "mint": "DJuEQZHdLVUtTsiSwv6EtxJCcP6fPutiiPd4xjippump", "sym": "gawt", "reason": "liq 5315<20k"}
 {"t": "2027-01-01 00:54:31 WIB", "mint": "HLdmQ7NzTa1kVZf2W13hSevU2LZGFgWxxM5XBarQpump", "sym": "Dirtgod", "reason": "liq 2560<20k"}
 {"t": "2027-01-01 00:54:32 WIB", "mint": "GvJEVt7pCpoX13nSS4pm4wndbYfKahU7Q9zrLY9jpump", "sym": "USB", "reason": "vol1h 80<40k"}
+{"t": "2027-01-01 00:56:49 WIB", "mint": "GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump", "sym": "365", "reason": "vol1h 89<40k"}
+{"t": "2027-01-01 00:59:07 WIB", "mint": "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump", "sym": "2027", "reason": "top10 47.7%>25"}
+{"t": "2027-01-01 00:59:08 WIB", "mint": "5D2k2qDJ2n158jKZR7z7vUAeRhxpVc92PzjLgpRmpump", "sym": "AudaCity", "reason": "vol1h 26<40k"}
