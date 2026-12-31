@@ -19776,3 +19776,7 @@
 {"t": "2026-12-31 07:52:08 WIB", "mint": "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump", "sym": "MM", "reason": "score 0.56<0.6"}
 {"t": "2026-12-31 07:52:55 WIB", "mint": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump", "sym": "7M", "reason": "vol1h 421<40k"}
 {"t": "2026-12-31 07:53:42 WIB", "mint": "A9E2AopuG56LWYiXsvGLLTcLjUjQ539PY6k5Fhfepump", "sym": "KABUTO", "reason": "vol1h 659<40k"}
+{"t": "2026-12-31 07:55:13 WIB", "mint": "ApfRRY6z6suNxkXetYZWtYSWJMXLHPG1FpDVKHhTpump", "sym": "RESPAWN", "reason": "liq 0<20k"}
+{"t": "2026-12-31 07:55:15 WIB", "mint": "DQpwL8wSFpkWwrwFhyty1oSUk3yLDHSanzJScXUGpump", "sym": "HORSEFLY", "reason": "liq 2095<20k"}
+{"t": "2026-12-31 07:56:47 WIB", "mint": "GWxyKDVcSq6w5atuTbnhrpaq4WPVCYU524ypMm9vpump", "sym": "MD", "reason": "vol1h 53<40k"}
+{"t": "2026-12-31 07:56:48 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 16607<40k"}
