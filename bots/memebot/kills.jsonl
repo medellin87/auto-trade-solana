@@ -15357,3 +15357,11 @@
 {"t": "2026-12-31 13:40:49 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "liq 6352<20k"}
 {"t": "2026-12-31 13:40:50 WIB", "mint": "6wf1t9VuFnT5J5Vt919TjGew95W75wK3aMFEM2XASTRA", "sym": "AMM", "reason": "liq 0<20k"}
 {"t": "2026-12-31 13:40:52 WIB", "mint": "QwXBhYQY38RZDy25jxJZoDgpGPV5cnpppQaKrYVpump", "sym": "MMA", "reason": "liq 0<20k"}
+{"t": "2026-12-31 13:42:24 WIB", "mint": "7N1PUQibaywhj6TPNr2n1TzVuqHBJL19eTaT3MrPpump", "sym": "GRASS", "reason": "vol1h 1<40k"}
+{"t": "2026-12-31 13:42:25 WIB", "mint": "CsLFGUcFTu7Ck59U34jbkVWNSjqy3bihSPUEbEYQpump", "sym": "NKP", "reason": "vol1h 763<40k"}
+{"t": "2026-12-31 13:42:27 WIB", "mint": "8AU2uxxuEWe2mHYmkR6P6Pj6VaBNFRF8Atxi8FYcpump", "sym": "MNN", "reason": "vol1h 132<40k"}
+{"t": "2026-12-31 13:42:28 WIB", "mint": "3LxzbCZAPPri1VHf1XoMVQY5GRVNxaWyWqcYXrsupump", "sym": "NOVA", "reason": "vol1h 375<40k"}
+{"t": "2026-12-31 13:43:15 WIB", "mint": "78T3wpbmneNBLqtjWMTHU5w5S4K5z4Rtky2kqRGfpump", "sym": "ELON", "reason": "vol1h 0<40k"}
+{"t": "2026-12-31 13:43:17 WIB", "mint": "8Q2GxR8EqCRBtXQydsHYpZ41UpseasHX4tMX5XBppump", "sym": "PEPE2027", "reason": "vol1h 19<40k"}
+{"t": "2026-12-31 13:44:03 WIB", "mint": "7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump", "sym": "pumployed", "reason": "vol1h 33<40k"}
+{"t": "2026-12-31 13:44:05 WIB", "mint": "HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump", "sym": "YUTO", "reason": "vol1h 3200<40k"}
