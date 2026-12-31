@@ -19807,3 +19807,6 @@
 {"t": "2026-12-31 08:08:47 WIB", "mint": "JBUtHrawxDZmXPfpxpuimmboCYX5B8XwstNSrhwEpump", "sym": "LUDLOW", "reason": "liq 19581<20k"}
 {"t": "2026-12-31 08:08:49 WIB", "mint": "7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump", "sym": "pumployed", "reason": "vol1h 187<40k"}
 {"t": "2026-12-31 08:09:36 WIB", "mint": "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion", "sym": "RooWif", "reason": "vol1h 3993<40k"}
+{"t": "2026-12-31 08:10:23 WIB", "mint": "2eFzhXMPHAJw8rvfjYfKNM5tjQ8WeKXnEpZqbyKsC1Y6", "sym": "LIVI", "reason": "top10 32.7%>25"}
+{"t": "2026-12-31 08:12:40 WIB", "mint": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump", "sym": "POPEMAX", "reason": "score 0.469<0.6"}
+{"t": "2026-12-31 08:12:42 WIB", "mint": "6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump", "sym": "PFN", "reason": "vol1h 5637<40k"}
