@@ -15607,3 +15607,6 @@
 {"t": "2026-12-31 16:25:57 WIB", "mint": "m53ZCH5qb8qScrKadRNZLRPwZm8KQBnygj94dJrpump", "sym": "New year ", "reason": "liq 4999<20k"}
 {"t": "2026-12-31 16:25:59 WIB", "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump", "sym": "faucet", "reason": "score 0.556<0.6"}
 {"t": "2026-12-31 16:26:46 WIB", "mint": "HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC", "sym": "ZOLO", "reason": "liq 6228<20k"}
+{"t": "2026-12-31 16:27:32 WIB", "mint": "9Hdoy4PCdnSi2rHhdqxh9df49Zr3qu6acWZQKoPxLgaq", "sym": "PLUTO", "reason": "vol1h 32125<40k"}
+{"t": "2026-12-31 16:29:04 WIB", "mint": "6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump", "sym": "SOLICUP", "reason": "vol1h 91<40k"}
+{"t": "2026-12-31 16:29:50 WIB", "mint": "Gk1JHkunguKPVYCQ5nij2vs3p7QVU2ZWHgyuNrtppump", "sym": "Holdyear", "reason": "vol1h 94<40k"}
