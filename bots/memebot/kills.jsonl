@@ -19732,3 +19732,8 @@
 {"t": "2026-12-31 07:24:37 WIB", "mint": "DQpwL8wSFpkWwrwFhyty1oSUk3yLDHSanzJScXUGpump", "sym": "HORSEFLY", "reason": "liq 2012<20k"}
 {"t": "2026-12-31 07:26:09 WIB", "mint": "GWxyKDVcSq6w5atuTbnhrpaq4WPVCYU524ypMm9vpump", "sym": "MD", "reason": "vol1h 27775<40k"}
 {"t": "2026-12-31 07:26:10 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 14252<40k"}
+{"t": "2026-12-31 07:26:57 WIB", "mint": "H74pv91Efjav9aEhgrMK4T4phzChPg1XjTXTSkQgws74", "sym": "BLOCK", "reason": "vol1h 17463<40k"}
+{"t": "2026-12-31 07:27:44 WIB", "mint": "DJVQcLW9VuiPhNzrSbxBkHQDaisGJLSYyHPjt3EPpump", "sym": "SINN", "reason": "vol1h 300<40k"}
+{"t": "2026-12-31 07:27:45 WIB", "mint": "9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT", "sym": "RATMM", "reason": "vol1h 74<40k"}
+{"t": "2026-12-31 07:27:47 WIB", "mint": "4jWBwWG6T4K99RbMtACWsXvmGVqsvSJmfDVBbF2Mpump", "sym": "BABYMAX", "reason": "vol1h 1299<40k"}
+{"t": "2026-12-31 07:27:48 WIB", "mint": "AvbQPxJqXhi7btA87LggTdnvVaeKhQHChpScqULwP9WW", "sym": "bot", "reason": "liq 14699<20k"}
