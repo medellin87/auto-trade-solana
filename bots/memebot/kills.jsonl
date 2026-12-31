@@ -15523,3 +15523,5 @@
 {"t": "2026-12-31 15:27:55 WIB", "mint": "6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump", "sym": "SOLICUP", "reason": "vol1h 2481<40k"}
 {"t": "2026-12-31 15:27:56 WIB", "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump", "sym": "mimbo", "reason": "vol1h 2679<40k"}
 {"t": "2026-12-31 15:28:43 WIB", "mint": "Gk1JHkunguKPVYCQ5nij2vs3p7QVU2ZWHgyuNrtppump", "sym": "Holdyear", "reason": "vol1h 2<40k"}
+{"t": "2026-12-31 15:29:29 WIB", "mint": "AHGNz4U9zW75fxHgVmxQ6hxakCLCMmEGtHpfi4ebpump", "sym": "BOOP", "reason": "vol1h 23521<40k"}
+{"t": "2026-12-31 15:31:01 WIB", "mint": "C2gnMi4ZEhRmgtwvMvmZ1FVDtpmZAV1TxX9jR1C2pump", "sym": "bob", "reason": "liq 3767<20k"}
