@@ -18840,3 +18840,7 @@
 {"t": "2027-01-02 02:42:15 WIB", "mint": "CWEEAKBTgZDBWBRpqJCFtRM1FPdcV1tj4zvrx9tJpump", "sym": "SSAI", "reason": "liq 1844<20k"}
 {"t": "2027-01-02 02:42:16 WIB", "mint": "JBi76NYeDmcW9wKMX8BoaqpJWYF1TBU5EPPnm18Spump", "sym": "CBB", "reason": "vol1h 1146<40k"}
 {"t": "2027-01-02 02:43:03 WIB", "mint": "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump", "sym": "ADPT", "reason": "vol1h 8<40k"}
+{"t": "2027-01-02 02:44:34 WIB", "mint": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump", "sym": "UNRUG", "reason": "vol1h 797<40k"}
+{"t": "2027-01-02 02:44:36 WIB", "mint": "CZF2md8zxUG36MaQ59mkhBMCKL4exnJrxxsJKWoZmsF3", "sym": "ZBALL", "reason": "vol1h 0<40k"}
+{"t": "2027-01-02 02:45:22 WIB", "mint": "394oKTZZKbRQEzjHvGnCFHgTrmZkJsi9V3vtY8TKpump", "sym": "VIRAL", "reason": "vol1h 14328<40k"}
+{"t": "2027-01-02 02:46:09 WIB", "mint": "3peGed4BTCDvbWg6jCvbrKELHFTMx1FFuk8NLSR8asDd", "sym": "MPIG", "reason": "vol1h 217<40k"}
