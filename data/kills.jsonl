@@ -1,7 +1,3 @@
-{"t": "2027-01-01 22:12:16 WIB", "mint": "57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump", "sym": "xQc", "reason": "vol1h 5590<40k"}
-{"t": "2027-01-01 22:12:17 WIB", "mint": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe", "sym": "FART", "reason": "score 0.412<0.6"}
-{"t": "2027-01-01 22:13:04 WIB", "mint": "3RygPfq7DPmJCJZQtVcKKvzCaFjKw7Xi7sMuR39zpump", "sym": "KILL", "reason": "liq 1183<20k"}
-{"t": "2027-01-01 22:13:51 WIB", "mint": "4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow", "sym": "NYNM", "reason": "vol1h 17662<40k"}
 {"t": "2027-01-01 22:14:37 WIB", "mint": "AkQUjQMEnSD8ninDJ1n3Gtyj2iSCJFUutaY7RaY3pump", "sym": "COR", "reason": "vol1h 55<40k"}
 {"t": "2027-01-01 22:14:39 WIB", "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump", "sym": "SYDNEY", "reason": "vol1h 1498<40k"}
 {"t": "2027-01-01 22:14:40 WIB", "mint": "oathQXG5qStb71zDHfBmkLcjrqDzKubCzsK5pkbera1", "sym": "OATHPAD", "reason": "vol1h 1046<40k"}
@@ -28,3 +24,7 @@
 {"t": "2027-01-01 22:27:13 WIB", "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump", "sym": "FIRST2027", "reason": "vol1h 209<40k"}
 {"t": "2027-01-01 22:27:15 WIB", "mint": "CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2", "sym": "SRF", "reason": "vol1h 9151<40k"}
 {"t": "2027-01-01 22:28:46 WIB", "mint": "EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump", "sym": "EWE", "reason": "vol1h 621<40k"}
+{"t": "2027-01-01 22:29:33 WIB", "mint": "4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump", "sym": "Grandpa", "reason": "liq 3987<20k"}
+{"t": "2027-01-01 22:30:20 WIB", "mint": "Wut1LRwK7awNKWaz3hx9FU5RjxigEG9RPbsne4spump", "sym": "MITOSIS", "reason": "vol1h 13281<40k"}
+{"t": "2027-01-01 22:30:21 WIB", "mint": "CS4R7VAHsJFPepYEfsmS7ijhsKi3z24TjEgoJTG7pump", "sym": "MUESLI", "reason": "score 0.475<0.6"}
+{"t": "2027-01-01 22:31:08 WIB", "mint": "7DDECbHmN3qeQaZymgzNXXtDjqRqLmANZPhkkUo5pump", "sym": "CASINO", "reason": "liq 5095<20k"}
