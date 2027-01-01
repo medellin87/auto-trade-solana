@@ -16941,3 +16941,8 @@
 {"t": "2027-01-01 07:27:35 WIB", "mint": "9fSSM7NMemwDNZghZiMkDUjc2VEeYjsXbFvACiQGNCcp", "sym": "DIG", "reason": "vol1h 48<40k"}
 {"t": "2027-01-01 07:28:21 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 13158<40k"}
 {"t": "2027-01-01 07:29:08 WIB", "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump", "sym": "GMP", "reason": "vol1h 31375<40k"}
+{"t": "2027-01-01 07:32:10 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 3224<40k"}
+{"t": "2027-01-01 07:32:11 WIB", "mint": "5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT", "sym": "MINT", "reason": "vol1h 8733<40k"}
+{"t": "2027-01-01 07:32:58 WIB", "mint": "A8cDA7jpP7dmF7EB6pmfQWXVoLbcfESfUNwzT4gjpump", "sym": "2027", "reason": "liq 1321<20k"}
+{"t": "2027-01-01 07:34:29 WIB", "mint": "ECQuRuYJ5QEDJTkKYmFN9zQiFdjGBDogsQgkSJanpump", "sym": "m/m", "reason": "vol1h 3243<40k"}
+{"t": "2027-01-01 07:34:31 WIB", "mint": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump", "sym": "RESOLUTION", "reason": "vol1h 80<40k"}
