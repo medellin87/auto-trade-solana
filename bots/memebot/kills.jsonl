@@ -18463,3 +18463,7 @@
 {"t": "2027-01-01 23:13:35 WIB", "mint": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe", "sym": "FART", "reason": "score 0.266<0.6"}
 {"t": "2027-01-01 23:14:21 WIB", "mint": "3RygPfq7DPmJCJZQtVcKKvzCaFjKw7Xi7sMuR39zpump", "sym": "KILL", "reason": "vol1h 3<40k"}
 {"t": "2027-01-01 23:15:08 WIB", "mint": "4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow", "sym": "NYNM", "reason": "vol1h 3239<40k"}
+{"t": "2027-01-01 23:15:54 WIB", "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump", "sym": "SYDNEY", "reason": "vol1h 1229<40k"}
+{"t": "2027-01-01 23:16:41 WIB", "mint": "1NsBzmmomsmufgdmcX79QfvfKP7G5Kg5Z6kDatHpump", "sym": "THROATZILLA", "reason": "vol1h 253<40k"}
+{"t": "2027-01-01 23:17:27 WIB", "mint": "Ghvr1fjbz2AQr8GJEa4PiwZGKQd3dUuKrZJxTECppump", "sym": "TURTLE", "reason": "liq 2495<20k"}
+{"t": "2027-01-01 23:17:29 WIB", "mint": "67Tc6ZoA9qs6sDRJKHDBmmiZ6TgfeCasSauupuGaonmf", "sym": "?", "reason": "no solana pair"}
