@@ -17703,3 +17703,7 @@
 {"t": "2027-01-01 15:23:55 WIB", "mint": "4CrXXoikBTsCu1kiXEcvvNjnNJ8MGtHJ2KTSSgA6pump", "sym": "Orsu", "reason": "vol1h 2886<40k"}
 {"t": "2027-01-01 15:23:56 WIB", "mint": "61snvcKFV7Lez9AAKjC46J4Z1QqLp88tcW8cADmYpump", "sym": "LEGS", "reason": "vol1h 32374<40k"}
 {"t": "2027-01-01 15:24:43 WIB", "mint": "4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump", "sym": "10M", "reason": "vol1h 0<40k"}
+{"t": "2027-01-01 15:26:15 WIB", "mint": "6WMwcPwMJ57pfBLDxAyDHc9euNn16ySQp1Jn19Yqpump", "sym": "MANO", "reason": "vol1h 3<40k"}
+{"t": "2027-01-01 15:26:17 WIB", "mint": "7YNrGrJoxngCoztXMQMSbQ8AzwTbRgxBxuZ1tJPApump", "sym": "Flywheel", "reason": "liq 0<20k"}
+{"t": "2027-01-01 15:27:49 WIB", "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump", "sym": "free", "reason": "score 0.352<0.6"}
+{"t": "2027-01-01 15:27:50 WIB", "mint": "FpKTrY6AZGzEtZiiQx3FhvADXJurQuzoUnNsSzTApump", "sym": "$KISS27", "reason": "vol1h 0<40k"}
