@@ -18183,3 +18183,5 @@
 {"t": "2027-01-01 20:26:27 WIB", "mint": "EAV7GfnUEFYS7BvUgcSxVFHwwLKk8qoumznJrvvnpump", "sym": "LIKELY", "reason": "vol1h 12005<40k"}
 {"t": "2027-01-01 20:26:29 WIB", "mint": "EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump", "sym": "EWE", "reason": "vol1h 3704<40k"}
 {"t": "2027-01-01 20:28:00 WIB", "mint": "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump", "sym": "GIRL", "reason": "vol1h 21<40k"}
+{"t": "2027-01-01 20:29:32 WIB", "mint": "9g1cXdNsyVDyVgem6JxaL5CidFi6ZqRCAWCbJGs9iKwy", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-01 20:31:49 WIB", "mint": "7YNrGrJoxngCoztXMQMSbQ8AzwTbRgxBxuZ1tJPApump", "sym": "Flywheel", "reason": "vol1h 37<40k"}
