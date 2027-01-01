@@ -18915,3 +18915,7 @@
 {"t": "2027-01-02 03:25:32 WIB", "mint": "Fk4TqrPYkcGbdChK5HWFY8X5xEd7UZbz5j6REkadpump", "sym": "SRO", "reason": "liq 3164<20k"}
 {"t": "2027-01-02 03:26:18 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 03:26:20 WIB", "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump", "sym": "CREATE", "reason": "liq 16874<20k"}
+{"t": "2027-01-02 03:27:52 WIB", "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump", "sym": "SX3", "reason": "vol1h 5498<40k"}
+{"t": "2027-01-02 03:27:53 WIB", "mint": "D19WoPMpRySVLbPXKEtyQLr4JcttFtWy7LiyFZxGpump", "sym": "dINU", "reason": "vol1h 21<40k"}
+{"t": "2027-01-02 03:29:25 WIB", "mint": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump", "sym": "ROKO", "reason": "vol1h 895<40k"}
+{"t": "2027-01-02 03:29:26 WIB", "mint": "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion", "sym": "RooWif", "reason": "vol1h 0<40k"}

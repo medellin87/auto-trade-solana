@@ -1,7 +1,3 @@
-{"t": "2027-01-02 03:09:47 WIB", "mint": "CEEwNMyvsG4hkLQV6JTrfnPCfftK2BJKDeK7mT5CTNFT", "sym": "NFT", "reason": "vol1h 1<40k"}
-{"t": "2027-01-02 03:10:34 WIB", "mint": "FAXTtQiLoDhQA7HgRt7i9oP1u2PRy7f5pGTsr1hHiML9", "sym": "HER", "reason": "vol1h 0<40k"}
-{"t": "2027-01-02 03:10:35 WIB", "mint": "3FKKtAfaMnzbdkXF2JKUzD8tmtwX9UAbMCisb8Hopump", "sym": "BUTTCOIN", "reason": "liq 15664<20k"}
-{"t": "2027-01-02 03:11:22 WIB", "mint": "Af2LTQN3R9w439LcakdNJ6Ksx7YuzphgqWtoTpcgpump", "sym": "SOMM", "reason": "liq 8662<20k"}
 {"t": "2027-01-02 03:11:23 WIB", "mint": "A3z6rzDVScZwVA6hpTKvBwwn5By86J17nuuRtCA2pump", "sym": "LM", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 03:12:10 WIB", "mint": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump", "sym": "$NOBODY", "reason": "vol1h 2292<40k"}
 {"t": "2027-01-02 03:12:57 WIB", "mint": "6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump", "sym": "NEMOTRON", "reason": "liq 18054<20k"}
@@ -28,3 +24,7 @@
 {"t": "2027-01-02 03:25:32 WIB", "mint": "Fk4TqrPYkcGbdChK5HWFY8X5xEd7UZbz5j6REkadpump", "sym": "SRO", "reason": "liq 3164<20k"}
 {"t": "2027-01-02 03:26:18 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 03:26:20 WIB", "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump", "sym": "CREATE", "reason": "liq 16874<20k"}
+{"t": "2027-01-02 03:27:52 WIB", "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump", "sym": "SX3", "reason": "vol1h 5498<40k"}
+{"t": "2027-01-02 03:27:53 WIB", "mint": "D19WoPMpRySVLbPXKEtyQLr4JcttFtWy7LiyFZxGpump", "sym": "dINU", "reason": "vol1h 21<40k"}
+{"t": "2027-01-02 03:29:25 WIB", "mint": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump", "sym": "ROKO", "reason": "vol1h 895<40k"}
+{"t": "2027-01-02 03:29:26 WIB", "mint": "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion", "sym": "RooWif", "reason": "vol1h 0<40k"}
