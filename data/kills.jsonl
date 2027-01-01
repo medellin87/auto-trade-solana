@@ -1,8 +1,3 @@
-{"t": "2027-01-02 02:32:49 WIB", "mint": "3gvsqD7KxLLqBBkFd9forUcRDAsvvFM7MVvEWfGrq3FP", "sym": "ONESTEP", "reason": "vol1h 1207<40k"}
-{"t": "2027-01-02 02:32:51 WIB", "mint": "BN71JwRWvNuqYQtxWrfpuYsMpFn3nSs5xDKEN78nyn4", "sym": "KINS", "reason": "vol1h 10152<40k"}
-{"t": "2027-01-02 02:32:52 WIB", "mint": "Hd8tEA6exR8qDbVqvKWELvNTr15pUMVBpXQHoe3ypump", "sym": "CHARMER", "reason": "vol1h 7635<40k"}
-{"t": "2027-01-02 02:33:39 WIB", "mint": "4mbL9b6i6A9VwDyTccgxZ8byYxbUS5QodbTY1RoEpump", "sym": "ALIEN", "reason": "vol1h 726<40k"}
-{"t": "2027-01-02 02:33:40 WIB", "mint": "EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump", "sym": "EWE", "reason": "vol1h 8<40k"}
 {"t": "2027-01-02 02:34:29 WIB", "mint": "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ", "sym": "BOB", "reason": "vol1h 4<40k"}
 {"t": "2027-01-02 02:34:30 WIB", "mint": "BHsARKkC9e8R2o18Kk1AXs644mEbQ1BAb7xF5L7hfcrv", "sym": "LeanBadge", "reason": "liq 4405<20k"}
 {"t": "2027-01-02 02:36:02 WIB", "mint": "4yMeyarBkne8wN3CNbb4GWGXQx1gk3yGKNDb5D3pump", "sym": "yang", "reason": "vol1h 35402<40k"}
@@ -28,3 +23,8 @@
 {"t": "2027-01-02 02:49:20 WIB", "mint": "4mqc3se2eCvDi1aodyFzniJdyR1p5VeyZysMcDCRcrow", "sym": "NYNM", "reason": "vol1h 6<40k"}
 {"t": "2027-01-02 02:51:37 WIB", "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump", "sym": "LM", "reason": "score 0.581<0.6"}
 {"t": "2027-01-02 02:52:24 WIB", "mint": "7KZCRUBm5t4f1d7AQUBmhv4SYqfvKA3siTZ2FV37LUCA", "sym": "LUCA", "reason": "vol1h 11552<40k"}
+{"t": "2027-01-02 02:53:10 WIB", "mint": "GqfKcCqbKLZ9mMw5iqLMXT8UkjNQp4oSHixAZv5kpump", "sym": "PIVOT", "reason": "liq 15262<20k"}
+{"t": "2027-01-02 02:53:12 WIB", "mint": "Gkd2dqivLFGB1qgBA15wYCukmiddcPhPSc5N7KnYpump", "sym": "2027SH", "reason": "vol1h 27210<40k"}
+{"t": "2027-01-02 02:54:44 WIB", "mint": "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb", "sym": "SHARP", "reason": "vol1h 2534<40k"}
+{"t": "2027-01-02 02:55:30 WIB", "mint": "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw", "sym": "STD", "reason": "vol1h 10058<40k"}
+{"t": "2027-01-02 02:55:32 WIB", "mint": "Fk4TqrPYkcGbdChK5HWFY8X5xEd7UZbz5j6REkadpump", "sym": "SRO", "reason": "liq 9821<20k"}
