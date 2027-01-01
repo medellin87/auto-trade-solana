@@ -1,8 +1,3 @@
-{"t": "2027-01-01 07:42:26 WIB", "mint": "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump", "sym": "FINAL", "reason": "vol1h 37037<40k"}
-{"t": "2027-01-01 07:42:28 WIB", "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump", "sym": "2027", "reason": "score 0.515<0.6"}
-{"t": "2027-01-01 07:44:45 WIB", "mint": "WWgTJudUYQPKzMWWzG66zv5WMKhpuR1CZrL5yBbpump", "sym": "Bullyear", "reason": "vol1h 35<40k"}
-{"t": "2027-01-01 07:45:31 WIB", "mint": "4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump", "sym": "10M", "reason": "liq 2098<20k"}
-{"t": "2027-01-01 07:45:33 WIB", "mint": "GJQTvsarYUKemGhUdwZfJiLPKbLaoSjrQbWciZrLpump", "sym": "If ", "reason": "vol1h 557<40k"}
 {"t": "2027-01-01 07:45:34 WIB", "mint": "AHs8AYAyEQG97dFy9ea7YrNiEWm6UEcQ65GZvagppump", "sym": "10MLIVE", "reason": "vol1h 19258<40k"}
 {"t": "2027-01-01 07:46:21 WIB", "mint": "GfRwNr7hgmHqhpegbWqbD497HmXngUboxFNYnsiTWsZD", "sym": "BRIT", "reason": "vol1h 320<40k"}
 {"t": "2027-01-01 07:46:22 WIB", "mint": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E", "sym": "GOSPEL", "reason": "vol1h 452<40k"}
@@ -28,3 +23,8 @@
 {"t": "2027-01-01 07:58:54 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 6651<40k"}
 {"t": "2027-01-01 07:59:27 WIB", "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump", "sym": "GMP", "reason": "liq 12554<20k"}
 {"t": "2027-01-01 08:00:59 WIB", "mint": "6NeRi8RzP2U95B7hveGQLygGnhW8h8xQFYpLYruLpump", "sym": "2027", "reason": "vol1h 32543<40k"}
+{"t": "2027-01-01 08:02:31 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 2226<40k"}
+{"t": "2027-01-01 08:02:32 WIB", "mint": "5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT", "sym": "MINT", "reason": "liq 1587<20k"}
+{"t": "2027-01-01 08:03:19 WIB", "mint": "A8cDA7jpP7dmF7EB6pmfQWXVoLbcfESfUNwzT4gjpump", "sym": "2027", "reason": "vol1h 5<40k"}
+{"t": "2027-01-01 08:04:51 WIB", "mint": "ECQuRuYJ5QEDJTkKYmFN9zQiFdjGBDogsQgkSJanpump", "sym": "m/m", "reason": "vol1h 32<40k"}
+{"t": "2027-01-01 08:04:52 WIB", "mint": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump", "sym": "RESOLUTION", "reason": "vol1h 21<40k"}
