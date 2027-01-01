@@ -18092,3 +18092,6 @@
 {"t": "2027-01-01 19:28:31 WIB", "mint": "9g1cXdNsyVDyVgem6JxaL5CidFi6ZqRCAWCbJGs9iKwy", "sym": "?", "reason": "no solana pair"}
 {"t": "2027-01-01 19:28:32 WIB", "mint": "61snvcKFV7Lez9AAKjC46J4Z1QqLp88tcW8cADmYpump", "sym": "LEGS", "reason": "vol1h 11<40k"}
 {"t": "2027-01-01 19:30:49 WIB", "mint": "7YNrGrJoxngCoztXMQMSbQ8AzwTbRgxBxuZ1tJPApump", "sym": "Flywheel", "reason": "vol1h 70<40k"}
+{"t": "2027-01-01 19:31:35 WIB", "mint": "CEEwNMyvsG4hkLQV6JTrfnPCfftK2BJKDeK7mT5CTNFT", "sym": "NFT", "reason": "vol1h 47<40k"}
+{"t": "2027-01-01 19:33:07 WIB", "mint": "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump", "sym": "\ud83d\ude42", "reason": "vol1h 0<40k"}
+{"t": "2027-01-01 19:33:54 WIB", "mint": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump", "sym": "$NOBODY", "reason": "vol1h 42<40k"}
