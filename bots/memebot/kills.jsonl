@@ -19189,3 +19189,8 @@
 {"t": "2027-01-02 05:59:05 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 05:59:52 WIB", "mint": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump", "sym": "NITE", "reason": "vol1h 9960<40k"}
 {"t": "2027-01-02 05:59:53 WIB", "mint": "5h743fxZqruLtC2BHHDQM25u5tKkhrVsX2kPVwVfpump", "sym": "MEME", "reason": "liq 3947<20k"}
+{"t": "2027-01-02 06:00:40 WIB", "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump", "sym": "SX3", "reason": "vol1h 750<40k"}
+{"t": "2027-01-02 06:00:41 WIB", "mint": "SX3dPngQRcAU3hzz1oNjrB33eDTQaVipke4HXRipump", "sym": "ZOOBI", "reason": "vol1h 4982<40k"}
+{"t": "2027-01-02 06:00:43 WIB", "mint": "GkhUjqLhcbrtTnsDk1aVEymaZ92nSq3myREmrJeUZ9fV", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-02 06:01:29 WIB", "mint": "B3becee1Dd9oEgvueugwtAZSZqHsKRkMPSbJE9tgpump", "sym": "MEMECAP", "reason": "vol1h 31404<40k"}
+{"t": "2027-01-02 06:02:16 WIB", "mint": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump", "sym": "ROKO", "reason": "vol1h 73<40k"}

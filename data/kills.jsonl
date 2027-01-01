@@ -1,8 +1,3 @@
-{"t": "2027-01-02 05:41:07 WIB", "mint": "86W7KXoUNhnwDi9S2u3AKbF6cS57Eh9Z8UdCEQ5fpump", "sym": "FROQ", "reason": "vol1h 38361<40k"}
-{"t": "2027-01-02 05:41:09 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 3637<40k"}
-{"t": "2027-01-02 05:41:56 WIB", "mint": "FAXTtQiLoDhQA7HgRt7i9oP1u2PRy7f5pGTsr1hHiML9", "sym": "HER", "reason": "vol1h 7727<40k"}
-{"t": "2027-01-02 05:43:27 WIB", "mint": "4Udgv7UC1MUfD15EwLHhvaCmGomVbM9EuaqbdWbTpump", "sym": "rato", "reason": "vol1h 30398<40k"}
-{"t": "2027-01-02 05:44:59 WIB", "mint": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump", "sym": "$NOBODY", "reason": "vol1h 827<40k"}
 {"t": "2027-01-02 05:45:45 WIB", "mint": "3wb9xUT8h2VJna3fGFeNqSe6ppmT5oh7d8N9VmPspump", "sym": "SORM", "reason": "liq 0<20k"}
 {"t": "2027-01-02 05:45:47 WIB", "mint": "JBi76NYeDmcW9wKMX8BoaqpJWYF1TBU5EPPnm18Spump", "sym": "CBB", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 05:46:34 WIB", "mint": "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump", "sym": "ADPT", "reason": "vol1h 0<40k"}
@@ -28,3 +23,8 @@
 {"t": "2027-01-02 05:59:05 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 05:59:52 WIB", "mint": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump", "sym": "NITE", "reason": "vol1h 9960<40k"}
 {"t": "2027-01-02 05:59:53 WIB", "mint": "5h743fxZqruLtC2BHHDQM25u5tKkhrVsX2kPVwVfpump", "sym": "MEME", "reason": "liq 3947<20k"}
+{"t": "2027-01-02 06:00:40 WIB", "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump", "sym": "SX3", "reason": "vol1h 750<40k"}
+{"t": "2027-01-02 06:00:41 WIB", "mint": "SX3dPngQRcAU3hzz1oNjrB33eDTQaVipke4HXRipump", "sym": "ZOOBI", "reason": "vol1h 4982<40k"}
+{"t": "2027-01-02 06:00:43 WIB", "mint": "GkhUjqLhcbrtTnsDk1aVEymaZ92nSq3myREmrJeUZ9fV", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-02 06:01:29 WIB", "mint": "B3becee1Dd9oEgvueugwtAZSZqHsKRkMPSbJE9tgpump", "sym": "MEMECAP", "reason": "vol1h 31404<40k"}
+{"t": "2027-01-02 06:02:16 WIB", "mint": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump", "sym": "ROKO", "reason": "vol1h 73<40k"}
