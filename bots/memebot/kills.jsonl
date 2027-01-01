@@ -17583,3 +17583,8 @@
 {"t": "2027-01-01 14:10:06 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 357<40k"}
 {"t": "2027-01-01 14:10:52 WIB", "mint": "7qN4CXDnJFWvyo92YjDdMcBBwdbSRn77P4ThrZ4ypump", "sym": "snowball", "reason": "liq 0<20k"}
 {"t": "2027-01-01 14:10:54 WIB", "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump", "sym": "AGENT4", "reason": "score 0.364<0.6"}
+{"t": "2027-01-01 14:11:41 WIB", "mint": "yqi8nCZGrGAQQBTSSXgjvqcJxDMKoTBk7NJT2Bkpump", "sym": "Q1", "reason": "vol1h 74<40k"}
+{"t": "2027-01-01 14:11:43 WIB", "mint": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump", "sym": "RESOLUTION", "reason": "vol1h 2<40k"}
+{"t": "2027-01-01 14:11:44 WIB", "mint": "GScs1fLrNMipjADXUDpHRNbMAh3xyzr6NCgtn9Gkpump", "sym": "WRS", "reason": "vol1h 63<40k"}
+{"t": "2027-01-01 14:13:16 WIB", "mint": "AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump", "sym": "MOONDOGECOIN", "reason": "vol1h 19<40k"}
+{"t": "2027-01-01 14:14:03 WIB", "mint": "FGynw1VXDf27jfNoFsR3KWf5Vrc8psYFNrvETb8F7GpR", "sym": "CONFETTI", "reason": "vol1h 221<40k"}
