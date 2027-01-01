@@ -16989,3 +16989,5 @@
 {"t": "2027-01-01 07:55:50 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 4624<40k"}
 {"t": "2027-01-01 07:58:07 WIB", "mint": "9fSSM7NMemwDNZghZiMkDUjc2VEeYjsXbFvACiQGNCcp", "sym": "DIG", "reason": "vol1h 21<40k"}
 {"t": "2027-01-01 07:58:54 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 6651<40k"}
+{"t": "2027-01-01 07:59:27 WIB", "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump", "sym": "GMP", "reason": "liq 12554<20k"}
+{"t": "2027-01-01 08:00:59 WIB", "mint": "6NeRi8RzP2U95B7hveGQLygGnhW8h8xQFYpLYruLpump", "sym": "2027", "reason": "vol1h 32543<40k"}
