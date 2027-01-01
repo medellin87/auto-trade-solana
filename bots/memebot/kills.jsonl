@@ -17093,3 +17093,6 @@
 {"t": "2027-01-01 08:56:12 WIB", "mint": "7WmUWY7yGo1QkWKPUtJNajdMG3AE9fraLpFWh4MoLjBF", "sym": "CRY", "reason": "vol1h 48<40k"}
 {"t": "2027-01-01 08:56:13 WIB", "mint": "C4hPjcK4Bfcs5vrj5TYExkxFLvKE8wMSGgyHUbwpump", "sym": "Pirinolo", "reason": "liq 11723<20k"}
 {"t": "2027-01-01 08:57:00 WIB", "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump", "sym": "three", "reason": "vol1h 2633<40k"}
+{"t": "2027-01-01 09:00:02 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 3118<40k"}
+{"t": "2027-01-01 09:00:49 WIB", "mint": "4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH", "sym": "LUDLOW", "reason": "liq 0<20k"}
+{"t": "2027-01-01 09:00:50 WIB", "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump", "sym": "GMP", "reason": "liq 1369<20k"}
