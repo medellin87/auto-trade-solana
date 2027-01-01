@@ -17340,3 +17340,8 @@
 {"t": "2027-01-01 11:33:46 WIB", "mint": "4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH", "sym": "LUDLOW", "reason": "vol1h 31<40k"}
 {"t": "2027-01-01 11:33:48 WIB", "mint": "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump", "sym": "XRS", "reason": "vol1h 30<40k"}
 {"t": "2027-01-01 11:33:50 WIB", "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump", "sym": "GMP", "reason": "vol1h 0<40k"}
+{"t": "2027-01-01 11:35:21 WIB", "mint": "6NeRi8RzP2U95B7hveGQLygGnhW8h8xQFYpLYruLpump", "sym": "2027", "reason": "vol1h 4<40k"}
+{"t": "2027-01-01 11:36:08 WIB", "mint": "41Q2t1W8HVzxN6SDic6iYA5xFWQMQEhAsM9o4FQtpump", "sym": "2027INU", "reason": "vol1h 17963<40k"}
+{"t": "2027-01-01 11:36:55 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 689<40k"}
+{"t": "2027-01-01 11:36:56 WIB", "mint": "5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT", "sym": "MINT", "reason": "vol1h 1<40k"}
+{"t": "2027-01-01 11:37:43 WIB", "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump", "sym": "AGENT4", "reason": "liq 12754<20k"}
