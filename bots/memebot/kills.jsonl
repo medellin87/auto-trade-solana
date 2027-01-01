@@ -18286,3 +18286,5 @@
 {"t": "2027-01-01 21:28:24 WIB", "mint": "4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump", "sym": "Grandpa", "reason": "liq 12266<20k"}
 {"t": "2027-01-01 21:29:10 WIB", "mint": "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump", "sym": "GIRL", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 21:30:42 WIB", "mint": "9g1cXdNsyVDyVgem6JxaL5CidFi6ZqRCAWCbJGs9iKwy", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-01 21:33:44 WIB", "mint": "CEEwNMyvsG4hkLQV6JTrfnPCfftK2BJKDeK7mT5CTNFT", "sym": "NFT", "reason": "vol1h 36<40k"}
+{"t": "2027-01-01 21:33:45 WIB", "mint": "7ptejHoCgFzfzYrKGGdWJZYppa1hh8MGRcFK3vbWpump", "sym": "UNUM", "reason": "vol1h 33<40k"}
