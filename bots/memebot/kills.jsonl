@@ -17668,3 +17668,6 @@
 {"t": "2027-01-01 15:01:57 WIB", "mint": "7Mu5CMEnTSqezhUuYqJzyfXxiLvrVjsZLMoaTR1VdhbS", "sym": "NYNM", "reason": "vol1h 1132<40k"}
 {"t": "2027-01-01 15:02:44 WIB", "mint": "7WmUWY7yGo1QkWKPUtJNajdMG3AE9fraLpFWh4MoLjBF", "sym": "CRY", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 15:02:45 WIB", "mint": "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump", "sym": "SOLBRO", "reason": "vol1h 15<40k"}
+{"t": "2027-01-01 15:04:17 WIB", "mint": "CUYsxad5CR2ZzbWLAqkqnoB7UsfV5YXek8374bVLJcQy", "sym": "Zoe", "reason": "vol1h 34664<40k"}
+{"t": "2027-01-01 15:06:34 WIB", "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump", "sym": "SYDNEY", "reason": "liq 15695<20k"}
+{"t": "2027-01-01 15:06:36 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 371<40k"}
