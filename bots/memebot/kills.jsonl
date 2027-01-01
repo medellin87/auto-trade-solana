@@ -17558,3 +17558,7 @@
 {"t": "2027-01-01 13:52:09 WIB", "mint": "2WWhAj8mRvmZQDowvqEUSHm319XrNXxSLDt2LKYNu8EY", "sym": "AGI", "reason": "vol1h 301<40k"}
 {"t": "2027-01-01 13:52:56 WIB", "mint": "EPcm5qw1RoMcqAE1854rTvthkY721yLXKqwB3ReKpump", "sym": "InuYear", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 13:52:57 WIB", "mint": "4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump", "sym": "10M", "reason": "vol1h 52<40k"}
+{"t": "2027-01-01 13:54:29 WIB", "mint": "6WMwcPwMJ57pfBLDxAyDHc9euNn16ySQp1Jn19Yqpump", "sym": "MANO", "reason": "vol1h 16829<40k"}
+{"t": "2027-01-01 13:55:16 WIB", "mint": "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump", "sym": "KEN", "reason": "vol1h 3<40k"}
+{"t": "2027-01-01 13:56:02 WIB", "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump", "sym": "free", "reason": "liq 19528<20k"}
+{"t": "2027-01-01 13:56:04 WIB", "mint": "FpKTrY6AZGzEtZiiQx3FhvADXJurQuzoUnNsSzTApump", "sym": "$KISS27", "reason": "vol1h 0<40k"}
