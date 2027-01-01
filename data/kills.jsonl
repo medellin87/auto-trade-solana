@@ -1,8 +1,3 @@
-{"t": "2027-01-02 06:37:38 WIB", "mint": "Hd8tEA6exR8qDbVqvKWELvNTr15pUMVBpXQHoe3ypump", "sym": "CHARMER", "reason": "vol1h 3200<40k"}
-{"t": "2027-01-02 06:39:10 WIB", "mint": "29T8YceV4TNDPA92UjSULafzohdXmTCaQ6vW5hpvpump", "sym": "LAND", "reason": "vol1h 0<40k"}
-{"t": "2027-01-02 06:39:12 WIB", "mint": "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ", "sym": "BOB", "reason": "vol1h 0<40k"}
-{"t": "2027-01-02 06:39:13 WIB", "mint": "CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump", "sym": "5Chan", "reason": "liq 17674<20k"}
-{"t": "2027-01-02 06:39:15 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 2598<40k"}
 {"t": "2027-01-02 06:40:01 WIB", "mint": "GTLrEA155mbAnhgHhs6pd1YEZuubn7yKG2rec5Rapump", "sym": "snowball", "reason": "vol1h 70<40k"}
 {"t": "2027-01-02 06:40:50 WIB", "mint": "HMSzYLJRoME6BxvCyY96DmA7zGgqSjiKPxqHmT6Apump", "sym": "BIOS", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 06:41:36 WIB", "mint": "45A4VfYciT3wzobLBGfLNGcPyxD6T72kJFqZiXXZpump", "sym": "dINU", "reason": "vol1h 12473<40k"}
@@ -28,3 +23,8 @@
 {"t": "2027-01-02 06:53:29 WIB", "mint": "ArXgbXVka33r8a3Xfis5wV2uvPfxMBaweeghvHgXpump", "sym": "Paperclip", "reason": "vol1h 17<40k"}
 {"t": "2027-01-02 06:55:00 WIB", "mint": "Ebh8CqQyzB4ngZDhmHDySD4ViJJpdCLd1keuodBtpump", "sym": "HOOD", "reason": "vol1h 277<40k"}
 {"t": "2027-01-02 06:55:02 WIB", "mint": "EuQZPPtT52pJmUcFavyLVwFsZFJK9oy7fHNqbQj7pump", "sym": "SAN", "reason": "liq 17713<20k"}
+{"t": "2027-01-02 06:57:19 WIB", "mint": "2qjki9hTxXosynpcK1PFqWuvThx2Jvtww7pcd5khpump", "sym": "MAAM", "reason": "vol1h 864<40k"}
+{"t": "2027-01-02 06:57:20 WIB", "mint": "gikoxRzHvtRa7eYjWCqpDFuV163He9e12JD4rBqhu9x", "sym": "Giko", "reason": "vol1h 169<40k"}
+{"t": "2027-01-02 06:57:22 WIB", "mint": "ENEG49sLWEkU6zdvSKiZ2WWPmQWiNpPkjwQB3CLeMEME", "sym": "SIM", "reason": "vol1h 118<40k"}
+{"t": "2027-01-02 06:57:23 WIB", "mint": "azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump", "sym": "0", "reason": "liq 12636<20k"}
+{"t": "2027-01-02 06:58:10 WIB", "mint": "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb", "sym": "SHARP", "reason": "vol1h 1248<40k"}
