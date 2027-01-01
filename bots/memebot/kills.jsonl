@@ -17721,3 +17721,4 @@
 {"t": "2027-01-01 15:34:55 WIB", "mint": "CUYsxad5CR2ZzbWLAqkqnoB7UsfV5YXek8374bVLJcQy", "sym": "Zoe", "reason": "liq 0<20k"}
 {"t": "2027-01-01 15:37:12 WIB", "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump", "sym": "SYDNEY", "reason": "liq 11723<20k"}
 {"t": "2027-01-01 15:37:14 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 340<40k"}
+{"t": "2027-01-01 15:40:16 WIB", "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump", "sym": "DEX", "reason": "liq 17166<20k"}
