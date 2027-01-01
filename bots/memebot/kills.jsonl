@@ -19124,3 +19124,7 @@
 {"t": "2027-01-02 05:22:06 WIB", "mint": "ArXgbXVka33r8a3Xfis5wV2uvPfxMBaweeghvHgXpump", "sym": "Paperclip", "reason": "liq 0<20k"}
 {"t": "2027-01-02 05:22:07 WIB", "mint": "89C238aQTvJs22v9yqUkKYQi9iPb2PwFBp282Z8gtFYd", "sym": "GOD", "reason": "vol1h 10587<40k"}
 {"t": "2027-01-02 05:22:09 WIB", "mint": "2QGBeASBz53emxfbvH1k5DJHsJLXA4xyEwA3jLGepump", "sym": "MINE", "reason": "vol1h 1452<40k"}
+{"t": "2027-01-02 05:23:41 WIB", "mint": "Ebh8CqQyzB4ngZDhmHDySD4ViJJpdCLd1keuodBtpump", "sym": "HOOD", "reason": "vol1h 1361<40k"}
+{"t": "2027-01-02 05:25:57 WIB", "mint": "gikoxRzHvtRa7eYjWCqpDFuV163He9e12JD4rBqhu9x", "sym": "Giko", "reason": "vol1h 29753<40k"}
+{"t": "2027-01-02 05:25:59 WIB", "mint": "2qjki9hTxXosynpcK1PFqWuvThx2Jvtww7pcd5khpump", "sym": "MAAM", "reason": "liq 4728<20k"}
+{"t": "2027-01-02 05:26:00 WIB", "mint": "ENEG49sLWEkU6zdvSKiZ2WWPmQWiNpPkjwQB3CLeMEME", "sym": "SIM", "reason": "vol1h 28712<40k"}
