@@ -17298,3 +17298,7 @@
 {"t": "2027-01-01 11:06:18 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 506<40k"}
 {"t": "2027-01-01 11:06:20 WIB", "mint": "5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT", "sym": "MINT", "reason": "vol1h 3<40k"}
 {"t": "2027-01-01 11:07:06 WIB", "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump", "sym": "AGENT4", "reason": "vol1h 14537<40k"}
+{"t": "2027-01-01 11:08:38 WIB", "mint": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump", "sym": "RESOLUTION", "reason": "vol1h 6<40k"}
+{"t": "2027-01-01 11:08:39 WIB", "mint": "GScs1fLrNMipjADXUDpHRNbMAh3xyzr6NCgtn9Gkpump", "sym": "WRS", "reason": "liq 0<20k"}
+{"t": "2027-01-01 11:09:26 WIB", "mint": "3jVaSA8wDRXZsTzG8zGKkCgKM6sockFeV85nPdPjpump", "sym": "LARPMAXX", "reason": "vol1h 0<40k"}
+{"t": "2027-01-01 11:09:28 WIB", "mint": "9BRD2sCkCXzuDgwiPmvncjkX41ujRp4PK1Yms6c3pump", "sym": "DNA", "reason": "vol1h 4<40k"}
