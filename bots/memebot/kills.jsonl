@@ -17579,3 +17579,7 @@
 {"t": "2027-01-01 14:05:29 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 105<40k"}
 {"t": "2027-01-01 14:06:15 WIB", "mint": "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump", "sym": "XRS", "reason": "vol1h 1<40k"}
 {"t": "2027-01-01 14:08:32 WIB", "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump", "sym": "DEX", "reason": "vol1h 37455<40k"}
+{"t": "2027-01-01 14:09:19 WIB", "mint": "41Q2t1W8HVzxN6SDic6iYA5xFWQMQEhAsM9o4FQtpump", "sym": "2027INU", "reason": "vol1h 8854<40k"}
+{"t": "2027-01-01 14:10:06 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 357<40k"}
+{"t": "2027-01-01 14:10:52 WIB", "mint": "7qN4CXDnJFWvyo92YjDdMcBBwdbSRn77P4ThrZ4ypump", "sym": "snowball", "reason": "liq 0<20k"}
+{"t": "2027-01-01 14:10:54 WIB", "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump", "sym": "AGENT4", "reason": "score 0.364<0.6"}
