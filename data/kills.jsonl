@@ -1,9 +1,3 @@
-{"t": "2027-01-01 21:27:36 WIB", "mint": "EAV7GfnUEFYS7BvUgcSxVFHwwLKk8qoumznJrvvnpump", "sym": "LIKELY", "reason": "vol1h 4727<40k"}
-{"t": "2027-01-01 21:27:37 WIB", "mint": "EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump", "sym": "EWE", "reason": "vol1h 820<40k"}
-{"t": "2027-01-01 21:28:24 WIB", "mint": "4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump", "sym": "Grandpa", "reason": "liq 12266<20k"}
-{"t": "2027-01-01 21:29:10 WIB", "mint": "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump", "sym": "GIRL", "reason": "vol1h 0<40k"}
-{"t": "2027-01-01 21:30:42 WIB", "mint": "9g1cXdNsyVDyVgem6JxaL5CidFi6ZqRCAWCbJGs9iKwy", "sym": "?", "reason": "no solana pair"}
-{"t": "2027-01-01 21:33:44 WIB", "mint": "CEEwNMyvsG4hkLQV6JTrfnPCfftK2BJKDeK7mT5CTNFT", "sym": "NFT", "reason": "vol1h 36<40k"}
 {"t": "2027-01-01 21:33:45 WIB", "mint": "7ptejHoCgFzfzYrKGGdWJZYppa1hh8MGRcFK3vbWpump", "sym": "UNUM", "reason": "vol1h 33<40k"}
 {"t": "2027-01-01 21:34:32 WIB", "mint": "FAXTtQiLoDhQA7HgRt7i9oP1u2PRy7f5pGTsr1hHiML9", "sym": "HER", "reason": "vol1h 0<40k"}
 {"t": "2027-01-01 21:35:18 WIB", "mint": "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump", "sym": "\ud83d\ude42", "reason": "vol1h 25<40k"}
@@ -28,3 +22,9 @@
 {"t": "2027-01-01 21:44:48 WIB", "mint": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump", "sym": "FARTYBIRD", "reason": "vol1h 520<40k"}
 {"t": "2027-01-01 21:44:50 WIB", "mint": "1NsBzmmomsmufgdmcX79QfvfKP7G5Kg5Z6kDatHpump", "sym": "THROATZILLA", "reason": "vol1h 6557<40k"}
 {"t": "2027-01-01 21:45:36 WIB", "mint": "67Tc6ZoA9qs6sDRJKHDBmmiZ6TgfeCasSauupuGaonmf", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-01 21:47:08 WIB", "mint": "32kzxTCxSTtcNtofovKKtbizE7tkqe5PHZzj2oibpump", "sym": "MogBattles", "reason": "vol1h 1229<40k"}
+{"t": "2027-01-01 21:47:10 WIB", "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump", "sym": "DEX", "reason": "vol1h 26159<40k"}
+{"t": "2027-01-01 21:47:56 WIB", "mint": "FYhEZmCWvvap18dhSnSwEKc6C9AYf7wuLWovQ9QGpump", "sym": "Rig", "reason": "liq 2472<20k"}
+{"t": "2027-01-01 21:48:43 WIB", "mint": "6UJ1LNPveCJiw3jHrhs4327LT7BFjxGuDUCKSDKEpump", "sym": "SF", "reason": "vol1h 38044<40k"}
+{"t": "2027-01-01 21:48:44 WIB", "mint": "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb", "sym": "SHARP", "reason": "vol1h 2441<40k"}
+{"t": "2027-01-01 21:48:46 WIB", "mint": "DwDuuodtZnyyLJfzKNkSiQCXqnSTqM2tD7V4g44ppump", "sym": "FOREX", "reason": "vol1h 0<40k"}
