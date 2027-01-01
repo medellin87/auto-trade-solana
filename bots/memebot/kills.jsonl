@@ -17624,3 +17624,5 @@
 {"t": "2027-01-01 14:32:14 WIB", "mint": "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump", "sym": "SOLBRO", "reason": "vol1h 15<40k"}
 {"t": "2027-01-01 14:36:01 WIB", "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump", "sym": "SYDNEY", "reason": "liq 0<20k"}
 {"t": "2027-01-01 14:36:02 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 287<40k"}
+{"t": "2027-01-01 14:36:49 WIB", "mint": "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump", "sym": "XRS", "reason": "vol1h 1<40k"}
+{"t": "2027-01-01 14:39:06 WIB", "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump", "sym": "DEX", "reason": "liq 17119<20k"}
