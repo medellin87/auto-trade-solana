@@ -17042,3 +17042,6 @@
 {"t": "2027-01-01 08:29:19 WIB", "mint": "DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS", "sym": "SI", "reason": "vol1h 3733<40k"}
 {"t": "2027-01-01 08:30:06 WIB", "mint": "4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH", "sym": "LUDLOW", "reason": "liq 0<20k"}
 {"t": "2027-01-01 08:30:07 WIB", "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump", "sym": "GMP", "reason": "liq 13504<20k"}
+{"t": "2027-01-01 08:31:39 WIB", "mint": "6NeRi8RzP2U95B7hveGQLygGnhW8h8xQFYpLYruLpump", "sym": "2027", "reason": "liq 1627<20k"}
+{"t": "2027-01-01 08:33:11 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 3196<40k"}
+{"t": "2027-01-01 08:33:13 WIB", "mint": "5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT", "sym": "MINT", "reason": "liq 1758<20k"}
