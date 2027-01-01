@@ -1,9 +1,3 @@
-{"t": "2027-01-01 21:22:56 WIB", "mint": "3LCv3Hr2AwECBqTxfRFPAyHZemCvvsLgRwh3JMu9pump", "sym": "OGPT", "reason": "vol1h 25294<40k"}
-{"t": "2027-01-01 21:23:43 WIB", "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4", "sym": "ZOGE", "reason": "vol1h 894<40k"}
-{"t": "2027-01-01 21:24:29 WIB", "mint": "EG7yxtayxVs4U93Cg2FNV51b3nUAj11rQz6wGeq8pump", "sym": "LOCKEDIN", "reason": "vol1h 1413<40k"}
-{"t": "2027-01-01 21:24:31 WIB", "mint": "3X3UbdomHgvPhBExVewmjc7ZRNBPjQymNg94qBt1pump", "sym": "BOB", "reason": "vol1h 30<40k"}
-{"t": "2027-01-01 21:26:03 WIB", "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump", "sym": "FIRST2027", "reason": "vol1h 1185<40k"}
-{"t": "2027-01-01 21:26:04 WIB", "mint": "CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2", "sym": "SRF", "reason": "vol1h 11710<40k"}
 {"t": "2027-01-01 21:27:36 WIB", "mint": "EAV7GfnUEFYS7BvUgcSxVFHwwLKk8qoumznJrvvnpump", "sym": "LIKELY", "reason": "vol1h 4727<40k"}
 {"t": "2027-01-01 21:27:37 WIB", "mint": "EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump", "sym": "EWE", "reason": "vol1h 820<40k"}
 {"t": "2027-01-01 21:28:24 WIB", "mint": "4az1CQzkA3sW9TgE8Pw6Her9SZppzCDG8vMgD61Epump", "sym": "Grandpa", "reason": "liq 12266<20k"}
@@ -28,3 +22,9 @@
 {"t": "2027-01-01 21:41:39 WIB", "mint": "57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump", "sym": "xQc", "reason": "vol1h 8161<40k"}
 {"t": "2027-01-01 21:41:41 WIB", "mint": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe", "sym": "FART", "reason": "score 0.355<0.6"}
 {"t": "2027-01-01 21:42:27 WIB", "mint": "3RygPfq7DPmJCJZQtVcKKvzCaFjKw7Xi7sMuR39zpump", "sym": "KILL", "reason": "liq 1213<20k"}
+{"t": "2027-01-01 21:43:59 WIB", "mint": "AkQUjQMEnSD8ninDJ1n3Gtyj2iSCJFUutaY7RaY3pump", "sym": "COR", "reason": "vol1h 109<40k"}
+{"t": "2027-01-01 21:44:00 WIB", "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump", "sym": "SYDNEY", "reason": "vol1h 1370<40k"}
+{"t": "2027-01-01 21:44:02 WIB", "mint": "oathQXG5qStb71zDHfBmkLcjrqDzKubCzsK5pkbera1", "sym": "OATHPAD", "reason": "vol1h 1271<40k"}
+{"t": "2027-01-01 21:44:48 WIB", "mint": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump", "sym": "FARTYBIRD", "reason": "vol1h 520<40k"}
+{"t": "2027-01-01 21:44:50 WIB", "mint": "1NsBzmmomsmufgdmcX79QfvfKP7G5Kg5Z6kDatHpump", "sym": "THROATZILLA", "reason": "vol1h 6557<40k"}
+{"t": "2027-01-01 21:45:36 WIB", "mint": "67Tc6ZoA9qs6sDRJKHDBmmiZ6TgfeCasSauupuGaonmf", "sym": "?", "reason": "no solana pair"}
