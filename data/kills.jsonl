@@ -1,8 +1,3 @@
-{"t": "2027-01-02 00:20:24 WIB", "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump", "sym": "DEX", "reason": "vol1h 13203<40k"}
-{"t": "2027-01-02 00:21:55 WIB", "mint": "6UJ1LNPveCJiw3jHrhs4327LT7BFjxGuDUCKSDKEpump", "sym": "SF", "reason": "vol1h 17155<40k"}
-{"t": "2027-01-02 00:21:57 WIB", "mint": "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb", "sym": "SHARP", "reason": "vol1h 4979<40k"}
-{"t": "2027-01-02 00:21:58 WIB", "mint": "H2Q4i4ZBpV5DCrxPGfefWGkbvWj5om7bSLzYVxDLpump", "sym": "CLOAK", "reason": "vol1h 15455<40k"}
-{"t": "2027-01-02 00:22:45 WIB", "mint": "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw", "sym": "STD", "reason": "vol1h 2020<40k"}
 {"t": "2027-01-02 00:23:31 WIB", "mint": "2DK1Erg2ZyX7Ebt64TyUMJJZjHNx3ejhXkwEpLeyqcfF", "sym": "RWORM", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 00:24:18 WIB", "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump", "sym": "GG", "reason": "top10 30.8%>25"}
 {"t": "2027-01-02 00:25:05 WIB", "mint": "AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump", "sym": "MOONDOGECOIN", "reason": "vol1h 2<40k"}
@@ -28,3 +23,8 @@
 {"t": "2027-01-02 00:33:51 WIB", "mint": "Cb2mF664Fqza172i5Sr2kmMeDYKSu2uHNBaG2zZJpump", "sym": "Paradigm", "reason": "liq 0<20k"}
 {"t": "2027-01-02 00:34:37 WIB", "mint": "82dJaCMmxG7zd3MKrbAQvX1yHKnTvmE1BueviX9npump", "sym": "ALPHA", "reason": "vol1h 10629<40k"}
 {"t": "2027-01-02 00:34:39 WIB", "mint": "F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW", "sym": "KERMIT", "reason": "vol1h 38339<40k"}
+{"t": "2027-01-02 00:35:26 WIB", "mint": "6noMM9Vbi5jC6fPw9xSQ9ycpPpCQD7PWD6gGz8X5pump", "sym": "Rickrolled", "reason": "vol1h 9<40k"}
+{"t": "2027-01-02 00:35:27 WIB", "mint": "417uhF4Jzijpuj6AbXMbVk9he8JzDcS3LBY41sfgpump", "sym": "OpiumBird", "reason": "vol1h 1306<40k"}
+{"t": "2027-01-02 00:35:29 WIB", "mint": "YuitYfFBNiFx29bJmiAYRDuX2mD8SJbK6TFovz5Bnqe", "sym": "PERCO", "reason": "liq 11310<20k"}
+{"t": "2027-01-02 00:37:00 WIB", "mint": "CEEwNMyvsG4hkLQV6JTrfnPCfftK2BJKDeK7mT5CTNFT", "sym": "NFT", "reason": "vol1h 0<40k"}
+{"t": "2027-01-02 00:37:47 WIB", "mint": "FAXTtQiLoDhQA7HgRt7i9oP1u2PRy7f5pGTsr1hHiML9", "sym": "HER", "reason": "vol1h 0<40k"}
