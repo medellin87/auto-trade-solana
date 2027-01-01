@@ -1,9 +1,3 @@
-{"t": "2027-01-02 03:52:16 WIB", "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump", "sym": "LM", "reason": "score 0.484<0.6"}
-{"t": "2027-01-02 03:53:48 WIB", "mint": "Gkd2dqivLFGB1qgBA15wYCukmiddcPhPSc5N7KnYpump", "sym": "2027SH", "reason": "vol1h 25169<40k"}
-{"t": "2027-01-02 03:55:20 WIB", "mint": "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb", "sym": "SHARP", "reason": "vol1h 593<40k"}
-{"t": "2027-01-02 03:56:06 WIB", "mint": "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw", "sym": "STD", "reason": "vol1h 4895<40k"}
-{"t": "2027-01-02 03:56:08 WIB", "mint": "Fk4TqrPYkcGbdChK5HWFY8X5xEd7UZbz5j6REkadpump", "sym": "SRO", "reason": "vol1h 25155<40k"}
-{"t": "2027-01-02 03:56:54 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 03:56:56 WIB", "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump", "sym": "CREATE", "reason": "vol1h 35333<40k"}
 {"t": "2027-01-02 03:58:28 WIB", "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump", "sym": "SX3", "reason": "vol1h 2609<40k"}
 {"t": "2027-01-02 03:58:29 WIB", "mint": "D19WoPMpRySVLbPXKEtyQLr4JcttFtWy7LiyFZxGpump", "sym": "dINU", "reason": "vol1h 9<40k"}
@@ -28,3 +22,9 @@
 {"t": "2027-01-02 04:06:29 WIB", "mint": "29T8YceV4TNDPA92UjSULafzohdXmTCaQ6vW5hpvpump", "sym": "LAND", "reason": "vol1h 11537<40k"}
 {"t": "2027-01-02 04:06:30 WIB", "mint": "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ", "sym": "BOB", "reason": "vol1h 8<40k"}
 {"t": "2027-01-02 04:06:32 WIB", "mint": "BHsARKkC9e8R2o18Kk1AXs644mEbQ1BAb7xF5L7hfcrv", "sym": "LeanBadge", "reason": "vol1h 574<40k"}
+{"t": "2027-01-02 04:08:04 WIB", "mint": "4yMeyarBkne8wN3CNbb4GWGXQx1gk3yGKNDb5D3pump", "sym": "yang", "reason": "vol1h 778<40k"}
+{"t": "2027-01-02 04:08:50 WIB", "mint": "HVmAuZjqwEhgaBZgvFjksLESH3xPgeKvnTjwGK4ya4R", "sym": "PFRAME", "reason": "vol1h 8116<40k"}
+{"t": "2027-01-02 04:08:52 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 952<40k"}
+{"t": "2027-01-02 04:08:53 WIB", "mint": "417uhF4Jzijpuj6AbXMbVk9he8JzDcS3LBY41sfgpump", "sym": "OpiumBird", "reason": "vol1h 0<40k"}
+{"t": "2027-01-02 04:09:40 WIB", "mint": "BoXy6RYTMj7zhStCMFDECJqpV3oqbH3wzACCo7Uzpump", "sym": "SII", "reason": "top10 77.7%>25"}
+{"t": "2027-01-02 04:09:42 WIB", "mint": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump", "sym": "Pyon", "reason": "vol1h 1295<40k"}
