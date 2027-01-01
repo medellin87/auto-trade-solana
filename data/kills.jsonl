@@ -1,7 +1,3 @@
-{"t": "2027-01-01 17:51:32 WIB", "mint": "5y1bsMyYqbAHYyGi12Ud1iH35ncjRnMVBtWeEPYxHZAu", "sym": "ACC", "reason": "vol1h 570<40k"}
-{"t": "2027-01-01 17:52:19 WIB", "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump", "sym": "FIRST2027", "reason": "vol1h 213<40k"}
-{"t": "2027-01-01 17:52:20 WIB", "mint": "4ZHWRZ5WjoFC3fS9YsmUxcqWkrD8qd5hn5LyDMzwpump", "sym": "2027", "reason": "vol1h 0<40k"}
-{"t": "2027-01-01 17:53:07 WIB", "mint": "GE1wCtpPXT2MfKfU6w5padjHUSw59Was1757NGGaf5RC", "sym": "ABIO", "reason": "vol1h 3625<40k"}
 {"t": "2027-01-01 17:53:09 WIB", "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump", "sym": "MARGARET", "reason": "score 0.166<0.6"}
 {"t": "2027-01-01 17:53:56 WIB", "mint": "Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump", "sym": "ATOMS", "reason": "vol1h 327<40k"}
 {"t": "2027-01-01 17:53:57 WIB", "mint": "DfAr3G6HV6mLN8CwShqrtYXtVuwGQ83TVDhyHQnUpump", "sym": "plague", "reason": "vol1h 65<40k"}
@@ -28,3 +24,7 @@
 {"t": "2027-01-01 18:08:02 WIB", "mint": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe", "sym": "FART", "reason": "liq 16992<20k"}
 {"t": "2027-01-01 18:10:19 WIB", "mint": "39grNk6NYnCH9uPDxyWBNtB7UW1gEzcuukJ99kK9pump", "sym": "R.N.A.", "reason": "vol1h 310<40k"}
 {"t": "2027-01-01 18:10:21 WIB", "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump", "sym": "SYDNEY", "reason": "vol1h 1270<40k"}
+{"t": "2027-01-01 18:12:38 WIB", "mint": "GsSSzWjqFV9c72FNeidkom8DCaG4CpjThsp2US9Rpump", "sym": "100x", "reason": "vol1h 6<40k"}
+{"t": "2027-01-01 18:13:24 WIB", "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump", "sym": "DEX", "reason": "vol1h 38762<40k"}
+{"t": "2027-01-01 18:14:11 WIB", "mint": "41Q2t1W8HVzxN6SDic6iYA5xFWQMQEhAsM9o4FQtpump", "sym": "2027INU", "reason": "vol1h 642<40k"}
+{"t": "2027-01-01 18:14:12 WIB", "mint": "GcZfXi7dpNyADaWMuLz7bGtELs3zy7FZTnWLNqCbpump", "sym": "EARTH2", "reason": "vol1h 48<40k"}
