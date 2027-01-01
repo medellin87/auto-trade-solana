@@ -19041,3 +19041,7 @@
 {"t": "2027-01-02 04:36:24 WIB", "mint": "EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump", "sym": "EWE", "reason": "vol1h 2088<40k"}
 {"t": "2027-01-02 04:37:10 WIB", "mint": "29T8YceV4TNDPA92UjSULafzohdXmTCaQ6vW5hpvpump", "sym": "LAND", "reason": "vol1h 32878<40k"}
 {"t": "2027-01-02 04:37:12 WIB", "mint": "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ", "sym": "BOB", "reason": "vol1h 8<40k"}
+{"t": "2027-01-02 04:37:59 WIB", "mint": "GTLrEA155mbAnhgHhs6pd1YEZuubn7yKG2rec5Rapump", "sym": "snowball", "reason": "liq 0<20k"}
+{"t": "2027-01-02 04:39:30 WIB", "mint": "HVmAuZjqwEhgaBZgvFjksLESH3xPgeKvnTjwGK4ya4R", "sym": "PFRAME", "reason": "vol1h 14879<40k"}
+{"t": "2027-01-02 04:39:32 WIB", "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump", "sym": "ZMASK", "reason": "vol1h 448<40k"}
+{"t": "2027-01-02 04:39:33 WIB", "mint": "417uhF4Jzijpuj6AbXMbVk9he8JzDcS3LBY41sfgpump", "sym": "OpiumBird", "reason": "vol1h 0<40k"}
