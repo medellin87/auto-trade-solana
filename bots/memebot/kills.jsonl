@@ -17919,3 +17919,7 @@
 {"t": "2027-01-01 17:37:25 WIB", "mint": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe", "sym": "FART", "reason": "liq 16240<20k"}
 {"t": "2027-01-01 17:39:42 WIB", "mint": "39grNk6NYnCH9uPDxyWBNtB7UW1gEzcuukJ99kK9pump", "sym": "R.N.A.", "reason": "vol1h 14786<40k"}
 {"t": "2027-01-01 17:39:44 WIB", "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump", "sym": "SYDNEY", "reason": "vol1h 2094<40k"}
+{"t": "2027-01-01 17:42:01 WIB", "mint": "GsSSzWjqFV9c72FNeidkom8DCaG4CpjThsp2US9Rpump", "sym": "100x", "reason": "vol1h 6<40k"}
+{"t": "2027-01-01 17:42:48 WIB", "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump", "sym": "DEX", "reason": "top10 26.4%>25"}
+{"t": "2027-01-01 17:43:35 WIB", "mint": "41Q2t1W8HVzxN6SDic6iYA5xFWQMQEhAsM9o4FQtpump", "sym": "2027INU", "reason": "vol1h 754<40k"}
+{"t": "2027-01-01 17:43:36 WIB", "mint": "GcZfXi7dpNyADaWMuLz7bGtELs3zy7FZTnWLNqCbpump", "sym": "EARTH2", "reason": "vol1h 39<40k"}
