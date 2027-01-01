@@ -19276,3 +19276,7 @@
 {"t": "2027-01-02 06:47:16 WIB", "mint": "EMcyXmcmSSgp1W5dCtSQbHxRinA6Sr4govbmKWYFpump", "sym": "WALL", "reason": "liq 0<20k"}
 {"t": "2027-01-02 06:47:17 WIB", "mint": "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump", "sym": "ADPT", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 06:48:04 WIB", "mint": "6HFKN2Q75CNPkfTTjVEMYQRTEqDXbEGHywJ8hq1Ppump", "sym": "PHAGE", "reason": "vol1h 27849<40k"}
+{"t": "2027-01-02 06:49:36 WIB", "mint": "FTFWC83Z8sQjnC7UrXUtfgDXSgRRHxh4ymPhAs2vpump", "sym": "Collective", "reason": "vol1h 23746<40k"}
+{"t": "2027-01-02 06:49:37 WIB", "mint": "4XJQyebeVRuwSuhgyxsGJST4JjDuapuRiHp2aPps9WGD", "sym": "SWARM", "reason": "vol1h 12792<40k"}
+{"t": "2027-01-02 06:50:24 WIB", "mint": "HwPYQJoyuHfaMmpqyyhC51mVXY4qbGzswCqm5QkQpump", "sym": "Sperm", "reason": "vol1h 145<40k"}
+{"t": "2027-01-02 06:51:55 WIB", "mint": "2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump", "sym": "CLAUDETERM", "reason": "liq 8740<20k"}
