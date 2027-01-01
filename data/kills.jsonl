@@ -1,7 +1,3 @@
-{"t": "2027-01-01 09:44:46 WIB", "mint": "Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump", "sym": "ATOMS", "reason": "vol1h 1750<40k"}
-{"t": "2027-01-01 09:44:48 WIB", "mint": "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump", "sym": "FINAL", "reason": "vol1h 437<40k"}
-{"t": "2027-01-01 09:44:49 WIB", "mint": "8sFfA33Pr1s8orCg7qgbymMR2YBwYVjrsTYEiWf7pump", "sym": "SEMM", "reason": "vol1h 136<40k"}
-{"t": "2027-01-01 09:47:06 WIB", "mint": "2WWhAj8mRvmZQDowvqEUSHm319XrNXxSLDt2LKYNu8EY", "sym": "AGI", "reason": "vol1h 16422<40k"}
 {"t": "2027-01-01 09:47:53 WIB", "mint": "EPcm5qw1RoMcqAE1854rTvthkY721yLXKqwB3ReKpump", "sym": "InuYear", "reason": "vol1h 360<40k"}
 {"t": "2027-01-01 09:47:54 WIB", "mint": "4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump", "sym": "10M", "reason": "vol1h 8<40k"}
 {"t": "2027-01-01 09:48:41 WIB", "mint": "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump", "sym": "1", "reason": "vol1h 1406<40k"}
@@ -28,3 +24,7 @@
 {"t": "2027-01-01 10:02:00 WIB", "mint": "4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH", "sym": "LUDLOW", "reason": "vol1h 2016<40k"}
 {"t": "2027-01-01 10:02:02 WIB", "mint": "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump", "sym": "XRS", "reason": "vol1h 29917<40k"}
 {"t": "2027-01-01 10:02:03 WIB", "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump", "sym": "GMP", "reason": "vol1h 36<40k"}
+{"t": "2027-01-01 10:03:35 WIB", "mint": "6NeRi8RzP2U95B7hveGQLygGnhW8h8xQFYpLYruLpump", "sym": "2027", "reason": "vol1h 60<40k"}
+{"t": "2027-01-01 10:04:22 WIB", "mint": "41Q2t1W8HVzxN6SDic6iYA5xFWQMQEhAsM9o4FQtpump", "sym": "2027INU", "reason": "vol1h 11331<40k"}
+{"t": "2027-01-01 10:05:08 WIB", "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump", "sym": "COIN", "reason": "vol1h 2051<40k"}
+{"t": "2027-01-01 10:05:10 WIB", "mint": "5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT", "sym": "MINT", "reason": "vol1h 6<40k"}
