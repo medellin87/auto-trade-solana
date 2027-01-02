@@ -19707,3 +19707,7 @@
 {"t": "2027-01-02 15:38:18 WIB", "mint": "AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump", "sym": "ACN", "reason": "liq 14345<20k"}
 {"t": "2027-01-02 15:39:05 WIB", "mint": "SUNCqaz3WhfxFj9vzeihrFEYW2SV3YgVo6QRZPhTqdu", "sym": "TAEYANG", "reason": "vol1h 401<40k"}
 {"t": "2027-01-02 15:40:36 WIB", "mint": "9B5ZTZJ9Y2NNmBSswRNU8dBhDiUG8eQRJbdxX5oWZMsk", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-02 15:40:38 WIB", "mint": "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump", "sym": "CHUNKYBOY", "reason": "liq 7066<20k"}
+{"t": "2027-01-02 15:42:10 WIB", "mint": "DizozxZc4U6Eoz8cmti3NwkvdFo2iECimFTQ93aGpump", "sym": "ANVIL", "reason": "vol1h 28956<40k"}
+{"t": "2027-01-02 15:42:11 WIB", "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump", "sym": "GROKBOY", "reason": "liq 12720<20k"}
+{"t": "2027-01-02 15:42:58 WIB", "mint": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump", "sym": "IPG", "reason": "vol1h 526<40k"}
