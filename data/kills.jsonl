@@ -1,6 +1,3 @@
-{"t": "2027-01-02 16:17:07 WIB", "mint": "3gVGyoj5CPXcs5F2DSZD6qbeyyL2Watebt3DUDpao8YP", "sym": "MOAB", "reason": "vol1h 3196<40k"}
-{"t": "2027-01-02 16:17:54 WIB", "mint": "7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump", "sym": "AF", "reason": "liq 7396<20k"}
-{"t": "2027-01-02 16:20:56 WIB", "mint": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump", "sym": "Greg", "reason": "score 0.493<0.6"}
 {"t": "2027-01-02 16:22:28 WIB", "mint": "H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump", "sym": "Greg", "reason": "liq 13345<20k"}
 {"t": "2027-01-02 16:23:14 WIB", "mint": "U8wsT6Gzyj2uNmWmxzHkCXD11rq2dmWqpXdoXGWpump", "sym": "WNN", "reason": "vol1h 0<40k"}
 {"t": "2027-01-02 16:23:16 WIB", "mint": "CoCzEGvjN4Qp8j7bT9evpm7ApHJnAQKURdnDzLCapump", "sym": "Family", "reason": "vol1h 844<40k"}
@@ -28,3 +25,6 @@
 {"t": "2027-01-02 16:38:51 WIB", "mint": "9DyXQfkVBTb3eM6P9d5PkZdWwXNruZKqaXqbVUChpump", "sym": "HYDRA", "reason": "vol1h 655<40k"}
 {"t": "2027-01-02 16:38:53 WIB", "mint": "4nBB12D5sy9p4ATwHtCu5hb4bkWcArv7RcAbafP8pump", "sym": "OUTCOME", "reason": "vol1h 68<40k"}
 {"t": "2027-01-02 16:38:54 WIB", "mint": "AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump", "sym": "ACN", "reason": "liq 10914<20k"}
+{"t": "2027-01-02 16:39:41 WIB", "mint": "EVEt75XK4erhocgK6jMEkc6kFz6tHKHmXYtJJ7PJeD9P", "sym": "EVE", "reason": "vol1h 20961<40k"}
+{"t": "2027-01-02 16:41:12 WIB", "mint": "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump", "sym": "CHUNKYBOY", "reason": "vol1h 7702<40k"}
+{"t": "2027-01-02 16:41:59 WIB", "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH", "sym": "AOH", "reason": "vol1h 26882<40k"}
