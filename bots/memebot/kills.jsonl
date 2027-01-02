@@ -19577,3 +19577,5 @@
 {"t": "2027-01-02 14:07:25 WIB", "mint": "9DyXQfkVBTb3eM6P9d5PkZdWwXNruZKqaXqbVUChpump", "sym": "HYDRA", "reason": "vol1h 7189<40k"}
 {"t": "2027-01-02 14:07:27 WIB", "mint": "4nBB12D5sy9p4ATwHtCu5hb4bkWcArv7RcAbafP8pump", "sym": "OUTCOME", "reason": "vol1h 10352<40k"}
 {"t": "2027-01-02 14:08:13 WIB", "mint": "SUNCqaz3WhfxFj9vzeihrFEYW2SV3YgVo6QRZPhTqdu", "sym": "TAEYANG", "reason": "vol1h 164<40k"}
+{"t": "2027-01-02 14:09:45 WIB", "mint": "9B5ZTZJ9Y2NNmBSswRNU8dBhDiUG8eQRJbdxX5oWZMsk", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-02 14:09:46 WIB", "mint": "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump", "sym": "CHUNKYBOY", "reason": "liq 0<20k"}
