@@ -19289,3 +19289,12 @@
 {"t": "2027-01-02 06:57:22 WIB", "mint": "ENEG49sLWEkU6zdvSKiZ2WWPmQWiNpPkjwQB3CLeMEME", "sym": "SIM", "reason": "vol1h 118<40k"}
 {"t": "2027-01-02 06:57:23 WIB", "mint": "azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump", "sym": "0", "reason": "liq 12636<20k"}
 {"t": "2027-01-02 06:58:10 WIB", "mint": "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb", "sym": "SHARP", "reason": "vol1h 1248<40k"}
+{"t": "2027-01-02 06:58:57 WIB", "mint": "Fk4TqrPYkcGbdChK5HWFY8X5xEd7UZbz5j6REkadpump", "sym": "SRO", "reason": "vol1h 798<40k"}
+{"t": "2027-01-02 06:58:58 WIB", "mint": "6W9VjW84VfS9zmBNwvUUdi27gp4FgbeN9uUBRYJUpump", "sym": "RSD", "reason": "vol1h 25<40k"}
+{"t": "2027-01-02 06:59:00 WIB", "mint": "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw", "sym": "STD", "reason": "vol1h 1035<40k"}
+{"t": "2027-01-02 06:59:46 WIB", "mint": "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH", "sym": "BSTR", "reason": "vol1h 0<40k"}
+{"t": "2027-01-02 07:00:33 WIB", "mint": "5h743fxZqruLtC2BHHDQM25u5tKkhrVsX2kPVwVfpump", "sym": "MEME", "reason": "vol1h 14355<40k"}
+{"t": "2027-01-02 07:00:35 WIB", "mint": "5g3K4qnjjTtMPhckmZWpsyGpP9HEGy656gszwYjjpump", "sym": "NITE", "reason": "vol1h 4107<40k"}
+{"t": "2027-01-02 07:01:21 WIB", "mint": "SX3dPngQRcAU3hzz1oNjrB33eDTQaVipke4HXRipump", "sym": "ZOOBI", "reason": "vol1h 2859<40k"}
+{"t": "2027-01-02 07:01:23 WIB", "mint": "GkhUjqLhcbrtTnsDk1aVEymaZ92nSq3myREmrJeUZ9fV", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-02 07:01:24 WIB", "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump", "sym": "SX3", "reason": "vol1h 3480<40k"}
