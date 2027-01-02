@@ -19740,3 +19740,5 @@
 {"t": "2027-01-02 16:01:41 WIB", "mint": "azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump", "sym": "0", "reason": "vol1h 36<40k"}
 {"t": "2027-01-02 16:03:13 WIB", "mint": "4gg3aFoCCnnWUaMUVaH1ZdXSffz4EP5s2rLC3RtTpump", "sym": "BTC", "reason": "vol1h 2254<40k"}
 {"t": "2027-01-02 16:03:14 WIB", "mint": "EwTzz53f4E7knfKpR35LrzAiLU8HY3See2qgzUnYpump", "sym": "Darwin", "reason": "vol1h 452<40k"}
+{"t": "2027-01-02 16:07:01 WIB", "mint": "51BF5e6jNd2ymboqcQNMvsTp4M7StZsv5P6yagW1pump", "sym": "OpenGrok", "reason": "liq 1983<20k"}
+{"t": "2027-01-02 16:07:48 WIB", "mint": "Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump", "sym": "AEVO", "reason": "vol1h 113<40k"}
