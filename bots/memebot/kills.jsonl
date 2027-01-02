@@ -15151,3 +15151,7 @@
 {"t": "2027-01-02 21:34:34 WIB", "mint": "EG7yxtayxVs4U93Cg2FNV51b3nUAj11rQz6wGeq8pump", "sym": "LOCKEDIN", "reason": "vol1h 1232<40k"}
 {"t": "2027-01-02 21:35:21 WIB", "mint": "Ghv5oENktRkD2fwvFXBCFKLM66RKxRL2f7GJoRfJpump", "sym": "SHEAF", "reason": "vol1h 1672<40k"}
 {"t": "2027-01-02 21:36:08 WIB", "mint": "FbVXzybXw5EuFEpxUANYtUReCdA82K4cciKH68onhExM", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-02 21:37:39 WIB", "mint": "5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump", "sym": "SHARPS", "reason": "vol1h 78<40k"}
+{"t": "2027-01-02 21:38:26 WIB", "mint": "2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump", "sym": "MCF", "reason": "vol1h 15195<40k"}
+{"t": "2027-01-02 21:39:13 WIB", "mint": "BE5eNqzhvqDsAnYVP885bVeqG4CVtvDH9XVY67nbpump", "sym": "code", "reason": "liq 1156<20k"}
+{"t": "2027-01-02 21:39:14 WIB", "mint": "GGnPkGFXrnSigGPFBxjzCdPaqyQanewq4A7nQtHbpump", "sym": "COOCO", "reason": "vol1h 673<40k"}
