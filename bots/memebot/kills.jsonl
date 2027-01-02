@@ -15139,3 +15139,7 @@
 {"t": "2027-01-02 21:29:01 WIB", "mint": "BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc", "sym": "BASK", "reason": "liq 10757<20k"}
 {"t": "2027-01-02 21:29:02 WIB", "mint": "DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump", "sym": "Darwin", "reason": "liq 2936<20k"}
 {"t": "2027-01-02 21:29:04 WIB", "mint": "9z7P7JiHgPr15ws3y3EZZCFRCntVzWdkZhghiM25pump", "sym": "RYKER", "reason": "liq 0<20k"}
+{"t": "2027-01-02 21:31:20 WIB", "mint": "Eyhe9NfhCDxheQ92z9j88dmfBbrdcRC5h2amoQfhpump", "sym": "QUBI", "reason": "vol1h 20156<40k"}
+{"t": "2027-01-02 21:32:52 WIB", "mint": "Eu68A4vpuoLjVpUVSDB1aTxfu92mfdD3hegUo5LGpump", "sym": "HASH", "reason": "vol1h 53<40k"}
+{"t": "2027-01-02 21:32:54 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 87<40k"}
+{"t": "2027-01-02 21:33:40 WIB", "mint": "4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump", "sym": "Bool", "reason": "liq 10269<20k"}
