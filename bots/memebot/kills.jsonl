@@ -19624,3 +19624,8 @@
 {"t": "2027-01-02 14:37:58 WIB", "mint": "4nBB12D5sy9p4ATwHtCu5hb4bkWcArv7RcAbafP8pump", "sym": "OUTCOME", "reason": "vol1h 37776<40k"}
 {"t": "2027-01-02 14:37:59 WIB", "mint": "AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump", "sym": "ACN", "reason": "vol1h 9578<40k"}
 {"t": "2027-01-02 14:38:46 WIB", "mint": "SUNCqaz3WhfxFj9vzeihrFEYW2SV3YgVo6QRZPhTqdu", "sym": "TAEYANG", "reason": "vol1h 555<40k"}
+{"t": "2027-01-02 14:40:34 WIB", "mint": "9B5ZTZJ9Y2NNmBSswRNU8dBhDiUG8eQRJbdxX5oWZMsk", "sym": "?", "reason": "no solana pair"}
+{"t": "2027-01-02 14:40:36 WIB", "mint": "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump", "sym": "CHUNKYBOY", "reason": "liq 11502<20k"}
+{"t": "2027-01-02 14:41:22 WIB", "mint": "DizozxZc4U6Eoz8cmti3NwkvdFo2iECimFTQ93aGpump", "sym": "ANVIL", "reason": "vol1h 7332<40k"}
+{"t": "2027-01-02 14:41:24 WIB", "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump", "sym": "GROKBOY", "reason": "liq 14451<20k"}
+{"t": "2027-01-02 14:42:10 WIB", "mint": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump", "sym": "IPG", "reason": "liq 3628<20k"}
