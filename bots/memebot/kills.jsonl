@@ -15098,3 +15098,6 @@
 {"t": "2027-01-02 20:56:22 WIB", "mint": "6t5KQThnYXBowTawq2TMMcbhMny3GJhSTy7yofM1pump", "sym": "grok", "reason": "liq 0<20k"}
 {"t": "2027-01-02 20:58:39 WIB", "mint": "BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc", "sym": "BASK", "reason": "liq 11868<20k"}
 {"t": "2027-01-02 20:58:40 WIB", "mint": "DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump", "sym": "Darwin", "reason": "liq 4171<20k"}
+{"t": "2027-01-02 21:00:57 WIB", "mint": "Eyhe9NfhCDxheQ92z9j88dmfBbrdcRC5h2amoQfhpump", "sym": "QUBI", "reason": "vol1h 4603<40k"}
+{"t": "2027-01-02 21:02:28 WIB", "mint": "Eu68A4vpuoLjVpUVSDB1aTxfu92mfdD3hegUo5LGpump", "sym": "HASH", "reason": "vol1h 12104<40k"}
+{"t": "2027-01-02 21:02:30 WIB", "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump", "sym": "CBUCKS", "reason": "vol1h 615<40k"}
