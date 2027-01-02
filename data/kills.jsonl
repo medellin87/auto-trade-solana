@@ -1,5 +1,3 @@
-{"t": "2027-01-02 19:52:35 WIB", "mint": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump", "sym": "Greg", "reason": "score 0.591<0.6"}
-{"t": "2027-01-02 19:54:06 WIB", "mint": "H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump", "sym": "Greg", "reason": "liq 11986<20k"}
 {"t": "2027-01-02 19:54:53 WIB", "mint": "2JgM3ZW2S5RBWHviek5HmUjWJXepE7BgPdaEVPxdpump", "sym": "SliTaz", "reason": "vol1h 26694<40k"}
 {"t": "2027-01-02 19:54:55 WIB", "mint": "13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump", "sym": "IPO", "reason": "vol1h 3305<40k"}
 {"t": "2027-01-02 19:54:56 WIB", "mint": "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump", "sym": "matrix", "reason": "vol1h 7<40k"}
@@ -28,3 +26,5 @@
 {"t": "2027-01-02 20:11:19 WIB", "mint": "EVEt75XK4erhocgK6jMEkc6kFz6tHKHmXYtJJ7PJeD9P", "sym": "EVE", "reason": "vol1h 62<40k"}
 {"t": "2027-01-02 20:12:05 WIB", "mint": "CxKpvJs7MvUjYWR4FFPgwm91hTNpp96gd7RuMQcnpump", "sym": "mumunch", "reason": "liq 18214<20k"}
 {"t": "2027-01-02 20:13:37 WIB", "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH", "sym": "AOH", "reason": "vol1h 25778<40k"}
+{"t": "2027-01-02 20:15:09 WIB", "mint": "8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump", "sym": "DTB", "reason": "vol1h 270<40k"}
+{"t": "2027-01-02 20:15:55 WIB", "mint": "7KX7czb6rWXVGo4kfe4eoPnmAWSkRiDSdFbm895Npump", "sym": "FAUCET", "reason": "vol1h 0<40k"}
