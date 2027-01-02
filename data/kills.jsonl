@@ -1,9 +1,3 @@
-{"t": "2027-01-02 20:43:58 WIB", "mint": "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH", "sym": "AOH", "reason": "vol1h 6077<40k"}
-{"t": "2027-01-02 20:45:30 WIB", "mint": "8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump", "sym": "DTB", "reason": "vol1h 201<40k"}
-{"t": "2027-01-02 20:46:17 WIB", "mint": "7KX7czb6rWXVGo4kfe4eoPnmAWSkRiDSdFbm895Npump", "sym": "FAUCET", "reason": "vol1h 0<40k"}
-{"t": "2027-01-02 20:47:03 WIB", "mint": "A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump", "sym": "FRIED", "reason": "vol1h 7575<40k"}
-{"t": "2027-01-02 20:47:05 WIB", "mint": "j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c", "sym": "SIP", "reason": "vol1h 9235<40k"}
-{"t": "2027-01-02 20:47:51 WIB", "mint": "CShUB9rutvbtwZL1PiDa1xDzu1PWKM7MjJJJT88ipump", "sym": "PELICAN", "reason": "liq 0<20k"}
 {"t": "2027-01-02 20:48:38 WIB", "mint": "785PXmxY8vtz2VVVKVuiAQ6TsTcxA9Kke9pWXZo5pump", "sym": "Geeked", "reason": "vol1h 44<40k"}
 {"t": "2027-01-02 20:49:25 WIB", "mint": "48rxbFDdKYzJHqwQ1ALrseds2qL2sXbwW4XvyXg2v7Ha", "sym": "GROK5PAD", "reason": "vol1h 332<40k"}
 {"t": "2027-01-02 20:50:11 WIB", "mint": "9ywuBW6Fhcx3PUVdkuW2WiXc6o81VDHjWPNhaFFE86yE", "sym": "Rush", "reason": "vol1h 0<40k"}
@@ -28,3 +22,9 @@
 {"t": "2027-01-02 21:07:16 WIB", "mint": "5zLFuAJu2Ji5sbQ4Ud5o7jgsnBoqTMCJ3g8Ffi3tpump", "sym": "SHARPS", "reason": "vol1h 4128<40k"}
 {"t": "2027-01-02 21:07:17 WIB", "mint": "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump", "sym": "MONSTEAD", "reason": "vol1h 4399<40k"}
 {"t": "2027-01-02 21:08:49 WIB", "mint": "BE5eNqzhvqDsAnYVP885bVeqG4CVtvDH9XVY67nbpump", "sym": "code", "reason": "vol1h 33227<40k"}
+{"t": "2027-01-02 21:09:36 WIB", "mint": "7ZFj76f2F27G5YPDweCLsiFejW5f1Pyh9J56gjsEpump", "sym": "FRONTLINE", "reason": "vol1h 3175<40k"}
+{"t": "2027-01-02 21:10:22 WIB", "mint": "Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump", "sym": "AEVO", "reason": "vol1h 31<40k"}
+{"t": "2027-01-02 21:10:24 WIB", "mint": "SrTZbUiPbuTxSGDhUXpuLv3k8AsA5rivdyUpmwrpump", "sym": "ROY", "reason": "vol1h 2346<40k"}
+{"t": "2027-01-02 21:11:10 WIB", "mint": "AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump", "sym": "ACN", "reason": "vol1h 10654<40k"}
+{"t": "2027-01-02 21:11:12 WIB", "mint": "HUSEj4A6HxLfBjGBqNFtVRgTjwFwj5VgDAnoc4iFfrag", "sym": "FRAG", "reason": "vol1h 20102<40k"}
+{"t": "2027-01-02 21:11:59 WIB", "mint": "EVEt75XK4erhocgK6jMEkc6kFz6tHKHmXYtJJ7PJeD9P", "sym": "EVE", "reason": "vol1h 0<40k"}
