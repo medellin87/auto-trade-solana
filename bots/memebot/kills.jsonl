@@ -19893,3 +19893,6 @@
 {"t": "2027-01-02 18:02:39 WIB", "mint": "azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump", "sym": "0", "reason": "vol1h 53<40k"}
 {"t": "2027-01-02 18:02:41 WIB", "mint": "2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump", "sym": "CLAUDETERM", "reason": "vol1h 2324<40k"}
 {"t": "2027-01-02 18:02:42 WIB", "mint": "EG7yxtayxVs4U93Cg2FNV51b3nUAj11rQz6wGeq8pump", "sym": "LOCKEDIN", "reason": "vol1h 0<40k"}
+{"t": "2027-01-02 18:05:44 WIB", "mint": "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump", "sym": "MONSTEAD", "reason": "liq 8039<20k"}
+{"t": "2027-01-02 18:08:01 WIB", "mint": "7ZFj76f2F27G5YPDweCLsiFejW5f1Pyh9J56gjsEpump", "sym": "FRONTLINE", "reason": "vol1h 9753<40k"}
+{"t": "2027-01-02 18:08:03 WIB", "mint": "51BF5e6jNd2ymboqcQNMvsTp4M7StZsv5P6yagW1pump", "sym": "OpenGrok", "reason": "vol1h 37<40k"}
