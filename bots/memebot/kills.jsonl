@@ -19662,3 +19662,4 @@
 {"t": "2027-01-02 15:02:36 WIB", "mint": "4gg3aFoCCnnWUaMUVaH1ZdXSffz4EP5s2rLC3RtTpump", "sym": "BTC", "reason": "vol1h 7540<40k"}
 {"t": "2027-01-02 15:02:37 WIB", "mint": "EwTzz53f4E7knfKpR35LrzAiLU8HY3See2qgzUnYpump", "sym": "Darwin", "reason": "vol1h 27559<40k"}
 {"t": "2027-01-02 15:02:39 WIB", "mint": "4fpNiEhezHnEwqWdVGDZncavSuTUM9rhMYsn3FCXpump", "sym": "WARPAD", "reason": "vol1h 174<40k"}
+{"t": "2027-01-02 15:06:26 WIB", "mint": "51BF5e6jNd2ymboqcQNMvsTp4M7StZsv5P6yagW1pump", "sym": "OpenGrok", "reason": "liq 0<20k"}
