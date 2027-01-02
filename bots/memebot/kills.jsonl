@@ -19582,3 +19582,6 @@
 {"t": "2027-01-02 14:12:05 WIB", "mint": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump", "sym": "IPG", "reason": "liq 4723<20k"}
 {"t": "2027-01-02 14:13:37 WIB", "mint": "7mYSQkid3bWMYFrDwJXA3A4o9sQRq8zaBtVhdAwApump", "sym": "fuggit", "reason": "liq 0<20k"}
 {"t": "2027-01-02 14:17:24 WIB", "mint": "CFrKRDWHHwkaoJg9uK5oMNExu4EcJzU5b83woh4qsame", "sym": "SAME", "reason": "vol1h 18831<40k"}
+{"t": "2027-01-02 14:21:56 WIB", "mint": "U8wsT6Gzyj2uNmWmxzHkCXD11rq2dmWqpXdoXGWpump", "sym": "WNN", "reason": "vol1h 37531<40k"}
+{"t": "2027-01-02 14:21:57 WIB", "mint": "CoCzEGvjN4Qp8j7bT9evpm7ApHJnAQKURdnDzLCapump", "sym": "Family", "reason": "vol1h 3840<40k"}
+{"t": "2027-01-02 14:23:29 WIB", "mint": "CDivDmbjepPHBGEYqicrVRwszjPt7mKcHQoXyxnHpump", "sym": "Rabbit", "reason": "vol1h 33142<40k"}
